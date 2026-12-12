@@ -180,7 +180,8 @@ try {
     await page.locator('#trnet .tr-node').first().click(); await page.waitForTimeout(300);
     ok(await page.locator('#trback').count() === 1, 'つながった用語に移れる');
     await page.locator('#trmode button[data-t="path"]').click(); await page.waitForTimeout(300);
-    await page.click('#prand'); await page.waitForTimeout(300);
+    // 「おまかせ」は用語を無作為に選ぶので、まれにつながらない組になる。数回押して経路が出ることを確かめる
+    for (let i = 0; i < 5 && !(await page.locator('.tr-path li').count()); i++) { await page.click('#prand'); await page.waitForTimeout(400); }
     ok(await page.locator('.tr-path li').count() >= 2, '経路さがし');
     await page.locator('#trmode button[data-t="quiz"]').click(); await page.waitForTimeout(300);
     await page.locator('.lq-opts .opt').first().click(); await page.waitForTimeout(300);
