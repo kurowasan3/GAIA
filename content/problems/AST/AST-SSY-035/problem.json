@@ -1,0 +1,136 @@
+{
+ "id": "AST-SSY-035",
+ "schema": "gaia.problem/1",
+ "field": "AST",
+ "unit": "AST-03",
+ "topic": "火星の低い気圧と水・二酸化炭素の状態",
+ "course": "地学",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は水の状態図（温度と圧力によって，水が固体・液体・気体のどの状態で安定かを示した図．縦軸は対数目盛り）である．液体と気体の境界の圧力は，その温度の飽和水蒸気圧に等しい．水を入れた容器を，まわりの気圧が図の境界より低い条件に置くと，水は沸騰して気体になる．必要なら次の値を用いよ．\n\\[\\begin{array}{c|cccc} \\text{温度}\\ [^\\circ\\mathrm{C}] & 0 & 5 & 10 & 15 \\\\ \\hline \\text{飽和水蒸気圧}\\ [\\mathrm{hPa}] & 6.11 & 8.72 & 12.3 & 17.0 \\\\ \\end{array}\\]\n火星の地表の平均気圧は約 $6.0\\,\\mathrm{hPa}$ で，低地では $10\\,\\mathrm{hPa}$ 程度になる所もある．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "次の A〜C の条件で安定な水の状態を，それぞれ固体・液体・気体から答えよ．\nA　$-20\\,^\\circ\\mathrm{C}$，$6.0\\,\\mathrm{hPa}$　B　$5\\,^\\circ\\mathrm{C}$，$6.0\\,\\mathrm{hPa}$　C　$5\\,^\\circ\\mathrm{C}$，$10\\,\\mathrm{hPa}$"
+     },
+     {
+      "id": "2",
+      "tex": "気圧が $10\\,\\mathrm{hPa}$ の低地で，水が液体のまま（凍らず，沸騰せずに）いられる温度の範囲を，表の値を直線で内分して求めよ（小数第 1 位まで）．"
+     },
+     {
+      "id": "3",
+      "tex": "火星の平均的な地表（$6.0\\,\\mathrm{hPa}$）では，温度が $0\\,^\\circ\\mathrm{C}$ をこえる場所でも液体の水が安定に存在できない．その理由を図をもとに説明せよ．"
+     },
+     {
+      "id": "4",
+      "tex": "火星の大気の主成分は二酸化炭素で，冬の極では二酸化炭素が凍ってドライアイスの極冠ができる．このため，火星全体の地表気圧が $2.0\\,\\mathrm{hPa}$ 下がったとする．凍った二酸化炭素の質量を有効数字 2 桁で求めよ．火星の半径を $3.4\\times10^{6}\\,\\mathrm{m}$，重力加速度を $3.7\\,\\mathrm{m/s^2}$，円周率を $3.14$ とする．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：火星の低い気圧と水・二酸化炭素の状態",
+   "caption": ""
+  },
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "解答図：火星の低い気圧と水・二酸化炭素の状態",
+   "caption": "解答図"
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "A：固体，B：気体，C：液体"
+   },
+   {
+    "id": "2",
+    "tex": "$0\\sim6.8\\,^\\circ\\mathrm{C}$"
+   },
+   {
+    "id": "3",
+    "tex": "$6.0\\,\\mathrm{hPa}$ は三重点の圧力（$6.11\\,\\mathrm{hPa}$）より低いので，この気圧の水平線は液体の領域を通らず，温度を上げると氷は液体にならずに直接気体になる（昇華する）から．"
+   },
+   {
+    "id": "4",
+    "tex": "$7.8\\times10^{15}\\,\\mathrm{kg}$"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig"
+    },
+    {
+     "type": "text",
+     "tex": "(1) A：$-20\\,^\\circ\\mathrm{C}$ の固体と気体の境界は約 $1\\,\\mathrm{hPa}$ で，$6.0\\,\\mathrm{hPa}$ はそれより高いので\\textbf{固体}．\nB：$5\\,^\\circ\\mathrm{C}$ の飽和水蒸気圧は $8.72\\,\\mathrm{hPa}$ で，$6.0\\,\\mathrm{hPa}$ はそれより低いので\\textbf{気体}（液体の水は沸騰してしまう）．\nC：$10\\,\\mathrm{hPa}$ は $8.72\\,\\mathrm{hPa}$ より高く，温度は $0\\,^\\circ\\mathrm{C}$ より高いので\\textbf{液体}．\n\n(2) 下限は凍らない温度 $0\\,^\\circ\\mathrm{C}$．上限は飽和水蒸気圧が $10\\,\\mathrm{hPa}$ になる温度（沸点）で\n\\[ 5+5\\times\\frac{10-8.72}{12.3-8.72}=6.8\\,^\\circ\\mathrm{C} \\]\nよって $\\boldsymbol{0\\sim6.8\\,^\\circ\\mathrm{C}}$ のせまい範囲しかない（地球の 1 気圧では $0\\sim100\\,^\\circ\\mathrm{C}$）．\n\n(3) 液体の領域は三重点（$0.01\\,^\\circ\\mathrm{C}$，$6.11\\,\\mathrm{hPa}$）より高い圧力にしかない．$6.0\\,\\mathrm{hPa}$ では\\textbf{三重点より気圧が低い}ので，温度を上げていくと氷は液体を経ずに気体になる．そのため $0\\,^\\circ\\mathrm{C}$ をこえても液体の水は安定に存在できない．\n\n(4) 気圧は地表 $1\\,\\mathrm{m^2}$ の上にある大気の重さなので，減った大気の質量は $1\\,\\mathrm{m^2}$ あたり $\\dfrac{\\Delta P}{g}=\\dfrac{2.0\\times10^{2}}{3.7}\\,\\mathrm{kg}$．火星の表面積 $4\\pi R^2$ をかけて\n\\[ \\frac{2.0\\times10^{2}}{3.7}\\times4\\times3.14\\times(3.4\\times10^{6})^2=7.8\\times10^{15}\\ \\mathrm{kg} \\]\nこれは火星の大気全体（$6.0\\,\\mathrm{hPa}$ 分）の約 3 分の 1 にあたり，季節によって火星の気圧が大きく変わる原因になっている．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "水の状態図で，三重点より低い気圧では液体の領域がなく，氷は直接昇華する．火星の平均気圧は三重点付近しかないので，0℃をこえても液体の水は安定に存在しにくい．気圧＝大気の重さから，極冠に凍った CO₂ の質量も見積もれる．"
+ },
+ "concepts": [
+  "solar-system",
+  "stability",
+  "atm-pressure"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "火星",
+  "状態図",
+  "三重点",
+  "沸点",
+  "極冠"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

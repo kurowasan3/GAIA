@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" font-family="Noto Sans CJK JP, sans-serif" font-size="15">
+<polygon points="74.0,160.0 126.0,160.0 152.0,115.0 126.0,70.0 74.0,70.0 48.0,115.0" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-width="2"/>
+<text x="100" y="205" text-anchor="middle" font-size="16">P</text>
+<polygon points="279.8,161.8 333.8,161.8 347.2,138.4 306.8,68.2 279.8,68.2 252.8,115.0" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-width="2"/>
+<text x="300" y="205" text-anchor="middle" font-size="16">Q</text>
+<polygon points="483.0,159.2 517.0,159.2 551.0,100.3 534.0,70.8 466.0,70.8 449.0,100.3" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-width="2"/>
+<text x="500" y="205" text-anchor="middle" font-size="16">R</text>
+<text x="300" y="245" text-anchor="middle" font-size="13">（柱面に垂直な断面。大きさの比は実際どおりではない）</text>
+</svg>

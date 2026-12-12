@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 625" width="640" height="625" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="none" stroke="none">
+<rect x="80" y="40" width="500" height="500" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-width="1.5"/>
+<text x="80.0" y="560.0" font-size="13" text-anchor="middle" fill="currentColor" >15°W</text>
+<line x1="205.0" y1="40.0" x2="205.0" y2="540.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="205.0" y="560.0" font-size="13" text-anchor="middle" fill="currentColor" >10°W</text>
+<line x1="330.0" y1="40.0" x2="330.0" y2="540.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="330.0" y="560.0" font-size="13" text-anchor="middle" fill="currentColor" >5°W</text>
+<line x1="455.0" y1="40.0" x2="455.0" y2="540.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="455.0" y="560.0" font-size="13" text-anchor="middle" fill="currentColor" >0°</text>
+<text x="580.0" y="560.0" font-size="13" text-anchor="middle" fill="currentColor" >5°E</text>
+<text x="72.0" y="545.0" font-size="13" text-anchor="end" fill="currentColor" >15°N</text>
+<line x1="80.0" y1="415.0" x2="580.0" y2="415.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="72.0" y="420.0" font-size="13" text-anchor="end" fill="currentColor" >20°N</text>
+<line x1="80.0" y1="290.0" x2="580.0" y2="290.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="72.0" y="295.0" font-size="13" text-anchor="end" fill="currentColor" >25°N</text>
+<line x1="80.0" y1="165.0" x2="580.0" y2="165.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="72.0" y="170.0" font-size="13" text-anchor="end" fill="currentColor" >30°N</text>
+<text x="72.0" y="45.0" font-size="13" text-anchor="end" fill="currentColor" >35°N</text>
+<polygon points="455,404 445,422 465,422" fill="#c0392b"/>
+<text x="469.0" y="441.0" font-size="14" text-anchor="start" fill="currentColor" >H（現在）</text>
+<circle cx="342.5" cy="415" r="7" fill="currentColor"/>
+<text x="355.5" y="406.0" font-size="14" text-anchor="start" fill="currentColor" >1000</text>
+<circle cx="230" cy="415" r="7" fill="currentColor"/>
+<text x="243.0" y="406.0" font-size="14" text-anchor="start" fill="currentColor" >2000</text>
+<circle cx="230" cy="315" r="7" fill="currentColor"/>
+<text x="243.0" y="306.0" font-size="14" text-anchor="start" fill="currentColor" >3000</text>
+<circle cx="230" cy="215" r="7" fill="currentColor"/>
+<text x="243.0" y="206.0" font-size="14" text-anchor="start" fill="currentColor" >4000</text>
+<text x="330.0" y="590.0" font-size="14" text-anchor="middle" fill="currentColor" >図　海山の位置と形成年代（数字の単位は万年前）</text>
+<text x="330.0" y="610.0" font-size="13" text-anchor="middle" fill="currentColor" >▲H：ホットスポット上の現在の火山，●：海山</text>
+</svg>

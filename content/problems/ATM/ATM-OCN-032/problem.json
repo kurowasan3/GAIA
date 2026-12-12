@@ -1,0 +1,115 @@
+{
+ "id": "ATM-OCN-032",
+ "schema": "gaia.problem/1",
+ "field": "ATM",
+ "unit": "ATM-06",
+ "topic": "降水量と蒸発量の緯度分布から表層の塩分を推定",
+ "course": "地学",
+ "level": 1,
+ "minutes": 8,
+ "format": [
+  "figure",
+  "choice"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，北半球の海洋上で東西に平均した年降水量 P と年蒸発量 E（いずれも mm）を緯度 $10^\\circ$ ごとに示したもの（模式図）である．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "蒸発量が降水量を最も大きく上回る緯度を，図の $10^\\circ$ ごとの緯度から選んで答えよ．また，その緯度帯にある気圧帯の名称を答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "降水量と蒸発量が等しくなる緯度を答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "海洋表層の塩分の緯度分布として最も適当なものを選べ．ア　赤道で最も高く，高緯度ほど低い，イ　赤道でやや低く，緯度 $20^\\circ$〜$30^\\circ$ 付近で最も高く，高緯度で低い，ウ　赤道で最も低く，高緯度ほど高い，エ　緯度によらずほぼ一定"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：降水量と蒸発量の緯度分布から表層の塩分を推定",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "北緯 $20^\\circ$，亜熱帯高圧帯"
+   },
+   {
+    "id": "2",
+    "tex": "北緯 $40^\\circ$"
+   },
+   {
+    "id": "3",
+    "tex": "イ"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "図から E $-$ P（mm）を緯度ごとに求めると\n\\[\\begin{array}{c|ccccccc} \\text{緯度} & 0^\\circ & 10^\\circ & 20^\\circ & 30^\\circ & 40^\\circ & 50^\\circ & 60^\\circ \\\\ \\hline \\text{E}-\\text{P} & -700 & -200 & 650 & 550 & 0 & -400 & -500 \\\\ \\end{array}\\]\n(1) 最大は北緯 $\\boldsymbol{20^\\circ}$．ここはハドレー循環の下降域である\\textbf{亜熱帯高圧帯}で，下降気流のため雲ができにくく降水が少ない一方，晴天と乾いた風で蒸発がさかんである．\n(2) E $-$ P $=0$ となる北緯 $\\boldsymbol{40^\\circ}$．\n(3) 蒸発が降水を上回る海域では，水だけが失われて塩分が高くなり，降水が多い海域では薄められて低くなる．したがって塩分は E $-$ P が大きい緯度 $20^\\circ$〜$30^\\circ$ 付近で最も高く，上昇気流で雨の多い赤道（熱帯収束帯）でやや低く，降水が蒸発を上回る高緯度で低い（イ）．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "降水量と蒸発量の緯度分布から E−P を読み取り，蒸発がまさる亜熱帯高圧帯で表層の塩分が最も高く，降水の多い赤道と高緯度で低くなることを大気の大循環と結びつけて推定する。"
+ },
+ "concepts": [
+  "ocean-currents",
+  "general-circulation",
+  "ocean-structure"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "塩分",
+  "蒸発量",
+  "降水量",
+  "亜熱帯高圧帯",
+  "図の読み取り"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

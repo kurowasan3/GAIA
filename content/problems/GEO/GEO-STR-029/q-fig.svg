@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 610 370" width="610" height="370" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="none" stroke="none">
+<defs><clipPath id="q-r"><rect x="40" y="30" width="420" height="320"/></clipPath>
+<pattern id="q-dot" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.2" fill="currentColor"/></pattern>
+<pattern id="q-pb" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="3.2" fill="none" stroke="currentColor" stroke-width="1"/></pattern></defs>
+<g clip-path="url(#q-r)">
+<polygon points="-396.4,509.6 203.6,-529.6 454.7,-384.6 -145.3,654.6" fill="currentColor" fill-opacity="0.18"/>
+<polygon points="-145.3,654.6 454.7,-384.6 511.0,-352.1 -89.0,687.1" fill="url(#q-dot)" fill-opacity="0.6"/>
+<polygon points="-89.0,687.1 511.0,-352.1 589.0,-307.1 -11.0,732.1" fill="url(#q-pb)" fill-opacity="0.7"/>
+<polygon points="-11.0,732.1 589.0,-307.1 645.3,-274.6 45.3,764.6" fill="url(#q-dot)" fill-opacity="0.6"/>
+<polygon points="45.3,764.6 645.3,-274.6 896.4,-129.6 296.4,909.6" fill="currentColor" fill-opacity="0.18"/>
+<line x1="-145.3" y1="654.6" x2="454.7" y2="-384.6" stroke="currentColor" stroke-width="1.5" />
+<line x1="-89.0" y1="687.1" x2="511.0" y2="-352.1" stroke="currentColor" stroke-width="1.5" />
+<line x1="-11.0" y1="732.1" x2="589.0" y2="-307.1" stroke="currentColor" stroke-width="1.5" />
+<line x1="45.3" y1="764.6" x2="645.3" y2="-274.6" stroke="currentColor" stroke-width="1.5" />
+</g>
+<rect x="40" y="30" width="420" height="320" stroke="currentColor" stroke-width="1.5"/>
+<line x1="134.4" y1="70.2" x2="148.4" y2="45.9" stroke="currentColor" stroke-width="2.5" />
+<line x1="141.4" y1="58.0" x2="148.4" y2="62.0" stroke="currentColor" stroke-width="2.5" />
+<text x="127.6" y="54.0" font-size="13" text-anchor="middle" fill="currentColor" >50</text>
+<line x1="140.5" y1="223.7" x2="154.5" y2="199.5" stroke="currentColor" stroke-width="2.5" />
+<line x1="147.5" y1="211.6" x2="154.4" y2="215.6" stroke="currentColor" stroke-width="2.5" />
+<text x="133.6" y="207.6" font-size="13" text-anchor="middle" fill="currentColor" >50</text>
+<line x1="330.5" y1="206.5" x2="344.5" y2="182.2" stroke="currentColor" stroke-width="2.5" />
+<line x1="337.5" y1="194.4" x2="330.6" y2="190.4" stroke="currentColor" stroke-width="2.5" />
+<text x="351.4" y="206.4" font-size="13" text-anchor="middle" fill="currentColor" >50</text>
+<line x1="351.6" y1="334.1" x2="365.6" y2="309.8" stroke="currentColor" stroke-width="2.5" />
+<line x1="358.6" y1="322.0" x2="351.6" y2="318.0" stroke="currentColor" stroke-width="2.5" />
+<text x="372.4" y="334.0" font-size="13" text-anchor="middle" fill="currentColor" >50</text>
+<circle cx="250.0" cy="190.0" r="4" fill="currentColor" />
+<text x="262.0" y="195.0" font-size="14" text-anchor="start" fill="currentColor" >Q</text>
+<line x1="70.0" y1="290.0" x2="70.0" y2="250.0" stroke="currentColor" stroke-width="2" />
+<polygon points="70,244 65,256 75,256" fill="currentColor"/>
+<text x="88.0" y="275.0" font-size="14" text-anchor="middle" fill="currentColor" >北</text>
+<line x1="55.0" y1="335.0" x2="155.0" y2="335.0" stroke="currentColor" stroke-width="2" />
+<line x1="55.0" y1="330.0" x2="55.0" y2="340.0" stroke="currentColor" stroke-width="2" />
+<line x1="155.0" y1="330.0" x2="155.0" y2="340.0" stroke="currentColor" stroke-width="2" />
+<text x="105.0" y="327.0" font-size="13" text-anchor="middle" fill="currentColor" >100 m</text>
+<rect x="480" y="40" width="30" height="22" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1"/>
+<text x="518.0" y="56.0" font-size="14" text-anchor="start" fill="currentColor" >泥岩</text>
+<rect x="480" y="74" width="30" height="22" fill="url(#q-dot)" fill-opacity="0.6" stroke="currentColor" stroke-width="1"/>
+<text x="518.0" y="90.0" font-size="14" text-anchor="start" fill="currentColor" >砂岩</text>
+<rect x="480" y="108" width="30" height="22" fill="url(#q-pb)" fill-opacity="0.7" stroke="currentColor" stroke-width="1"/>
+<text x="518.0" y="124.0" font-size="14" text-anchor="start" fill="currentColor" >礫岩</text>
+<line x1="482.0" y1="165.0" x2="510.0" y2="165.0" stroke="currentColor" stroke-width="2.5" />
+<line x1="496.0" y1="165.0" x2="496.0" y2="173.0" stroke="currentColor" stroke-width="2.5" />
+<text x="518.0" y="163.0" font-size="13" text-anchor="start" fill="currentColor" >50</text>
+<text x="480.0" y="195.0" font-size="13" text-anchor="start" fill="currentColor" >層理面の走向・</text>
+<text x="480.0" y="213.0" font-size="13" text-anchor="start" fill="currentColor" >傾斜（短い線が</text>
+<text x="480.0" y="231.0" font-size="13" text-anchor="start" fill="currentColor" >傾斜の向き）</text>
+</svg>

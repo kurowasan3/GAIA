@@ -1,0 +1,114 @@
+{
+ "id": "SOL-SHP-013",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-01",
+ "topic": "同じ経線上にない2地点で地球の大きさを測る",
+ "course": "地学",
+ "level": 1,
+ "minutes": 8,
+ "format": [
+  "calc",
+  "written"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "地球を球とみなし，同じ日に2地点 A，B で太陽の南中高度を測ったところ，A では $55.60^\\circ$，B では $51.55^\\circ$ であった。図のように，B は A から北へ $450\\,\\mathrm{km}$，東へ $600\\,\\mathrm{km}$ の位置にあり，2地点間の直線距離は $750\\,\\mathrm{km}$ である。"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "この測定から，地球の周囲の長さを有効数字2桁で求めよ。"
+     },
+     {
+      "id": "2",
+      "tex": "ある生徒は，南北の距離のかわりに2地点間の直線距離 $750\\,\\mathrm{km}$ を使って計算した。求めた周囲の長さは何 km になるか。また，それは (1) の値の何倍か。それぞれ有効数字2桁で答えよ。"
+     },
+     {
+      "id": "3",
+      "tex": "B で太陽が南中する時刻は，A より早いか遅いか。また，2地点で南中する時刻がちがっていても (1) の計算に影響しない理由を簡潔に述べよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：同じ経線上にない2地点で地球の大きさを測る",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$4.0\\times10^{4}\\,\\mathrm{km}$"
+   },
+   {
+    "id": "2",
+    "tex": "$6.7\\times10^{4}\\,\\mathrm{km}$，$1.7$ 倍"
+   },
+   {
+    "id": "3",
+    "tex": "早い。南中高度は（同じ日なら）観測地点の緯度だけで決まり，経度にはよらないから。"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{考え方}　太陽光は平行なので，2地点の南中高度の差は\\textbf{緯度の差}に等しい。緯度の差に対応するのは，2地点間の\\textbf{南北方向の距離}だけである。\n\n\\textbf{(1)}　緯度の差は $55.60^\\circ-51.55^\\circ=4.05^\\circ$。これが南北の距離 $450\\,\\mathrm{km}$ に対応するので\n\\[ L=450\\times\\frac{360}{4.05}\\fallingdotseq\\mathbf{4.0\\times10^{4}\\,km} \\]\n\n\\textbf{(2)}\n\\[ 750\\times\\frac{360}{4.05}\\fallingdotseq\\mathbf{6.7\\times10^{4}\\,km},\\qquad \\frac{750}{450}\\fallingdotseq\\mathbf{1.7\\,倍} \\]\n東西方向の 600 km は緯度の差を生まないのに距離にふくめてしまったため，地球を大きく見積もりすぎた。\n\n\\textbf{(3)}　B は A より東にあり経度が大きいので，太陽は B で\\textbf{先に}南中する（この例では約 27 分早い）。しかし南中高度は「$90^\\circ-$緯度$+$太陽の赤緯」で決まり，同じ日なら赤緯はほぼ同じなので，\\textbf{南中高度の差は緯度の差だけで決まり，経度（南中の時刻）にはよらない}。そのため，それぞれの地点で南中したときの高度を比べればよい。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "南中高度の差は緯度の差にだけ対応するので，同じ経線上にない2地点では南北方向の距離成分を使わなければならない。南中の時刻は経度でずれるが，南中高度は経度によらないため測定には影響しない。"
+ },
+ "concepts": [
+  "earth-shape",
+  "diurnal-annual"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "エラトステネス",
+  "南中高度",
+  "緯度",
+  "経度",
+  "地球の大きさ"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

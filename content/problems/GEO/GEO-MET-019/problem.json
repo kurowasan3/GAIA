@@ -1,0 +1,123 @@
+{
+ "id": "GEO-MET-019",
+ "schema": "gaia.problem/1",
+ "field": "GEO",
+ "unit": "GEO-03",
+ "topic": "相図と化学量から鉱物の組み合わせを決める",
+ "course": "地学",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，変成岩にふくまれるいくつかの鉱物の安定領域を模式的に示したものである。青い直線 I は，曹長石 $\\ce{NaAlSi3O8}$ と「ヒスイ輝石 $\\ce{NaAlSi2O6}$ ＋石英 $\\ce{SiO2}$」の境界，青い直線 II は石英とコース石（どちらも $\\ce{SiO2}$）の境界である。赤い線は，同じ化学組成 $\\ce{Al2SiO5}$ をもつ紅柱石・らん晶石・珪線石の境界である。破線 X，Y は，2つの地域の地下の温度と圧力の関係（地温曲線）を表す。$\\ce{Na2O}$，$\\ce{Al2O3}$，$\\ce{SiO2}$ の3種類の酸化物を混ぜて高温高圧の実験を行う。図に示した鉱物以外はできず，平衡に達するまで十分に保つものとする。"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "$\\ce{Na2O}:\\ce{Al2O3}:\\ce{SiO2}$ の分子数の比が $1:1:6$ の混合物を，$300\\ ^\\circ\\mathrm{C}$，$1.5\\ \\mathrm{GPa}$ に保った。できる鉱物の組み合わせと，それらの数の比を答えよ。"
+     },
+     {
+      "id": "2",
+      "tex": "分子数の比が $1:2:9$ の混合物を，$650\\ ^\\circ\\mathrm{C}$，$0.3\\ \\mathrm{GPa}$ に保った。できる鉱物の組み合わせと，それらの数の比を答えよ。"
+     },
+     {
+      "id": "3",
+      "tex": "地温曲線 X，Y のうち，地下でヒスイ輝石と石英の組み合わせができうるのはどちらか。また，その地温曲線に沿って深くなるとき，ヒスイ輝石＋石英はおよそ何 GPa 以上で安定になるか，図から読み取れ。"
+     },
+     {
+      "id": "4",
+      "tex": "地温曲線 Y に沿って温度と圧力が上がっていくとき，$\\ce{Al2SiO5}$ の鉱物は何から何に変わるか。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：相図と化学量から鉱物の組み合わせを決める",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "ヒスイ輝石と石英，数の比 $1:1$"
+   },
+   {
+    "id": "2",
+    "tex": "曹長石・珪線石・石英，数の比 $2:1:2$"
+   },
+   {
+    "id": "3",
+    "tex": "X，約 $1.0\\ \\mathrm{GPa}$ 以上"
+   },
+   {
+    "id": "4",
+    "tex": "紅柱石から珪線石に変わる"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{鉱物を酸化物の組み合わせで書く}\n・曹長石 $\\ce{NaAlSi3O8}$ 2個 $=\\ce{Na2O}\\cdot\\ce{Al2O3}\\cdot6\\ce{SiO2}$\n・ヒスイ輝石 $\\ce{NaAlSi2O6}$ 2個 $=\\ce{Na2O}\\cdot\\ce{Al2O3}\\cdot4\\ce{SiO2}$\n・$\\ce{Al2SiO5}=\\ce{Al2O3}\\cdot\\ce{SiO2}$\n\n\\textbf{(1)} $300\\ ^\\circ\\mathrm{C}$ での直線 I の圧力は約 $1.1\\ \\mathrm{GPa}$ なので，$1.5\\ \\mathrm{GPa}$ は I より高圧側（ヒスイ輝石＋石英の領域）で，直線 II より低圧（石英の領域）である。$1:1:6$ は「ヒスイ輝石2個 ＋ $\\ce{SiO2}$ 2個」に分けられるので，\\textbf{ヒスイ輝石：石英} $=\\boldsymbol{2:2=1:1}$。\n\n\\textbf{(2)} $650\\ ^\\circ\\mathrm{C}$，$0.3\\ \\mathrm{GPa}$ は直線 I よりずっと低圧で曹長石の領域。$1:2:9$ から曹長石2個分（$1:1:6$）を取ると，残りは $0:1:3=\\ce{Al2O3}\\cdot\\ce{SiO2}+2\\ce{SiO2}$，つまり $\\ce{Al2SiO5}$ 1個と石英2個。この温度・圧力は紅柱石と珪線石の境界（$650\\ ^\\circ\\mathrm{C}$ で約 $0.18\\ \\mathrm{GPa}$）より高圧側なので $\\ce{Al2SiO5}$ は珪線石。よって\\textbf{曹長石：珪線石：石英} $=\\boldsymbol{2:1:2}$。\n\n\\textbf{(3)} X は温度の上がり方が小さく，深くなっても低温のまま高圧になる。X は直線 I と約 $260\\ ^\\circ\\mathrm{C}$，$\\boldsymbol{1.0\\ \\mathrm{GPa}}$ で交わり，それより深いところでヒスイ輝石＋石英が安定になる。Y は I と交わらないので，曹長石のままである。X のように低温・高圧になるのは，冷たい海洋プレートが沈み込む海溝側の地下で，ここで低温高圧型の広域変成岩ができる。答えは \\textbf{X}。\n\n\\textbf{(4)} Y は圧力の上がり方が小さく，低圧のまま高温になる。図で Y は紅柱石の領域を通り，約 $575\\ ^\\circ\\mathrm{C}$ で紅柱石と珪線石の境界を越えて珪線石の領域に入る。よって\\textbf{紅柱石 → 珪線石}。これは高温低圧型の変成作用にあたる。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "変成岩の鉱物の組み合わせは，温度・圧力の位置（相図の領域）と，全体の化学組成の割り振り（化学量）の両方で決まる。低温のまま高圧になる沈み込み帯の地温曲線だけがヒスイ輝石＋石英の領域に入る。"
+ },
+ "concepts": [
+  "metamorphism",
+  "plate-boundaries",
+  "rock-forming-minerals"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "相図",
+  "ヒスイ輝石",
+  "同質異像",
+  "地温曲線",
+  "低温高圧型変成作用"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

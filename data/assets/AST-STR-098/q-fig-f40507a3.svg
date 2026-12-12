@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 470" width="600" height="470">
+<rect x="80" y="40" width="480" height="350" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="72" y="45" text-anchor="end" font-size="14" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">−10</text>
+<line x1="80" y1="110" x2="560" y2="110" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="72" y="115" text-anchor="end" font-size="14" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">−5</text>
+<line x1="80" y1="180" x2="560" y2="180" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="72" y="185" text-anchor="end" font-size="14" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">0</text>
+<line x1="80" y1="250" x2="560" y2="250" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="72" y="255" text-anchor="end" font-size="14" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">+5</text>
+<line x1="80" y1="320" x2="560" y2="320" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="72" y="325" text-anchor="end" font-size="14" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">+10</text>
+<text x="72" y="395" text-anchor="end" font-size="14" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">+15</text>
+<line x1="140" y1="40" x2="140" y2="390" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="140" y="410" text-anchor="middle" font-size="14" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">24000</text>
+<line x1="260" y1="40" x2="260" y2="390" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="260" y="410" text-anchor="middle" font-size="14" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">12000</text>
+<line x1="380" y1="40" x2="380" y2="390" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="380" y="410" text-anchor="middle" font-size="14" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">6000</text>
+<line x1="500" y1="40" x2="500" y2="390" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="500" y="410" text-anchor="middle" font-size="14" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">3000</text>
+<text x="320.0" y="432" text-anchor="middle" font-size="14" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">表面温度〔K〕（目盛りは対数）</text>
+<text x="22" y="215.0" text-anchor="middle" font-size="14" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" transform="rotate(-90 22 215.0)">絶対等級</text>
+<text x="86" y="30" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">明るい↑</text>
+<circle cx="260" cy="320" r="5" fill="currentColor"/>
+<text x="269" y="313" font-size="15" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">A</text>
+<circle cx="500" cy="110" r="5" fill="currentColor"/>
+<text x="509" y="103" font-size="15" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">B</text>
+<circle cx="380" cy="180" r="5" fill="currentColor"/>
+<text x="389" y="173" font-size="15" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">C</text>
+<circle cx="140" cy="110" r="5" fill="currentColor"/>
+<text x="149" y="103" font-size="15" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">D</text>
+<circle cx="500" cy="320" r="5" fill="currentColor"/>
+<text x="509" y="313" font-size="15" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">E</text>
+<circle cx="380" cy="250" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="380" cy="250" r="1.6" fill="currentColor"/>
+<text x="390" y="243" font-size="14" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">太陽</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" width="640" height="500" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="none" stroke="none">
+<rect x="80" y="80" width="490" height="360" stroke="currentColor" stroke-width="1.5"/>
+<text x="80.0" y="460.0" font-size="13" text-anchor="middle" fill="currentColor" >200</text>
+<line x1="150.0" y1="80.0" x2="150.0" y2="440.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="150.0" y="460.0" font-size="13" text-anchor="middle" fill="currentColor" >300</text>
+<line x1="220.0" y1="80.0" x2="220.0" y2="440.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="220.0" y="460.0" font-size="13" text-anchor="middle" fill="currentColor" >400</text>
+<line x1="290.0" y1="80.0" x2="290.0" y2="440.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="290.0" y="460.0" font-size="13" text-anchor="middle" fill="currentColor" >500</text>
+<line x1="360.0" y1="80.0" x2="360.0" y2="440.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="360.0" y="460.0" font-size="13" text-anchor="middle" fill="currentColor" >600</text>
+<line x1="430.0" y1="80.0" x2="430.0" y2="440.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="430.0" y="460.0" font-size="13" text-anchor="middle" fill="currentColor" >700</text>
+<line x1="500.0" y1="80.0" x2="500.0" y2="440.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="500.0" y="460.0" font-size="13" text-anchor="middle" fill="currentColor" >800</text>
+<text x="570.0" y="460.0" font-size="13" text-anchor="middle" fill="currentColor" >900</text>
+<text x="72.0" y="445.0" font-size="13" text-anchor="end" fill="currentColor" >0.0</text>
+<line x1="80.0" y1="400.0" x2="570.0" y2="400.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="72.0" y="405.0" font-size="13" text-anchor="end" fill="currentColor" >0.5</text>
+<line x1="80.0" y1="360.0" x2="570.0" y2="360.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="72.0" y="365.0" font-size="13" text-anchor="end" fill="currentColor" >1.0</text>
+<line x1="80.0" y1="320.0" x2="570.0" y2="320.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="72.0" y="325.0" font-size="13" text-anchor="end" fill="currentColor" >1.5</text>
+<line x1="80.0" y1="280.0" x2="570.0" y2="280.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="72.0" y="285.0" font-size="13" text-anchor="end" fill="currentColor" >2.0</text>
+<line x1="80.0" y1="240.0" x2="570.0" y2="240.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="72.0" y="245.0" font-size="13" text-anchor="end" fill="currentColor" >2.5</text>
+<line x1="80.0" y1="200.0" x2="570.0" y2="200.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="72.0" y="205.0" font-size="13" text-anchor="end" fill="currentColor" >3.0</text>
+<line x1="80.0" y1="160.0" x2="570.0" y2="160.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="72.0" y="165.0" font-size="13" text-anchor="end" fill="currentColor" >3.5</text>
+<line x1="80.0" y1="120.0" x2="570.0" y2="120.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="72.0" y="125.0" font-size="13" text-anchor="end" fill="currentColor" >4.0</text>
+<text x="72.0" y="85.0" font-size="13" text-anchor="end" fill="currentColor" >4.5</text>
+<text x="325.0" y="485.0" font-size="14" text-anchor="middle" fill="currentColor" >温度（℃）</text>
+<text x="30.0" y="260.0" font-size="14" text-anchor="middle" fill="currentColor" transform="rotate(-90 30 260)">圧力（GPa）</text>
+<polygon points="80.0,440 290.0,440 447.5,80.0 80.0,80.0" fill="currentColor" fill-opacity="0.12"/>
+<line x1="290.0" y1="440.0" x2="447.5" y2="80.0" stroke="currentColor" stroke-width="2.5" />
+<text x="171.0" y="128.0" font-size="15" text-anchor="middle" fill="currentColor" >含水鉱物 H</text>
+<text x="500.0" y="344.0" font-size="15" text-anchor="middle" fill="currentColor" >鉱物 D ＋ 水</text>
+<line x1="97.5" y1="400.0" x2="496.5" y2="96.0" stroke="#1f5fbf" stroke-width="2.5" />
+<circle cx="150.0" cy="360.0" r="4.5" fill="#1f5fbf"/>
+<circle cx="255.0" cy="280.0" r="4.5" fill="#1f5fbf"/>
+<circle cx="360.0" cy="200.0" r="4.5" fill="#1f5fbf"/>
+<circle cx="465.0" cy="120.0" r="4.5" fill="#1f5fbf"/>
+<text x="220.0" y="372.0" font-size="14" text-anchor="middle" fill="#1f5fbf" >スラブ上面</text>
+<text x="325.0" y="40.0" font-size="14" text-anchor="middle" fill="currentColor" >図　含水鉱物 H の安定領域と，沈み込むスラブ上面の温度・圧力</text>
+<text x="325.0" y="62.0" font-size="13" text-anchor="middle" fill="currentColor" >灰色：H が安定，太線：H ⇄ D＋水 の境界，青：スラブ上面</text>
+</svg>

@@ -1,0 +1,115 @@
+{
+ "id": "AST-PLN-029",
+ "schema": "gaia.problem/1",
+ "field": "AST",
+ "unit": "AST-02",
+ "topic": "両対数グラフの傾きで惑星の量を見分ける",
+ "course": "地学",
+ "level": 1,
+ "minutes": 10,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，太陽系の8つの惑星について，太陽からの平均距離 $a$ を横軸に，3つの量 X，Y，Z を縦軸にとったもので，どちらの軸も対数目盛りである。縦軸は地球の値を 1 とした相対値である。X，Y，Z は「公転周期」「公転の速さ」「太陽光に垂直な面 $1\\,\\mathrm{m^2}$ が受ける太陽放射の強さ」のいずれかである。両対数グラフで傾きが $k$ の直線は，その量が $a^{k}$ に比例することを表す。"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "X，Y，Z のグラフの傾きを，図からそれぞれ読み取れ。"
+     },
+     {
+      "id": "2",
+      "tex": "X，Y，Z はそれぞれどの量か。"
+     },
+     {
+      "id": "3",
+      "tex": "太陽から $16$ 天文単位の円軌道を回る小天体がある。この天体の公転周期（年）と，受ける太陽放射の強さが地球の何倍かを求めよ（公転周期は整数，強さは有効数字2桁）。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：両対数グラフの傾きで惑星の量を見分ける",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "X 1.5，Y $-0.5$，Z $-2$"
+   },
+   {
+    "id": "2",
+    "tex": "X 公転周期，Y 公転の速さ，Z 太陽放射の強さ"
+   },
+   {
+    "id": "3",
+    "tex": "公転周期 64 年，強さ $3.9\\times10^{-3}$ 倍"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} X は $a$ が 1 から 10（1目盛り）になる間に，1 から約 30（約 1.5 目盛り）に増えるので傾き \\textbf{1.5}。Y は 10 倍の距離で約 $\\dfrac{1}{3}$（$-0.5$ 目盛り）になるので $\\boldsymbol{-0.5}$。Z は 10 倍の距離で $\\dfrac{1}{100}$（$-2$ 目盛り）になるので $\\boldsymbol{-2}$。\n\n\\textbf{(2)} ケプラーの第3法則 $P^2\\propto a^3$ より公転周期は $P\\propto a^{3/2}$ で，傾き 1.5 の \\textbf{X が公転周期}。公転の速さは $v=\\dfrac{2\\pi a}{P}\\propto a^{1-3/2}=a^{-1/2}$ で，傾き $-0.5$ の \\textbf{Y が公転の速さ}。太陽放射は球面状に広がるので強さは距離の2乗に反比例し（逆2乗則），傾き $-2$ の \\textbf{Z が太陽放射の強さ}。\n\n\\textbf{(3)} 公転周期：$16^{3/2}=(\\sqrt{16})^3=4^3=$ \\textbf{64 年}。\n強さ：$\\dfrac{1}{16^2}=\\dfrac{1}{256}\\fallingdotseq$ $\\boldsymbol{3.9\\times10^{-3}}$ \\textbf{倍}。\n（公転の速さは $16^{-1/2}=0.25$ 倍で，地球の約 $\\dfrac14$ である。）\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "両対数グラフで直線の傾きはべき乗の指数を表す。公転周期は $a^{3/2}$（ケプラーの第3法則），公転の速さは $a^{-1/2}$，太陽放射の強さは $a^{-2}$（逆2乗則）に比例するので，傾きから量を見分け，べき乗則で別の距離での値を求める。"
+ },
+ "concepts": [
+  "planet-motion",
+  "kepler",
+  "sun"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "ケプラーの第3法則",
+  "両対数グラフ",
+  "逆2乗則",
+  "公転の速さ",
+  "べき乗則"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

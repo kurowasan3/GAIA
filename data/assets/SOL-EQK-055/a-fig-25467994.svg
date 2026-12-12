@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 668 532" width="668" height="532" font-family="Noto Sans CJK JP, sans-serif">
+<line x1="70.0" y1="472.0" x2="628.0" y2="472.0" stroke="currentColor"/>
+<line x1="70.0" y1="472.0" x2="70.0" y2="40.0" stroke="currentColor"/>
+<line x1="70.0" y1="436.0" x2="628.0" y2="436.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<text x="64.0" y="440.0" font-size="13" text-anchor="end" fill="currentColor">0.0</text>
+<line x1="70.0" y1="376.0" x2="628.0" y2="376.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<text x="64.0" y="380.0" font-size="13" text-anchor="end" fill="currentColor">0.5</text>
+<line x1="70.0" y1="316.0" x2="628.0" y2="316.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<text x="64.0" y="320.0" font-size="13" text-anchor="end" fill="currentColor">1.0</text>
+<line x1="70.0" y1="256.0" x2="628.0" y2="256.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<text x="64.0" y="260.0" font-size="13" text-anchor="end" fill="currentColor">1.5</text>
+<line x1="70.0" y1="196.0" x2="628.0" y2="196.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<text x="64.0" y="200.0" font-size="13" text-anchor="end" fill="currentColor">2.0</text>
+<line x1="70.0" y1="136.0" x2="628.0" y2="136.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<text x="64.0" y="140.0" font-size="13" text-anchor="end" fill="currentColor">2.5</text>
+<line x1="70.0" y1="76.0" x2="628.0" y2="76.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<text x="64.0" y="80.0" font-size="13" text-anchor="end" fill="currentColor">3.0</text>
+<text x="70.0" y="490.0" font-size="13" text-anchor="middle" fill="currentColor">0</text>
+<text x="160.0" y="490.0" font-size="13" text-anchor="middle" fill="currentColor">100</text>
+<text x="250.0" y="490.0" font-size="13" text-anchor="middle" fill="currentColor">200</text>
+<text x="340.0" y="490.0" font-size="13" text-anchor="middle" fill="currentColor">300</text>
+<text x="430.0" y="490.0" font-size="13" text-anchor="middle" fill="currentColor">400</text>
+<text x="520.0" y="490.0" font-size="13" text-anchor="middle" fill="currentColor">500</text>
+<text x="610.0" y="490.0" font-size="13" text-anchor="middle" fill="currentColor">600</text>
+<text x="349.0" y="512.0" font-size="14" text-anchor="middle" fill="currentColor">時間〔年〕</text>
+<text x="20" y="25" font-size="14" fill="currentColor">地点 Y の高さの変化〔m〕</text>
+<line x1="160.0" y1="328.0" x2="628.0" y2="140.8" stroke="#2e8b57" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="88.0" y="106.0" font-size="13" fill="#2e8b57">長期の平均 +3.0 mm/年</text>
+<polyline fill="none" stroke="currentColor" stroke-width="2" points="70.0,364.0 160.0,436.0 160.0,220.0 160.0,220.0 340.0,364.0 340.0,148.0 340.0,148.0 520.0,292.0 520.0,76.0 628.0,162.4"/>
+<text x="160.0" y="460.0" font-size="12" text-anchor="middle" fill="currentColor">地震</text>
+<text x="340.0" y="460.0" font-size="12" text-anchor="middle" fill="currentColor">地震</text>
+<text x="520.0" y="460.0" font-size="12" text-anchor="middle" fill="currentColor">地震</text>
+<rect x="340.0" y="40.0" width="72.0" height="432.0" fill="#c0392b" fill-opacity="0.12"/>
+<text x="376.0" y="64.0" font-size="13" text-anchor="middle" fill="#c0392b">A：−6.0 mm/年</text>
+<rect x="502.0" y="40.0" width="90.0" height="432.0" fill="#1f5fbf" fill-opacity="0.12"/>
+<text x="547.0" y="64.0" font-size="13" text-anchor="middle" fill="#1f5fbf">B：+12 mm/年</text>
+</svg>

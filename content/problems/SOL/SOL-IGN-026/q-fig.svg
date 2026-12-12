@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" width="560" height="420">
+<g fill="none" stroke="currentColor" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<polygon points="100.0,270.0 205.0,330.0 310.0,360.0 415.0,360.0 520.0,360.0 520.0,360.0 415.0,360.0 310.0,360.0 205.0,360.0 100.0,360.0" fill="currentColor" fill-opacity="0.3" stroke="none"/>
+<polygon points="100.0,165.0 205.0,240.0 310.0,315.0 415.0,360.0 520.0,360.0 520.0,360.0 415.0,360.0 310.0,360.0 205.0,330.0 100.0,270.0" fill="currentColor" fill-opacity="0.22" stroke="none"/>
+<polygon points="100.0,150.0 205.0,210.0 310.0,270.0 415.0,330.0 520.0,360.0 520.0,360.0 415.0,360.0 310.0,315.0 205.0,240.0 100.0,165.0" fill="currentColor" fill-opacity="0.15" stroke="none"/>
+<polygon points="100.0,150.0 205.0,210.0 310.0,255.0 415.0,300.0 520.0,345.0 520.0,360.0 415.0,330.0 310.0,270.0 205.0,210.0 100.0,150.0" fill="currentColor" fill-opacity="0.08" stroke="none"/>
+<line x1="100.0" y1="360.0" x2="520.0" y2="360.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<text x="92.0" y="365.0" font-size="13" text-anchor="end" fill="currentColor" stroke="none" >0</text>
+<line x1="100.0" y1="330.0" x2="520.0" y2="330.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<text x="92.0" y="335.0" font-size="13" text-anchor="end" fill="currentColor" stroke="none" >10</text>
+<line x1="100.0" y1="300.0" x2="520.0" y2="300.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<text x="92.0" y="305.0" font-size="13" text-anchor="end" fill="currentColor" stroke="none" >20</text>
+<line x1="100.0" y1="270.0" x2="520.0" y2="270.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<text x="92.0" y="275.0" font-size="13" text-anchor="end" fill="currentColor" stroke="none" >30</text>
+<line x1="100.0" y1="240.0" x2="520.0" y2="240.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<text x="92.0" y="245.0" font-size="13" text-anchor="end" fill="currentColor" stroke="none" >40</text>
+<line x1="100.0" y1="210.0" x2="520.0" y2="210.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<text x="92.0" y="215.0" font-size="13" text-anchor="end" fill="currentColor" stroke="none" >50</text>
+<line x1="100.0" y1="180.0" x2="520.0" y2="180.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<text x="92.0" y="185.0" font-size="13" text-anchor="end" fill="currentColor" stroke="none" >60</text>
+<line x1="100.0" y1="150.0" x2="520.0" y2="150.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<text x="92.0" y="155.0" font-size="13" text-anchor="end" fill="currentColor" stroke="none" >70</text>
+<line x1="100.0" y1="120.0" x2="520.0" y2="120.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<text x="92.0" y="125.0" font-size="13" text-anchor="end" fill="currentColor" stroke="none" >80</text>
+<line x1="100.0" y1="90.0" x2="520.0" y2="90.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<text x="92.0" y="95.0" font-size="13" text-anchor="end" fill="currentColor" stroke="none" >90</text>
+<line x1="100.0" y1="60.0" x2="520.0" y2="60.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<text x="92.0" y="65.0" font-size="13" text-anchor="end" fill="currentColor" stroke="none" >100</text>
+<text x="100.0" y="380.0" font-size="13" text-anchor="middle" fill="currentColor" stroke="none" >45</text>
+<text x="205.0" y="380.0" font-size="13" text-anchor="middle" fill="currentColor" stroke="none" >52</text>
+<text x="310.0" y="380.0" font-size="13" text-anchor="middle" fill="currentColor" stroke="none" >59</text>
+<text x="415.0" y="380.0" font-size="13" text-anchor="middle" fill="currentColor" stroke="none" >66</text>
+<text x="520.0" y="380.0" font-size="13" text-anchor="middle" fill="currentColor" stroke="none" >73</text>
+<polyline points="100.0,270.0 205.0,330.0 310.0,360.0 415.0,360.0 520.0,360.0" stroke="currentColor" stroke-width="1.6" fill="none" />
+<polyline points="100.0,165.0 205.0,240.0 310.0,315.0 415.0,360.0 520.0,360.0" stroke="currentColor" stroke-width="1.6" fill="none" />
+<polyline points="100.0,150.0 205.0,210.0 310.0,270.0 415.0,330.0 520.0,360.0" stroke="currentColor" stroke-width="1.6" fill="none" />
+<polyline points="100.0,150.0 205.0,210.0 310.0,255.0 415.0,300.0 520.0,345.0" stroke="currentColor" stroke-width="1.6" fill="none" />
+<polyline points="100.0,60.0 205.0,60.0 310.0,90.0 415.0,180.0 520.0,270.0" stroke="currentColor" stroke-width="1.6" fill="none" />
+<polyline points="100.0,60.0 205.0,60.0 310.0,75.0 415.0,120.0 520.0,165.0" stroke="currentColor" stroke-width="1.6" fill="none" />
+<polygon points="100.0,360.0 520.0,360.0 520.0,60.0 100.0,60.0" stroke="currentColor" stroke-width="1.6" fill="none" />
+<text x="137.5" y="335.0" font-size="13" text-anchor="middle" fill="currentColor" stroke="none" >かんらん石</text>
+<text x="160.0" y="257.0" font-size="13" text-anchor="middle" fill="currentColor" stroke="none" >輝石</text>
+<text x="362.5" y="315.5" font-size="13" text-anchor="middle" fill="currentColor" stroke="none" >角閃石</text>
+<text x="437.5" y="332.0" font-size="13" text-anchor="middle" fill="currentColor" stroke="none" >黒雲母</text>
+<text x="250.0" y="170.0" font-size="13" text-anchor="middle" fill="currentColor" stroke="none" >斜長石</text>
+<text x="467.5" y="131.0" font-size="13" text-anchor="middle" fill="currentColor" stroke="none" >カリ長石</text>
+<text x="475.0" y="86.0" font-size="13" text-anchor="middle" fill="currentColor" stroke="none" >石英</text>
+<line x1="310.0" y1="360.0" x2="310.0" y2="60.0" stroke="#c0392b" stroke-width="2.2" stroke-dasharray="7 4"/>
+<text x="310.0" y="52.0" font-size="15" text-anchor="middle" fill="#c0392b" stroke="none" font-weight="bold">X</text>
+<line x1="520.0" y1="360.0" x2="520.0" y2="60.0" stroke="#c0392b" stroke-width="2.2" stroke-dasharray="7 4"/>
+<text x="520.0" y="52.0" font-size="15" text-anchor="middle" fill="#c0392b" stroke="none" font-weight="bold">Y</text>
+<text x="310.0" y="402.0" font-size="14" text-anchor="middle" fill="currentColor" stroke="none" >岩石中の SiO₂ の量〔質量%〕</text>
+<text x="40.0" y="210.0" font-size="14" text-anchor="middle" fill="currentColor" stroke="none" transform="rotate(-90 40 210.0)">鉱物の体積の割合〔%〕</text>
+<text x="145.0" y="34.5" font-size="13" text-anchor="middle" fill="currentColor" stroke="none" ></text>
+</g>
+</svg>

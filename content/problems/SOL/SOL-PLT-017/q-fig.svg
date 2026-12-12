@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" width="520" height="360">
+<line x1="110" y1="190" x2="410" y2="190" stroke="currentColor" stroke-width="2.5"/>
+<text x="260" y="234" font-size="13" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">トランスフォーム断層（地震が起こる区間）</text>
+<line x1="253" y1="183" x2="267" y2="197" stroke="#c0392b" stroke-width="2.5"/><line x1="253" y1="197" x2="267" y2="183" stroke="#c0392b" stroke-width="2.5"/>
+<text x="270" y="180" font-size="15" fill="#c0392b" font-family="Noto Sans CJK JP, sans-serif">E</text>
+<circle cx="170" cy="110" r="5" fill="currentColor"/>
+<text x="179" y="103" font-size="15" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">A</text>
+<circle cx="360" cy="100" r="5" fill="currentColor"/>
+<text x="369" y="93" font-size="15" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">B</text>
+<circle cx="350" cy="275" r="5" fill="currentColor"/>
+<text x="359" y="268" font-size="15" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">C</text>
+<circle cx="165" cy="285" r="5" fill="currentColor"/>
+<text x="174" y="278" font-size="15" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">D</text>
+<circle cx="260" cy="70" r="5" fill="currentColor"/>
+<text x="269" y="63" font-size="15" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">T</text>
+<circle cx="110" cy="190" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="410" cy="190" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="104" y="210" font-size="13" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">西端</text>
+<text x="416" y="210" font-size="13" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">東端</text>
+<line x1="470" y1="110" x2="470" y2="50" stroke="currentColor" stroke-width="1.5"/><polygon points="470,42 464,56 476,56" fill="currentColor"/>
+<text x="470" y="128" font-size="14" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">北</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 340" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+  <!-- 元の円軌道 r=a0=90 -->
+  <circle cx="260" cy="170" r="90" fill="none" stroke="currentColor" stroke-width="1.6"/>
+  <!-- ゆっくり失う場合 r=1.25a0 -->
+  <circle cx="260" cy="170" r="112.5" fill="none" stroke="#2e8b57" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <!-- 急に失う場合の楕円 a=120, e=0.25, 中心 x=230 -->
+  <ellipse cx="230" cy="170" rx="120" ry="116.19" fill="none" stroke="#c0392b" stroke-width="2"/>
+  <!-- 長軸 -->
+  <line x1="110" y1="170" x2="350" y2="170" stroke="currentColor" stroke-dasharray="4 3" opacity="0.5"/>
+  <circle cx="260" cy="170" r="6" fill="currentColor"/>
+  <text x="252" y="194" font-size="15">S</text>
+  <circle cx="350" cy="170" r="4" fill="#c0392b"/>
+  <text x="378" y="190" font-size="15">A（近点）</text>
+  <circle cx="110" cy="170" r="4" fill="#c0392b"/>
+  <text x="20" y="165" font-size="14" fill="#c0392b">遠点</text>
+  <!-- 寸法 -->
+  <line x1="110" y1="300" x2="260" y2="300" stroke="currentColor" stroke-width="1"/>
+  <line x1="110" y1="294" x2="110" y2="306" stroke="currentColor"/>
+  <line x1="260" y1="294" x2="260" y2="306" stroke="currentColor"/>
+  <text x="140" y="324">遠点距離 5/3 a₀</text>
+  <line x1="260" y1="300" x2="350" y2="300" stroke="currentColor" stroke-width="1"/>
+  <line x1="350" y1="294" x2="350" y2="306" stroke="currentColor"/>
+  <text x="280" y="324">a₀</text>
+  <!-- 凡例 -->
+  <line x1="400" y1="40" x2="430" y2="40" stroke="currentColor" stroke-width="1.6"/>
+  <text x="436" y="45">元の円軌道</text>
+  <line x1="400" y1="66" x2="430" y2="66" stroke="#c0392b" stroke-width="2"/>
+  <text x="436" y="71">急に失う（e=0.25）</text>
+  <line x1="400" y1="92" x2="430" y2="92" stroke="#2e8b57" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <text x="436" y="97">ゆっくり失う</text>
+  <text x="436" y="115">（半径 1.25a₀）</text>
+</svg>

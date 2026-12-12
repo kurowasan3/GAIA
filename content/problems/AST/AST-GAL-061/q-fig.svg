@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 520" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<ellipse cx="280" cy="95" rx="201.6" ry="70" fill="currentColor" fill-opacity="0.12" stroke="currentColor"/>
+<line x1="67.6" y1="95" x2="499.6" y2="95" stroke="currentColor" marker-end="url(#q-ar)"/>
+<defs><marker id="q-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="currentColor"/></marker></defs>
+<line x1="100" y1="91" x2="100" y2="99" stroke="currentColor"/><text x="100" y="115" text-anchor="middle" fill="currentColor" font-size="13">-5</text>
+<line x1="280" y1="91" x2="280" y2="99" stroke="currentColor"/><text x="280" y="115" text-anchor="middle" fill="currentColor" font-size="13">0</text>
+<line x1="460" y1="91" x2="460" y2="99" stroke="currentColor"/><text x="460" y="115" text-anchor="middle" fill="currentColor" font-size="13">5</text>
+<text x="506.79999999999995" y="100" fill="currentColor">長軸</text><text x="506.79999999999995" y="119" fill="currentColor" font-size="13">[万光年]</text>
+<text x="280" y="50" text-anchor="middle" fill="currentColor">遠い側</text>
+<text x="280" y="147" text-anchor="middle" fill="currentColor">近い側（観測者寄り）</text>
+<text x="280" y="85" text-anchor="middle" fill="currentColor" font-size="13">銀河中心</text>
+<rect x="110" y="230" width="360" height="210" fill="none" stroke="currentColor"/>
+<line x1="110" y1="440.0" x2="470" y2="440.0" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/><text x="104" y="445.0" text-anchor="end" fill="currentColor" font-size="13">662.0</text>
+<line x1="110" y1="426.9" x2="115" y2="426.9" stroke="currentColor"/>
+<line x1="110" y1="413.7" x2="115" y2="413.7" stroke="currentColor"/>
+<line x1="110" y1="400.6" x2="115" y2="400.6" stroke="currentColor"/>
+<line x1="110" y1="387.5" x2="115" y2="387.5" stroke="currentColor"/>
+<line x1="110" y1="374.4" x2="470" y2="374.4" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/><text x="104" y="379.4" text-anchor="end" fill="currentColor" font-size="13">662.5</text>
+<line x1="110" y1="361.2" x2="115" y2="361.2" stroke="currentColor"/>
+<line x1="110" y1="348.1" x2="115" y2="348.1" stroke="currentColor"/>
+<line x1="110" y1="335.0" x2="115" y2="335.0" stroke="currentColor"/>
+<line x1="110" y1="321.9" x2="115" y2="321.9" stroke="currentColor"/>
+<line x1="110" y1="308.8" x2="470" y2="308.8" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/><text x="104" y="313.8" text-anchor="end" fill="currentColor" font-size="13">663.0</text>
+<line x1="110" y1="295.6" x2="115" y2="295.6" stroke="currentColor"/>
+<line x1="110" y1="282.5" x2="115" y2="282.5" stroke="currentColor"/>
+<line x1="110" y1="269.4" x2="115" y2="269.4" stroke="currentColor"/>
+<line x1="110" y1="256.3" x2="115" y2="256.3" stroke="currentColor"/>
+<line x1="110" y1="243.1" x2="470" y2="243.1" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/><text x="104" y="248.1" text-anchor="end" fill="currentColor" font-size="13">663.5</text>
+<line x1="110" y1="230.0" x2="115" y2="230.0" stroke="currentColor"/>
+<line x1="110.0" y1="440" x2="110.0" y2="435" stroke="currentColor"/>
+<line x1="140.0" y1="440" x2="140.0" y2="435" stroke="currentColor"/>
+<line x1="140.0" y1="230" x2="140.0" y2="440" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/><text x="140.0" y="458" text-anchor="middle" fill="currentColor" font-size="13">-5</text>
+<line x1="170.0" y1="440" x2="170.0" y2="435" stroke="currentColor"/>
+<line x1="200.0" y1="440" x2="200.0" y2="435" stroke="currentColor"/>
+<line x1="230.0" y1="440" x2="230.0" y2="435" stroke="currentColor"/>
+<line x1="260.0" y1="440" x2="260.0" y2="435" stroke="currentColor"/>
+<line x1="290.0" y1="440" x2="290.0" y2="435" stroke="currentColor"/>
+<line x1="290.0" y1="230" x2="290.0" y2="440" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/><text x="290.0" y="458" text-anchor="middle" fill="currentColor" font-size="13">0</text>
+<line x1="320.0" y1="440" x2="320.0" y2="435" stroke="currentColor"/>
+<line x1="350.0" y1="440" x2="350.0" y2="435" stroke="currentColor"/>
+<line x1="380.0" y1="440" x2="380.0" y2="435" stroke="currentColor"/>
+<line x1="410.0" y1="440" x2="410.0" y2="435" stroke="currentColor"/>
+<line x1="440.0" y1="440" x2="440.0" y2="435" stroke="currentColor"/>
+<line x1="440.0" y1="230" x2="440.0" y2="440" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/><text x="440.0" y="458" text-anchor="middle" fill="currentColor" font-size="13">5</text>
+<line x1="470.0" y1="440" x2="470.0" y2="435" stroke="currentColor"/>
+<polyline fill="none" stroke="currentColor" stroke-width="2.2" points="122.0,256.3 260.0,256.3 320.0,387.5 458.0,387.5"/>
+<text x="290.0" y="480" text-anchor="middle" fill="currentColor">長軸上の位置（銀河中心を原点）[万光年]</text>
+<text x="40" y="335.0" text-anchor="middle" fill="currentColor" transform="rotate(-90 40 335.0)">観測波長 [nm]</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 500" width="520" height="500" font-family="Noto Sans CJK JP, sans-serif">
+<circle cx="260.0" cy="250.0" r="105" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<circle cx="260.0" cy="250.0" r="159.6" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<circle cx="260.0" cy="250.0" r="9" fill="#c0392b" stroke="none" stroke-width="1.2"/>
+<text x="260.0" y="278.0" font-size="14" text-anchor="middle" fill="currentColor">太陽</text>
+<path d="M219.0,153.3 A105,105 0 0 0 183.2,178.4" fill="none" stroke="#1f5fbf" stroke-width="2.2"/>
+<path d="M179.6,175.0 L177.1,185.0 L186.9,181.8 Z" fill="#1f5fbf" stroke="#1f5fbf" stroke-width="1"/>
+<path d="M161.7,124.2 A159.6,159.6 0 0 0 119.1,175.1" fill="none" stroke="#1f5fbf" stroke-width="2.2"/>
+<path d="M114.7,172.7 L114.9,183.0 L123.5,177.4 Z" fill="#1f5fbf" stroke="#1f5fbf" stroke-width="1"/>
+<circle cx="365.0" cy="250.0" r="6" fill="currentColor" stroke="none" stroke-width="1.2"/>
+<text x="343.0" y="240.0" font-size="15" text-anchor="middle" fill="currentColor">E₀</text>
+<circle cx="155.0" cy="250.0" r="6" fill="currentColor" stroke="none" stroke-width="1.2"/>
+<text x="177.0" y="240.0" font-size="15" text-anchor="middle" fill="currentColor">E₁</text>
+<circle cx="419.6" cy="250.0" r="6" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="441.6" y="255.0" font-size="15" text-anchor="middle" fill="currentColor">M₀</text>
+<circle cx="243.3" cy="91.3" r="6" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="240.8" y="72.4" font-size="15" text-anchor="middle" fill="currentColor">ア</text>
+<circle cx="100.4" cy="250.0" r="6" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="76.4" y="255.0" font-size="15" text-anchor="middle" fill="currentColor">イ</text>
+<circle cx="243.3" cy="408.7" r="6" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="240.8" y="437.6" font-size="15" text-anchor="middle" fill="currentColor">ウ</text>
+<circle cx="366.8" cy="131.4" r="6" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="382.9" y="118.6" font-size="15" text-anchor="middle" fill="currentColor">エ</text>
+<text x="260.0" y="488.0" font-size="13" text-anchor="middle" fill="currentColor">北極側から見た図（内側の円が地球の軌道，外側の円が火星の軌道）</text>
+</svg>

@@ -1,0 +1,122 @@
+{
+ "id": "AST-STR-049",
+ "schema": "gaia.problem/1",
+ "field": "AST",
+ "unit": "AST-05",
+ "topic": "視線速度曲線から連星の質量",
+ "course": "地学",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，星 A と星 B からなる連星を分光観測して得た視線速度（遠ざかる向きを正）の時間変化である．A と B は共通重心のまわりを等速円運動しており，地球はこの連星の公転面内にあるとする．天文単位で表した2星間の距離 $a$，年で表した公転周期 $P$，太陽質量を単位とした質量 $m_A,\\ m_B$ の間には $\\dfrac{a^3}{P^2}=m_A+m_B$ が成り立つ．地球は 1 天文単位の円軌道を 1 年で回り，その速さは $30\\,\\mathrm{km/s}$ とする．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "図から，公転周期 $P$（年），連星全体（共通重心）の視線速度（$\\mathrm{km/s}$），A と B の公転の速さ（$\\mathrm{km/s}$）を読みとれ．"
+     },
+     {
+      "id": "2",
+      "tex": "A と B の，共通重心からの距離（軌道半径）はそれぞれ何天文単位か．"
+     },
+     {
+      "id": "3",
+      "tex": "A と B の質量の和は太陽の何倍か．"
+     },
+     {
+      "id": "4",
+      "tex": "A と B の質量はそれぞれ太陽の何倍か．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：視線速度曲線から連星の質量",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$P=0.50$ 年，共通重心は $12\\,\\mathrm{km/s}$ で遠ざかる，A：$15\\,\\mathrm{km/s}$，B：$45\\,\\mathrm{km/s}$"
+   },
+   {
+    "id": "2",
+    "tex": "A：$0.25$ 天文単位，B：$0.75$ 天文単位"
+   },
+   {
+    "id": "3",
+    "tex": "$4.0$ 倍"
+   },
+   {
+    "id": "4",
+    "tex": "A：$3.0$ 倍，B：$1.0$ 倍"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{考え方}　2本の曲線の「真ん中の値」が連星全体の運動，そこからの振れ幅が公転の速さ．\n\n(1) どちらの曲線も 1 年に 2 回くり返す → $P=\\boldsymbol{0.50}$ 年．A は $-3$〜$27\\,\\mathrm{km/s}$，B は $-33$〜$57\\,\\mathrm{km/s}$ の間を変化し，中央はどちらも $\\boldsymbol{+12\\,\\mathrm{km/s}}$（遠ざかる）．振れ幅から A：$\\boldsymbol{15\\,\\mathrm{km/s}}$，B：$\\boldsymbol{45\\,\\mathrm{km/s}}$．\n\n(2) 速さ $v$ で周期 $P$ の円運動の半径は，地球（30 km/s，1 年，1 天文単位）と比べて\n\\[ r=\\frac{v}{30}\\times P\\ [\\text{天文単位}] \\]\n$r_A=\\dfrac{15}{30}\\times0.50=\\boldsymbol{0.25}$，$r_B=\\dfrac{45}{30}\\times0.50=\\boldsymbol{0.75}$ 天文単位．\n\n(3) $a=r_A+r_B=1.0$ 天文単位なので $m_A+m_B=\\dfrac{1.0^3}{0.50^2}=\\boldsymbol{4.0}$ 倍．\n\n(4) 重心からの距離は質量に反比例：$m_A:m_B=r_B:r_A=3:1$．よって $m_A=\\boldsymbol{3.0}$ 倍，$m_B=\\boldsymbol{1.0}$ 倍．振れ幅の小さい A の方が重い．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "2星の視線速度曲線の中央値から連星全体の運動を差し引き，振れ幅（公転の速さ）と周期から軌道半径を求める．ケプラーの第3法則で質量の和，振れ幅の逆比で質量比を出す．"
+ },
+ "concepts": [
+  "stellar-properties",
+  "kepler"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "分光連星",
+  "視線速度曲線",
+  "ケプラーの第3法則",
+  "連星の質量",
+  "ドップラー効果"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

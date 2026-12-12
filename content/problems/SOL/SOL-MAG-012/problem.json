@@ -1,0 +1,113 @@
+{
+ "id": "SOL-MAG-012",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-07",
+ "topic": "水平分力の永年変化から全磁力・鉛直分力の変化を求める",
+ "course": "地学",
+ "level": 1,
+ "minutes": 8,
+ "format": [
+  "calc",
+  "figure"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，ある地点で観測された地磁気の水平分力の変化（1950〜2010 年）を示したものである．小さな波を除くと，水平分力はほぼ一定の割合で減少している．この地点の伏角は $50^\\circ$ で，この期間に変化しなかったとする．$\\sin50^\\circ=0.766$，$\\cos50^\\circ=0.643$，$\\tan50^\\circ=1.19$，$\\cos70^\\circ=0.342$ とする．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "水平分力の変化率は 1 年あたり何 nT か．図の 1950 年と 2010 年の値から求めよ．"
+     },
+     {
+      "id": "2",
+      "tex": "全磁力と鉛直分力の変化率は，それぞれ 1 年あたり何 nT か（有効数字2桁）．"
+     },
+     {
+      "id": "3",
+      "tex": "伏角が $70^\\circ$ の別の地点で，水平分力が (1) と同じ割合で減少し，伏角は変化しなかったとする．この地点の全磁力の変化率は 1 年あたり何 nT か（有効数字2桁）．また，伏角が大きい地点ほど，同じ水平分力の変化に対して全磁力の変化が大きくなる理由を簡潔に述べよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：水平分力の永年変化から全磁力・鉛直分力の変化を求める",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$-10\\ \\mathrm{nT}$（1 年に 10 nT ずつ減少）"
+   },
+   {
+    "id": "2",
+    "tex": "全磁力 $-16\\ \\mathrm{nT}$，鉛直分力 $-12\\ \\mathrm{nT}$"
+   },
+   {
+    "id": "3",
+    "tex": "$-29\\ \\mathrm{nT}$．水平分力は全磁力の $\\cos I$ 倍（$I$：伏角）で，伏角が大きいほど $\\cos I$ が小さく，全磁力の変化のうち水平分力に現れる割合が小さいから（全磁力の変化は水平分力の変化の $1/\\cos I$ 倍になる）．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 図から 1950 年に 30600 nT，2010 年に 30000 nT なので\n\\[ \\frac{30000-30600}{2010-1950}=\\frac{-600}{60}=\\boldsymbol{-10\\ \\mathrm{nT/年}} \\]\n\\textbf{(2)} 全磁力を $F$，伏角を $I$ とすると，水平分力 $H=F\\cos I$，鉛直分力 $Z=F\\sin I=H\\tan I$ である．$I$ が一定なので，変化量どうしも同じ比になる．\n\\[ \\Delta F=\\frac{\\Delta H}{\\cos I}=\\frac{-10}{0.643}=-15.6\\fallingdotseq\\boldsymbol{-16\\ \\mathrm{nT/年}} \\]\n\\[ \\Delta Z=\\Delta H\\tan I=-10\\times1.19=-11.9\\fallingdotseq\\boldsymbol{-12\\ \\mathrm{nT/年}} \\]\n全磁力・水平分力・鉛直分力の向き（伏角）は変わらず，大きさだけが同じ割合で小さくなっている．\n\\textbf{(3)} $\\Delta F=\\dfrac{-10}{0.342}=-29.2\\fallingdotseq\\boldsymbol{-29\\ \\mathrm{nT/年}}$．\n伏角が大きい（高緯度の）地点では磁場がほぼ鉛直を向き，水平分力は全磁力のごく一部（$\\cos I$ 倍）にすぎない．そのため，水平分力のわずかな変化の背後には，その $1/\\cos I$ 倍の全磁力の変化がある．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "伏角が一定なら水平分力・鉛直分力・全磁力は同じ割合で変化するので，水平分力の変化率から全磁力（1/cos I 倍）と鉛直分力（tan I 倍）の変化率がわかる．伏角が大きいほど同じ水平分力の変化に対応する全磁力の変化が大きい．"
+ },
+ "concepts": [
+  "geomagnetism"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "地磁気の3要素",
+  "伏角",
+  "水平分力",
+  "全磁力",
+  "永年変化"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

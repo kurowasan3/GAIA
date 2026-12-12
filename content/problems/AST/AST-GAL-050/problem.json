@@ -1,0 +1,123 @@
+{
+ "id": "AST-GAL-050",
+ "schema": "gaia.problem/1",
+ "field": "AST",
+ "unit": "AST-06",
+ "topic": "星間のちりの層がつくる光のこだまのリングと見かけの超光速の広がり",
+ "course": "地学",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "calc",
+  "figure"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "地球から $D=2.0\\times10^{5}$ 光年の距離にある銀河で超新星 S が瞬間的に光った．S と地球の間，S から $b$ 光年の位置に，視線に垂直な平面状に広がった星間のちりの層があり，ちりの粒子は S の光を散乱して地球へ送る．図のように，ちりの層の上で視線から $x$ 光年離れた粒子 P で散乱された光は，S から直接届いた光より遅れて届く．距離はすべて光年，時間は年で表し，$|\\varepsilon|\\ll1$ のとき $\\sqrt{1+\\varepsilon}\\fallingdotseq1+\\dfrac{\\varepsilon}{2}$ を用いてよい．$x\\ll b\\ll D$ とする．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "P で散乱された光が直接光より遅れて届く時間 $t$（年）を $x$，$b$，$D$ で表し，さらに $b\\ll D$ を用いて $x$ と $b$ だけで表せ．"
+     },
+     {
+      "id": "2",
+      "tex": "同じ遅れの光は視線のまわりの円（リング）から届く．超新星の $1.0$ 年後にリングの角半径は $2.0\\times10^{-4}\\,\\mathrm{rad}$ であった．リングの半径 $x$ と，ちりの層の S からの距離 $b$ を有効数字2桁で求めよ．"
+     },
+     {
+      "id": "3",
+      "tex": "超新星の $4.0$ 年後のリングの角半径を予想せよ．また，$1.0$ 年後から $4.0$ 年後までの間のリングの半径の平均の広がる速さは光速の何倍か，有効数字2桁で答えよ．この速さが光速をこえても物理法則に反しない理由を述べよ．"
+     },
+     {
+      "id": "4",
+      "tex": "$4.0$ 年後には，(2)・(3) のリングとは別に，角半径 $2.0\\times10^{-4}\\,\\mathrm{rad}$ の暗いリングも見えた．これは別のちりの層によるものである．この層の S からの距離を有効数字2桁で求め，2つの層のどちらが S に近いかを答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：星間のちりの層がつくる光のこだまのリングと見かけの超光速の広がり",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$t=\\sqrt{b^{2}+x^{2}}+\\sqrt{(D-b)^{2}+x^{2}}-D\\fallingdotseq\\dfrac{x^{2}}{2b}+\\dfrac{x^{2}}{2(D-b)}\\fallingdotseq\\boldsymbol{\\dfrac{x^{2}}{2b}}$"
+   },
+   {
+    "id": "2",
+    "tex": "$x=\\boldsymbol{40}$ 光年，$b=\\boldsymbol{8.0\\times10^{2}}$ 光年"
+   },
+   {
+    "id": "3",
+    "tex": "角半径 $\\boldsymbol{4.0\\times10^{-4}\\,\\mathrm{rad}}$，光速の $\\boldsymbol{13}$ 倍．物体が動いているのではなく，光の届く遅れの順に別々の粒子が次々に光って見えるだけなので，情報や物質が光速をこえて運ばれてはいない"
+   },
+   {
+    "id": "4",
+    "tex": "$\\boldsymbol{2.0\\times10^{2}}$ 光年．新しく見つかった（内側のリングをつくる）層のほうが S に近い"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 光速を $1$ 光年/年とすると，遅れは道のりの差に等しい．\n\\[ t=\\sqrt{b^{2}+x^{2}}+\\sqrt{(D-b)^{2}+x^{2}}-D=b\\sqrt{1+\\frac{x^{2}}{b^{2}}}+(D-b)\\sqrt{1+\\frac{x^{2}}{(D-b)^{2}}}-D \\]\n近似式を使うと $t\\fallingdotseq\\dfrac{x^{2}}{2b}+\\dfrac{x^{2}}{2(D-b)}$．$b\\ll D$ なので第2項は第1項の $b/(D-b)$ 倍で無視でき，$\\boldsymbol{t\\fallingdotseq\\dfrac{x^{2}}{2b}}$．\n\n\\textbf{(2)} リングまでの距離は $D-b\\fallingdotseq D$ なので $x=\\theta D=2.0\\times10^{-4}\\times2.0\\times10^{5}=\\boldsymbol{40}$ 光年．(1) より $b=\\dfrac{x^{2}}{2t}=\\dfrac{40^{2}}{2\\times1.0}=\\boldsymbol{8.0\\times10^{2}}$ 光年．\n\n\\textbf{(3)} $x=\\sqrt{2bt}$ なので半径は $\\sqrt{t}$ に比例する．$4.0$ 年後は $x=\\sqrt{2\\times800\\times4.0}=80$ 光年，角半径 $80/(2.0\\times10^{5})=\\boldsymbol{4.0\\times10^{-4}\\,\\mathrm{rad}}$．$3.0$ 年で半径が $40$ 光年広がるので平均の速さは $40/3.0=13$ 光年/年，すなわち光速の $\\boldsymbol{13}$ 倍．リングは同じ物体が動いているのではなく，遅れ $x^{2}/2b$ の順に，ちりの層の上の別々の粒子が照らされて見えているだけである．ある粒子から次の粒子へ何かが伝わるわけではないので，見かけの広がりの速さが光速をこえても相対性理論に反しない．\n\n\\textbf{(4)} $x=2.0\\times10^{-4}\\times2.0\\times10^{5}=40$ 光年，$t=4.0$ 年なので $b'=\\dfrac{40^{2}}{2\\times4.0}=\\boldsymbol{2.0\\times10^{2}}$ 光年．同じ時刻のリングの半径は $\\sqrt{2bt}$ で，S に近い層（$b$ が小さい）ほど小さい．よって内側の暗いリングをつくる層のほうが S に近い（$200$ 光年と $800$ 光年）．\n\n\\textbf{確認}：$x=80$ 光年でも第2項は $80^{2}/(2\\times1.99\\times10^{5})\\fallingdotseq0.02$ 年で，$4.0$ 年に比べて無視できる．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "S と地球を結ぶ線に垂直なちりの層で散乱された光は，道のりの差だけ遅れ，遅れは x²/(2b) なので，同じ時刻に見えるリングの半径は √(2bt) に比例して広がる。リングの角半径と経過時間から層までの距離が逆算でき，見かけの広がりの速さは光速をこえうるが，別々の粒子が順に照らされるだけなので矛盾しない。同じ時刻では S に近い層ほどリングが小さい。"
+ },
+ "concepts": [
+  "cosmology",
+  "stellar-evolution"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "超新星",
+  "光のこだま",
+  "星間物質",
+  "近似計算",
+  "見かけの超光速",
+  "距離"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

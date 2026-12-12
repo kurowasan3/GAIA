@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+<defs>
+<pattern id="q-pB" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.1" fill="currentColor"/><circle cx="9" cy="9" r="1.1" fill="currentColor"/></pattern>
+<pattern id="q-pD" width="22" height="18" patternUnits="userSpaceOnUse"><circle cx="6" cy="5" r="3.5" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="16" cy="13" r="4" fill="none" stroke="currentColor" stroke-width="1"/></pattern>
+<pattern id="q-pC" width="24" height="20" patternUnits="userSpaceOnUse"><path d="M3,5 L7,13 L11,5" fill="none" stroke="currentColor" stroke-width="1"/><path d="M15,15 L19,23 L23,15" fill="none" stroke="currentColor" stroke-width="1"/></pattern>
+<pattern id="q-pE" width="14" height="10" patternUnits="userSpaceOnUse"><circle cx="4" cy="5" r="2.2" fill="none" stroke="currentColor" stroke-width="0.9"/><circle cx="11" cy="3" r="1" fill="currentColor"/></pattern>
+</defs>
+<polygon points="30.0,350.0 30.0,169.0 90.0,162.0 150.0,170.0 210.0,163.0 318.4,168.0 300.0,350.0" fill="currentColor" fill-opacity="0.12" stroke="none"/>
+<clipPath id="q-cA"><polygon points="30.0,350.0 30.0,169.0 90.0,162.0 150.0,170.0 210.0,163.0 318.4,168.0 300.0,350.0"/></clipPath>
+<g clip-path="url(#q-cA)" stroke="currentColor" stroke-width="1" opacity="0.55"><line x1="-120" y1="350" x2="-10" y2="145"/><line x1="-98" y1="350" x2="12" y2="145"/><line x1="-76" y1="350" x2="34" y2="145"/><line x1="-54" y1="350" x2="56" y2="145"/><line x1="-32" y1="350" x2="78" y2="145"/><line x1="-10" y1="350" x2="100" y2="145"/><line x1="12" y1="350" x2="122" y2="145"/><line x1="34" y1="350" x2="144" y2="145"/><line x1="56" y1="350" x2="166" y2="145"/><line x1="78" y1="350" x2="188" y2="145"/><line x1="100" y1="350" x2="210" y2="145"/><line x1="122" y1="350" x2="232" y2="145"/><line x1="144" y1="350" x2="254" y2="145"/><line x1="166" y1="350" x2="276" y2="145"/><line x1="188" y1="350" x2="298" y2="145"/><line x1="210" y1="350" x2="320" y2="145"/><line x1="232" y1="350" x2="342" y2="145"/><line x1="254" y1="350" x2="364" y2="145"/><line x1="276" y1="350" x2="386" y2="145"/><line x1="298" y1="350" x2="408" y2="145"/></g>
+<polygon points="30.0,88.0 326.0,88.0 318.4,168.0 210.0,163.0 150.0,170.0 90.0,162.0 30.0,169.0" fill="url(#q-pB)" stroke="none" opacity="0.55"/>
+<polygon points="326.0,88.0 610.0,88.0 610.0,222.0 550.0,236.0 490.0,218.0 430.0,232.0 380.0,214.0 312.4,225.0" fill="url(#q-pD)" stroke="none" opacity="0.55"/>
+<polygon points="312.4,225.0 380.0,214.0 430.0,232.0 490.0,218.0 550.0,236.0 610.0,222.0 610.0,350.0 300.0,350.0" fill="currentColor" fill-opacity="0.22" stroke="none"/>
+<polygon points="312.4,225.0 380.0,214.0 430.0,232.0 490.0,218.0 550.0,236.0 610.0,222.0 610.0,350.0 300.0,350.0" fill="url(#q-pC)" stroke="none" opacity="0.55"/>
+<rect x="30" y="50" width="580" height="38" fill="url(#q-pE)" opacity="0.55"/>
+<polyline points="30.0,169.0 90.0,162.0 150.0,170.0 210.0,163.0 318.4,168.0" fill="none" stroke="currentColor" stroke-width="2"/>
+<polyline points="312.4,225.0 380.0,214.0 430.0,232.0 490.0,218.0 550.0,236.0 610.0,222.0" fill="none" stroke="currentColor" stroke-width="2"/>
+<line x1="30" y1="88" x2="610" y2="88" stroke="currentColor" stroke-width="2"/>
+<line x1="300.0" y1="350" x2="326.0" y2="88" stroke="#c0392b" stroke-width="3"/>
+<rect x="30" y="50" width="580" height="300" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="136" y="248" width="28" height="24" rx="3" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<text x="150" y="266" text-anchor="middle" font-size="17" font-weight="bold" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">A</text>
+<rect x="136" y="111" width="28" height="24" rx="3" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<text x="150" y="129" text-anchor="middle" font-size="17" font-weight="bold" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">B</text>
+<rect x="456" y="273" width="28" height="24" rx="3" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<text x="470" y="291" text-anchor="middle" font-size="17" font-weight="bold" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">C</text>
+<rect x="456" y="138" width="28" height="24" rx="3" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<text x="470" y="156" text-anchor="middle" font-size="17" font-weight="bold" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">D</text>
+<rect x="456" y="60" width="28" height="24" rx="3" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<text x="470" y="78" text-anchor="middle" font-size="17" font-weight="bold" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">E</text>
+<text x="315.0" y="300" font-size="15" font-weight="bold" fill="#c0392b" font-family="Noto Sans CJK JP, sans-serif">g</text>
+<text x="30" y="40" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">西</text><text x="610" y="40" text-anchor="end" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">東</text>
+<text x="30" y="372" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">A：泥岩　B：砂岩　C：安山岩の溶岩　D：礫岩　E：段丘礫層　g：断層</text>
+</svg>

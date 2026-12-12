@@ -1,0 +1,123 @@
+{
+ "id": "SOL-INT-039",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-02",
+ "topic": "沈み込み帯の地殻熱流量の分布と地温勾配",
+ "course": "地学",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，東北日本を海溝から日本海側へ横切る測線に沿って測った地殻熱流量である．地殻熱流量 $q$ は，地温勾配（深さ $1\\ \\mathrm{km}$ あたりの温度上昇）を $G$，岩石の熱伝導率を $k$ とすると $q=kG$ と表される．岩石の熱伝導率は $k=2.5\\ \\mathrm{W/(m\\cdot K)}$ とする．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "図で，地殻熱流量が急に大きくなるのは海溝からおよそ何 km の所か．そこには何があると考えられるか．"
+     },
+     {
+      "id": "2",
+      "tex": "海溝から $100\\ \\mathrm{km}$ の地点と $300\\ \\mathrm{km}$ の地点の地殻熱流量を図から読み取り，それぞれの地温勾配を $\\mathrm{K/km}$ の単位で求めよ（有効数字2桁）．"
+     },
+     {
+      "id": "3",
+      "tex": "地表の温度を $10^\\circ\\mathrm{C}$ とし，地温勾配が深さによらず一定と仮定すると，(2) の2地点で温度が $600^\\circ\\mathrm{C}$ に達する深さはそれぞれ何 km か（有効数字2桁）．"
+     },
+     {
+      "id": "4",
+      "tex": "海溝に近い側で地殻熱流量が小さい理由を述べよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：沈み込み帯の地殻熱流量の分布と地温勾配",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "約 $220\\sim230\\ \\mathrm{km}$．火山フロント（火山前線）"
+   },
+   {
+    "id": "2",
+    "tex": "$100\\ \\mathrm{km}$：$q=0.030\\ \\mathrm{W/m^2}$，$G=12\\ \\mathrm{K/km}$．$300\\ \\mathrm{km}$：$q=0.10\\ \\mathrm{W/m^2}$，$G=40\\ \\mathrm{K/km}$"
+   },
+   {
+    "id": "3",
+    "tex": "$100\\ \\mathrm{km}$ の地点：約 $49\\ \\mathrm{km}$，$300\\ \\mathrm{km}$ の地点：約 $15\\ \\mathrm{km}$"
+   },
+   {
+    "id": "4",
+    "tex": "冷たい海洋プレートが沈み込んで上にある地殻・マントルを冷やしているから．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 海溝から約 $220\\ \\mathrm{km}$ までは $30\\sim40\\ \\mathrm{mW/m^2}$ と小さいが，$230\\ \\mathrm{km}$ 付近から $90\\sim110\\ \\mathrm{mW/m^2}$ に急に大きくなる．ここが\\textbf{火山フロント}で，その下や背後ではマグマが上昇して地殻を暖めている．\n\n\\textbf{(2)} 海溝から $100\\ \\mathrm{km}$：$q=30\\ \\mathrm{mW/m^2}=0.030\\ \\mathrm{W/m^2}$．\n\\[ G=\\frac{q}{k}=\\frac{0.030}{2.5}=0.012\\ \\mathrm{K/m}=\\boldsymbol{12\\ \\mathrm{K/km}} \\]\n$300\\ \\mathrm{km}$：$q=100\\ \\mathrm{mW/m^2}=0.10\\ \\mathrm{W/m^2}$ なので $G=\\dfrac{0.10}{2.5}=0.040\\ \\mathrm{K/m}=\\boldsymbol{40\\ \\mathrm{K/km}}$．\n\n\\textbf{(3)} 温度上昇 $590\\ \\mathrm{K}$ に必要な深さは，$100\\ \\mathrm{km}$ の地点で $\\dfrac{590}{12}\\approx\\boldsymbol{49\\ \\mathrm{km}}$，$300\\ \\mathrm{km}$ の地点で $\\dfrac{590}{40}\\approx\\boldsymbol{15\\ \\mathrm{km}}$．同じ温度になる深さが3倍以上違う．\n\n\\textbf{(4)} 海溝から沈み込む海洋プレートは長い時間をかけて冷えた冷たい板で，その上にある前弧側の地殻とマントルを冷やすので，地殻熱流量が小さい．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "沈み込み帯では，冷たい海洋プレートの上にある海溝側（前弧）で地殻熱流量が小さく，火山フロントを境に背後で大きくなる．熱流量を熱伝導率で割ると地温勾配が得られ，同じ温度に達する深さが大きく異なる．"
+ },
+ "concepts": [
+  "earth-interior",
+  "plate-boundaries",
+  "volcano-forms"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "地殻熱流量",
+  "地温勾配",
+  "火山フロント",
+  "沈み込み帯",
+  "グラフの読み取り"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

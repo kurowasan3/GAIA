@@ -1,0 +1,135 @@
+{
+ "id": "SOL-INT-055",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-02",
+ "topic": "反射波の走時から第1層の速度と厚さを求める（T²–x² の直線）",
+ "course": "地学",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "calc",
+  "figure"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "海底の震源 S で人工的に P 波を発生させ，海底に並べた観測点で到着時刻を測った。図のように，海底下は厚さ $d$，P 波速度 $v_1$ の第1層と，その下の P 波速度 $v_2\\,(>v_1)$ の第2層からなり，境界は水平である。観測点には，海底に沿って進む直接波，境界で反射して戻る反射波，境界に臨界角 $\\theta_c$（$\\sin\\theta_c=v_1/v_2$）で入射して境界に沿って進む屈折波が届く。屈折波の走時は\n\\[ T_H=\\frac{x}{v_2}+\\frac{2d\\cos\\theta_c}{v_1} \\]\nで表される（$x$ は震央距離）。反射波の走時 $T_R$ の測定値は次の表のとおりであった。\n\\[\\begin{array}{c|ccccc} x\\,(\\mathrm{km}) & 0 & 2.0 & 4.0 & 6.0 & 8.0 \\\\ \\hline T_R\\,(\\mathrm{s}) & 1.20 & 1.44 & 2.00 & 2.68 & 3.42 \\\\ \\end{array}\\]"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "反射波は境界上の S と観測点のちょうど中間の点で反射する。$T_R$ を $x$，$d$，$v_1$ で表せ。"
+     },
+     {
+      "id": "2",
+      "tex": "表の値から $T_R^{\\,2}$ を計算し，$T_R^{\\,2}$ と $x^2$ の関係を用いて $v_1$ と $d$ を求めよ。有効数字2桁で答えよ。"
+     },
+     {
+      "id": "3",
+      "tex": "第2層の P 波速度は $v_2=5.0\\,\\mathrm{km/s}$ である。屈折波が観測される最も近い震央距離は，臨界角で入射した波が第1層を往復する間に進む水平距離 $x_c=2d\\tan\\theta_c$ である。$x_c$ と，$x=x_c$ における反射波の走時を有効数字2桁で求めよ。また，その走時と $x=x_c$ における屈折波の走時との関係を答えよ。"
+     },
+     {
+      "id": "4",
+      "tex": "$x=8.0\\,\\mathrm{km}$ の観測点に最初に届く P 波は直接波・反射波・屈折波のどれか。その走時を有効数字2桁で答えよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：反射波の走時から第1層の速度と厚さを求める（T²–x² の直線）",
+   "caption": ""
+  },
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "解答図：反射波の走時から第1層の速度と厚さを求める（T²–x² の直線）",
+   "caption": "解答図"
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$T_R=\\dfrac{\\sqrt{x^2+4d^2}}{v_1}$"
+   },
+   {
+    "id": "2",
+    "tex": "$v_1=2.5\\,\\mathrm{km/s}$，$d=1.5\\,\\mathrm{km}$"
+   },
+   {
+    "id": "3",
+    "tex": "$x_c=1.7\\,\\mathrm{km}$，反射波の走時 $1.4\\,\\mathrm{s}$，屈折波の走時と等しい（反射波の走時曲線は $x_c$ で屈折波の走時曲線に接する）"
+   },
+   {
+    "id": "4",
+    "tex": "屈折波，$2.6\\,\\mathrm{s}$"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig"
+    },
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 反射点は S と観測点の中間なので，片道の経路は直角をはさむ2辺が $d$ と $x/2$ の直角三角形の斜辺である。往復で $2\\sqrt{d^2+x^2/4}=\\sqrt{x^2+4d^2}$ 進むので，$\\boldsymbol{T_R=\\sqrt{x^2+4d^2}/v_1}$。\n\n\\textbf{(2)} (1)を2乗すると\n\\[ T_R^{\\,2}=\\frac{1}{v_1^{\\,2}}x^2+\\frac{4d^2}{v_1^{\\,2}} \\]\nで，$T_R^{\\,2}$ は $x^2$ の1次関数になる。表から $T_R^{\\,2}=1.44,\\ 2.07,\\ 4.00,\\ 7.18,\\ 11.7\\ (\\mathrm{s^2})$ で，$x^2=0,\\ 4,\\ 16,\\ 36,\\ 64\\ (\\mathrm{km^2})$ に対して一直線に並ぶ（解答図）。傾きは $(11.7-1.44)/64\\fallingdotseq0.160\\,\\mathrm{s^2/km^2}$ なので $v_1=1/\\sqrt{0.160}\\fallingdotseq\\boldsymbol{2.5\\,\\mathrm{km/s}}$。切片 $1.44\\,\\mathrm{s^2}$ から $2d/v_1=1.20\\,\\mathrm{s}$（$x=0$ の往復時間そのもの），よって $d=1.20\\times2.5/2=\\boldsymbol{1.5\\,\\mathrm{km}}$。\n\n\\textbf{(3)} $\\sin\\theta_c=2.5/5.0=0.50$ より $\\theta_c=30^\\circ$。$x_c=2\\times1.5\\times\\tan30^\\circ=\\sqrt{3}\\fallingdotseq\\boldsymbol{1.7\\,\\mathrm{km}}$。反射波の走時は $T_R=\\sqrt{3+9}/2.5\\fallingdotseq\\boldsymbol{1.4\\,\\mathrm{s}}$。屈折波は $T_H=\\sqrt{3}/5.0+2\\times1.5\\times\\cos30^\\circ/2.5\\fallingdotseq0.35+1.04=1.39\\,\\mathrm{s}$ で，\\textbf{反射波と等しい}。$x=x_c$ では反射波そのものが臨界角で入射しており，屈折波の経路と一致するからで，反射波の走時曲線はここで屈折波の走時曲線に接する（傾きも $1/v_2$ で一致する）。\n\n\\textbf{(4)} $x=8.0\\,\\mathrm{km}$ で，直接波 $8.0/2.5=3.2\\,\\mathrm{s}$，反射波 $3.42\\,\\mathrm{s}$，屈折波 $8.0/5.0+1.04\\fallingdotseq2.64\\,\\mathrm{s}$。最初に届くのは\\textbf{屈折波}で $\\boldsymbol{2.6\\,\\mathrm{s}}$（直接波と屈折波が同時に届く交差距離は $2d\\sqrt{(v_2+v_1)/(v_2-v_1)}\\fallingdotseq5.2\\,\\mathrm{km}$ で，それより遠いため）。反射波は経路が直接波より必ず長いので最初に届くことはなく，遠方ほど直接波の走時に近づく。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "反射波の走時は双曲線 T²=(x²+4d²)/v₁² で，T² を x² に対してプロットすると直線になり，傾きから第1層の速度，切片（x=0 の往復時間）から厚さが求まる。反射波は常に直接波より遅れて遠方で漸近し，臨界距離で屈折波の走時曲線に接する。"
+ },
+ "concepts": [
+  "earth-interior",
+  "seismic-structure"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "反射波",
+  "屈折波",
+  "走時曲線",
+  "臨界角",
+  "地下構造探査"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

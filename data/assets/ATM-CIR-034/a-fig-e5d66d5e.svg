@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 680" width="560" height="680">
+<g><defs><marker id="a-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
+<defs><marker id="a-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f5fbf"/></marker></defs>
+<rect x="40" y="45" width="480" height="260" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<line x1="40" y1="175" x2="520" y2="175" stroke="#c0392b" stroke-width="1.6"/>
+<text x="46.0" y="169.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13"  text-anchor="start" fill="#c0392b">赤道</text>
+<line x1="40" y1="75" x2="520" y2="75" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="36.0" y="80.0" font-family="Noto Sans CJK JP, sans-serif" font-size="12" fill="currentColor" text-anchor="end" >20°N</text>
+<line x1="40" y1="125" x2="520" y2="125" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="36.0" y="130.0" font-family="Noto Sans CJK JP, sans-serif" font-size="12" fill="currentColor" text-anchor="end" >10°N</text>
+<line x1="40" y1="225" x2="520" y2="225" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="36.0" y="230.0" font-family="Noto Sans CJK JP, sans-serif" font-size="12" fill="currentColor" text-anchor="end" >10°S</text>
+<line x1="40" y1="275" x2="520" y2="275" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="36.0" y="280.0" font-family="Noto Sans CJK JP, sans-serif" font-size="12" fill="currentColor" text-anchor="end" >20°S</text>
+<text x="280.0" y="30.0" font-family="Noto Sans CJK JP, sans-serif" font-size="15" fill="currentColor" text-anchor="middle" >7 月：南から北へ赤道を越える風</text>
+<line x1="170" y1="255" x2="140" y2="195" stroke="#1f5fbf" stroke-width="2.2" marker-end="url(#a-ab)"/>
+<line x1="110" y1="155" x2="140" y2="95" stroke="#1f5fbf" stroke-width="2.2" marker-end="url(#a-ab)"/>
+<line x1="310" y1="255" x2="280" y2="195" stroke="#1f5fbf" stroke-width="2.2" marker-end="url(#a-ab)"/>
+<line x1="250" y1="155" x2="280" y2="95" stroke="#1f5fbf" stroke-width="2.2" marker-end="url(#a-ab)"/>
+<line x1="450" y1="255" x2="420" y2="195" stroke="#1f5fbf" stroke-width="2.2" marker-end="url(#a-ab)"/>
+<line x1="390" y1="155" x2="420" y2="95" stroke="#1f5fbf" stroke-width="2.2" marker-end="url(#a-ab)"/>
+<text x="470.0" y="125.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor" text-anchor="middle" >南西風</text>
+<text x="470.0" y="240.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor" text-anchor="middle" >南東風</text></g>
+<g transform="translate(0,340)"><defs><marker id="a-ah2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
+<defs><marker id="a-ab2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f5fbf"/></marker></defs>
+<rect x="40" y="45" width="480" height="260" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<line x1="40" y1="175" x2="520" y2="175" stroke="#c0392b" stroke-width="1.6"/>
+<text x="46.0" y="169.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13"  text-anchor="start" fill="#c0392b">赤道</text>
+<line x1="40" y1="75" x2="520" y2="75" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="36.0" y="80.0" font-family="Noto Sans CJK JP, sans-serif" font-size="12" fill="currentColor" text-anchor="end" >20°N</text>
+<line x1="40" y1="125" x2="520" y2="125" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="36.0" y="130.0" font-family="Noto Sans CJK JP, sans-serif" font-size="12" fill="currentColor" text-anchor="end" >10°N</text>
+<line x1="40" y1="225" x2="520" y2="225" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="36.0" y="230.0" font-family="Noto Sans CJK JP, sans-serif" font-size="12" fill="currentColor" text-anchor="end" >10°S</text>
+<line x1="40" y1="275" x2="520" y2="275" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="36.0" y="280.0" font-family="Noto Sans CJK JP, sans-serif" font-size="12" fill="currentColor" text-anchor="end" >20°S</text>
+<text x="280.0" y="30.0" font-family="Noto Sans CJK JP, sans-serif" font-size="15" fill="currentColor" text-anchor="middle" >1 月：北から南へ赤道を越える風</text>
+<line x1="170" y1="95" x2="140" y2="155" stroke="#1f5fbf" stroke-width="2.2" marker-end="url(#a-ab2)"/>
+<line x1="110" y1="195" x2="140" y2="255" stroke="#1f5fbf" stroke-width="2.2" marker-end="url(#a-ab2)"/>
+<line x1="310" y1="95" x2="280" y2="155" stroke="#1f5fbf" stroke-width="2.2" marker-end="url(#a-ab2)"/>
+<line x1="250" y1="195" x2="280" y2="255" stroke="#1f5fbf" stroke-width="2.2" marker-end="url(#a-ab2)"/>
+<line x1="450" y1="95" x2="420" y2="155" stroke="#1f5fbf" stroke-width="2.2" marker-end="url(#a-ab2)"/>
+<line x1="390" y1="195" x2="420" y2="255" stroke="#1f5fbf" stroke-width="2.2" marker-end="url(#a-ab2)"/>
+<text x="470.0" y="125.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor" text-anchor="middle" >北東風</text>
+<text x="470.0" y="240.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor" text-anchor="middle" >北西風</text></g>
+</svg>

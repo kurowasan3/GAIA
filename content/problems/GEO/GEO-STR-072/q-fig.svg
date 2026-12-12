@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 230" width="700" height="230" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<defs><pattern id="q-gr" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="2.2" fill="none" stroke="currentColor" stroke-width="1"/></pattern><pattern id="q-ls" width="20" height="12" patternUnits="userSpaceOnUse"><path d="M0 0H20M0 6H20M5 0V6M15 6V12" stroke="currentColor" stroke-width="0.8" fill="none"/></pattern></defs>
+<text x="350" y="22" text-anchor="middle" font-size="15">南北のルートに沿った地質調査の結果（地表は水平）</text>
+<rect x="50.0" y="70" width="90.0" height="50" fill="url(#q-gr)" stroke="currentColor" stroke-width="1"/>
+<rect x="73.0" y="85.0" width="44" height="20" fill="white" fill-opacity="0.85"/>
+<text x="95.0" y="100.0" text-anchor="middle">礫岩</text>
+<rect x="140.0" y="70" width="105.0" height="50" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1"/>
+<text x="192.5" y="100.0" text-anchor="middle">砂岩</text>
+<rect x="245.0" y="70" width="112.5" height="50" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1"/>
+<text x="301.2" y="100.0" text-anchor="middle">泥岩</text>
+<rect x="357.5" y="70" width="97.5" height="50" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1"/>
+<text x="406.2" y="100.0" text-anchor="middle">砂岩</text>
+<rect x="455.0" y="70" width="120.0" height="50" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1"/>
+<text x="515.0" y="100.0" text-anchor="middle">泥岩</text>
+<rect x="575.0" y="70" width="75.0" height="50" fill="url(#q-ls)" stroke="currentColor" stroke-width="1"/>
+<rect x="590.5" y="85.0" width="44" height="20" fill="white" fill-opacity="0.85"/>
+<text x="612.5" y="100.0" text-anchor="middle">石灰岩</text>
+<line x1="320.0" y1="70" x2="320.0" y2="120" stroke="#c0392b" stroke-width="3"/>
+<text x="320.0" y="62" text-anchor="middle" fill="#c0392b" font-size="13">凝灰岩</text>
+<line x1="530.0" y1="70" x2="530.0" y2="120" stroke="#c0392b" stroke-width="3"/>
+<text x="530.0" y="62" text-anchor="middle" fill="#c0392b" font-size="13">凝灰岩</text>
+<line x1="357.5" y1="52" x2="357.5" y2="142" stroke="currentColor" stroke-width="3"/>
+<text x="357.5" y="46" text-anchor="middle" font-size="13">断層 F（走向 東西，傾斜 60°S）</text>
+<line x1="192.5" y1="30" x2="192.5" y2="54" stroke="currentColor" stroke-width="2"/><line x1="192.5" y1="42" x2="201.5" y2="42" stroke="currentColor" stroke-width="2"/>
+<text x="204.5" y="47" font-size="13">30</text>
+<line x1="500.0" y1="30" x2="500.0" y2="54" stroke="currentColor" stroke-width="2"/><line x1="500.0" y1="42" x2="509.0" y2="42" stroke="currentColor" stroke-width="2"/>
+<text x="512.0" y="47" font-size="13">30</text>
+<line x1="50" y1="150" x2="650.0" y2="150" stroke="currentColor"/>
+<line x1="50.0" y1="150" x2="50.0" y2="156" stroke="currentColor"/>
+<text x="50.0" y="172" text-anchor="middle" font-size="13">0</text>
+<line x1="140.0" y1="150" x2="140.0" y2="156" stroke="currentColor"/>
+<text x="140.0" y="172" text-anchor="middle" font-size="13">60</text>
+<line x1="245.0" y1="150" x2="245.0" y2="156" stroke="currentColor"/>
+<text x="245.0" y="172" text-anchor="middle" font-size="13">130</text>
+<line x1="320.0" y1="150" x2="320.0" y2="156" stroke="currentColor"/>
+<text x="320.0" y="172" text-anchor="middle" font-size="13">180</text>
+<line x1="357.5" y1="150" x2="357.5" y2="156" stroke="currentColor"/>
+<line x1="455.0" y1="150" x2="455.0" y2="156" stroke="currentColor"/>
+<text x="455.0" y="172" text-anchor="middle" font-size="13">270</text>
+<line x1="530.0" y1="150" x2="530.0" y2="156" stroke="currentColor"/>
+<text x="530.0" y="172" text-anchor="middle" font-size="13">320</text>
+<line x1="575.0" y1="150" x2="575.0" y2="156" stroke="currentColor"/>
+<text x="575.0" y="172" text-anchor="middle" font-size="13">350</text>
+<line x1="650.0" y1="150" x2="650.0" y2="156" stroke="currentColor"/>
+<text x="650.0" y="172" text-anchor="middle" font-size="13">400</text>
+<text x="357.5" y="190" text-anchor="middle" font-size="13">205</text>
+<text x="650.0" y="190" text-anchor="end" font-size="13">南端からの距離（m）</text>
+<text x="42" y="100" text-anchor="end" font-size="15">南</text><text x="658.0" y="100" font-size="15">北</text>
+<line x1="600" y1="210" x2="660" y2="210" stroke="currentColor" stroke-width="2"/><path d="M660 210 l-9 -5 v10 z" fill="currentColor"/><text x="595" y="215" text-anchor="end" font-size="13">北</text>
+</svg>

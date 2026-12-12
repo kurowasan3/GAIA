@@ -1,0 +1,123 @@
+{
+ "id": "SOL-INT-028",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-02",
+ "topic": "臨界角と屈折波が届く範囲",
+ "course": "地学",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc",
+  "figure"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図のように，厚さ $4.0\\,\\mathrm{km}$ の地層Ⅰ（P 波の速さ $v_1=3.0\\,\\mathrm{km/s}$）の下に，地層Ⅱ（$v_2=5.0\\,\\mathrm{km/s}$）が水平に広がっている．地表の震源 O で人工地震を起こし，O から水平距離 4 km，10 km，20 km の地表の観測点 P，Q，R で P 波を観測した．地層Ⅰの中を伝わる波のうち，境界面への入射角が臨界角 $\\theta_c$（$\\sin\\theta_c=\\dfrac{v_1}{v_2}$）に等しいものだけが境界面に沿って地層Ⅱの中を進み，途中から再び角度 $\\theta_c$ で地層Ⅰに出て地表に届く（屈折波）．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "$\\sin\\theta_c$，$\\cos\\theta_c$，$\\tan\\theta_c$ の値を求めよ．"
+     },
+     {
+      "id": "2",
+      "tex": "屈折波が届く地表の地点のうち，O に最も近いのは O から何 km の地点か．"
+     },
+     {
+      "id": "3",
+      "tex": "観測点 Q と R に屈折波が届くのは，地震発生の何秒後か．それぞれ有効数字2桁で答えよ．"
+     },
+     {
+      "id": "4",
+      "tex": "P，Q，R のうち，(a) 屈折波が届かない観測点，(b) 屈折波は届くが直接波より遅れて届く観測点，(c) 屈折波が最初に届く観測点をそれぞれ答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：臨界角と屈折波が届く範囲",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$\\sin\\theta_c=0.60$，$\\cos\\theta_c=0.80$，$\\tan\\theta_c=0.75$"
+   },
+   {
+    "id": "2",
+    "tex": "$6.0\\,\\mathrm{km}$"
+   },
+   {
+    "id": "3",
+    "tex": "Q：約 $4.1$ 秒後，R：約 $6.1$ 秒後"
+   },
+   {
+    "id": "4",
+    "tex": "a：P　b：Q　c：R"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)}　$\\sin\\theta_c=\\dfrac{3.0}{5.0}=0.60$，$\\cos\\theta_c=\\sqrt{1-0.36}=0.80$，$\\tan\\theta_c=0.75$．\\textbf{(2)}　屈折波は，下りと上りでそれぞれ水平に $h\\tan\\theta_c=4.0\\times0.75=3.0\\,\\mathrm{km}$ ずつ進むので，最も近い地点は $2\\times3.0=\\boldsymbol{6.0\\,\\mathrm{km}}$．これより近い地点には屈折波は届かない．\\textbf{(3)}　斜めの部分は1本 $\\dfrac{h}{\\cos\\theta_c}=5.0\\,\\mathrm{km}$ を $3.0\\,\\mathrm{km/s}$ で，残りの水平距離 $x-6.0$ を $5.0\\,\\mathrm{km/s}$ で進むから\\[ t=\\frac{2\\times5.0}{3.0}+\\frac{x-6.0}{5.0}=\\frac{x}{5.0}+2.13 \\]Q（$x=10$）：$t\\approx4.13$ → \\textbf{約 4.1 秒後}．R（$x=20$）：$t\\approx6.13$ → \\textbf{約 6.1 秒後}．\\textbf{(4)}　直接波は Q に $\\dfrac{10}{3.0}\\approx3.3$ 秒，R に $\\dfrac{20}{3.0}\\approx6.7$ 秒で届く．\n・P（4 km）は 6.0 km より近いので屈折波は届かない → \\textbf{a：P}．\n・Q では屈折波（4.1 秒）は直接波（3.3 秒）より遅い → \\textbf{b：Q}．\n・R では屈折波（6.1 秒）が直接波（6.7 秒）より先 → \\textbf{c：R}．\n屈折波が最初に届くのは，$\\dfrac{x}{3.0}=\\dfrac{x}{5.0}+2.13$ より $x=16\\,\\mathrm{km}$ より遠い地点である．「屈折波が届き始める距離（6.0 km）」と「屈折波が先に届くようになる距離（16 km）」は違う．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "屈折波は臨界角で入射した波だけがつくるので，震源から $2h\\tan\\theta_c$ より近い地点には届かず，届いても直接波より先に届くのはさらに遠い（折れ曲がり点より遠い）地点だけである．"
+ },
+ "concepts": [
+  "earth-interior",
+  "seismic-structure",
+  "hypocenter-location"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "臨界角",
+  "屈折波",
+  "スネルの法則",
+  "走時",
+  "人工地震"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 773 504" width="773" height="504">
+<line x1="85" y1="70" x2="763" y2="70" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<line x1="85" y1="102" x2="763" y2="102" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<line x1="85" y1="134" x2="763" y2="134" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<line x1="85" y1="166" x2="763" y2="166" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<line x1="85" y1="198" x2="763" y2="198" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<line x1="85" y1="230" x2="763" y2="230" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<line x1="85" y1="262" x2="763" y2="262" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<line x1="85" y1="294" x2="763" y2="294" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<line x1="85" y1="326" x2="763" y2="326" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<line x1="85" y1="358" x2="763" y2="358" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<line x1="85" y1="390" x2="763" y2="390" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<line x1="85" y1="422" x2="763" y2="422" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<line x1="85" y1="454" x2="763" y2="454" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="167" y="443.0" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor">カンブリア紀</text>
+<text x="167" y="411.0" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor">オルドビス紀</text>
+<text x="167" y="379.0" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor">シルル紀</text>
+<text x="167" y="347.0" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor">デボン紀</text>
+<text x="167" y="315.0" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor">石炭紀</text>
+<text x="167" y="283.0" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor">ペルム紀</text>
+<text x="167" y="251.0" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor">三畳紀</text>
+<text x="167" y="219.0" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor">ジュラ紀</text>
+<text x="167" y="187.0" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor">白亜紀</text>
+<text x="167" y="155.0" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor">古第三紀</text>
+<text x="167" y="123.0" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor">新第三紀</text>
+<text x="167" y="91.0" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor">第四紀</text>
+<line x1="85" y1="265" x2="85" y2="451" stroke="currentColor" stroke-width="2"/>
+<line x1="85" y1="454" x2="763" y2="454" stroke="currentColor" stroke-width="1.5"/>
+<text x="35" y="347.0" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor">古</text>
+<text x="35" y="363.0" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor">生</text>
+<text x="35" y="379.0" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor">代</text>
+<line x1="85" y1="169" x2="85" y2="259" stroke="currentColor" stroke-width="2"/>
+<line x1="85" y1="262" x2="763" y2="262" stroke="currentColor" stroke-width="1.5"/>
+<text x="35" y="203.0" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor">中</text>
+<text x="35" y="219.0" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor">生</text>
+<text x="35" y="235.0" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor">代</text>
+<line x1="85" y1="73" x2="85" y2="163" stroke="currentColor" stroke-width="2"/>
+<line x1="85" y1="166" x2="763" y2="166" stroke="currentColor" stroke-width="1.5"/>
+<text x="35" y="107.0" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor">新</text>
+<text x="35" y="123.0" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor">生</text>
+<text x="35" y="139.0" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor">代</text>
+<line x1="85" y1="70" x2="763" y2="70" stroke="currentColor" stroke-width="1.5"/>
+<text x="217.0" y="58" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor">両生類</text>
+<polygon points="217.0,348.4 222.1,342.0 244.2,310.0 251.0,278.0 234.0,246.0 227.2,214.0 227.2,182.0 228.9,150.0 230.6,118.0 230.6,86.0 230.6,70.0 203.4,70.0 203.4,86.0 203.4,118.0 205.1,150.0 206.8,182.0 206.8,214.0 200.0,246.0 183.0,278.0 189.8,310.0 211.9,342.0" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1.3"/>
+<text x="301.0" y="58" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor">爬虫類</text>
+<polygon points="301.0,316.4 306.1,310.0 318.0,278.0 326.5,246.0 335.0,214.0 335.0,182.0 318.0,150.0 318.0,118.0 318.0,86.0 318.0,70.0 284.0,70.0 284.0,86.0 284.0,118.0 284.0,150.0 267.0,182.0 267.0,214.0 275.5,246.0 284.0,278.0 295.9,310.0" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1.3"/>
+<text x="385.0" y="58" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor">鳥類</text>
+<polygon points="385.0,220.4 389.1,214.0 396.9,182.0 408.8,150.0 417.3,118.0 419.0,86.0 419.0,70.0 351.0,70.0 351.0,86.0 352.7,118.0 361.2,150.0 373.1,182.0 380.9,214.0" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1.3"/>
+<text x="469.0" y="58" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor">哺乳類</text>
+<polygon points="469.0,252.4 472.4,246.0 474.1,214.0 475.8,182.0 492.8,150.0 503.0,118.0 499.6,86.0 499.6,70.0 438.4,70.0 438.4,86.0 435.0,118.0 445.2,150.0 462.2,182.0 463.9,214.0 465.6,246.0" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1.3"/>
+<text x="553.0" y="58" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor">シダ植物</text>
+<polygon points="553.0,380.4 558.1,374.0 570.0,342.0 587.0,310.0 576.8,278.0 568.3,246.0 566.6,214.0 564.9,182.0 563.2,150.0 563.2,118.0 563.2,86.0 563.2,70.0 542.8,70.0 542.8,86.0 542.8,118.0 542.8,150.0 541.1,182.0 539.4,214.0 537.7,246.0 529.2,278.0 519.0,310.0 536.0,342.0 547.9,374.0" fill="#2e8b57" fill-opacity="0.18" stroke="#2e8b57" stroke-width="1.3"/>
+<text x="637.0" y="58" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor">裸子植物</text>
+<polygon points="637.0,348.4 640.4,342.0 647.2,310.0 655.7,278.0 665.9,246.0 671.0,214.0 660.8,182.0 650.6,150.0 648.9,118.0 647.2,86.0 647.2,70.0 626.8,70.0 626.8,86.0 625.1,118.0 623.4,150.0 613.2,182.0 603.0,214.0 608.1,246.0 618.3,278.0 626.8,310.0 633.6,342.0" fill="#2e8b57" fill-opacity="0.18" stroke="#2e8b57" stroke-width="1.3"/>
+<text x="721.0" y="58" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor">被子植物</text>
+<polygon points="721.0,188.4 732.9,182.0 746.5,150.0 755.0,118.0 755.0,86.0 755.0,70.0 687.0,70.0 687.0,86.0 687.0,118.0 695.5,150.0 709.1,182.0" fill="#2e8b57" fill-opacity="0.18" stroke="#2e8b57" stroke-width="1.3"/>
+<text x="10" y="476" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor">上ほど新しい時代（各時代の長さは実際の比率ではない．横幅はその時代の種類の多さを表す模式図）</text>
+<text x="386" y="25" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" font-size="15" fill="currentColor">陸上の脊椎動物と植物の消長（模式図）</text>
+</svg>

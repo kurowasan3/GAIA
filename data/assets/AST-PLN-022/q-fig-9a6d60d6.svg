@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" width="560" height="440">
+<ellipse cx="253.1" cy="220.0" rx="219.8" ry="205.9" fill="none" stroke="currentColor" stroke-width="1.8"/>
+<circle cx="330.0" cy="220.0" r="138.5" fill="none" stroke="#1f5fbf" stroke-width="1.8"/>
+<circle cx="330.0" cy="220.0" r="6" fill="currentColor"/>
+<text x="330.0" y="242.0" text-anchor="middle" font-size="14" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">太陽</text>
+<circle cx="472.9" cy="220.0" r="4.5" fill="currentColor"/>
+<text x="486.9" y="225.0" font-size="16" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">A</text>
+<circle cx="181.6" cy="25.3" r="4.5" fill="currentColor"/>
+<text x="189.6" y="13.3" font-size="16" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">B</text>
+<circle cx="33.3" cy="220.0" r="4.5" fill="currentColor"/>
+<text x="11.3" y="225.0" font-size="16" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">C</text>
+<circle cx="181.6" cy="414.7" r="4.5" fill="currentColor"/>
+<text x="189.6" y="438.7" font-size="16" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">D</text>
+<text x="270.0" y="99.5" font-size="14" fill="#1f5fbf" font-family="Noto Sans CJK JP, sans-serif">海王星の軌道</text>
+<text x="22" y="40" font-size="14" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">天体 X の軌道</text>
+<line x1="92" y1="46" x2="57.0" y2="110.1" stroke="currentColor" stroke-dasharray="4 3" opacity="0.5"/>
+<defs><marker id="q-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
+<line x1="353.4" y1="36.8" x2="324.8" y2="25.4" stroke="currentColor" stroke-width="2" marker-end="url(#q-ar)"/>
+<text x="363.4" y="30.8" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">公転の向き</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 540" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+  <circle cx="300" cy="260" r="200" fill="none" stroke="currentColor" stroke-width="1.2" opacity="0.5"/>
+  <circle cx="300" cy="260" r="100" fill="none" stroke="currentColor" stroke-width="1.2"/>
+  <!-- 外合をはさむ弧（240°） -->
+  <path d="M 386.6 310 A 100 100 0 1 0 213.4 310" fill="none" stroke="#c0392b" stroke-width="4" opacity="0.8"/>
+  <circle cx="300" cy="260" r="12" fill="currentColor" fill-opacity="0.15" stroke="currentColor"/>
+  <text x="318" y="257" fill="currentColor">太陽</text>
+  <circle cx="300" cy="460" r="8" fill="#1f5fbf" stroke="currentColor"/>
+  <text x="314" y="482" fill="currentColor">地球</text>
+  <!-- 視線（接線） -->
+  <line x1="300" y1="460" x2="386.6" y2="310" stroke="currentColor" stroke-width="1.5"/>
+  <line x1="300" y1="460" x2="213.4" y2="310" stroke="currentColor" stroke-width="1.5"/>
+  <line x1="300" y1="460" x2="300" y2="260" stroke="currentColor" stroke-dasharray="5 4" opacity="0.5"/>
+  <line x1="300" y1="260" x2="386.6" y2="310" stroke="currentColor" stroke-dasharray="5 4" opacity="0.5"/>
+  <line x1="300" y1="260" x2="213.4" y2="310" stroke="currentColor" stroke-dasharray="5 4" opacity="0.5"/>
+  <circle cx="386.6" cy="310" r="6" fill="currentColor"/>
+  <circle cx="213.4" cy="310" r="6" fill="currentColor"/>
+  <circle cx="300" cy="160" r="5" fill="none" stroke="currentColor"/>
+  <circle cx="300" cy="360" r="5" fill="none" stroke="currentColor"/>
+  <text x="400" y="318" fill="currentColor">西方最大離角（t₁）</text>
+  <text x="40" y="318" fill="currentColor">東方最大離角（t₂）</text>
+  <text x="285" y="148" fill="currentColor">外合</text>
+  <text x="312" y="376" fill="currentColor">内合</text>
+  <text x="304" y="425" fill="currentColor" font-size="13">30°</text>
+  <text x="270" y="425" fill="currentColor" font-size="13">30°</text>
+  <text x="306" y="292" fill="currentColor" font-size="13">60°</text>
+  <!-- 速度の向き（西方：遠ざかる） -->
+  <line x1="386.6" y1="310" x2="411.6" y2="266.7" stroke="#1f5fbf" stroke-width="2.5"/>
+  <polygon points="411.6,266.7 400,272 412,279" fill="#1f5fbf"/>
+  <line x1="213.4" y1="310" x2="238.4" y2="353.3" stroke="#1f5fbf" stroke-width="2.5"/>
+  <polygon points="238.4,353.3 226.5,347.5 238.5,341" fill="#1f5fbf"/>
+  <text x="420" y="262" fill="#1f5fbf" font-size="13">遠ざかる（赤方偏移）</text>
+  <text x="120" y="378" fill="#1f5fbf" font-size="13">近づく（青方偏移）</text>
+  <text x="300" y="40" fill="#c0392b" font-size="13" text-anchor="middle">t₁→t₂：地球に対して 240° 回る（地球を固定して描いた図）</text>
+  <text x="20" y="525" fill="currentColor" font-size="13">最大離角では視線が軌道に接するので，惑星の公転速度はそのまま視線方向を向く</text>
+</svg>

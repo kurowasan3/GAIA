@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 560" width="750" height="560">
+<path d="M64 60 H676" stroke="currentColor" stroke-width="2"/>
+<path d="M286 60 L308 38 L324 38 L346 60" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-width="1.5"/>
+<text x="316" y="32" font-size="13" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">火山</text>
+<path d="M100.0 60.0 l-4 -7 h8 Z" fill="currentColor"/>
+<text x="100.0" y="48.0" font-size="13" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">0</text>
+<path d="M136.0 60.0 l-4 -7 h8 Z" fill="currentColor"/>
+<path d="M172.0 60.0 l-4 -7 h8 Z" fill="currentColor"/>
+<text x="172.0" y="48.0" font-size="13" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">2</text>
+<path d="M208.0 60.0 l-4 -7 h8 Z" fill="currentColor"/>
+<path d="M244.0 60.0 l-4 -7 h8 Z" fill="currentColor"/>
+<text x="244.0" y="48.0" font-size="13" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">4</text>
+<path d="M280.0 60.0 l-4 -7 h8 Z" fill="currentColor"/>
+<path d="M316.0 60.0 l-4 -7 h8 Z" fill="currentColor"/>
+<path d="M352.0 60.0 l-4 -7 h8 Z" fill="currentColor"/>
+<path d="M388.0 60.0 l-4 -7 h8 Z" fill="currentColor"/>
+<text x="388.0" y="48.0" font-size="13" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">8</text>
+<path d="M424.0 60.0 l-4 -7 h8 Z" fill="currentColor"/>
+<path d="M460.0 60.0 l-4 -7 h8 Z" fill="currentColor"/>
+<text x="460.0" y="48.0" font-size="13" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">10</text>
+<path d="M496.0 60.0 l-4 -7 h8 Z" fill="currentColor"/>
+<path d="M532.0 60.0 l-4 -7 h8 Z" fill="currentColor"/>
+<text x="532.0" y="48.0" font-size="13" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">12</text>
+<path d="M568.0 60.0 l-4 -7 h8 Z" fill="currentColor"/>
+<path d="M604.0 60.0 l-4 -7 h8 Z" fill="currentColor"/>
+<text x="604.0" y="48.0" font-size="13" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">14</text>
+<path d="M64 60 V528" stroke="currentColor" stroke-width="1.2"/>
+<path d="M59 60.0 H64" stroke="currentColor"/>
+<text x="55" y="65.0" font-size="13" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">0</text>
+<path d="M59 132.0 H64" stroke="currentColor"/>
+<text x="55" y="137.0" font-size="13" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">2</text>
+<path d="M59 204.0 H64" stroke="currentColor"/>
+<text x="55" y="209.0" font-size="13" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">4</text>
+<path d="M59 276.0 H64" stroke="currentColor"/>
+<text x="55" y="281.0" font-size="13" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">6</text>
+<path d="M59 348.0 H64" stroke="currentColor"/>
+<text x="55" y="353.0" font-size="13" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">8</text>
+<path d="M59 420.0 H64" stroke="currentColor"/>
+<text x="55" y="425.0" font-size="13" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">10</text>
+<path d="M59 492.0 H64" stroke="currentColor"/>
+<text x="55" y="497.0" font-size="13" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">12</text>
+<text x="34" y="294" font-size="14" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" transform="rotate(-90 34 294)">深さ [km]</text>
+<text x="682" y="65" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">x [km]</text>
+<text x="100" y="24" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">地表の観測点（▼，1 km ごと）</text>
+<polygon points="100.0,482.0 102.4,488.8 109.5,488.9 103.8,493.2 105.9,500.1 100.0,496.0 94.1,500.1 96.2,493.2 90.5,488.9 97.6,488.8" fill="currentColor"/>
+<text x="114" y="497" font-size="14" text-anchor="start" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">E1</text>
+<polygon points="604.0,482.0 606.4,488.8 613.5,488.9 607.8,493.2 609.9,500.1 604.0,496.0 598.1,500.1 600.2,493.2 594.5,488.9 601.6,488.8" fill="currentColor"/>
+<text x="590" y="497" font-size="14" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">E2</text>
+<circle cx="316.0" cy="204.0" r="11" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="1.5"/>
+<text x="331" y="209" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">ア</text>
+<circle cx="208.0" cy="348.0" r="11" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="1.5"/>
+<text x="223" y="353" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">イ</text>
+<circle cx="460.0" cy="132.0" r="11" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="1.5"/>
+<text x="475" y="137" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">ウ</text>
+<circle cx="388.0" cy="276.0" r="11" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="1.5"/>
+<text x="403" y="281" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">エ</text>
+</svg>

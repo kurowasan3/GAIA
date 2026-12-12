@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 250" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="none" stroke="currentColor">
+<defs><pattern id="q-hb" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0,10 L10,0" stroke="currentColor" stroke-width="1" opacity="0.6"/></pattern></defs>
+<polygon points="40,110 200,110 245,195 315,195 360,110 520,110 520,230 40,230" fill="url(#q-hb)" stroke="none"/>
+<polygon points="40,110 200,110 245,195 315,195 360,110 520,110 520,230 40,230" fill="currentColor" fill-opacity="0.15" stroke="none"/>
+<polygon points="40,40 520,40 520,110 360,110 315,195 245,195 200,110 40,110" fill="currentColor" fill-opacity="0.05" stroke="none"/>
+<polyline points="40,110 200,110 245,195 315,195 360,110 520,110" stroke-width="2"/>
+<line x1="40" y1="40" x2="520" y2="40" stroke-width="2.5"/>
+<rect x="40" y="40" width="480" height="190" stroke-width="1"/>
+<text x="40" y="30" fill="currentColor" stroke="none" font-size="15" text-anchor="middle" >A</text>
+<text x="520" y="30" fill="currentColor" stroke="none" font-size="15" text-anchor="middle" >B</text>
+<text x="280" y="30" fill="currentColor" stroke="none" font-size="14" text-anchor="middle" >地表面</text>
+<rect x="110" y="62" width="150" height="24" fill="white" fill-opacity="0.0" stroke="none"/>
+<text x="120" y="80" fill="currentColor" stroke="none" font-size="14" text-anchor="start" >堆積物（密度小）</text>
+<rect x="378" y="166" width="132" height="26" fill="white" stroke="none" fill-opacity="0.85"/>
+<text x="444" y="185" fill="currentColor" stroke="none" font-size="14" text-anchor="middle" >基盤岩（密度大）</text>
+</svg>

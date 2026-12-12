@@ -1,0 +1,122 @@
+{
+ "id": "AST-GAL-048",
+ "schema": "gaia.problem/1",
+ "field": "AST",
+ "unit": "AST-06",
+ "topic": "中性水素の吸収の端から遠方銀河の赤方偏移を推定",
+ "course": "地学",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc",
+  "figure"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "遠方の銀河の光は，地球に届くまでに銀河と銀河の間にある中性水素ガスを通る．中性水素は，ある波長より短い光（光子のエネルギーが水素の電離エネルギー $13.6\\,\\mathrm{eV}$ より大きい光）を電離によって完全に吸収する．このため，遠方の銀河のスペクトルには，図のように短波長側の光がとぎれる「吸収の端」が現れる．銀河の光の波長は宇宙膨張により $(1+z)$ 倍にのびて観測される（$z$ は赤方偏移）．フィルター U，B，V の中心波長は $360\\,\\mathrm{nm}$，$440\\,\\mathrm{nm}$，$550\\,\\mathrm{nm}$ で，吸収の端がフィルターの中心波長より長い波長に来ると，そのフィルターでは銀河が見えなくなるとする．プランク定数 $h=6.6\\times10^{-34}\\,\\mathrm{J\\cdot s}$，光速 $c=3.0\\times10^{8}\\,\\mathrm{m/s}$，$1\\,\\mathrm{eV}=1.6\\times10^{-19}\\,\\mathrm{J}$ とする．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "静止した中性水素が吸収する光の，最も長い波長を nm の単位で求めよ（有効数字2桁）．"
+     },
+     {
+      "id": "2",
+      "tex": "U では見えず，B と V では見える銀河の $z$ の範囲を求めよ（有効数字2桁）．"
+     },
+     {
+      "id": "3",
+      "tex": "$z=4.5$ の銀河は，U，B，V のどのフィルターで見えるか．"
+     },
+     {
+      "id": "4",
+      "tex": "吸収の端より長い波長の光が中性水素ガスに吸収されずに届く理由を，光子のエネルギーに着目して説明せよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：中性水素の吸収の端から遠方銀河の赤方偏移を推定",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "91 nm"
+   },
+   {
+    "id": "2",
+    "tex": "$3.0<z<3.8$"
+   },
+   {
+    "id": "3",
+    "tex": "V だけ"
+   },
+   {
+    "id": "4",
+    "tex": "波長が長い光ほど光子1個のエネルギー $\\dfrac{hc}{\\lambda}$ が小さく，91 nm より長い（赤方偏移前の）光の光子は 13.6 eV に満たないので水素を電離できず，電離による吸収が起こらないため"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)}　$\\dfrac{hc}{\\lambda}=13.6\\,\\mathrm{eV}$ となる波長が境目である．\n\\[ \\lambda=\\frac{hc}{E}=\\frac{6.6\\times10^{-34}\\times3.0\\times10^{8}}{13.6\\times1.6\\times10^{-19}}\\fallingdotseq9.1\\times10^{-8}\\,\\mathrm{m}=\\boldsymbol{91}\\ \\mathrm{nm} \\]\nこれより短い波長の光が吸収される．\n\n\\textbf{(2)}　観測される吸収の端は $\\lambda_b=91(1+z)$〔nm〕．U では見えないので $\\lambda_b>360$，B では見えるので $\\lambda_b<440$：\n\\[ 360<91(1+z)<440\\quad\\Longrightarrow\\quad 2.96<z<3.84,\\qquad \\boldsymbol{3.0<z<3.8} \\]\n（V は $550\\,\\mathrm{nm}>440\\,\\mathrm{nm}$ なので自動的に見える．）\n\n\\textbf{(3)}　$\\lambda_b=91\\times5.5\\fallingdotseq501\\,\\mathrm{nm}$．U（360），B（440）の中心より長いので U と B では見えず，V（550）より短いので \\textbf{V だけ}で見える．このように，どのフィルターから「消える」かを調べると，スペクトルを細かく測らなくても遠方の銀河の $z$ のおよその範囲がわかる．\n\n\\textbf{(4)}　光子1個のエネルギーは $\\dfrac{hc}{\\lambda}$ で，波長が長いほど小さい．銀河を出た時点で 91 nm より長い光の光子はエネルギーが 13.6 eV に満たず，水素原子を\\textbf{電離できない}ので，電離による吸収を受けずに届く．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "中性水素は電離エネルギー 13.6 eV に対応する 91 nm より短い光を吸収するので，遠方銀河のスペクトルには端ができ，その観測波長は 91(1+z) nm になる．どのフィルターで銀河が見えなくなるかから z の範囲がわかる．"
+ },
+ "concepts": [
+  "cosmology",
+  "galaxy"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "赤方偏移",
+  "中性水素",
+  "電離",
+  "遠方銀河",
+  "フィルター観測"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

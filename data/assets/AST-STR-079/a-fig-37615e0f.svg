@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 410" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="none" stroke="currentColor">
+<defs><marker id="a-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/></marker><marker id="a-arb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f5fbf" stroke="none"/></marker><marker id="a-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b" stroke="none"/></marker></defs>
+<line x1="490.0" y1="110.0" x2="60.0" y2="110.0" stroke-dasharray="6 5" opacity="0.5"/>
+<text x="120.0" y="132.0" text-anchor="end" fill="currentColor" stroke="none" font-size="13">星の進路</text>
+<line x1="130" y1="350" x2="450" y2="110" stroke-width="1.5"/>
+<line x1="130" y1="350" x2="130" y2="110" stroke-width="1.5"/>
+<line x1="130" y1="110" x2="450" y2="110" stroke-width="1.5"/>
+<polyline points="142,110 142,122 130,122" stroke-width="1"/>
+<circle cx="130" cy="350" r="4.5" fill="currentColor" stroke="none"/>
+<text x="130.0" y="374.0" text-anchor="middle" fill="currentColor" stroke="none" font-size="14">太陽</text>
+<circle cx="130" cy="110" r="4.5" fill="currentColor" stroke="none"/>
+<text x="130.0" y="96.0" text-anchor="middle" fill="currentColor" stroke="none" font-size="14">最接近点</text>
+<circle cx="450" cy="110" r="4.5" fill="currentColor" stroke="none"/>
+<text x="450.0" y="96.0" text-anchor="middle" fill="currentColor" stroke="none" font-size="14">現在の星</text>
+<text x="304.0" y="252.0" text-anchor="start" fill="currentColor" stroke="none" font-size="13">5.0 pc（現在の距離）</text>
+<text x="120.0" y="230.0" text-anchor="end" fill="currentColor" stroke="none" font-size="13">3.0 pc</text>
+<text x="200.0" y="132.0" text-anchor="middle" fill="currentColor" stroke="none" font-size="13">4.0 pc</text>
+<line x1="450" y1="110" x2="290.0" y2="110.0" stroke="#c0392b" stroke-width="2.4" marker-end="url(#a-arr)"/>
+<line x1="450" y1="110" x2="347.6" y2="186.8" stroke="#1f5fbf" stroke-width="2" marker-end="url(#a-arb)"/>
+<line x1="347.6" y1="186.8" x2="290.0" y2="110.0" stroke="#1f5fbf" stroke-width="2" marker-end="url(#a-arb)"/>
+<text x="370.0" y="76.0" text-anchor="middle" fill="#c0392b" stroke="none" font-size="13">空間速度 100 km/s</text>
+<text x="365.6" y="216.8" text-anchor="start" fill="#1f5fbf" stroke="none" font-size="13">視線速度 80 km/s</text>
+<text x="300.8" y="153.4" text-anchor="end" fill="#1f5fbf" stroke="none" font-size="13">接線速度 60 km/s</text>
+</svg>

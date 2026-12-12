@@ -1,0 +1,123 @@
+{
+ "id": "ATM-STR-033",
+ "schema": "gaia.problem/1",
+ "field": "ATM",
+ "unit": "ATM-01",
+ "topic": "等圧面の高さから天気図の気圧面と同じ高度での気圧の大小を読む",
+ "course": "地学",
+ "level": 1,
+ "minutes": 8,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "高層天気図は，ある気圧（等圧面）になる高さを等高度線で表したものである。地上の気圧を $1000\\,\\mathrm{hPa}$ とし，気圧は高さ $5.5\\,\\mathrm{km}$ 上がるごとに半分になるものとして，次の問いに答えよ。"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "ある高層天気図Aでは等高度線の値が $5340\\sim5820\\,\\mathrm{m}$，別の高層天気図Bでは $8900\\sim9500\\,\\mathrm{m}$ であった。A，Bはそれぞれ次のア〜エのどれか。ア　$850\\,\\mathrm{hPa}$ 面，イ　$700\\,\\mathrm{hPa}$ 面，ウ　$500\\,\\mathrm{hPa}$ 面，エ　$300\\,\\mathrm{hPa}$ 面"
+     },
+     {
+      "id": "2",
+      "tex": "図は，東西に並んだ地点P〜Sの上空での $500\\,\\mathrm{hPa}$ 面の高さを示した断面図である。高度 $5600\\,\\mathrm{m}$ の水平面上で，気圧が $500\\,\\mathrm{hPa}$ より低い地点をP〜Sからすべて選べ。"
+     },
+     {
+      "id": "3",
+      "tex": "高度 $5600\\,\\mathrm{m}$ の水平面上での気圧が高い順に，P〜Sを並べよ。"
+     },
+     {
+      "id": "4",
+      "tex": "この断面で気圧の谷にあたるのはP〜Sのどの地点の上空か。また，そう判断できる理由を「同じ高さ」という語句を用いて簡潔に述べよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：等圧面の高さから天気図の気圧面と同じ高度での気圧の大小を読む",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "A：ウ，B：エ"
+   },
+   {
+    "id": "2",
+    "tex": "R"
+   },
+   {
+    "id": "3",
+    "tex": "P → S → Q → R"
+   },
+   {
+    "id": "4",
+    "tex": "R　（理由）$500\\,\\mathrm{hPa}$ 面が周囲より低いところでは，同じ高さで比べると気圧が周囲より低い（低圧部である）から。"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 気圧が $1000\\,\\mathrm{hPa}$ から $p$ になる高さを $h$ とすると，$p=1000\\times\\left(\\dfrac{1}{2}\\right)^{h/5.5}$，すなわち $h=5.5\\log_2\\dfrac{1000}{p}\\ [\\mathrm{km}]$。\n\\[\\begin{array}{c|c} p\\ [\\mathrm{hPa}] & h\\ [\\mathrm{km}] \\\\ \\hline 850 & 1.3 \\\\ 700 & 2.8 \\\\ 500 & 5.5 \\\\ 300 & 9.6 \\end{array}\\]\nAの値（約 $5.3\\sim5.8\\,\\mathrm{km}$）は $500\\,\\mathrm{hPa}$ 面，Bの値（約 $8.9\\sim9.5\\,\\mathrm{km}$）は $300\\,\\mathrm{hPa}$ 面にあたる。よって \\textbf{A：ウ，B：エ}。\n\n\\textbf{(2)} 気圧は上ほど低い。$500\\,\\mathrm{hPa}$ 面より上にある点は $500\\,\\mathrm{hPa}$ より低く，下にある点は高い。高度 $5600\\,\\mathrm{m}$ が $500\\,\\mathrm{hPa}$ 面（P $5820$，Q $5640$，R $5460$，S $5700\\,\\mathrm{m}$）より上にあるのは \\textbf{R} だけである。\n\n\\textbf{(3)} 高度 $5600\\,\\mathrm{m}$ から $500\\,\\mathrm{hPa}$ 面までの距離が上に長いほど，その間の空気の重さの分だけ $5600\\,\\mathrm{m}$ での気圧は高くなる。$500\\,\\mathrm{hPa}$ 面が高い順に \\textbf{P → S → Q → R}。Q（$5640\\,\\mathrm{m}$）はSより低いことに注意する。\n\n\\textbf{(4)} $500\\,\\mathrm{hPa}$ 面が最も低い \\textbf{R} の上空が気圧の谷。等圧面が低いところは，同じ高さで比べると気圧が低い。高層天気図の等高度線の低いところが低圧部，高いところが高圧部となる。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "等圧面が高い地点ほど，同じ高さの水平面上での気圧は高い（等圧面の高低＝同じ高さでの気圧の高低）。また，気圧が5.5 kmごとに半分になる関係から，等高度線の値の範囲でその天気図が何hPa面かを見分ける。"
+ },
+ "concepts": [
+  "atmosphere-structure",
+  "atm-pressure",
+  "japan-weather"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "高層天気図",
+  "等圧面",
+  "500hPa面",
+  "気圧の谷",
+  "気圧と高さ"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

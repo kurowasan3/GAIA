@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+<defs><marker id="q-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
+<rect x="30" y="110" width="570" height="280" fill="currentColor" fill-opacity="0.08"/>
+<line x1="30.0" y1="110.0" x2="600.0" y2="110.0" stroke="currentColor" stroke-width="2"/>
+<text x="590.0" y="100.0" font-size="13" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" >地表（水平）</text>
+<path d="M141,110 L150,94 L159,110 Z" fill="currentColor"/>
+<text x="150.0" y="86.0" font-size="14" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" >観測点 Q</text>
+<path d="M381,110 L390,94 L399,110 Z" fill="currentColor"/>
+<text x="390.0" y="86.0" font-size="14" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" >観測点 R</text>
+<line x1="150" y1="128" x2="390" y2="128" stroke="currentColor" stroke-width="1.2" marker-start="url(#q-ar)" marker-end="url(#q-ar)"/>
+<text x="270.0" y="148.0" font-size="14" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" >6.0 km</text>
+<line x1="150.0" y1="110.0" x2="150.0" y2="380.0" stroke="currentColor" stroke-width="1.2"/>
+<line x1="150" y1="370" x2="150" y2="385" stroke="currentColor" stroke-width="1.2" marker-end="url(#q-ar)"/>
+<text x="138.0" y="385.0" font-size="14" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" >深さ</text>
+<line x1="145.0" y1="110.0" x2="155.0" y2="110.0" stroke="currentColor" stroke-width="1.2"/>
+<line x1="145.0" y1="190.0" x2="155.0" y2="190.0" stroke="currentColor" stroke-width="1.2"/>
+<text x="140.0" y="195.0" font-size="13" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" >2 km</text>
+<line x1="145.0" y1="270.0" x2="155.0" y2="270.0" stroke="currentColor" stroke-width="1.2"/>
+<text x="140.0" y="275.0" font-size="13" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" >4 km</text>
+<line x1="145.0" y1="350.0" x2="155.0" y2="350.0" stroke="currentColor" stroke-width="1.2"/>
+<text x="140.0" y="355.0" font-size="13" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" >6 km</text>
+<path d="M150,299 L153.2,306.6 L160.5,306.6 L154.6,311.3 L156.8,319 L150,314.5 L143.2,319 L145.4,311.3 L139.5,306.6 L146.8,306.6 Z" fill="#c0392b"/>
+<text x="168.0" y="315.0" font-size="14" text-anchor="start" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" >震源（深さ z）</text>
+<line x1="150.0" y1="310.0" x2="390.0" y2="110.0" stroke="currentColor" stroke-width="1.2" stroke-dasharray="6 4" opacity="0.5"/>
+<text x="168.0" y="340.0" font-size="13" text-anchor="start" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" >震源は Q の真下を上下に移動する</text>
+</svg>

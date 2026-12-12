@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 390" width="560" height="390" role="img" aria-label="断層 f と観測点 P・Q・R の位置を示した地図" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="none" stroke="none">
+<rect x="30" y="30" width="500" height="290" stroke="currentColor" stroke-width="1.5"/>
+<line x1="40.0" y1="30.0" x2="40.0" y2="320.0" stroke="currentColor" stroke-width="0.8" stroke-dasharray="5 4" opacity="0.5"/>
+<line x1="120.0" y1="30.0" x2="120.0" y2="320.0" stroke="currentColor" stroke-width="0.8" stroke-dasharray="5 4" opacity="0.5"/>
+<line x1="200.0" y1="30.0" x2="200.0" y2="320.0" stroke="currentColor" stroke-width="0.8" stroke-dasharray="5 4" opacity="0.5"/>
+<line x1="280.0" y1="30.0" x2="280.0" y2="320.0" stroke="currentColor" stroke-width="0.8" stroke-dasharray="5 4" opacity="0.5"/>
+<line x1="360.0" y1="30.0" x2="360.0" y2="320.0" stroke="currentColor" stroke-width="0.8" stroke-dasharray="5 4" opacity="0.5"/>
+<line x1="440.0" y1="30.0" x2="440.0" y2="320.0" stroke="currentColor" stroke-width="0.8" stroke-dasharray="5 4" opacity="0.5"/>
+<line x1="520.0" y1="30.0" x2="520.0" y2="320.0" stroke="currentColor" stroke-width="0.8" stroke-dasharray="5 4" opacity="0.5"/>
+<line x1="30.0" y1="95.0" x2="530.0" y2="95.0" stroke="currentColor" stroke-width="0.8" stroke-dasharray="5 4" opacity="0.5"/>
+<line x1="30.0" y1="175.0" x2="530.0" y2="175.0" stroke="currentColor" stroke-width="0.8" stroke-dasharray="5 4" opacity="0.5"/>
+<line x1="30.0" y1="255.0" x2="530.0" y2="255.0" stroke="currentColor" stroke-width="0.8" stroke-dasharray="5 4" opacity="0.5"/>
+<line x1="280" y1="30" x2="280" y2="320" stroke="#c0392b" stroke-width="3.5"/>
+<text x="288.0" y="52.0" font-size="14" text-anchor="start" fill="#c0392b">断層 f</text>
+<line x1="280" y1="260" x2="302" y2="260" stroke="#c0392b" stroke-width="2.5"/>
+<text x="308.0" y="265.0" font-size="14" text-anchor="start" fill="currentColor" >60°</text>
+<circle cx="120.0" cy="175" r="6" fill="currentColor"/>
+<text x="120.0" y="161.0" font-size="16" text-anchor="middle" fill="currentColor" font-weight="700">P</text>
+<text x="120.0" y="201.0" font-size="13" text-anchor="middle" fill="currentColor" >標高 360 m</text>
+<circle cx="440.0" cy="175" r="6" fill="currentColor"/>
+<text x="440.0" y="161.0" font-size="16" text-anchor="middle" fill="currentColor" font-weight="700">Q</text>
+<text x="440.0" y="201.0" font-size="13" text-anchor="middle" fill="currentColor" >標高 380 m</text>
+<circle cx="312.0" cy="175" r="6" fill="currentColor"/>
+<text x="312.0" y="161.0" font-size="16" text-anchor="middle" fill="currentColor" font-weight="700">R</text>
+<text x="320.0" y="223.0" font-size="13" text-anchor="start" fill="currentColor" >標高 350 m</text>
+<line x1="495.0" y1="110.0" x2="495.0" y2="60.0" stroke="currentColor" stroke-width="1.5" />
+<path d="M495 52 L489 66 L501 66 Z" fill="currentColor"/>
+<text x="495.0" y="126.0" font-size="14" text-anchor="middle" fill="currentColor" >N</text>
+<line x1="50.0" y1="300.0" x2="210.0" y2="300.0" stroke="currentColor" stroke-width="3" />
+<line x1="50.0" y1="294.0" x2="50.0" y2="306.0" stroke="currentColor" stroke-width="1.5" />
+<line x1="210.0" y1="294.0" x2="210.0" y2="306.0" stroke="currentColor" stroke-width="1.5" />
+<text x="50.0" y="290.0" font-size="13" text-anchor="middle" fill="currentColor" >0</text>
+<text x="210.0" y="290.0" font-size="13" text-anchor="middle" fill="currentColor" >100 m</text>
+<text x="30.0" y="345.0" font-size="13" text-anchor="start" fill="currentColor" >太線：断層 f の地表での位置（走向は南北）。</text>
+<text x="30.0" y="365.0" font-size="13" text-anchor="start" fill="currentColor" >断層線についた短い線：傾斜の向きと角度（東へ 60°）。細い破線は 50 m ごとの格子。</text>
+</svg>

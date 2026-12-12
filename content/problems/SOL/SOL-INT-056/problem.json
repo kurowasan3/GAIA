@@ -1,0 +1,136 @@
+{
+ "id": "SOL-INT-056",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-02",
+ "topic": "屈折波の走時の切片から地殻内の震源の深さを求める",
+ "course": "地学",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ある地域では，厚さ $H=30\\,\\mathrm{km}$ の地殻（P 波の速さ $V_1=6.0\\,\\mathrm{km/s}$）の下に，P 波の速さ $V_2$ のマントルがあることがわかっている．この地域の地殻内で起きた地震について，震央距離 $80\\sim240\\,\\mathrm{km}$ の観測点で P 波の初動の走時 $t$ を測ったところ，表と図のようになった（震源の深さ $h$ はわかっていない）．モホ面に臨界角 $\\theta_\\mathrm{c}$（$\\sin\\theta_\\mathrm{c}=V_1/V_2$）で入射してモホ面に沿って速さ $V_2$ で進み，再び臨界角で地表へ向かう波を屈折波とよぶ．地殻とマントルは水平な層とし，地球の丸みは無視する．\n\\[\\begin{array}{c|ccccccccc} x\\,(\\mathrm{km}) & 80 & 100 & 120 & 140 & 160 & 180 & 200 & 220 & 240 \\\\ \\hline t\\,(\\mathrm{s}) & 13.4 & 16.7 & 20.1 & 23.4 & 26.3 & 29.0 & 31.7 & 34.3 & 37.0 \\\\ \\end{array}\\]"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "震央距離 $160\\,\\mathrm{km}$ 以遠の走時は1本の直線にのる．この直線の傾きから $V_2$ を有効数字2桁で求めよ．また，この直線を震央距離 $0$ まで延長したときの走時（切片）$t_0$ を有効数字2桁で求めよ．"
+     },
+     {
+      "id": "2",
+      "tex": "震源から屈折波の経路をたどると，地殻の中を臨界角の向きに斜めに進む部分の鉛直方向の長さは，下りが $H-h$，上りが $H$ である．このことから $t_0=\\dfrac{(2H-h)\\cos\\theta_\\mathrm{c}}{V_1}$ となることを用いて，震源の深さ $h$ を有効数字2桁で求めよ．"
+     },
+     {
+      "id": "3",
+      "tex": "同じ震央で深さ $25\\,\\mathrm{km}$ の地震が起きたとする．屈折波の切片 $t_0$ を有効数字2桁で求めよ．また，屈折波が届き始める最も近い震央距離（それより近くには屈折波が届かない距離）は $(2H-h)\\tan\\theta_\\mathrm{c}$ で表される．これを有効数字2桁で求め，震源の深さ $10\\,\\mathrm{km}$ のときと比べて近いか遠いか答えよ．"
+     },
+     {
+      "id": "4",
+      "tex": "震央距離 $80\\,\\mathrm{km}$ の観測点での直接波の走時を，震源の深さが $0\\,\\mathrm{km}$ の場合と $10\\,\\mathrm{km}$ の場合でそれぞれ有効数字3桁で求め，その差を答えよ．また，屈折波の切片 $t_0$ は深さ $0\\,\\mathrm{km}$ と $10\\,\\mathrm{km}$ でどれだけ違うかを求め，遠い観測点の記録から震源の深さを決めるには直接波と屈折波のどちらが適しているか答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：屈折波の走時の切片から地殻内の震源の深さを求める",
+   "caption": ""
+  },
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "解答図：屈折波の走時の切片から地殻内の震源の深さを求める",
+   "caption": "解答図"
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$V_2=7.5\\,\\mathrm{km/s}$，$t_0=5.0\\,\\mathrm{s}$"
+   },
+   {
+    "id": "2",
+    "tex": "$h=10\\,\\mathrm{km}$"
+   },
+   {
+    "id": "3",
+    "tex": "$t_0=3.5\\,\\mathrm{s}$，最も近い距離 $47\\,\\mathrm{km}$（深さ $10\\,\\mathrm{km}$ のときの $67\\,\\mathrm{km}$ より近い）"
+   },
+   {
+    "id": "4",
+    "tex": "深さ $0\\,\\mathrm{km}$：$13.3\\,\\mathrm{s}$，深さ $10\\,\\mathrm{km}$：$13.4\\,\\mathrm{s}$，差は約 $0.1\\,\\mathrm{s}$．切片の差は $1.0\\,\\mathrm{s}$ で，屈折波（切片）のほうが適している"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig"
+    },
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} $160\\,\\mathrm{km}$ から $240\\,\\mathrm{km}$ までの $80\\,\\mathrm{km}$ で走時は $37.0-26.3=10.7\\,\\mathrm{s}$ 増えるので\n\\[ V_2=\\frac{80}{10.7}\\approx\\boldsymbol{7.5\\,\\mathrm{km/s}} \\]\n直線を延長すると $t_0=37.0-\\dfrac{240}{7.5}=37.0-32.0=\\boldsymbol{5.0\\,\\mathrm{s}}$．（$140\\,\\mathrm{km}$ 以内の走時はこの直線より小さく，地殻内を直進した直接波が先に届いている．）\n\n\\textbf{(2)} $\\sin\\theta_\\mathrm{c}=6.0/7.5=0.80$ より $\\cos\\theta_\\mathrm{c}=0.60$，$\\tan\\theta_\\mathrm{c}=4/3$．\n\\[ 2H-h=\\frac{V_1t_0}{\\cos\\theta_\\mathrm{c}}=\\frac{6.0\\times5.0}{0.60}=50\\,\\mathrm{km}\\qquad h=60-50=\\boldsymbol{10\\,\\mathrm{km}} \\]\n切片は「地殻の中を斜めに通る分の遅れ」で，震源が深いほど下りの部分が短くなるので小さくなる．\n\n\\textbf{(3)} $2H-h=35\\,\\mathrm{km}$ なので $t_0=\\dfrac{35\\times0.60}{6.0}=\\boldsymbol{3.5\\,\\mathrm{s}}$．最も近い距離は $35\\times\\dfrac{4}{3}\\approx\\boldsymbol{47\\,\\mathrm{km}}$ で，深さ $10\\,\\mathrm{km}$ のときの $50\\times\\dfrac43\\approx67\\,\\mathrm{km}$ より\\textbf{近い}．震源がモホ面に近いほど，屈折波は震央の近くから届くようになる．\n\n\\textbf{(4)} 直接波の走時は $\\sqrt{x^2+h^2}/V_1$ なので\n\\[ h=0:\\ \\frac{80}{6.0}=\\boldsymbol{13.3\\,\\mathrm{s}},\\qquad h=10:\\ \\frac{\\sqrt{80^2+10^2}}{6.0}=\\frac{80.6}{6.0}=\\boldsymbol{13.4\\,\\mathrm{s}} \\]\nで，差は約 $\\boldsymbol{0.1\\,\\mathrm{s}}$ しかない（震央距離が深さよりずっと大きいと，震源までの距離はほとんど変わらない）．一方，屈折波の切片は $h=0$ で $\\dfrac{60\\times0.60}{6.0}=6.0\\,\\mathrm{s}$，$h=10$ で $5.0\\,\\mathrm{s}$ と $\\boldsymbol{1.0\\,\\mathrm{s}}$ も違う．切片は深さに比例して変わるので，遠い観測点の記録から深さを決めるには\\textbf{屈折波の切片}が適している．\n\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "震源が地殻内の深さ h にあるとき，屈折波の走時直線の切片は (2H−h)cosθc/V1 となり，地殻の厚さがわかっていれば切片から震源の深さが求まる．遠い観測点では直接波の走時は深さにほとんどよらないが，切片は深さに比例して変わり，深い震源ほど屈折波は震央の近くから届く．"
+ },
+ "concepts": [
+  "earth-interior",
+  "seismic-structure",
+  "hypocenter-location"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "屈折波",
+  "走時曲線",
+  "臨界角",
+  "震源の深さ",
+  "モホ面"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

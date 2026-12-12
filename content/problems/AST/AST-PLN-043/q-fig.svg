@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 340" width="700" height="340">
+<defs><marker id="q-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
+<line x1="80.0" y1="60.0" x2="80.0" y2="290.0" stroke="currentColor" stroke-width="2.5"/>
+<text x="80.0" y="48.0" font-size="15" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" >太陽の表面</text>
+<circle cx="396.8" cy="170" r="26" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.5"/>
+<text x="396.8" y="128.0" font-size="15" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" >金星</text>
+<circle cx="610" cy="170" r="90" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="610.0" y="70.0" font-size="15" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" >地球</text>
+<circle cx="520" cy="170" r="4" fill="currentColor"/>
+<text x="532.0" y="190.0" font-size="15" text-anchor="start" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" >A</text>
+<circle cx="530.4" cy="128" r="4" fill="currentColor"/>
+<text x="542.4" y="130.0" font-size="15" text-anchor="start" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" >B</text>
+<line x1="520.0" y1="170.0" x2="80.0" y2="170.0" stroke="currentColor" stroke-width="1.2" stroke-dasharray="6 4"/>
+<line x1="530.4" y1="128.0" x2="80.0" y2="269.6" stroke="currentColor" stroke-width="1.2" stroke-dasharray="6 4"/>
+<circle cx="80" cy="170" r="4" fill="currentColor"/>
+<circle cx="80" cy="269.6" r="4" fill="currentColor"/>
+<text x="70.0" y="175.0" font-size="15" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" >P</text>
+<text x="70.0" y="274.6" font-size="15" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" >Q</text>
+<line x1="100" y1="170" x2="100" y2="269.6" stroke="currentColor" stroke-width="1.2" marker-start="url(#q-ar)" marker-end="url(#q-ar)"/>
+<text x="112.0" y="224.8" font-size="16" text-anchor="start" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" font-style="italic">D</text>
+<line x1="506" y1="170" x2="506" y2="128" stroke="currentColor" stroke-width="1.2" marker-start="url(#q-ar)" marker-end="url(#q-ar)"/>
+<text x="498.0" y="154.0" font-size="16" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" font-style="italic">d</text>
+<line x1="80" y1="305" x2="520" y2="305" stroke="currentColor" stroke-width="1.2" marker-start="url(#q-ar)" marker-end="url(#q-ar)"/>
+<text x="300.0" y="328.0" font-size="14" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" >太陽と地球の距離（1天文単位）</text>
+<line x1="520.0" y1="170.0" x2="520.0" y2="312.0" stroke="currentColor" stroke-width="1" stroke-dasharray="6 4" opacity="0.5"/>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+  <defs>
+    <pattern id="q-ls" width="40" height="20" patternUnits="userSpaceOnUse">
+      <path d="M0,0 H40 M0,10 H40 M10,0 V10 M30,10 V20" stroke="currentColor" stroke-width="0.6" stroke-opacity="0.45" fill="none"/>
+    </pattern>
+  </defs>
+  <!-- 石灰岩 -->
+  <path d="M20,84 L360,84 C390,84 400,118 420,118 C440,118 450,84 480,84 L580,84 L580,360 L20,360 Z M110,230 C120,190 200,182 260,186 C330,190 400,196 430,230 C450,262 420,300 340,302 C250,306 150,306 120,290 C100,278 102,250 110,230 Z" fill-rule="evenodd" fill="url(#q-ls)" stroke="currentColor" stroke-width="1.2"/>
+  <!-- 土壌 -->
+  <path d="M20,66 L360,66 C392,66 400,100 420,100 C440,100 448,66 480,66 L580,66 L580,84 L480,84 C450,84 440,118 420,118 C400,118 390,84 360,84 L20,84 Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.2"/>
+  <!-- 洞窟 -->
+  <path d="M110,230 C120,190 200,182 260,186 C330,190 400,196 430,230 C450,262 420,300 340,302 C250,306 150,306 120,290 C100,278 102,250 110,230 Z" fill="#ffffff" fill-opacity="0" stroke="currentColor" stroke-width="1.6"/>
+  <path d="M110,230 C120,190 200,182 260,186 C330,190 400,196 430,230 C450,262 420,300 340,302 C250,306 150,306 120,290 C100,278 102,250 110,230 Z" fill="currentColor" fill-opacity="0.04"/>
+  <!-- X：天井から下がるもの -->
+  <g fill="currentColor" fill-opacity="0.35" stroke="currentColor" stroke-width="1">
+    <path d="M230,186 L240,232 L250,186 Z"/>
+    <path d="M262,187 L268,214 L274,187 Z"/>
+    <path d="M300,188 L309,226 L318,189 Z"/>
+  </g>
+  <!-- Y：床から伸びるもの -->
+  <g fill="currentColor" fill-opacity="0.35" stroke="currentColor" stroke-width="1">
+    <path d="M228,304 L240,266 L252,304 Z"/>
+    <path d="M298,303 L309,276 L320,303 Z"/>
+  </g>
+  <!-- 水滴 -->
+  <g fill="#1f5fbf"><circle cx="240" cy="244" r="3"/><circle cx="309" cy="238" r="3"/></g>
+  <!-- 割れ目と水の動き -->
+  <path d="M300,84 L292,130 L305,160 L300,188" fill="none" stroke="currentColor" stroke-width="1.2"/>
+  <path d="M310,70 L304,128 L316,160 L312,184" fill="none" stroke="#1f5fbf" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <path d="M306,178 L312,188 L318,177" fill="none" stroke="#1f5fbf" stroke-width="1.6"/>
+  <!-- 雨 -->
+  <g stroke="#1f5fbf" stroke-width="1.4">
+    <path d="M140,14 L132,40"/><path d="M200,14 L192,40"/><path d="M260,14 L252,40"/><path d="M320,14 L312,40"/><path d="M500,14 L492,40"/>
+  </g>
+  <text x="350" y="34" fill="currentColor">雨水</text>
+  <!-- ラベル -->
+  <g fill="currentColor">
+    <text x="30" y="60">土壌</text>
+    <text x="40" y="130">石灰岩</text>
+    <text x="160" y="252">洞窟</text>
+    <text x="414" y="90">D</text>
+    <text x="196" y="218">X</text>
+    <text x="200" y="296">Y</text>
+  </g>
+  <path d="M206,213 L226,205" stroke="currentColor" stroke-width="1" fill="none"/>
+  <path d="M212,292 L232,288" stroke="currentColor" stroke-width="1" fill="none"/>
+</svg>

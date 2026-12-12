@@ -1,0 +1,115 @@
+{
+ "id": "GEO-STR-058",
+ "schema": "gaia.problem/1",
+ "field": "GEO",
+ "unit": "GEO-02",
+ "topic": "走向・傾斜から層厚と鍵層の露出を予想",
+ "course": "地学",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc",
+  "figure"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ある地域の地層はどこでも走向 N45°E，傾斜 30°NW で，地層の逆転はない．$\\sin30^\\circ=0.500$，$\\cos30^\\circ=0.866$，$\\tan30^\\circ=0.577$ とする．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "泥岩層の下面（下の地層との境界）が標高 $100\\,\\mathrm{m}$ の地点 B に現れており，B から北西へ水平距離 $60\\,\\mathrm{m}$ の標高 $110\\,\\mathrm{m}$ の地点 C に泥岩層の上面が現れていた．泥岩層の厚さを求めよ（有効数字2桁）．"
+     },
+     {
+      "id": "2",
+      "tex": "図は別の場所の地図で，標高 $150\\,\\mathrm{m}$ の地点 D に薄い凝灰岩層（鍵層）が露出している．K は D の北東 $80\\,\\mathrm{m}$，L は北西 $104\\,\\mathrm{m}$，M は南東 $52\\,\\mathrm{m}$，N は北西 $52\\,\\mathrm{m}$ の地点で，（　）内は標高である．この凝灰岩層が地表に現れていると考えられる地点を K〜N から1つ選べ．"
+     },
+     {
+      "id": "3",
+      "tex": "地点 N から鉛直に掘り下げると，何 m でこの凝灰岩層に達するか（有効数字2桁）．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：走向・傾斜から層厚と鍵層の露出を予想",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "39 m"
+   },
+   {
+    "id": "2",
+    "tex": "L"
+   },
+   {
+    "id": "3",
+    "tex": "30 m"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{基本}　走向 N45°E，傾斜 30°NW の面は，北西（傾斜の向き）へ水平に $x$ 進むごとに $x\\tan30^\\circ$ だけ低くなり，北東・南西（走向の向き）へ進んでも高さは変わらない．\n\n\\textbf{(1) 泥岩層の厚さ}　C の真下で泥岩層の下面の標高は $100-60\\tan30^\\circ=100-34.6=65.4\\,\\mathrm{m}$．C（上面，標高 $110\\,\\mathrm{m}$）との鉛直距離は $110-65.4=44.6\\,\\mathrm{m}$ で，層に垂直な厚さはこれに $\\cos30^\\circ$ をかけて\n\\[ 44.6\\times0.866\\fallingdotseq38.6\\ \\mathrm{m} \\]\n（$t=60\\sin30^\\circ+10\\cos30^\\circ=30+8.7$ と同じ）．厚さは \\textbf{39 m}．標高差を無視して $60\\sin30^\\circ=30\\,\\mathrm{m}$ とすると誤りになる．\n\n\\textbf{(2) 鍵層の予想}　各地点の真下（真上）での凝灰岩層の標高を求め，地点の標高と比べる．\n\\[\\begin{array}{c|c|c|c} \\text{地点} & \\text{D からの位置} & \\text{凝灰岩層の標高} & \\text{地点の標高} \\\\ \\hline \\text{K} & \\text{北東 }80\\,\\mathrm{m} & 150\\,\\mathrm{m} & 170\\,\\mathrm{m} \\\\ \\text{L} & \\text{北西 }104\\,\\mathrm{m} & 150-104\\times0.577=90\\,\\mathrm{m} & 90\\,\\mathrm{m} \\\\ \\text{M} & \\text{南東 }52\\,\\mathrm{m} & 150+52\\times0.577=180\\,\\mathrm{m} & 150\\,\\mathrm{m} \\\\ \\text{N} & \\text{北西 }52\\,\\mathrm{m} & 150-52\\times0.577=120\\,\\mathrm{m} & 150\\,\\mathrm{m} \\\\ \\end{array}\\]\n両者が一致するのは $\\boldsymbol{\\text{L}}$ だけである．K は走向方向なので同じ標高 150 m に層があるが，地表はそれより 20 m 高い．\n\n\\textbf{(3)}　N の真下では層の標高は $120\\,\\mathrm{m}$ なので，$150-120=\\boldsymbol{30}\\,\\mathrm{m}$ 掘ると達する．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "走向・傾斜が一定の地層面は，傾斜方向に進むと tan(傾斜) の割合で下がり走向方向では高さが変わらない．これを使うと，標高差のある2地点から層厚を求め，鍵層がどの地点に現れるかを予想できる．"
+ },
+ "concepts": [
+  "stratigraphy",
+  "geologic-structures",
+  "correlation"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "走向・傾斜",
+  "層厚",
+  "鍵層",
+  "地質図",
+  "凝灰岩"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

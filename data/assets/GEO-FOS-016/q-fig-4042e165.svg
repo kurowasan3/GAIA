@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<defs><pattern id="q-sd6" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.1" fill="currentColor"/></pattern><pattern id="q-md6" width="12" height="7" patternUnits="userSpaceOnUse"><path d="M1 3.5H9" stroke="currentColor" stroke-width="0.8" opacity="0.6"/></pattern></defs>
+<text x="112.0" y="40" text-anchor="middle" font-size="15" font-weight="bold">甲地域</text>
+<rect x="30" y="336" width="44" height="34" fill="url(#q-md6)" stroke="currentColor" stroke-width="0.8"/>
+<path d="M78 353.0H90" stroke="currentColor" stroke-width="1"/><path d="M78 353.0l5 -3v6z" fill="currentColor"/>
+<circle cx="104" cy="353.0" r="1.6" fill="currentColor"/>
+<circle cx="128" cy="353.0" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="152" cy="353.0" r="1.6" fill="currentColor"/>
+<circle cx="176" cy="353.0" r="1.6" fill="currentColor"/>
+<rect x="30" y="302" width="44" height="34" fill="url(#q-sd6)" stroke="currentColor" stroke-width="0.8"/>
+<path d="M78 319.0H90" stroke="currentColor" stroke-width="1"/><path d="M78 319.0l5 -3v6z" fill="currentColor"/>
+<circle cx="104" cy="319.0" r="1.6" fill="currentColor"/>
+<circle cx="128" cy="319.0" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="152" cy="319.0" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="176" cy="319.0" r="1.6" fill="currentColor"/>
+<rect x="30" y="295" width="44" height="7" fill="currentColor"/>
+<text x="24" y="301" text-anchor="end" font-size="13">I</text>
+<rect x="30" y="261" width="44" height="34" fill="url(#q-md6)" stroke="currentColor" stroke-width="0.8"/>
+<path d="M78 278.0H90" stroke="currentColor" stroke-width="1"/><path d="M78 278.0l5 -3v6z" fill="currentColor"/>
+<circle cx="104" cy="278.0" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="128" cy="278.0" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="152" cy="278.0" r="1.6" fill="currentColor"/>
+<circle cx="176" cy="278.0" r="1.6" fill="currentColor"/>
+<rect x="30" y="227" width="44" height="34" fill="url(#q-md6)" stroke="currentColor" stroke-width="0.8"/>
+<path d="M78 244.0H90" stroke="currentColor" stroke-width="1"/><path d="M78 244.0l5 -3v6z" fill="currentColor"/>
+<circle cx="104" cy="244.0" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="128" cy="244.0" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="152" cy="244.0" r="1.6" fill="currentColor"/>
+<circle cx="176" cy="244.0" r="1.6" fill="currentColor"/>
+<rect x="30" y="220" width="44" height="7" fill="currentColor"/>
+<text x="24" y="226" text-anchor="end" font-size="13">II</text>
+<rect x="30" y="186" width="44" height="34" fill="url(#q-sd6)" stroke="currentColor" stroke-width="0.8"/>
+<path d="M78 203.0H90" stroke="currentColor" stroke-width="1"/><path d="M78 203.0l5 -3v6z" fill="currentColor"/>
+<circle cx="104" cy="203.0" r="1.6" fill="currentColor"/>
+<circle cx="128" cy="203.0" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="152" cy="203.0" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="176" cy="203.0" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="30" y="152" width="44" height="34" fill="url(#q-md6)" stroke="currentColor" stroke-width="0.8"/>
+<path d="M78 169.0H90" stroke="currentColor" stroke-width="1"/><path d="M78 169.0l5 -3v6z" fill="currentColor"/>
+<circle cx="104" cy="169.0" r="1.6" fill="currentColor"/>
+<circle cx="128" cy="169.0" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="152" cy="169.0" r="1.6" fill="currentColor"/>
+<circle cx="176" cy="169.0" r="1.6" fill="currentColor"/>
+<rect x="30" y="145" width="44" height="7" fill="currentColor"/>
+<text x="24" y="151" text-anchor="end" font-size="13">III</text>
+<rect x="30" y="111" width="44" height="34" fill="url(#q-md6)" stroke="currentColor" stroke-width="0.8"/>
+<path d="M78 128.0H90" stroke="currentColor" stroke-width="1"/><path d="M78 128.0l5 -3v6z" fill="currentColor"/>
+<circle cx="104" cy="128.0" r="1.6" fill="currentColor"/>
+<circle cx="128" cy="128.0" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="152" cy="128.0" r="1.6" fill="currentColor"/>
+<circle cx="176" cy="128.0" r="1.6" fill="currentColor"/>
+<rect x="30" y="111" width="44" height="259" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<text x="104" y="101" text-anchor="middle" font-size="14">p</text>
+<text x="128" y="101" text-anchor="middle" font-size="14">q</text>
+<text x="152" y="101" text-anchor="middle" font-size="14">r</text>
+<text x="176" y="101" text-anchor="middle" font-size="14">s</text>
+<text x="140" y="81" text-anchor="middle" font-size="12">化石</text>
+<text x="357.0" y="40" text-anchor="middle" font-size="15" font-weight="bold">乙地域</text>
+<rect x="275" y="336" width="44" height="34" fill="url(#q-sd6)" stroke="currentColor" stroke-width="0.8"/>
+<path d="M323 353.0H335" stroke="currentColor" stroke-width="1"/><path d="M323 353.0l5 -3v6z" fill="currentColor"/>
+<circle cx="349" cy="353.0" r="1.6" fill="currentColor"/>
+<circle cx="373" cy="353.0" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="397" cy="353.0" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="421" cy="353.0" r="1.6" fill="currentColor"/>
+<rect x="275" y="329" width="44" height="7" fill="currentColor"/>
+<text x="269" y="335" text-anchor="end" font-size="13">I</text>
+<rect x="275" y="295" width="44" height="34" fill="url(#q-md6)" stroke="currentColor" stroke-width="0.8"/>
+<path d="M323 312.0H335" stroke="currentColor" stroke-width="1"/><path d="M323 312.0l5 -3v6z" fill="currentColor"/>
+<circle cx="349" cy="312.0" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="373" cy="312.0" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="397" cy="312.0" r="1.6" fill="currentColor"/>
+<circle cx="421" cy="312.0" r="1.6" fill="currentColor"/>
+<rect x="275" y="261" width="44" height="34" fill="url(#q-sd6)" stroke="currentColor" stroke-width="0.8"/>
+<path d="M323 278.0H335" stroke="currentColor" stroke-width="1"/><path d="M323 278.0l5 -3v6z" fill="currentColor"/>
+<circle cx="349" cy="278.0" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="373" cy="278.0" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="397" cy="278.0" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="421" cy="278.0" r="1.6" fill="currentColor"/>
+<rect x="275" y="254" width="44" height="7" fill="currentColor"/>
+<text x="269" y="260" text-anchor="end" font-size="13">II</text>
+<rect x="275" y="220" width="44" height="34" fill="url(#q-md6)" stroke="currentColor" stroke-width="0.8"/>
+<path d="M323 237.0H335" stroke="currentColor" stroke-width="1"/><path d="M323 237.0l5 -3v6z" fill="currentColor"/>
+<circle cx="349" cy="237.0" r="1.6" fill="currentColor"/>
+<circle cx="373" cy="237.0" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="397" cy="237.0" r="1.6" fill="currentColor"/>
+<circle cx="421" cy="237.0" r="1.6" fill="currentColor"/>
+<rect x="275" y="186" width="44" height="34" fill="url(#q-md6)" stroke="currentColor" stroke-width="0.8"/>
+<path d="M323 203.0H335" stroke="currentColor" stroke-width="1"/><path d="M323 203.0l5 -3v6z" fill="currentColor"/>
+<circle cx="349" cy="203.0" r="1.6" fill="currentColor"/>
+<circle cx="373" cy="203.0" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="397" cy="203.0" r="1.6" fill="currentColor"/>
+<circle cx="421" cy="203.0" r="1.6" fill="currentColor"/>
+<rect x="275" y="179" width="44" height="7" fill="currentColor"/>
+<text x="269" y="185" text-anchor="end" font-size="13">III</text>
+<rect x="275" y="145" width="44" height="34" fill="url(#q-sd6)" stroke="currentColor" stroke-width="0.8"/>
+<path d="M323 162.0H335" stroke="currentColor" stroke-width="1"/><path d="M323 162.0l5 -3v6z" fill="currentColor"/>
+<circle cx="349" cy="162.0" r="1.6" fill="currentColor"/>
+<circle cx="373" cy="162.0" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="397" cy="162.0" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="421" cy="162.0" r="1.6" fill="currentColor"/>
+<rect x="275" y="145" width="44" height="225" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<text x="349" y="135" text-anchor="middle" font-size="14">p</text>
+<text x="373" y="135" text-anchor="middle" font-size="14">q</text>
+<text x="397" y="135" text-anchor="middle" font-size="14">r</text>
+<text x="421" y="135" text-anchor="middle" font-size="14">s</text>
+<text x="385" y="115" text-anchor="middle" font-size="12">化石</text>
+<text x="602.0" y="40" text-anchor="middle" font-size="15" font-weight="bold">丙地域</text>
+<rect x="520" y="336" width="44" height="34" fill="url(#q-md6)" stroke="currentColor" stroke-width="0.8"/>
+<path d="M568 353.0H580" stroke="currentColor" stroke-width="1"/><path d="M568 353.0l5 -3v6z" fill="currentColor"/>
+<circle cx="594" cy="353.0" r="1.6" fill="currentColor"/>
+<circle cx="618" cy="353.0" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="642" cy="353.0" r="1.6" fill="currentColor"/>
+<circle cx="666" cy="353.0" r="1.6" fill="currentColor"/>
+<rect x="520" y="302" width="44" height="34" fill="url(#q-md6)" stroke="currentColor" stroke-width="0.8"/>
+<path d="M568 319.0H580" stroke="currentColor" stroke-width="1"/><path d="M568 319.0l5 -3v6z" fill="currentColor"/>
+<circle cx="594" cy="319.0" r="1.6" fill="currentColor"/>
+<circle cx="618" cy="319.0" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="642" cy="319.0" r="1.6" fill="currentColor"/>
+<circle cx="666" cy="319.0" r="1.6" fill="currentColor"/>
+<rect x="520" y="295" width="44" height="7" fill="currentColor"/>
+<text x="514" y="301" text-anchor="end" font-size="13">I</text>
+<rect x="520" y="261" width="44" height="34" fill="url(#q-sd6)" stroke="currentColor" stroke-width="0.8"/>
+<path d="M568 278.0H580" stroke="currentColor" stroke-width="1"/><path d="M568 278.0l5 -3v6z" fill="currentColor"/>
+<circle cx="594" cy="278.0" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="618" cy="278.0" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="642" cy="278.0" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="666" cy="278.0" r="1.6" fill="currentColor"/>
+<rect x="520" y="254" width="44" height="7" fill="currentColor"/>
+<text x="514" y="260" text-anchor="end" font-size="13">II</text>
+<rect x="520" y="220" width="44" height="34" fill="url(#q-md6)" stroke="currentColor" stroke-width="0.8"/>
+<path d="M568 237.0H580" stroke="currentColor" stroke-width="1"/><path d="M568 237.0l5 -3v6z" fill="currentColor"/>
+<circle cx="594" cy="237.0" r="1.6" fill="currentColor"/>
+<circle cx="618" cy="237.0" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="642" cy="237.0" r="1.6" fill="currentColor"/>
+<circle cx="666" cy="237.0" r="1.6" fill="currentColor"/>
+<rect x="520" y="186" width="44" height="34" fill="url(#q-sd6)" stroke="currentColor" stroke-width="0.8"/>
+<path d="M568 203.0H580" stroke="currentColor" stroke-width="1"/><path d="M568 203.0l5 -3v6z" fill="currentColor"/>
+<circle cx="594" cy="203.0" r="1.6" fill="currentColor"/>
+<circle cx="618" cy="203.0" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="642" cy="203.0" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="666" cy="203.0" r="1.6" fill="currentColor"/>
+<rect x="520" y="179" width="44" height="7" fill="currentColor"/>
+<text x="514" y="185" text-anchor="end" font-size="13">III</text>
+<rect x="520" y="145" width="44" height="34" fill="url(#q-md6)" stroke="currentColor" stroke-width="0.8"/>
+<path d="M568 162.0H580" stroke="currentColor" stroke-width="1"/><path d="M568 162.0l5 -3v6z" fill="currentColor"/>
+<circle cx="594" cy="162.0" r="1.6" fill="currentColor"/>
+<circle cx="618" cy="162.0" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="642" cy="162.0" r="1.6" fill="currentColor"/>
+<circle cx="666" cy="162.0" r="1.6" fill="currentColor"/>
+<rect x="520" y="145" width="44" height="225" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<text x="594" y="135" text-anchor="middle" font-size="14">p</text>
+<text x="618" y="135" text-anchor="middle" font-size="14">q</text>
+<text x="642" y="135" text-anchor="middle" font-size="14">r</text>
+<text x="666" y="135" text-anchor="middle" font-size="14">s</text>
+<text x="630" y="115" text-anchor="middle" font-size="12">化石</text>
+<rect x="30" y="386" width="22" height="14" fill="url(#q-md6)" stroke="currentColor"/><text x="58" y="398" font-size="13">泥岩</text>
+<rect x="110" y="386" width="22" height="14" fill="url(#q-sd6)" stroke="currentColor"/><text x="138" y="398" font-size="13">砂岩</text>
+<rect x="190" y="390" width="22" height="6" fill="currentColor"/><text x="218" y="398" font-size="13">凝灰岩（I〜III）</text>
+<circle cx="350" cy="393" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="362" y="398" font-size="13">化石産出あり</text>
+<circle cx="470" cy="393" r="1.6" fill="currentColor"/><text x="480" y="398" font-size="13">産出なし</text>
+<path d="M560 393H574" stroke="currentColor"/><path d="M560 393l5 -3v6z" fill="currentColor"/><text x="580" y="398" font-size="13">試料採取位置</text>
+</svg>

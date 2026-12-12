@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 460" width="520" height="460" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="none" stroke="none">
+<path d="M260,215 L336.0,215 L336.0,55.4 L333.6,54.5 L331.2,53.5 L328.8,52.7 L326.3,51.8 L323.9,51.0 L321.4,50.2 L319.0,49.5 L316.5,48.7 L314.0,48.0 L311.5,47.4 L309.0,46.7 L306.4,46.1 L303.9,45.6 L301.4,45.0 L298.8,44.5 L296.3,44.1 L293.7,43.6 L291.1,43.2 L288.6,42.8 L286.0,42.5 L283.4,42.2 L280.8,41.9 L278.2,41.7 L275.6,41.5 L273.0,41.3 L270.4,41.1 L267.8,41.0 L265.2,40.9 L262.6,40.9 L260.0,40.9 Z" fill="currentColor" fill-opacity="0.15"/>
+<ellipse cx="260" cy="215" rx="190" ry="174.1" stroke="currentColor" stroke-width="1.8"/>
+<line x1="55.0" y1="215.0" x2="465.0" y2="215.0" stroke="currentColor" stroke-width="1" stroke-dasharray="5 4" opacity="0.5" />
+<line x1="260.0" y1="25.9" x2="260.0" y2="404.1" stroke="currentColor" stroke-width="1" stroke-dasharray="5 4" opacity="0.5" />
+<line x1="336.0" y1="55.4" x2="336.0" y2="374.6" stroke="currentColor" stroke-width="1.2" />
+<circle cx="336.0" cy="215" r="7" fill="currentColor"/>
+<circle cx="260" cy="215" r="2.5" fill="currentColor"/>
+<path d="M438.5,274.7 L446.2,249.6" stroke="currentColor" stroke-width="1.8"/>
+<path d="M0,0 L-11,-5 L-11,5 Z" fill="currentColor" transform="translate(446.2,249.6) rotate(-72.9)"/>
+<text x="248.0" y="235.0" font-size="14" text-anchor="middle" fill="currentColor" >O</text>
+<text x="340.0" y="241.0" font-size="14" text-anchor="start" fill="currentColor" >S（太陽）</text>
+<text x="464.0" y="209.0" font-size="14" text-anchor="start" fill="currentColor" >A</text>
+<text x="56.0" y="209.0" font-size="14" text-anchor="end" fill="currentColor" >C</text>
+<text x="260.0" y="20.9" font-size="14" text-anchor="middle" fill="currentColor" >B</text>
+<text x="260.0" y="419.1" font-size="14" text-anchor="middle" fill="currentColor" >D</text>
+<text x="344.0" y="47.4" font-size="14" text-anchor="start" fill="currentColor" >E</text>
+<text x="344.0" y="394.6" font-size="14" text-anchor="start" fill="currentColor" >F</text>
+<text x="260.0" y="448.0" font-size="13" text-anchor="middle" fill="currentColor" >軌道の模式図（離心率は誇張してある）</text>
+</svg>

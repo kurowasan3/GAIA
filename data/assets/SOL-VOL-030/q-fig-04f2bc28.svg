@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<defs><marker id="q-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="currentColor"/></marker></defs>
+<rect x="40" y="30" width="130" height="48" rx="6" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1.5"/>
+<text x="105.0" y="59.0" text-anchor="middle" fill="currentColor">火成岩</text>
+<rect x="250" y="30" width="130" height="48" rx="6" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1.5"/>
+<text x="315.0" y="59.0" text-anchor="middle" fill="currentColor">砕屑物・堆積物</text>
+<rect x="470" y="30" width="130" height="48" rx="6" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1.5"/>
+<text x="535.0" y="59.0" text-anchor="middle" fill="currentColor">堆積岩</text>
+<rect x="40" y="180" width="130" height="48" rx="6" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1.5"/>
+<text x="105.0" y="209.0" text-anchor="middle" fill="currentColor">玄武岩質マグマ</text>
+<rect x="250" y="180" width="130" height="48" rx="6" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1.5"/>
+<text x="315.0" y="209.0" text-anchor="middle" fill="currentColor">花こう岩質マグマ</text>
+<rect x="470" y="180" width="130" height="48" rx="6" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1.5"/>
+<text x="535.0" y="209.0" text-anchor="middle" fill="currentColor">変成岩</text>
+<rect x="25" y="320" width="160" height="48" rx="6" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1.5"/>
+<text x="105.0" y="349.0" text-anchor="middle" fill="currentColor" font-size="13">マントルのかんらん岩</text>
+<path d="M170 54 L246 54" stroke="currentColor" stroke-width="1.8" marker-end="url(#q-ar)"/>
+<text x="208" y="46" text-anchor="middle" fill="currentColor">（ウ）</text>
+<path d="M380 54 L466 54" stroke="currentColor" stroke-width="1.8" marker-end="url(#q-ar)"/>
+<text x="423" y="46" text-anchor="middle" fill="currentColor">（エ）</text>
+<path d="M535 78 L535 176" stroke="currentColor" stroke-width="1.8" marker-end="url(#q-ar)"/>
+<text x="545" y="132" text-anchor="start" fill="currentColor">（オ）</text>
+<path d="M470 204 L384 204" stroke="currentColor" stroke-width="1.8" marker-end="url(#q-ar)"/>
+<text x="427" y="196" text-anchor="middle" fill="currentColor">（カ）</text>
+<path d="M105 316 L105 232" stroke="currentColor" stroke-width="1.8" marker-end="url(#q-ar)"/>
+<text x="115" y="280" text-anchor="start" fill="currentColor">（ア）</text>
+<path d="M170 204 L246 204" stroke="currentColor" stroke-width="1.8" marker-end="url(#q-ar)"/>
+<text x="208" y="196" text-anchor="middle" fill="currentColor">（イ）</text>
+<path d="M105 178 L105 82" stroke="currentColor" stroke-width="1.8" marker-end="url(#q-ar)"/>
+<text x="115" y="135" text-anchor="start" fill="currentColor">固結</text>
+<path d="M280 178 L165 82" stroke="currentColor" stroke-width="1.8" marker-end="url(#q-ar)"/>
+<text x="240" y="130" text-anchor="start" fill="currentColor">固結</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640" width="760" height="640" font-family="Noto Sans CJK JP, sans-serif">
+<defs><marker id="q-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
+<text x="20" y="28" font-size="16" font-weight="700" fill="currentColor">ループA</text>
+<rect x="135.0" y="49.0" width="110" height="32" rx="6" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1.4"/>
+<text x="190" y="70" font-size="14" text-anchor="middle" fill="currentColor">気温</text>
+<rect x="250.0" y="134.0" width="120" height="32" rx="6" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1.4"/>
+<text x="310" y="155" font-size="14" text-anchor="middle" fill="currentColor">海氷の面積</text>
+<rect x="125.0" y="219.0" width="130" height="32" rx="6" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1.4"/>
+<text x="190" y="240" font-size="14" text-anchor="middle" fill="currentColor">地球のアルベド</text>
+<rect x="5.0" y="134.0" width="130" height="32" rx="6" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1.4"/>
+<text x="70" y="155" font-size="14" text-anchor="middle" fill="currentColor">吸収する日射</text>
+<line x1="245" y1="70" x2="300" y2="132" stroke="currentColor" stroke-width="1.6" marker-end="url(#q-ar)"/>
+<circle cx="290" cy="88" r="11" fill="none" stroke="#c0392b" stroke-width="1.4"/>
+<text x="290" y="93.5" font-size="16" font-weight="700" text-anchor="middle" fill="#c0392b">－</text>
+<line x1="300" y1="168" x2="250" y2="218" stroke="currentColor" stroke-width="1.6" marker-end="url(#q-ar)"/>
+<circle cx="290" cy="212" r="11" fill="none" stroke="#1f5fbf" stroke-width="1.4"/>
+<text x="290" y="217.5" font-size="16" font-weight="700" text-anchor="middle" fill="#1f5fbf">＋</text>
+<line x1="124" y1="230" x2="80" y2="168" stroke="currentColor" stroke-width="1.6" marker-end="url(#q-ar)"/>
+<circle cx="90" cy="212" r="11" fill="none" stroke="#c0392b" stroke-width="1.4"/>
+<text x="90" y="217.5" font-size="16" font-weight="700" text-anchor="middle" fill="#c0392b">－</text>
+<line x1="80" y1="132" x2="135" y2="70" stroke="currentColor" stroke-width="1.6" marker-end="url(#q-ar)"/>
+<circle cx="90" cy="88" r="11" fill="none" stroke="#1f5fbf" stroke-width="1.4"/>
+<text x="90" y="93.5" font-size="16" font-weight="700" text-anchor="middle" fill="#1f5fbf">＋</text>
+<text x="410" y="28" font-size="16" font-weight="700" fill="currentColor">ループB</text>
+<rect x="515.0" y="49.0" width="130" height="32" rx="6" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1.4"/>
+<text x="580" y="70" font-size="14" text-anchor="middle" fill="currentColor">地表の気温</text>
+<rect x="600.0" y="214.0" width="150" height="32" rx="6" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1.4"/>
+<text x="675" y="235" font-size="14" text-anchor="middle" fill="currentColor">地表が出す赤外線</text>
+<rect x="410.0" y="214.0" width="150" height="32" rx="6" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1.4"/>
+<text x="485" y="235" font-size="14" text-anchor="middle" fill="currentColor">地表にたまる熱</text>
+<line x1="620" y1="82" x2="665" y2="212" stroke="currentColor" stroke-width="1.6" marker-end="url(#q-ar)"/>
+<circle cx="665" cy="140" r="11" fill="none" stroke="#1f5fbf" stroke-width="1.4"/>
+<text x="665" y="145.5" font-size="16" font-weight="700" text-anchor="middle" fill="#1f5fbf">＋</text>
+<line x1="598" y1="230" x2="562" y2="230" stroke="currentColor" stroke-width="1.6" marker-end="url(#q-ar)"/>
+<circle cx="580" cy="208" r="11" fill="none" stroke="#c0392b" stroke-width="1.4"/>
+<text x="580" y="213.5" font-size="16" font-weight="700" text-anchor="middle" fill="#c0392b">－</text>
+<line x1="495" y1="212" x2="540" y2="82" stroke="currentColor" stroke-width="1.6" marker-end="url(#q-ar)"/>
+<circle cx="495" cy="140" r="11" fill="none" stroke="#1f5fbf" stroke-width="1.4"/>
+<text x="495" y="145.5" font-size="16" font-weight="700" text-anchor="middle" fill="#1f5fbf">＋</text>
+<text x="20" y="330" font-size="16" font-weight="700" fill="currentColor">ループC</text>
+<rect x="335.0" y="339.0" width="90" height="32" rx="6" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1.4"/>
+<text x="380.0" y="360.0" font-size="14" text-anchor="middle" fill="currentColor">気温</text>
+<rect x="508.7708119056871" y="415.0081306187558" width="140" height="32" rx="6" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1.4"/>
+<text x="578.7708119056871" y="436.0081306187558" font-size="14" text-anchor="middle" fill="currentColor">海面からの蒸発</text>
+<rect x="442.84711772912686" y="537.9918693812442" width="120" height="32" rx="6" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1.4"/>
+<text x="502.84711772912686" y="558.9918693812442" font-size="14" text-anchor="middle" fill="currentColor">低い雲の量</text>
+<rect x="192.15288227087314" y="537.9918693812442" width="130" height="32" rx="6" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1.4"/>
+<text x="257.15288227087314" y="558.9918693812442" font-size="14" text-anchor="middle" fill="currentColor">地球のアルベド</text>
+<rect x="116.22918809431289" y="415.0081306187558" width="130" height="32" rx="6" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1.4"/>
+<text x="181.2291880943129" y="436.0081306187558" font-size="14" text-anchor="middle" fill="currentColor">吸収する日射</text>
+<line x1="431.0" y1="374.5" x2="521.2" y2="409.0" stroke="currentColor" stroke-width="1.6" marker-end="url(#q-ar)"/>
+<circle cx="484.0" cy="371.2" r="11" fill="none" stroke="#1f5fbf" stroke-width="1.4"/>
+<text x="484.0" y="376.7" font-size="16" font-weight="700" text-anchor="middle" fill="#1f5fbf">＋</text>
+<line x1="565.2" y1="453.0" x2="516.4" y2="532.0" stroke="currentColor" stroke-width="1.6" marker-end="url(#q-ar)"/>
+<circle cx="559.5" cy="504.1" r="11" fill="none" stroke="#1f5fbf" stroke-width="1.4"/>
+<text x="559.5" y="509.6" font-size="16" font-weight="700" text-anchor="middle" fill="#1f5fbf">＋</text>
+<line x1="436.8" y1="554.0" x2="328.2" y2="554.0" stroke="currentColor" stroke-width="1.6" marker-end="url(#q-ar)"/>
+<circle cx="382.5" cy="576.0" r="11" fill="none" stroke="#1f5fbf" stroke-width="1.4"/>
+<text x="382.5" y="581.5" font-size="16" font-weight="700" text-anchor="middle" fill="#1f5fbf">＋</text>
+<line x1="243.6" y1="532.0" x2="194.8" y2="453.0" stroke="currentColor" stroke-width="1.6" marker-end="url(#q-ar)"/>
+<circle cx="200.5" cy="504.1" r="11" fill="none" stroke="#c0392b" stroke-width="1.4"/>
+<text x="200.5" y="509.6" font-size="16" font-weight="700" text-anchor="middle" fill="#c0392b">－</text>
+<line x1="238.8" y1="409.0" x2="329.0" y2="374.5" stroke="currentColor" stroke-width="1.6" marker-end="url(#q-ar)"/>
+<circle cx="276.0" cy="371.2" r="11" fill="none" stroke="#1f5fbf" stroke-width="1.4"/>
+<text x="276.0" y="376.7" font-size="16" font-weight="700" text-anchor="middle" fill="#1f5fbf">＋</text>
+<text x="20" y="628" font-size="13" fill="currentColor">＋：前の量が増えると後の量も増える　　－：前の量が増えると後の量は減る</text>
+</svg>

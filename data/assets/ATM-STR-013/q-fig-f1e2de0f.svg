@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 430" width="700" height="430" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="none">
+<rect x="70" y="40" width="190" height="300" stroke="currentColor" stroke-width="1.3"/>
+<path d="M70.0,40 V340" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="70.0" y="358" text-anchor="middle" fill="currentColor" font-size="13">-30</text>
+<path d="M108.0,40 V340" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="108.0" y="358" text-anchor="middle" fill="currentColor" font-size="13">-20</text>
+<path d="M146.0,40 V340" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="146.0" y="358" text-anchor="middle" fill="currentColor" font-size="13">-10</text>
+<path d="M184.0,40 V340" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="184.0" y="358" text-anchor="middle" fill="currentColor" font-size="13">0</text>
+<path d="M222.0,40 V340" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="222.0" y="358" text-anchor="middle" fill="currentColor" font-size="13">10</text>
+<path d="M260.0,40 V340" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="260.0" y="358" text-anchor="middle" fill="currentColor" font-size="13">20</text>
+<path d="M70,340.0 H260" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="62" y="345.0" text-anchor="end" fill="currentColor" font-size="13">0</text>
+<path d="M70,265.0 H260" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="62" y="270.0" text-anchor="end" fill="currentColor" font-size="13">1</text>
+<path d="M70,190.0 H260" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="62" y="195.0" text-anchor="end" fill="currentColor" font-size="13">2</text>
+<path d="M70,115.0 H260" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="62" y="120.0" text-anchor="end" fill="currentColor" font-size="13">3</text>
+<path d="M70,40.0 H260" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="62" y="45.0" text-anchor="end" fill="currentColor" font-size="13">4</text>
+<path d="M191.6,340.0 L206.8,317.5 L115.4,40.0" stroke="currentColor" stroke-width="2.4"/>
+<path d="M187.8,340.0 L180.2,317.5 L153.6,227.5 L77.6,40.0" stroke="#1f5fbf" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="165.0" y="28" text-anchor="middle" fill="currentColor" font-size="16">a</text>
+<text x="165.0" y="380" text-anchor="middle" fill="currentColor" font-size="13">気温（℃）</text>
+<text x="165.0" y="400" text-anchor="middle" fill="currentColor" font-size="13">晴れ・風が弱い　明け方</text>
+<rect x="285" y="40" width="190" height="300" stroke="currentColor" stroke-width="1.3"/>
+<path d="M285.0,40 V340" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="285.0" y="358" text-anchor="middle" fill="currentColor" font-size="13">-30</text>
+<path d="M323.0,40 V340" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="323.0" y="358" text-anchor="middle" fill="currentColor" font-size="13">-20</text>
+<path d="M361.0,40 V340" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="361.0" y="358" text-anchor="middle" fill="currentColor" font-size="13">-10</text>
+<path d="M399.0,40 V340" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="399.0" y="358" text-anchor="middle" fill="currentColor" font-size="13">0</text>
+<path d="M437.0,40 V340" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="437.0" y="358" text-anchor="middle" fill="currentColor" font-size="13">10</text>
+<path d="M475.0,40 V340" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="475.0" y="358" text-anchor="middle" fill="currentColor" font-size="13">20</text>
+<path d="M285,340.0 H475" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<path d="M285,265.0 H475" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<path d="M285,190.0 H475" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<path d="M285,115.0 H475" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<path d="M285,40.0 H475" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<path d="M444.6,340.0 L407.6,227.5 L418.9,205.0 L377.1,40.0" stroke="currentColor" stroke-width="2.4"/>
+<path d="M414.2,340.0 L387.6,227.5 L415.1,205.0 L370.5,40.0" stroke="#1f5fbf" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="380.0" y="28" text-anchor="middle" fill="currentColor" font-size="16">b</text>
+<text x="380.0" y="380" text-anchor="middle" fill="currentColor" font-size="13">気温（℃）</text>
+<text x="380.0" y="400" text-anchor="middle" fill="currentColor" font-size="13">くもり　朝</text>
+<rect x="500" y="40" width="190" height="300" stroke="currentColor" stroke-width="1.3"/>
+<path d="M500.0,40 V340" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="500.0" y="358" text-anchor="middle" fill="currentColor" font-size="13">-30</text>
+<path d="M538.0,40 V340" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="538.0" y="358" text-anchor="middle" fill="currentColor" font-size="13">-20</text>
+<path d="M576.0,40 V340" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="576.0" y="358" text-anchor="middle" fill="currentColor" font-size="13">-10</text>
+<path d="M614.0,40 V340" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="614.0" y="358" text-anchor="middle" fill="currentColor" font-size="13">0</text>
+<path d="M652.0,40 V340" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="652.0" y="358" text-anchor="middle" fill="currentColor" font-size="13">10</text>
+<path d="M690.0,40 V340" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="690.0" y="358" text-anchor="middle" fill="currentColor" font-size="13">20</text>
+<path d="M500,340.0 H690" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<path d="M500,265.0 H690" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<path d="M500,190.0 H690" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<path d="M500,115.0 H690" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<path d="M500,40.0 H690" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<path d="M667.2,340.0 L625.4,212.5 L636.8,190.0 L560.8,40.0" stroke="currentColor" stroke-width="2.4"/>
+<path d="M652.0,340.0 L619.7,212.5 L538.0,190.0 L503.8,40.0" stroke="#1f5fbf" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="595.0" y="28" text-anchor="middle" fill="currentColor" font-size="16">c</text>
+<text x="595.0" y="380" text-anchor="middle" fill="currentColor" font-size="13">気温（℃）</text>
+<text x="595.0" y="400" text-anchor="middle" fill="currentColor" font-size="13">晴れ（下層に薄い雲）　朝</text>
+<text x="28" y="190.0" text-anchor="middle" fill="currentColor" font-size="13" transform="rotate(-90 28 190.0)">高度（km）</text>
+<path d="M240,420 h36" stroke="currentColor" stroke-width="2.4"/><text x="282" y="425" fill="currentColor" font-size="13">気温</text>
+<path d="M350,420 h36" stroke="#1f5fbf" stroke-width="2" stroke-dasharray="7 4"/><text x="392" y="425" fill="currentColor" font-size="13">露点</text>
+</svg>

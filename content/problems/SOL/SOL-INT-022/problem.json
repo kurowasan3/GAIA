@@ -1,0 +1,136 @@
+{
+ "id": "SOL-INT-022",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-02",
+ "topic": "速さが一様な地球の走時曲線",
+ "course": "地学",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc",
+  "figure"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図のように，地球を半径 $R$ の球とし，内部のどこでも地震波の速さが $v$ で一様であると仮定する。このとき地震波は球の中を直進する。地表付近の震源 S で起きた地震の波が，震央距離 $\\Delta$（地球の中心 O から見た S と観測点 P の間の角）の観測点に届くまでの時間（走時）$t$ を考える。"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "走時 $t$ を $R$，$v$，$\\Delta$ を用いて表せ。"
+     },
+     {
+      "id": "2",
+      "tex": "$R=6400\\,\\mathrm{km}$，$v=8.0\\,\\mathrm{km/s}$ として，$\\Delta=60^\\circ$ と $\\Delta=120^\\circ$ での走時をそれぞれ有効数字3桁で求めよ。"
+     },
+     {
+      "id": "3",
+      "tex": "この一様な球の走時曲線（横軸 $\\Delta$，縦軸 $t$）について正しいものを選べ。ア　傾きはどこでも一定で，走時曲線は直線になる，イ　$\\Delta$ が大きいほど傾きが小さくなり，上に凸の曲線になる，ウ　$\\Delta$ が大きいほど傾きが大きくなり，下に凸の曲線になる"
+     },
+     {
+      "id": "4",
+      "tex": "実際の地球では，$\\Delta=60^\\circ$ の観測点に P 波は約 $600\\,\\mathrm{s}$ で届く。直線の経路を通ったとして平均の速さを有効数字2桁で求めよ。また，(3) をふまえて，「走時曲線が上に凸である」ことと「$\\Delta=60^\\circ$ に $600\\,\\mathrm{s}$ で届く」ことのどちらが，地球内部で地震波が深いほど速いことの証拠になるか答えよ。ただし地表付近の P 波の速さは約 $6\\,\\mathrm{km/s}$ である。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：速さが一様な地球の走時曲線",
+   "caption": ""
+  },
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "解答図：速さが一様な地球の走時曲線",
+   "caption": "解答図"
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$t=\\dfrac{2R}{v}\\sin\\dfrac{\\Delta}{2}$"
+   },
+   {
+    "id": "2",
+    "tex": "$\\Delta=60^\\circ$：$800\\,\\mathrm{s}$，$\\Delta=120^\\circ$：$1.39\\times10^{3}\\,\\mathrm{s}$"
+   },
+   {
+    "id": "3",
+    "tex": "イ"
+   },
+   {
+    "id": "4",
+    "tex": "約 $11\\,\\mathrm{km/s}$．証拠になるのは「$600\\,\\mathrm{s}$ で届く」ことのほう（一様な球でも走時曲線は上に凸になるから）。"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig"
+    },
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 三角形 OSP は OS＝OP＝$R$，頂角 $\\Delta$ の二等辺三角形なので，弦 SP の長さは $2R\\sin\\dfrac{\\Delta}{2}$．よって $\\boldsymbol{t=\\dfrac{2R}{v}\\sin\\dfrac{\\Delta}{2}}$．\n\n\\textbf{(2)} $\\dfrac{2R}{v}=\\dfrac{12800}{8.0}=1600\\,\\mathrm{s}$．\n$\\Delta=60^\\circ$：$1600\\times\\sin30^\\circ=\\boldsymbol{800\\,\\mathrm{s}}$．\n$\\Delta=120^\\circ$：$1600\\times\\sin60^\\circ=1385.6\\fallingdotseq\\boldsymbol{1.39\\times10^{3}\\,\\mathrm{s}}$．\n$\\Delta$ が 2 倍になっても走時は 2 倍にならない．\n\n\\textbf{(3)} 傾き $\\dfrac{dt}{d\\Delta}=\\dfrac{R}{v}\\cos\\dfrac{\\Delta}{2}$（$\\Delta$ はラジアン）は $\\Delta$ が大きいほど小さくなる（$\\Delta=120^\\circ$ では $\\Delta=0$ の半分）．遠い観測点ほど波は地表をなぞらずに近道（弦）を通るためである．答えは \\textbf{イ}．\n\n\\textbf{(4)} $\\Delta=60^\\circ$ の弦の長さは $R=6400\\,\\mathrm{km}$ なので，平均の速さは $\\dfrac{6400}{600}=10.7\\fallingdotseq\\boldsymbol{11\\,\\mathrm{km/s}}$．地表付近の $6\\,\\mathrm{km/s}$ よりずっと速いので，深い所ほど速いと考えられる．一方，(3) のとおり速さが一様でも走時曲線は上に凸になるので，曲線の形だけでは証拠にならない．証拠になるのは「$600\\,\\mathrm{s}$ で届く」ことのほう\\textbf{（実際の走時が一様な場合より短いこと）}．（実際には，速さが深さとともに増すので波の経路は下に凸に曲がり，深い速い所を通って弦より早く届く．）\n\n\\textbf{解答図}：一様な球（$v=8.0\\,\\mathrm{km/s}$）の走時曲線と，$\\Delta=60^\\circ$ での実際の P 波の走時．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "速さが一様な球では地震波は弦を直進し，走時は (2R/v)sin(Δ/2) となる。この場合も走時曲線は上に凸になるので，曲線の形ではなく実際の走時が一様な場合より短いことが，深いほど速いことの証拠になる。"
+ },
+ "concepts": [
+  "earth-interior",
+  "seismic-structure",
+  "earthquake-types"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "走時曲線",
+  "地震波速度",
+  "震央距離",
+  "地球の内部構造",
+  "弦"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

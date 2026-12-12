@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 430" width="620" height="430" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<defs>
+<pattern id="q-mud" width="16" height="8" patternUnits="userSpaceOnUse"><line x1="1" y1="4" x2="9" y2="4" stroke="currentColor" stroke-width="1"/></pattern>
+<pattern id="q-fs" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.9" fill="currentColor"/><circle cx="6" cy="6" r="0.9" fill="currentColor"/></pattern>
+<pattern id="q-ms" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="currentColor"/><circle cx="6.5" cy="6.5" r="1.3" fill="currentColor"/></pattern>
+<pattern id="q-cs" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="2" fill="none" stroke="currentColor"/><circle cx="9" cy="9" r="2" fill="none" stroke="currentColor"/></pattern>
+<pattern id="q-peat" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="currentColor" fill-opacity="0.35"/><line x1="0" y1="5" x2="10" y2="5" stroke="currentColor"/></pattern>
+</defs>
+<rect x="90" y="254.0" width="60" height="96.0" fill="url(#q-mud)" stroke="currentColor" stroke-width="1.3"/>
+<path d="M110,279.0 q 4,-10 0,-18" fill="none" stroke="currentColor" stroke-width="2"/>
+<path d="M135,314.0 q 4,-10 0,-18" fill="none" stroke="currentColor" stroke-width="2"/>
+<path d="M120,334.0 q 4,-10 0,-18" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="76" y="307.0" text-anchor="end" font-weight="bold" font-size="15">A</text>
+<text x="220" y="307.0" font-size="13">泥。葉理は乱され，巣穴の跡が多い。浮遊性有孔虫をふくむ</text>
+<rect x="90" y="190.0" width="85" height="64.0" fill="url(#q-fs)" stroke="currentColor" stroke-width="1.3"/>
+<path d="M90,204.0 94,207.0 98,207.0 102,204.0 106,204.0 110,207.0 114,207.0 118,204.0 122,204.0 126,207.0 130,207.0 134,204.0 138,204.0 142,207.0 146,207.0 150,204.0 154,204.0 158,207.0 162,207.0 166,204.0 170,204.0 174,207.0" fill="none" stroke="currentColor"/>
+<path d="M90,222.0 94,225.0 98,225.0 102,222.0 106,222.0 110,225.0 114,225.0 118,222.0 122,222.0 126,225.0 130,225.0 134,222.0 138,222.0 142,225.0 146,225.0 150,222.0 154,222.0 158,225.0 162,225.0 166,222.0 170,222.0 174,225.0" fill="none" stroke="currentColor"/>
+<path d="M90,240.0 94,243.0 98,243.0 102,240.0 106,240.0 110,243.0 114,243.0 118,240.0 122,240.0 126,243.0 130,243.0 134,240.0 138,240.0 142,243.0 146,243.0 150,240.0 154,240.0 158,243.0 162,243.0 166,240.0 170,240.0 174,243.0" fill="none" stroke="currentColor"/>
+<text x="76" y="227.0" text-anchor="end" font-weight="bold" font-size="15">B</text>
+<text x="220" y="227.0" font-size="13">細粒砂。小さな対称形のリプルの葉理</text>
+<rect x="90" y="110.0" width="115" height="80.0" fill="url(#q-cs)" stroke="currentColor" stroke-width="1.3"/>
+<line x1="98" y1="118.0" x2="114" y2="136.0" stroke="currentColor" stroke-width="1"/>
+<line x1="115" y1="118.0" x2="131" y2="136.0" stroke="currentColor" stroke-width="1"/>
+<line x1="132" y1="118.0" x2="148" y2="136.0" stroke="currentColor" stroke-width="1"/>
+<line x1="149" y1="118.0" x2="165" y2="136.0" stroke="currentColor" stroke-width="1"/>
+<line x1="166" y1="118.0" x2="182" y2="136.0" stroke="currentColor" stroke-width="1"/>
+<line x1="183" y1="118.0" x2="199" y2="136.0" stroke="currentColor" stroke-width="1"/>
+<line x1="90" y1="118.0" x2="205" y2="118.0" stroke="currentColor" stroke-width="1.2"/>
+<line x1="98" y1="141.3" x2="114" y2="159.3" stroke="currentColor" stroke-width="1"/>
+<line x1="115" y1="141.3" x2="131" y2="159.3" stroke="currentColor" stroke-width="1"/>
+<line x1="132" y1="141.3" x2="148" y2="159.3" stroke="currentColor" stroke-width="1"/>
+<line x1="149" y1="141.3" x2="165" y2="159.3" stroke="currentColor" stroke-width="1"/>
+<line x1="166" y1="141.3" x2="182" y2="159.3" stroke="currentColor" stroke-width="1"/>
+<line x1="183" y1="141.3" x2="199" y2="159.3" stroke="currentColor" stroke-width="1"/>
+<line x1="90" y1="141.3" x2="205" y2="141.3" stroke="currentColor" stroke-width="1.2"/>
+<line x1="98" y1="164.7" x2="114" y2="182.7" stroke="currentColor" stroke-width="1"/>
+<line x1="115" y1="164.7" x2="131" y2="182.7" stroke="currentColor" stroke-width="1"/>
+<line x1="132" y1="164.7" x2="148" y2="182.7" stroke="currentColor" stroke-width="1"/>
+<line x1="149" y1="164.7" x2="165" y2="182.7" stroke="currentColor" stroke-width="1"/>
+<line x1="166" y1="164.7" x2="182" y2="182.7" stroke="currentColor" stroke-width="1"/>
+<line x1="183" y1="164.7" x2="199" y2="182.7" stroke="currentColor" stroke-width="1"/>
+<line x1="90" y1="164.7" x2="205" y2="164.7" stroke="currentColor" stroke-width="1.2"/>
+<text x="76" y="155.0" text-anchor="end" font-weight="bold" font-size="15">C</text>
+<text x="220" y="155.0" font-size="13">中〜粗粒砂。大型の斜交葉理，貝殻のかけら</text>
+<rect x="90" y="62.0" width="95" height="48.0" fill="url(#q-ms)" stroke="currentColor" stroke-width="1.3"/>
+<line x1="90" y1="70.0" x2="185" y2="74.0" stroke="currentColor"/>
+<line x1="90" y1="80.0" x2="185" y2="84.0" stroke="currentColor"/>
+<line x1="90" y1="90.0" x2="185" y2="94.0" stroke="currentColor"/>
+<line x1="90" y1="100.0" x2="185" y2="104.0" stroke="currentColor"/>
+<text x="76" y="91.0" text-anchor="end" font-weight="bold" font-size="15">D</text>
+<text x="220" y="91.0" font-size="13">細〜中粒砂。ゆるく一方へ傾いた平行葉理</text>
+<rect x="90" y="30.0" width="50" height="32.0" fill="url(#q-peat)" stroke="currentColor" stroke-width="1.3"/>
+<path d="M105,35.0 l 3,22 M108,48.0 l 6,8 M125,36.0 l -2,20" stroke="currentColor" fill="none" stroke-width="1.5"/>
+<text x="76" y="51.0" text-anchor="end" font-weight="bold" font-size="15">E</text>
+<text x="220" y="51.0" font-size="13">泥炭。植物の根の化石</text>
+<line x1="90" y1="350.0" x2="215" y2="350.0" stroke="currentColor"/>
+<line x1="150" y1="350.0" x2="150" y2="355.0" stroke="currentColor"/><text x="150" y="370.0" text-anchor="middle" font-size="13">泥</text>
+<line x1="175" y1="350.0" x2="175" y2="355.0" stroke="currentColor"/><text x="175" y="370.0" text-anchor="middle" font-size="13">細</text>
+<line x1="187" y1="350.0" x2="187" y2="355.0" stroke="currentColor"/><text x="187" y="370.0" text-anchor="middle" font-size="13">中</text>
+<line x1="205" y1="350.0" x2="205" y2="355.0" stroke="currentColor"/><text x="205" y="370.0" text-anchor="middle" font-size="13">粗</text>
+<text x="150" y="390.0" text-anchor="middle" font-size="13">粒の大きさ（柱の幅）</text>
+<text x="20" y="420.0" font-size="13">柱の幅は粒の大きさを表す（泥炭は便宜上せまく描いた）。上が上位。</text>
+</svg>

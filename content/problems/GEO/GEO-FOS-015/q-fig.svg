@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<text x="200" y="28" text-anchor="middle" font-size="15" font-weight="bold">各化石の生存期間と化石帯</text>
+<text x="95" y="58" text-anchor="middle">h</text>
+<text x="125" y="58" text-anchor="middle">a</text>
+<text x="155" y="58" text-anchor="middle">b</text>
+<text x="185" y="58" text-anchor="middle">c</text>
+<text x="215" y="58" text-anchor="middle">g</text>
+<text x="245" y="58" text-anchor="middle">d</text>
+<text x="275" y="58" text-anchor="middle">e</text>
+<text x="305" y="58" text-anchor="middle">f</text>
+<rect x="80" y="290" width="240" height="44" fill="none" stroke="currentColor" stroke-width="0.8"/>
+<text x="72" y="317" text-anchor="end">Z1</text>
+<rect x="80" y="246" width="240" height="44" fill="none" stroke="currentColor" stroke-width="0.8"/>
+<text x="72" y="273" text-anchor="end">Z2</text>
+<rect x="80" y="202" width="240" height="44" fill="none" stroke="currentColor" stroke-width="0.8"/>
+<text x="72" y="229" text-anchor="end">Z3</text>
+<rect x="80" y="158" width="240" height="44" fill="none" stroke="currentColor" stroke-width="0.8"/>
+<text x="72" y="185" text-anchor="end">Z4</text>
+<rect x="80" y="114" width="240" height="44" fill="none" stroke="currentColor" stroke-width="0.8"/>
+<text x="72" y="141" text-anchor="end">Z5</text>
+<rect x="80" y="70" width="240" height="44" fill="none" stroke="currentColor" stroke-width="0.8"/>
+<text x="72" y="97" text-anchor="end">Z6</text>
+<rect x="91" y="294" width="8" height="36" fill="currentColor" fill-opacity="0.7"/>
+<rect x="121" y="250" width="8" height="80" fill="currentColor" fill-opacity="0.7"/>
+<rect x="151" y="206" width="8" height="80" fill="currentColor" fill-opacity="0.7"/>
+<rect x="181" y="206" width="8" height="36" fill="currentColor" fill-opacity="0.7"/>
+<rect x="211" y="162" width="8" height="36" fill="currentColor" fill-opacity="0.7"/>
+<rect x="241" y="118" width="8" height="80" fill="currentColor" fill-opacity="0.7"/>
+<rect x="271" y="74" width="8" height="80" fill="currentColor" fill-opacity="0.7"/>
+<rect x="301" y="74" width="8" height="36" fill="currentColor" fill-opacity="0.7"/>
+<text x="40" y="80" font-size="13" text-anchor="middle">新</text>
+<text x="40" y="330" font-size="13" text-anchor="middle">古</text>
+<path d="M40 88V314" stroke="currentColor" stroke-width="1.2"/><path d="M35 96L40 86L45 96" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<text x="200" y="358" text-anchor="middle" font-size="13">黒い帯：その化石が産出する範囲</text>
+<text x="472.0" y="40" text-anchor="middle" font-size="15" font-weight="bold">甲地域</text>
+<rect x="440" y="328" width="64" height="52" fill="currentColor" fill-opacity="0.06" stroke="currentColor"/>
+<text x="472.0" y="360.0" text-anchor="middle" font-size="16" font-weight="bold">P</text>
+<text x="512" y="359.0" font-size="14">h, a</text>
+<rect x="440" y="276" width="64" height="52" fill="currentColor" fill-opacity="0.06" stroke="currentColor"/>
+<text x="472.0" y="308.0" text-anchor="middle" font-size="16" font-weight="bold">Q</text>
+<text x="512" y="307.0" font-size="14">a, b</text>
+<rect x="440" y="224" width="64" height="52" fill="currentColor" fill-opacity="0.06" stroke="currentColor"/>
+<text x="472.0" y="256.0" text-anchor="middle" font-size="16" font-weight="bold">R</text>
+<text x="512" y="255.0" font-size="14">b, c</text>
+<polyline points="440,221.5 444,226.5 448,221.5 452,226.5 456,221.5 460,226.5 464,221.5 468,226.5 472,221.5 476,226.5 480,221.5 484,226.5 488,221.5 492,226.5 496,221.5 500,226.5 504,221.5" fill="none" stroke="currentColor" stroke-width="2"/>
+<rect x="440" y="172" width="64" height="52" fill="currentColor" fill-opacity="0.06" stroke="currentColor"/>
+<text x="472.0" y="204.0" text-anchor="middle" font-size="16" font-weight="bold">S</text>
+<text x="512" y="203.0" font-size="14">d, e</text>
+<rect x="440" y="160" width="64" height="12" fill="currentColor" fill-opacity="0.55" stroke="currentColor"/>
+<text x="512" y="171" font-size="13">凝灰岩層</text>
+<rect x="440" y="108" width="64" height="52" fill="currentColor" fill-opacity="0.06" stroke="currentColor"/>
+<text x="472.0" y="140.0" text-anchor="middle" font-size="16" font-weight="bold">T</text>
+<text x="512" y="139.0" font-size="14">e, f</text>
+<text x="642.0" y="40" text-anchor="middle" font-size="15" font-weight="bold">乙地域</text>
+<rect x="610" y="328" width="64" height="52" fill="currentColor" fill-opacity="0.06" stroke="currentColor"/>
+<text x="642.0" y="360.0" text-anchor="middle" font-size="16" font-weight="bold">U</text>
+<text x="682" y="359.0" font-size="14">b, c</text>
+<rect x="610" y="276" width="64" height="52" fill="currentColor" fill-opacity="0.06" stroke="currentColor"/>
+<text x="642.0" y="308.0" text-anchor="middle" font-size="16" font-weight="bold">V</text>
+<text x="682" y="307.0" font-size="14">g, d</text>
+<polyline points="610,273.5 614,278.5 618,273.5 622,278.5 626,273.5 630,278.5 634,273.5 638,278.5 642,273.5 646,278.5 650,273.5 654,278.5 658,273.5 662,278.5 666,273.5 670,278.5 674,273.5" fill="none" stroke="currentColor" stroke-width="2"/>
+<rect x="610" y="224" width="64" height="52" fill="currentColor" fill-opacity="0.06" stroke="currentColor"/>
+<text x="642.0" y="256.0" text-anchor="middle" font-size="16" font-weight="bold">W</text>
+<text x="682" y="255.0" font-size="14">e, f</text>
+<text x="420" y="406" font-size="13">波線：不整合　各層の右：産出する化石</text>
+<text x="420" y="428" font-size="13">（2つの柱状図の高さの位置は時代と対応しない）</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<rect x="60" y="60" width="480" height="320" fill="currentColor" fill-opacity="0.07" stroke="currentColor" stroke-dasharray="4 4" opacity="0.8"/>
+<line x1="76.0" y1="86" x2="76.0" y2="380" stroke="currentColor" stroke-dasharray="2 4" opacity="0.35"/>
+<line x1="92.0" y1="86" x2="92.0" y2="380" stroke="currentColor" stroke-dasharray="2 4" opacity="0.35"/>
+<line x1="108.0" y1="86" x2="108.0" y2="380" stroke="currentColor" stroke-dasharray="2 4" opacity="0.35"/>
+<line x1="124.0" y1="86" x2="124.0" y2="380" stroke="currentColor" stroke-dasharray="2 4" opacity="0.35"/>
+<line x1="140.0" y1="86" x2="140.0" y2="380" stroke="currentColor" stroke-dasharray="2 4" opacity="0.35"/>
+<line x1="156.0" y1="86" x2="156.0" y2="380" stroke="currentColor" stroke-dasharray="2 4" opacity="0.35"/>
+<line x1="172.0" y1="86" x2="172.0" y2="380" stroke="currentColor" stroke-dasharray="2 4" opacity="0.35"/>
+<line x1="188.0" y1="86" x2="188.0" y2="380" stroke="currentColor" stroke-dasharray="2 4" opacity="0.35"/>
+<line x1="204.0" y1="86" x2="204.0" y2="380" stroke="currentColor" stroke-dasharray="2 4" opacity="0.35"/>
+<line x1="220.0" y1="86" x2="220.0" y2="380" stroke="currentColor" stroke-dasharray="2 4" opacity="0.35"/>
+<line x1="236.0" y1="86" x2="236.0" y2="380" stroke="currentColor" stroke-dasharray="2 4" opacity="0.35"/>
+<line x1="252.00000000000003" y1="86" x2="252.00000000000003" y2="380" stroke="currentColor" stroke-dasharray="2 4" opacity="0.35"/>
+<line x1="268.0" y1="86" x2="268.0" y2="380" stroke="currentColor" stroke-dasharray="2 4" opacity="0.35"/>
+<line x1="284.0" y1="86" x2="284.0" y2="380" stroke="currentColor" stroke-dasharray="2 4" opacity="0.35"/>
+<line x1="300.0" y1="86" x2="300.0" y2="380" stroke="currentColor" stroke-dasharray="2 4" opacity="0.35"/>
+<line x1="316.0" y1="86" x2="316.0" y2="380" stroke="currentColor" stroke-dasharray="2 4" opacity="0.35"/>
+<line x1="332.0" y1="86" x2="332.0" y2="380" stroke="currentColor" stroke-dasharray="2 4" opacity="0.35"/>
+<line x1="348.0" y1="86" x2="348.0" y2="380" stroke="currentColor" stroke-dasharray="2 4" opacity="0.35"/>
+<line x1="364.0" y1="86" x2="364.0" y2="380" stroke="currentColor" stroke-dasharray="2 4" opacity="0.35"/>
+<line x1="380.0" y1="86" x2="380.0" y2="380" stroke="currentColor" stroke-dasharray="2 4" opacity="0.35"/>
+<line x1="396.0" y1="86" x2="396.0" y2="380" stroke="currentColor" stroke-dasharray="2 4" opacity="0.35"/>
+<line x1="412.0" y1="86" x2="412.0" y2="380" stroke="currentColor" stroke-dasharray="2 4" opacity="0.35"/>
+<line x1="428.00000000000006" y1="86" x2="428.00000000000006" y2="380" stroke="currentColor" stroke-dasharray="2 4" opacity="0.35"/>
+<line x1="444.00000000000006" y1="86" x2="444.00000000000006" y2="380" stroke="currentColor" stroke-dasharray="2 4" opacity="0.35"/>
+<line x1="460.0" y1="86" x2="460.0" y2="380" stroke="currentColor" stroke-dasharray="2 4" opacity="0.35"/>
+<line x1="476.0" y1="86" x2="476.0" y2="380" stroke="currentColor" stroke-dasharray="2 4" opacity="0.35"/>
+<line x1="492.0" y1="86" x2="492.0" y2="380" stroke="currentColor" stroke-dasharray="2 4" opacity="0.35"/>
+<line x1="508.00000000000006" y1="86" x2="508.00000000000006" y2="380" stroke="currentColor" stroke-dasharray="2 4" opacity="0.35"/>
+<line x1="524.0" y1="86" x2="524.0" y2="380" stroke="currentColor" stroke-dasharray="2 4" opacity="0.35"/>
+<text x="66" y="78" fill="currentColor" font-size="13">段丘面（約 30 万年前に形成）</text>
+<line x1="36.0" y1="220" x2="564.0" y2="220" stroke="currentColor" stroke-width="3"/>
+<text x="560.0" y="212" text-anchor="end" fill="currentColor">断層 F</text>
+<polyline points="268.0,36.0 268.0,225 124.0,225 124.0,404.0" fill="none" stroke="#1f5fbf" stroke-width="2.5"/>
+<polygon points="262.0,100.0 274.0,100.0 268.0,112.0" fill="#1f5fbf"/>
+<polyline points="460.0,36.0 460.0,225 316.0,225 316.0,404.0" fill="none" stroke="#1f5fbf" stroke-width="2.5"/>
+<polygon points="454.0,100.0 466.0,100.0 460.0,112.0" fill="#1f5fbf"/>
+<text x="276.0" y="84.0" fill="#1f5fbf" font-size="13">川 a</text>
+<text x="468.0" y="84.0" fill="#1f5fbf" font-size="13">川 b</text>
+<line x1="560" y1="70" x2="560" y2="30" stroke="currentColor" stroke-width="2"/><polygon points="554,38 566,38 560,24" fill="currentColor"/><text x="560" y="88" text-anchor="middle" fill="currentColor">N</text>
+<line x1="60" y1="428.0" x2="140" y2="428.0" stroke="currentColor" stroke-width="2"/><line x1="60" y1="423.0" x2="60" y2="433.0" stroke="currentColor"/><line x1="140" y1="423.0" x2="140" y2="433.0" stroke="currentColor"/><text x="100.0" y="448.0" text-anchor="middle" fill="currentColor">1 km</text>
+</svg>

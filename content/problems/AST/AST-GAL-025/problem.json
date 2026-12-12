@@ -1,0 +1,123 @@
+{
+ "id": "AST-GAL-025",
+ "schema": "gaia.problem/1",
+ "field": "AST",
+ "unit": "AST-06",
+ "topic": "銀河系中心のブラックホールをまわる星",
+ "course": "地学",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "calc",
+  "figure"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "銀河系の中心には巨大なブラックホールがあり，そのまわりを恒星 X と Y が，図のように同じ平面内の円軌道で同じ向きに公転している（模式図）．地球はこの平面内の遠方にある．X の軌道半径は $1.2\\times10^{11}\\,\\mathrm{km}$，公転周期は 11 年で，Y の軌道半径は X の 4 倍である．X，Y の質量はブラックホールに比べて無視でき，軌道の内側にはブラックホールだけがあるとする．$1$ 天文単位 $=1.5\\times10^{8}\\,\\mathrm{km}$，光の速さを $3.0\\times10^{5}\\,\\mathrm{km/s}$ とし，$\\dfrac{a^3}{P^2}=M$（$a$：天文単位，$P$：年，$M$：太陽質量を単位とする中心の質量）が成り立つとする．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "ブラックホールの質量は太陽の何倍か．有効数字2桁で求めよ．"
+     },
+     {
+      "id": "2",
+      "tex": "Y の公転周期は何年か．また，Y の公転の速さは X の何倍か．"
+     },
+     {
+      "id": "3",
+      "tex": "図の瞬間，X は地球に近づく向きに，Y は遠ざかる向きに動いている．X のスペクトルでは，本来の波長が $2.166\\,\\mu\\mathrm{m}$ の吸収線が $2.150\\,\\mu\\mathrm{m}$ に観測された．X の速さを有効数字2桁で求めよ．また，Y のスペクトルでこの吸収線は何 $\\mu\\mathrm{m}$ に観測されるか．小数第3位まで答えよ．"
+     },
+     {
+      "id": "4",
+      "tex": "銀河系中心までの距離を $8.0\\times10^{3}$ パーセク（$\\log_{10}8=0.90$）とする．X の見かけの等級は 17 等であるが，途中の星間塵による吸収で，X の光は本来の $\\dfrac{1}{10^4}$ に弱められている．X の絶対等級を有効数字2桁で求めよ．また，吸収を考えずに計算すると，絶対等級は何等と誤って求められるか．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：銀河系中心のブラックホールをまわる星",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$4.2\\times10^{6}$ 倍"
+   },
+   {
+    "id": "2",
+    "tex": "周期 88 年，速さ $\\dfrac{1}{2}$ 倍"
+   },
+   {
+    "id": "3",
+    "tex": "X の速さ $2.2\\times10^{3}\\,\\mathrm{km/s}$，Y の吸収線 $2.174\\,\\mu\\mathrm{m}$"
+   },
+   {
+    "id": "4",
+    "tex": "$-7.5$ 等，吸収を考えないと $2.5$ 等"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} $a=\\dfrac{1.2\\times10^{11}}{1.5\\times10^{8}}=800$ 天文単位．\n\\[ M=\\frac{800^3}{11^2}=\\frac{5.12\\times10^{8}}{121}\\fallingdotseq\\boldsymbol{4.2\\times10^{6}} \\]\n\n\\textbf{(2)} ケプラーの第3法則で $P^2\\propto a^3$．Y は $a$ が 4 倍なので $P$ は $4^{3/2}=8$ 倍で $\\boldsymbol{88}$ 年．\n速さは（円周）÷（周期）$\\propto\\dfrac{a}{P}\\propto\\dfrac{a}{a^{3/2}}=a^{-1/2}$ なので，$4^{-1/2}=\\boldsymbol{\\dfrac{1}{2}}$ 倍．\n\n\\textbf{(3)} ドップラー効果 $\\dfrac{\\Delta\\lambda}{\\lambda}=\\dfrac{v}{c}$ より，X は\n\\[ v_{\\mathrm{X}}=\\frac{2.166-2.150}{2.166}\\times3.0\\times10^{5}\\fallingdotseq\\boldsymbol{2.2\\times10^{3}}\\ \\mathrm{km/s} \\]\n（近づくので波長は短くなる．軌道から求めた速さ $\\dfrac{2\\pi\\times1.2\\times10^{11}}{11\\times3.2\\times10^{7}}\\fallingdotseq2.2\\times10^{3}\\,\\mathrm{km/s}$ とも一致する．）\nY は X の半分の速さで遠ざかるので，波長のずれは X の半分の $0.008\\,\\mu\\mathrm{m}$ で，長い方へずれる．\n\\[ \\lambda_{\\mathrm{Y}}=2.166+0.008=\\boldsymbol{2.174}\\ \\mu\\mathrm{m} \\]\n\n\\textbf{(4)} 光が $\\dfrac{1}{10^4}=\\dfrac{1}{100^2}$ になると，等級は $5\\times2=10$ 等大きく（暗く）なる．吸収がなければ見かけの等級は $17-10=7$ 等．\n\\[ M=m+5-5\\log_{10}d=7+5-5\\times(3+0.90)=\\boldsymbol{-7.5}\\ \\text{等} \\]\n吸収を考えないと $17+5-19.5=\\boldsymbol{2.5}$ 等となり，本当よりも 10 等も暗い星だと誤ってしまう．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "中心のまわりを回る星の軌道半径と周期からケプラーの第3法則で中心の質量を求め，円軌道の速さが半径の −1/2 乗に比例することとドップラー効果を組み合わせて別の星の波長のずれを予想する．星間吸収は等級を大きくするので距離から絶対等級を出すときに補正が要る．"
+ },
+ "concepts": [
+  "cosmology",
+  "kepler",
+  "stellar-properties"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "ブラックホール",
+  "ケプラーの第3法則",
+  "ドップラー効果",
+  "星間吸収",
+  "絶対等級"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

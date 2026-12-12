@@ -1,0 +1,131 @@
+{
+ "id": "GEO-STR-044",
+ "schema": "gaia.problem/1",
+ "field": "GEO",
+ "unit": "GEO-02",
+ "topic": "変成岩の圧力で断面図の地史をしぼる",
+ "course": "地学",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "figure",
+  "order"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，ある地域の地質断面図である．各部分の説明は次のとおりである．\n\n・P：藍閃石をふくむ結晶片岩．温度約 $300\\,^\\circ\\mathrm{C}$，圧力約 $8.0\\times10^{8}\\,\\mathrm{Pa}$ の条件で変成作用を受けてできた．\n\n・Q1〜Q3：P の上に重なる礫岩（Q1）・砂岩（Q2）・泥岩（Q3）．Q1 と P の境界は凹凸のある侵食面である．\n\n・R：花こう岩．S：R の周りの Q にできたホルンフェルスで，紅柱石をふくむ．紅柱石は圧力 $2.0\\times10^{8}\\,\\mathrm{Pa}$ 以下でしかできない．\n\n・f：断層．U：水平な地層で，凝灰岩の層をはさむ．\n\n地下の深さ $h$ での圧力は $\\rho gh$ で表され，岩石の密度 $\\rho=2.7\\times10^{3}\\,\\mathrm{kg/m^3}$，重力加速度 $g=9.8\\,\\mathrm{m/s^2}$ とする．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "次のア〜カを古い順に並べよ．\nア　P の変成作用，イ　Q1 の堆積，ウ　Q3 の堆積，エ　R の貫入，オ　f の活動，カ　U の堆積"
+     },
+     {
+      "id": "2",
+      "tex": "この断面図に見られる不整合はいくつか．"
+     },
+     {
+      "id": "3",
+      "tex": "P が変成作用を受けた深さは約何 km か．有効数字2桁で答えよ．また，このことから，P の変成作用から Q1 の堆積までの間に起こったことを簡潔に述べよ．"
+     },
+     {
+      "id": "4",
+      "tex": "R が貫入したとき，S ができた場所（Q の中）の深さは最大でも約何 km だったか．有効数字2桁で答えよ．"
+     },
+     {
+      "id": "5",
+      "tex": "P と S をつくった変成作用として最も適当なものを，次のア〜ウからそれぞれ選べ．\nア　低温高圧型の広域変成作用（沈み込み帯の深部），イ　接触変成作用（マグマの周り），ウ　高温低圧型の広域変成作用（火山帯の地下）"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：変成岩の圧力で断面図の地史をしぼる",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "ア → イ → ウ → エ → オ → カ"
+   },
+   {
+    "id": "2",
+    "tex": "2つ"
+   },
+   {
+    "id": "3",
+    "tex": "約 $30\\,\\mathrm{km}$．P は地下約 30 km から隆起し，上にあった岩石が侵食で取り除かれて地表に現れた．"
+   },
+   {
+    "id": "4",
+    "tex": "約 $7.6\\,\\mathrm{km}$"
+   },
+   {
+    "id": "5",
+    "tex": "P：ア，S：イ"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} P の上に Q が不整合で重なるので，P の変成作用（ア）→ Q1（イ）→ Q3（ウ）．R は Q を貫いて接触変成（S）を起こしているので Q3 より新しい（エ）．断層 f は R と S を切ってずらしているので R より新しい（オ）．U は f に切られずに f をおおっているので最も新しい（カ）．よって\\textbf{ア → イ → ウ → エ → オ → カ}．\n\n\\textbf{(2)} P と Q1 の境界（侵食面），および R・Q・f を水平に切る U の下の境界の\\textbf{2つ}．\n\n\\textbf{(3)} $h=\\dfrac{8.0\\times10^{8}}{2.7\\times10^{3}\\times9.8}\\fallingdotseq3.0\\times10^{4}\\,\\mathrm{m}=\\boldsymbol{30\\,\\mathrm{km}}$．低温高圧の結晶片岩は沈み込み帯の深部でできる．それが Q1 の礫岩におおわれる地表にあるので，Q1 が堆積するまでに P は約 30 km 隆起し，上にあった岩石は侵食されて取り除かれた．\n\n\\textbf{(4)} $h=\\dfrac{2.0\\times10^{8}}{2.7\\times10^{3}\\times9.8}\\fallingdotseq7.6\\times10^{3}\\,\\mathrm{m}$ なので，最大でも約 $\\boldsymbol{7.6\\,\\mathrm{km}}$．Q は R の貫入のときにそれほど深く埋もれていなかった．\n\n\\textbf{(5)} P は低温なのに高圧でできた藍閃石片岩なので，冷たいプレートが沈みこむ沈み込み帯の深部の\\textbf{ア}．S は花こう岩マグマの熱による低圧の\\textbf{イ}．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "切った・切られた・おおう関係で断面図の地史を並べたうえで，変成鉱物ができる圧力を ρgh で深さに直し，結晶片岩が不整合の下に現れるまでの大きな隆起・削剥と，花こう岩の貫入が浅かったことを読み取る．"
+ },
+ "concepts": [
+  "stratigraphy",
+  "rock-forming-minerals",
+  "unconformity"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "地質断面図",
+  "地史",
+  "変成岩",
+  "不整合",
+  "隆起"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "id": "GEO-MET-025",
+ "schema": "gaia.problem/1",
+ "field": "GEO",
+ "unit": "GEO-03",
+ "topic": "SiO2 の高圧鉱物が示す圧力と隕石衝突の証拠",
+ "course": "地学",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は $\\ce{SiO2}$ の3つの鉱物 X，Y，Z が安定な温度・圧力の領域を示す．X と Y の境界は $0\\,^\\circ\\mathrm{C}$ で $2.1\\,\\mathrm{GPa}$，$1200\\,^\\circ\\mathrm{C}$ で $3.3\\,\\mathrm{GPa}$ を結ぶ直線，Y と Z の境界は $0\\,^\\circ\\mathrm{C}$ で $7.3\\,\\mathrm{GPa}$，$1200\\,^\\circ\\mathrm{C}$ で $9.22\\,\\mathrm{GPa}$ を結ぶ直線である．3つの鉱物は石英（密度 $2.65\\,\\mathrm{g/cm^3}$），コース石（$2.93\\,\\mathrm{g/cm^3}$），スティショフ石（$4.29\\,\\mathrm{g/cm^3}$）のどれかである．地下の岩石の平均密度を $3.0\\,\\mathrm{g/cm^3}$，重力加速度を $9.8\\,\\mathrm{m/s^2}$ とする．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "X，Y，Z はそれぞれどの鉱物か．"
+     },
+     {
+      "id": "2",
+      "tex": "温度 $600\\,^\\circ\\mathrm{C}$ で Y が安定になるのは深さ何 km 以上か．また Z が安定になるのは深さ何 km 以上か．有効数字2桁で答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "地表付近の砂岩地帯にある円形のくぼ地で，くぼ地から飛び散った砂岩の岩片から Y と Z が見つかった．この砂岩は深く埋没したことがない．Y と Z がこの砂岩にできた原因として考えられることを，(2) の結果をもとに説明せよ．"
+     },
+     {
+      "id": "4",
+      "tex": "上部マントルを構成するかんらん岩は，深さ $150\\,\\mathrm{km}$ でも Y を含まない．深さの条件は Y の安定領域に入るのに Y が見られない理由を，かんらん岩の化学組成とかんらん石の反応 $\\ce{Mg2SiO4 + SiO2 -> 2MgSiO3}$ をもとに説明せよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：SiO2 の高圧鉱物が示す圧力と隕石衝突の証拠",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "X 石英，Y コース石，Z スティショフ石"
+   },
+   {
+    "id": "2",
+    "tex": "Y：約 $92\\,\\mathrm{km}$ 以上，Z：約 $2.8\\times10^{2}\\,\\mathrm{km}$ 以上"
+   },
+   {
+    "id": "3",
+    "tex": "砂岩は浅い所にしかなかったので，地下深くの圧力ではなく，隕石の衝突による衝撃波が一瞬だけ数 GPa〜10 GPa 程度の高圧をつくり，石英が Y・Z に変わった（その後急に圧力が下がり変化する時間がなく残った）．くぼ地は隕石クレーターと考えられる．"
+   },
+   {
+    "id": "4",
+    "tex": "かんらん岩は $\\ce{SiO2}$ に乏しく，かんらん石が多量にあるので，$\\ce{SiO2}$ があってもかんらん石と反応して輝石（$\\ce{MgSiO3}$）になり，$\\ce{SiO2}$ 鉱物そのものは残らないから．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 圧力が高いほど密度の大きい鉱物が安定なので，低圧側から \\textbf{X 石英，Y コース石，Z スティショフ石}．\n\\textbf{(2)} $600\\,^\\circ\\mathrm{C}$ の X–Y 境界は $2.1+0.001\\times600=2.7\\,\\mathrm{GPa}$．深さ $h=P/(\\rho g)=2.7\\times10^{9}/(3000\\times9.8)=9.2\\times10^{4}\\,\\mathrm{m}$，\\textbf{約 92 km}．Y–Z 境界は $7.3+0.0016\\times600=8.26\\,\\mathrm{GPa}$ で $h=2.8\\times10^{5}\\,\\mathrm{m}$，\\textbf{約 280 km}．\n\\textbf{(3)} 地表の砂岩が $90\\sim280\\,\\mathrm{km}$ の深さに相当する圧力を地下で受けることはない．\\textbf{隕石衝突の衝撃波}が一瞬だけ超高圧をつくって石英を高圧鉱物に変え，圧力がすぐ下がったので元にもどる時間がなく保存された．円形のくぼ地は\\textbf{衝突クレーター}と判断できる．\n\\textbf{(4)} $\\ce{SiO2}$ 鉱物の高圧相ができるには，その岩石に余分な $\\ce{SiO2}$ が必要．かんらん岩は $\\ce{SiO2}$ に乏しく，余分な $\\ce{SiO2}$ はかんらん石と反応して輝石になって消費されるので，圧力条件を満たしてもそもそも $\\ce{SiO2}$ \\textbf{鉱物が存在しない}．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "同じ組成の鉱物は高圧ほど密度の大きい構造が安定なので，高圧鉱物は到達した圧力の下限を示す．深く埋没しない地表の岩石に高圧鉱物があれば衝突の衝撃による一瞬の高圧を示し，逆に圧力条件を満たしても SiO2 に乏しい岩石では SiO2 鉱物自体ができない．"
+ },
+ "concepts": [
+  "metamorphism",
+  "rock-forming-minerals",
+  "stability"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "コース石",
+  "スティショフ石",
+  "相図",
+  "隕石衝突",
+  "衝撃変成",
+  "かんらん岩"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

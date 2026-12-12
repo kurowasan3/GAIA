@@ -1,0 +1,122 @@
+{
+ "id": "AST-SSY-047",
+ "schema": "gaia.problem/1",
+ "field": "AST",
+ "unit": "AST-03",
+ "topic": "すい星のガス放出量と面積速度一定の法則",
+ "course": "地学",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "calc",
+  "choice"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "太陽を焦点の1つとする軌道長半径 $a=4.0$ 天文単位，離心率 $e=0.60$ の楕円軌道を回るすい星がある。楕円の面積は $\\pi a^2\\sqrt{1-e^2}$ で表される。このすい星の核からは氷が昇華して $\\ce{H2O}$ 分子が放出され，単位時間あたりの放出個数 $Q$ は太陽からの距離 $r$ を用いて $Q=A/r^2$（$A$ は定数）と表されるとする。図の区間 X・区間 Y は，太陽から見てそれぞれ近日点・遠日点をはさむ角度 $60^\\circ$ の範囲である。"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "このすい星の公転周期を年の単位で有効数字2桁で求めよ。"
+     },
+     {
+      "id": "2",
+      "tex": "太陽とすい星を結ぶ線分が1年あたりに通過する面積（面積速度）$h$ を，天文単位$^2$/年の単位で有効数字2桁で求めよ。"
+     },
+     {
+      "id": "3",
+      "tex": "短い時間 $\\Delta t$ の間に，太陽とすい星を結ぶ線分が角度 $\\Delta\\theta$ だけ回転したとする。この間に線分が通過する面積は $r^2\\Delta\\theta/2$ と近似できる。この間の放出個数 $Q\\Delta t$ を $A$，$\\Delta\\theta$，$h$ を用いて表せ。また，区間 X を通過する間と区間 Y を通過する間の放出個数の関係として正しいものを次から選べ。\\\\\nア　区間 X のほうが多い，イ　等しい，ウ　区間 Y のほうが多い"
+     },
+     {
+      "id": "4",
+      "tex": "$r=2.0$ 天文単位のとき $Q=1.0\\times10^{27}$ 個/s であった。区間 X を通過する間に放出される $\\ce{H2O}$ の総質量を kg の単位で有効数字2桁で求めよ。ただし $\\ce{H2O}$ 分子1個の質量を $3.0\\times10^{-26}\\,\\mathrm{kg}$，1年を $3.15\\times10^{7}\\,\\mathrm{s}$ とする。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：すい星のガス放出量と面積速度一定の法則",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$8.0$ 年"
+   },
+   {
+    "id": "2",
+    "tex": "$5.0$ 天文単位$^2$/年"
+   },
+   {
+    "id": "3",
+    "tex": "$Q\\Delta t=\\dfrac{A\\Delta\\theta}{2h}$，イ"
+   },
+   {
+    "id": "4",
+    "tex": "$3.9\\times10^{8}\\,\\mathrm{kg}$"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} ケプラーの第3法則（地球で $a=1$ 天文単位，$P=1$ 年）より $P=a^{3/2}=4.0^{3/2}=\\boldsymbol{8.0}$ 年。\\\\\n\\textbf{(2)} 1周期で楕円全体を通過するので\n\\[ h=\\frac{\\pi a^2\\sqrt{1-e^2}}{P}=\\frac{\\pi\\times16\\times0.80}{8.0}=1.6\\pi=5.03\\fallingdotseq\\boldsymbol{5.0}\\ \\text{天文単位}^2/\\text{年} \\]\n\\textbf{(3)} 面積速度一定より $\\dfrac{r^2\\Delta\\theta}{2}=h\\Delta t$，すなわち $\\Delta t=\\dfrac{r^2\\Delta\\theta}{2h}$。よって\n\\[ Q\\Delta t=\\frac{A}{r^2}\\cdot\\frac{r^2\\Delta\\theta}{2h}=\\boldsymbol{\\frac{A\\Delta\\theta}{2h}} \\]\n$r$ が消えるので，放出個数は回転角だけで決まる。近日点付近では $Q$ が大きいが通過時間が短く，遠日点付近では $Q$ が小さいが通過時間が長く，どちらも $r^2$ に比例して打ち消し合う。区間 X と Y はどちらも $60^\\circ$ なので放出個数は等しい（\\textbf{イ}）。（実際のすい星では，太陽から遠いと温度が低く昇華がほとんど止まるので，$Q\\propto1/r^2$ は太陽に近い範囲でだけ成り立つ近似である。）\\\\\n\\textbf{(4)} $A=Qr^2=1.0\\times10^{27}\\times2.0^2=4.0\\times10^{27}$ 個・天文単位$^2$/s。$h=1.6\\pi$ 天文単位$^2$/年 $=1.6\\pi/(3.15\\times10^7)$ 天文単位$^2$/s。$\\Delta\\theta=\\pi/3$ として\n\\[ N=\\frac{A\\cdot\\pi/3}{2h}=\\frac{4.0\\times10^{27}\\times(\\pi/3)\\times3.15\\times10^{7}}{2\\times1.6\\pi}=1.31\\times10^{34}\\ \\text{個} \\]\n質量は $1.31\\times10^{34}\\times3.0\\times10^{-26}=3.94\\times10^{8}$ より $\\boldsymbol{3.9\\times10^{8}\\,\\mathrm{kg}}$。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "放出率が距離の2乗に反比例し，面積速度一定から一定角度を回る時間が距離の2乗に比例するので，両者が打ち消し合い，回転角あたりの放出量は軌道上の位置によらず一定になる。総放出量は角度×定数÷(2×面積速度) で求まる。"
+ },
+ "concepts": [
+  "solar-system",
+  "kepler"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "すい星",
+  "ケプラーの第2法則",
+  "面積速度",
+  "ケプラーの第3法則",
+  "昇華"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

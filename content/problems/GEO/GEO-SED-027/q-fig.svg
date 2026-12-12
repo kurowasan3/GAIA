@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="none" stroke="currentColor">
+<rect x="40" y="50" width="420" height="300" fill="currentColor" fill-opacity="0.08" stroke-width="1.5"/>
+<path d="M170.0,100.0 C130.0,92.0 99.6,84.0 90.0,88.8 A16.0,12.0 0 0 0 90.0,111.2 C99.6,116.0 130.0,108.0 170.0,100.0 Z" fill="currentColor" fill-opacity="0.25" stroke-width="1.4"/>
+<path d="M304.0,90.0 C272.0,83.6 247.7,77.2 240.0,81.0 A12.8,9.6 0 0 0 240.0,99.0 C247.7,102.8 272.0,96.4 304.0,90.0 Z" fill="currentColor" fill-opacity="0.25" stroke-width="1.4"/>
+<path d="M226.0,190.0 C178.0,180.4 141.5,170.8 130.0,176.6 A19.2,14.4 0 0 0 130.0,203.4 C141.5,209.2 178.0,199.6 226.0,190.0 Z" fill="currentColor" fill-opacity="0.25" stroke-width="1.4"/>
+<path d="M372.0,170.0 C336.0,162.8 308.6,155.6 300.0,159.9 A14.4,10.8 0 0 0 300.0,180.1 C308.6,184.4 336.0,177.2 372.0,170.0 Z" fill="currentColor" fill-opacity="0.25" stroke-width="1.4"/>
+<path d="M158.0,280.0 C124.0,273.2 98.2,266.4 90.0,270.5 A13.6,10.2 0 0 0 90.0,289.5 C98.2,293.6 124.0,286.8 158.0,280.0 Z" fill="currentColor" fill-opacity="0.25" stroke-width="1.4"/>
+<path d="M338.0,270.0 C294.0,261.2 260.6,252.4 250.0,257.7 A17.6,13.2 0 0 0 250.0,282.3 C260.6,287.6 294.0,278.8 338.0,270.0 Z" fill="currentColor" fill-opacity="0.25" stroke-width="1.4"/>
+<path d="M416.0,240.0 C388.0,234.4 366.7,228.8 360.0,232.2 A11.2,8.4 0 0 0 360.0,247.8 C366.7,251.2 388.0,245.6 416.0,240.0 Z" fill="currentColor" fill-opacity="0.25" stroke-width="1.4"/>
+<text x="250" y="380" text-anchor="middle" fill="currentColor" stroke="none" font-size="13">砂岩層の下面（底面）を下から見上げた図</text>
+<line x1="530" y1="200" x2="530" y2="120" stroke-width="2"/>
+<polygon points="530,110 524,125 536,125" fill="currentColor" stroke="none"/>
+<text x="530" y="102" text-anchor="middle" fill="currentColor" stroke="none">N</text>
+<text x="490" y="205" text-anchor="middle" fill="currentColor" stroke="none" font-size="13">西</text>
+<text x="570" y="205" text-anchor="middle" fill="currentColor" stroke="none" font-size="13">東</text>
+<line x1="500" y1="200" x2="560" y2="200" stroke-width="1" stroke-dasharray="4 3" opacity="0.5"/>
+<text x="250" y="32" text-anchor="middle" fill="currentColor" stroke="none" font-size="13">ふくらみ（底痕）の一つ一つは，片側が丸く深く，反対側に向かって浅く細くなる</text>
+</svg>

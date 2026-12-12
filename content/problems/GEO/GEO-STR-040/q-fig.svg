@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 225" width="620" height="225" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="none" stroke="none">
+<defs>
+<pattern id="q-gm69lime" width="20" height="12" patternUnits="userSpaceOnUse"><path d="M0 0.5H20M0 6.5H20M5 0.5V6.5M15 6.5V12.5" stroke="currentColor" stroke-width="0.8"/></pattern>
+<pattern id="q-gm69gran" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M4 2V8M1 5H7M11 8V14M8 11H14" stroke="currentColor" stroke-width="0.9"/></pattern>
+<pattern id="q-gm69mud" width="16" height="7" patternUnits="userSpaceOnUse"><path d="M1 3.5H11" stroke="currentColor" stroke-width="0.8"/></pattern>
+<pattern id="q-gm69dike" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M0 7L7 0M0 0L7 7" stroke="currentColor" stroke-width="0.6"/></pattern>
+</defs>
+<text x="110.0" y="30.0" font-size="14" text-anchor="middle" fill="currentColor" >地点 1</text>
+<rect x="20" y="40" width="180" height="140" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<polygon points="20.0,40.0 200.0,40.0 200.0,75.0 140.0,93.2 80.0,124.0 20.0,145.0" fill="url(#q-gm69lime)" stroke="currentColor" stroke-width="0" />
+<polygon points="20.0,145.0 80.0,124.0 140.0,93.2 200.0,75.0 200.0,180.0 20.0,180.0" fill="url(#q-gm69gran)" stroke="currentColor" stroke-width="0" />
+<polygon points="20.0,145.0 80.0,124.0 140.0,93.2 200.0,75.0 200.0,61.0 140.0,79.2 80.0,110.0 20.0,131.0" fill="currentColor" stroke="currentColor" stroke-width="0" fill-opacity="0.22"/>
+<polyline points="20.0,145.0 80.0,124.0 140.0,93.2 200.0,75.0" fill="none" stroke="currentColor" stroke-width="2" />
+<text x="65.0" y="70.0" font-size="16" text-anchor="middle" fill="currentColor" font-weight="bold">L</text>
+<text x="150.0" y="160.0" font-size="16" text-anchor="middle" fill="currentColor" font-weight="bold">G</text>
+<text x="116.0" y="92.0" font-size="15" text-anchor="middle" fill="currentColor" font-weight="bold">Z</text>
+<text x="310.0" y="30.0" font-size="14" text-anchor="middle" fill="currentColor" >地点 2</text>
+<rect x="220" y="40" width="180" height="140" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<polygon points="220.0,40.0 400.0,40.0 400.0,124.8 390.0,123.9 380.0,116.0 370.0,107.4 360.0,110.3 350.0,112.5 340.0,121.2 330.0,123.3 320.0,128.9 310.0,119.7 300.0,114.0 290.0,113.4 280.0,105.1 270.0,108.3 260.0,118.5 250.0,123.8 240.0,124.0 230.0,122.9 220.0,114.9" fill="url(#q-gm69mud)" stroke="currentColor" stroke-width="0" />
+<polygon points="220.0,114.9 230.0,122.9 240.0,124.0 250.0,123.8 260.0,118.5 270.0,108.3 280.0,105.1 290.0,113.4 300.0,114.0 310.0,119.7 320.0,128.9 330.0,123.3 340.0,121.2 350.0,112.5 360.0,110.3 370.0,107.4 380.0,116.0 390.0,123.9 400.0,124.8 400.0,180.0 220.0,180.0" fill="url(#q-gm69gran)" stroke="currentColor" stroke-width="0" />
+<polyline points="220.0,114.9 230.0,122.9 240.0,124.0 250.0,123.8 260.0,118.5 270.0,108.3 280.0,105.1 290.0,113.4 300.0,114.0 310.0,119.7 320.0,128.9 330.0,123.3 340.0,121.2 350.0,112.5 360.0,110.3 370.0,107.4 380.0,116.0 390.0,123.9 400.0,124.8" fill="none" stroke="currentColor" stroke-width="2" />
+<circle cx="350.5" cy="93.9" r="3.5" stroke="currentColor" stroke-width="0.9" fill="none"/>
+<circle cx="236.8" cy="105.3" r="3.5" stroke="currentColor" stroke-width="0.9" fill="none"/>
+<circle cx="325.3" cy="112.1" r="3.5" stroke="currentColor" stroke-width="0.9" fill="none"/>
+<circle cx="231.2" cy="103.8" r="3.5" stroke="currentColor" stroke-width="0.9" fill="none"/>
+<circle cx="305.4" cy="97.0" r="3.5" stroke="currentColor" stroke-width="0.9" fill="none"/>
+<circle cx="373.6" cy="90.4" r="3.5" stroke="currentColor" stroke-width="0.9" fill="none"/>
+<circle cx="380.7" cy="103.5" r="3.5" stroke="currentColor" stroke-width="0.9" fill="none"/>
+<circle cx="360.6" cy="94.1" r="3.5" stroke="currentColor" stroke-width="0.9" fill="none"/>
+<circle cx="383.2" cy="96.7" r="3.5" stroke="currentColor" stroke-width="0.9" fill="none"/>
+<circle cx="242.4" cy="114.9" r="3.5" stroke="currentColor" stroke-width="0.9" fill="none"/>
+<circle cx="262.5" cy="87.8" r="3.5" stroke="currentColor" stroke-width="0.9" fill="none"/>
+<circle cx="299.3" cy="97.7" r="3.5" stroke="currentColor" stroke-width="0.9" fill="none"/>
+<circle cx="276.6" cy="91.0" r="3.5" stroke="currentColor" stroke-width="0.9" fill="none"/>
+<circle cx="290.8" cy="101.5" r="3.5" stroke="currentColor" stroke-width="0.9" fill="none"/>
+<circle cx="324.3" cy="108.2" r="3.5" stroke="currentColor" stroke-width="0.9" fill="none"/>
+<circle cx="377.9" cy="90.8" r="3.5" stroke="currentColor" stroke-width="0.9" fill="none"/>
+<text x="260.0" y="72.0" font-size="16" text-anchor="middle" fill="currentColor" font-weight="bold">M</text>
+<text x="350.0" y="162.0" font-size="16" text-anchor="middle" fill="currentColor" font-weight="bold">G</text>
+<text x="510.0" y="30.0" font-size="14" text-anchor="middle" fill="currentColor" >地点 3</text>
+<rect x="420" y="40" width="180" height="140" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="420" y="40" width="180" height="140" fill="url(#q-gm69mud)"/>
+<polygon points="500,40 524,40 532,180 508,180" fill="currentColor" fill-opacity="0.08" stroke="none"/>
+<polygon points="500.0,40.0 524.0,40.0 532.0,180.0 508.0,180.0" fill="url(#q-gm69dike)" stroke="currentColor" stroke-width="1.8" />
+<text x="460.0" y="72.0" font-size="16" text-anchor="middle" fill="currentColor" font-weight="bold">M</text>
+<line x1="528.0" y1="110.0" x2="560.0" y2="110.0" stroke="currentColor" stroke-width="1" />
+<text x="570.0" y="115.0" font-size="16" text-anchor="middle" fill="currentColor" font-weight="bold">D</text>
+<text x="310.0" y="210.0" font-size="13" text-anchor="middle" fill="currentColor" >L：石灰岩　G：花こう岩　M：泥岩　D：安山岩　（どれも鉛直な崖の断面）</text>
+</svg>

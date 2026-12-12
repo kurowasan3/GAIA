@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 340" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<text x="155.0" y="30" fill="currentColor" font-size="16" text-anchor="middle">ア</text>
+<rect x="20" y="45" width="270" height="235" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<path d="M 20 45 L 290 45 L 290 95 L 110 95 L 110 280 L 20 280 Z" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="1.5"/>
+<text x="170" y="75" fill="currentColor">大陸</text>
+<text x="48" y="190" fill="currentColor">大陸</text>
+<text x="248" y="114" fill="currentColor" font-size="13">海洋</text>
+<line x1="141.0" y1="127.0" x2="136.8" y2="145.2" stroke="currentColor" stroke-width="2"/><polygon points="135.0,153.0 132.4,144.2 141.2,146.2" fill="currentColor"/>
+<line x1="141.0" y1="169.0" x2="136.8" y2="187.2" stroke="currentColor" stroke-width="2"/><polygon points="135.0,195.0 132.4,186.2 141.2,188.2" fill="currentColor"/>
+<line x1="141.0" y1="211.0" x2="136.8" y2="229.2" stroke="currentColor" stroke-width="2"/><polygon points="135.0,237.0 132.4,228.2 141.2,230.2" fill="currentColor"/>
+<line x1="141.0" y1="249.0" x2="136.8" y2="267.2" stroke="currentColor" stroke-width="2"/><polygon points="135.0,275.0 132.4,266.2 141.2,268.2" fill="currentColor"/>
+<line x1="189.5" y1="130.0" x2="176.0" y2="144.2" stroke="currentColor" stroke-width="2"/><polygon points="170.5,150.0 172.7,141.1 179.3,147.3" fill="currentColor"/>
+<line x1="189.5" y1="172.0" x2="176.0" y2="186.2" stroke="currentColor" stroke-width="2"/><polygon points="170.5,192.0 172.7,183.1 179.3,189.3" fill="currentColor"/>
+<line x1="189.5" y1="214.0" x2="176.0" y2="228.2" stroke="currentColor" stroke-width="2"/><polygon points="170.5,234.0 172.7,225.1 179.3,231.3" fill="currentColor"/>
+<line x1="189.5" y1="252.0" x2="176.0" y2="266.2" stroke="currentColor" stroke-width="2"/><polygon points="170.5,272.0 172.7,263.1 179.3,269.3" fill="currentColor"/>
+<line x1="231.5" y1="130.0" x2="218.0" y2="144.2" stroke="currentColor" stroke-width="2"/><polygon points="212.5,150.0 214.7,141.1 221.3,147.3" fill="currentColor"/>
+<line x1="231.5" y1="172.0" x2="218.0" y2="186.2" stroke="currentColor" stroke-width="2"/><polygon points="212.5,192.0 214.7,183.1 221.3,189.3" fill="currentColor"/>
+<line x1="231.5" y1="214.0" x2="218.0" y2="228.2" stroke="currentColor" stroke-width="2"/><polygon points="212.5,234.0 214.7,225.1 221.3,231.3" fill="currentColor"/>
+<line x1="231.5" y1="252.0" x2="218.0" y2="266.2" stroke="currentColor" stroke-width="2"/><polygon points="212.5,272.0 214.7,263.1 221.3,269.3" fill="currentColor"/>
+<line x1="273.5" y1="130.0" x2="260.0" y2="144.2" stroke="currentColor" stroke-width="2"/><polygon points="254.5,150.0 256.7,141.1 263.3,147.3" fill="currentColor"/>
+<line x1="273.5" y1="172.0" x2="260.0" y2="186.2" stroke="currentColor" stroke-width="2"/><polygon points="254.5,192.0 256.7,183.1 263.3,189.3" fill="currentColor"/>
+<line x1="273.5" y1="214.0" x2="260.0" y2="228.2" stroke="currentColor" stroke-width="2"/><polygon points="254.5,234.0 256.7,225.1 263.3,231.3" fill="currentColor"/>
+<line x1="273.5" y1="252.0" x2="260.0" y2="266.2" stroke="currentColor" stroke-width="2"/><polygon points="254.5,272.0 256.7,263.1 263.3,269.3" fill="currentColor"/>
+<text x="465.0" y="30" fill="currentColor" font-size="16" text-anchor="middle">イ</text>
+<rect x="330" y="45" width="270" height="235" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<path d="M 330 45 L 600 45 L 600 95 L 420 95 L 420 280 L 330 280 Z" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="1.5"/>
+<text x="480" y="75" fill="currentColor">大陸</text>
+<text x="358" y="190" fill="currentColor">大陸</text>
+<text x="558" y="114" fill="currentColor" font-size="13">海洋</text>
+<line x1="448.0" y1="154.0" x2="448.0" y2="134.0" stroke="currentColor" stroke-width="2"/><polygon points="448.0,126.0 452.5,134.0 443.5,134.0" fill="currentColor"/>
+<line x1="448.0" y1="196.0" x2="448.0" y2="176.0" stroke="currentColor" stroke-width="2"/><polygon points="448.0,168.0 452.5,176.0 443.5,176.0" fill="currentColor"/>
+<line x1="448.0" y1="238.0" x2="448.0" y2="218.0" stroke="currentColor" stroke-width="2"/><polygon points="448.0,210.0 452.5,218.0 443.5,218.0" fill="currentColor"/>
+<line x1="448.0" y1="276.0" x2="448.0" y2="256.0" stroke="currentColor" stroke-width="2"/><polygon points="448.0,248.0 452.5,256.0 443.5,256.0" fill="currentColor"/>
+<line x1="481.5" y1="151.0" x2="493.6" y2="135.3" stroke="currentColor" stroke-width="2"/><polygon points="498.5,129.0 497.2,138.1 490.0,132.6" fill="currentColor"/>
+<line x1="481.5" y1="193.0" x2="493.6" y2="177.3" stroke="currentColor" stroke-width="2"/><polygon points="498.5,171.0 497.2,180.1 490.0,174.6" fill="currentColor"/>
+<line x1="481.5" y1="235.0" x2="493.6" y2="219.3" stroke="currentColor" stroke-width="2"/><polygon points="498.5,213.0 497.2,222.1 490.0,216.6" fill="currentColor"/>
+<line x1="481.5" y1="273.0" x2="493.6" y2="257.3" stroke="currentColor" stroke-width="2"/><polygon points="498.5,251.0 497.2,260.1 490.0,254.6" fill="currentColor"/>
+<line x1="523.5" y1="151.0" x2="535.6" y2="135.3" stroke="currentColor" stroke-width="2"/><polygon points="540.5,129.0 539.2,138.1 532.0,132.6" fill="currentColor"/>
+<line x1="523.5" y1="193.0" x2="535.6" y2="177.3" stroke="currentColor" stroke-width="2"/><polygon points="540.5,171.0 539.2,180.1 532.0,174.6" fill="currentColor"/>
+<line x1="523.5" y1="235.0" x2="535.6" y2="219.3" stroke="currentColor" stroke-width="2"/><polygon points="540.5,213.0 539.2,222.1 532.0,216.6" fill="currentColor"/>
+<line x1="523.5" y1="273.0" x2="535.6" y2="257.3" stroke="currentColor" stroke-width="2"/><polygon points="540.5,251.0 539.2,260.1 532.0,254.6" fill="currentColor"/>
+<line x1="565.5" y1="151.0" x2="577.6" y2="135.3" stroke="currentColor" stroke-width="2"/><polygon points="582.5,129.0 581.2,138.1 574.0,132.6" fill="currentColor"/>
+<line x1="565.5" y1="193.0" x2="577.6" y2="177.3" stroke="currentColor" stroke-width="2"/><polygon points="582.5,171.0 581.2,180.1 574.0,174.6" fill="currentColor"/>
+<line x1="565.5" y1="235.0" x2="577.6" y2="219.3" stroke="currentColor" stroke-width="2"/><polygon points="582.5,213.0 581.2,222.1 574.0,216.6" fill="currentColor"/>
+<line x1="565.5" y1="273.0" x2="577.6" y2="257.3" stroke="currentColor" stroke-width="2"/><polygon points="582.5,251.0 581.2,260.1 574.0,254.6" fill="currentColor"/>
+<text x="310" y="305" fill="currentColor" font-size="13" text-anchor="middle">北半球の低緯度の海域（北が上）。矢印は海上の風の吹いていく向き。</text>
+<text x="310" y="325" fill="currentColor" font-size="13" text-anchor="middle">図の左側の海岸線（大陸の東岸）は南北にのび，範囲はおよそ北緯 3°〜20°。</text>
+</svg>

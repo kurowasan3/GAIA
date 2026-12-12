@@ -1,0 +1,123 @@
+{
+ "id": "AST-GAL-068",
+ "schema": "gaia.problem/1",
+ "field": "AST",
+ "unit": "AST-06",
+ "topic": "本来の波長が違う吸収線で比べる銀河の後退速度",
+ "course": "地学",
+ "level": 1,
+ "minutes": 10,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，静止した光源と3つの銀河P，Q，Rのスペクトルにみられる吸収線の位置を示したものである。銀河Pではカルシウムの K線（本来の波長 $393.4\\,\\mathrm{nm}$），銀河QとRでは水素の Hα線（本来の波長 $656.3\\,\\mathrm{nm}$）を測定した。波長のずれを $\\Delta\\lambda$，本来の波長を $\\lambda$ とすると，視線方向の速さ $v$ は光速 $c=3.0\\times10^5\\,\\mathrm{km/s}$ を用いて $\\dfrac{\\Delta\\lambda}{\\lambda}=\\dfrac{v}{c}$ で求められるものとする。"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "P，Q，Rのうち，銀河系に近づいている銀河はどれか。また，そう判断できる理由を答えよ。"
+     },
+     {
+      "id": "2",
+      "tex": "銀河Pと銀河Qの後退速度は，それぞれ何 $\\mathrm{km/s}$ か。有効数字2桁で答えよ。"
+     },
+     {
+      "id": "3",
+      "tex": "次の文のうち最も適当なものを，次のア〜エから1つ選べ。\nア　波長のずれ $\\Delta\\lambda$ が大きいQのほうが，Pより速く遠ざかっている。\nイ　同じ速さで遠ざかる銀河でも，本来の波長が長い吸収線ほど波長のずれ $\\Delta\\lambda$ は大きくなる。\nウ　1つの銀河のK線とHα線を測ると，$\\dfrac{\\Delta\\lambda}{\\lambda}$ は異なる値になる。\nエ　Rは3つの銀河の中で最も遠くにある。"
+     },
+     {
+      "id": "4",
+      "tex": "ハッブル定数を $70\\,\\mathrm{km/s/}$メガパーセクとして，銀河Pまでの距離を有効数字2桁で求めよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：本来の波長が違う吸収線で比べる銀河の後退速度",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "R，吸収線が本来の波長より短い側にずれている（青方偏移）から。"
+   },
+   {
+    "id": "2",
+    "tex": "P：$4.6\\times10^3\\,\\mathrm{km/s}$，Q：$3.6\\times10^3\\,\\mathrm{km/s}$"
+   },
+   {
+    "id": "3",
+    "tex": "イ"
+   },
+   {
+    "id": "4",
+    "tex": "$65$ メガパーセク"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 図から，Rの Hα線は $654.3\\,\\mathrm{nm}$ で本来の $656.3\\,\\mathrm{nm}$ より\\textbf{短い波長側}にずれている（青方偏移）。ドップラー効果で光源が近づくと波長は短くなるので，近づいているのは\\textbf{R}。\n\n\\textbf{(2)} P：$\\Delta\\lambda=399.4-393.4=6.0\\,\\mathrm{nm}$\n\\[ v_\\mathrm{P}=c\\frac{\\Delta\\lambda}{\\lambda}=3.0\\times10^5\\times\\frac{6.0}{393.4}\\fallingdotseq4.58\\times10^3\\,\\mathrm{km/s} \\]\nQ：$\\Delta\\lambda=664.2-656.3=7.9\\,\\mathrm{nm}$\n\\[ v_\\mathrm{Q}=3.0\\times10^5\\times\\frac{7.9}{656.3}\\fallingdotseq3.61\\times10^3\\,\\mathrm{km/s} \\]\n\\textbf{P：$\\boldsymbol{4.6\\times10^3}$ km/s，Q：$\\boldsymbol{3.6\\times10^3}$ km/s}。\n\n\\textbf{(3)} Qのずれ（$7.9\\,\\mathrm{nm}$）はPのずれ（$6.0\\,\\mathrm{nm}$）より大きいが，速さを決めるのはずれの\\textbf{割合} $\\Delta\\lambda/\\lambda$ であり，Pのほうが速い（アは誤り）。$\\Delta\\lambda=\\lambda v/c$ なので同じ速さなら本来の波長が長い線ほどずれが大きい（\\textbf{イ}）。ウ：同じ銀河ならどの線でも $\\Delta\\lambda/\\lambda$ は同じ（赤方偏移 $z$ は銀河ごとに1つ）。エ：Rは近づいており，ハッブルの法則で遠い銀河ほど速く遠ざかることからも，Rは近くの銀河と考えられる。\n\n\\textbf{(4)} $r=\\dfrac{v}{H}=\\dfrac{4.58\\times10^3}{70}\\fallingdotseq65$ メガパーセク。\n\n（なお，Rのように近づいている銀河は，銀河どうしの重力による運動が宇宙膨張の効果を上回る近くの銀河で，ハッブルの法則では距離を求められない。）\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "赤方偏移は波長のずれの量ではなく割合 Δλ/λ で決まるので，本来の波長が違う吸収線どうしでは Δλ を直接比べられない。ずれの向きで接近（青方偏移）と後退を判定し，割合から後退速度，ハッブルの法則から距離を求める。"
+ },
+ "concepts": [
+  "cosmology",
+  "galaxy"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "赤方偏移",
+  "青方偏移",
+  "ドップラー効果",
+  "後退速度",
+  "ハッブルの法則",
+  "吸収線"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 430" width="660" height="430">
+<rect x="80" y="50" width="200" height="320" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<line x1="80.0" y1="50" x2="80.0" y2="45" stroke="currentColor"/>
+<text x="80.0" y="41" font-size="13" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">0</text>
+<line x1="130.0" y1="50" x2="130.0" y2="45" stroke="currentColor"/>
+<text x="130.0" y="41" font-size="13" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">500</text>
+<line x1="180.0" y1="50" x2="180.0" y2="45" stroke="currentColor"/>
+<text x="180.0" y="41" font-size="13" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">1000</text>
+<line x1="230.0" y1="50" x2="230.0" y2="45" stroke="currentColor"/>
+<text x="230.0" y="41" font-size="13" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">1500</text>
+<line x1="280.0" y1="50" x2="280.0" y2="45" stroke="currentColor"/>
+<text x="280.0" y="41" font-size="13" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">2000</text>
+<line x1="80" y1="50.0" x2="75" y2="50.0" stroke="currentColor"/>
+<text x="72" y="54.0" font-size="13" text-anchor="end" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">0</text>
+<line x1="80" y1="130.0" x2="75" y2="130.0" stroke="currentColor"/>
+<text x="72" y="134.0" font-size="13" text-anchor="end" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">50</text>
+<line x1="80" y1="210.0" x2="75" y2="210.0" stroke="currentColor"/>
+<text x="72" y="214.0" font-size="13" text-anchor="end" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">100</text>
+<line x1="80" y1="290.0" x2="75" y2="290.0" stroke="currentColor"/>
+<text x="72" y="294.0" font-size="13" text-anchor="end" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">150</text>
+<line x1="80" y1="370.0" x2="75" y2="370.0" stroke="currentColor"/>
+<text x="72" y="374.0" font-size="13" text-anchor="end" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">200</text>
+<polyline points="80.0,50.0 210.0,210.0 214.6,370.0" fill="none" stroke="#c0392b" stroke-width="2.2"/>
+<text x="180.0" y="394" font-size="14" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">(a) 深さ 0〜200 km の拡大</text>
+<text x="180.0" y="22" font-size="13" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">温度（℃）</text>
+<text x="22" y="210" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" transform="rotate(-90 22 210)" text-anchor="middle">深さ（km）</text>
+<rect x="400" y="50" width="240" height="320" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<line x1="400.0" y1="50" x2="400.0" y2="45" stroke="currentColor"/>
+<text x="400.0" y="41" font-size="13" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">0</text>
+<line x1="480.0" y1="50" x2="480.0" y2="45" stroke="currentColor"/>
+<text x="480.0" y="41" font-size="13" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">2000</text>
+<line x1="560.0" y1="50" x2="560.0" y2="45" stroke="currentColor"/>
+<text x="560.0" y="41" font-size="13" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">4000</text>
+<line x1="640.0" y1="50" x2="640.0" y2="45" stroke="currentColor"/>
+<text x="640.0" y="41" font-size="13" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">6000</text>
+<line x1="400" y1="50.0" x2="395" y2="50.0" stroke="currentColor"/>
+<text x="392" y="54.0" font-size="13" text-anchor="end" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">0</text>
+<line x1="400" y1="100.2" x2="395" y2="100.2" stroke="currentColor"/>
+<text x="392" y="104.2" font-size="13" text-anchor="end" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">1000</text>
+<line x1="400" y1="150.5" x2="395" y2="150.5" stroke="currentColor"/>
+<text x="392" y="154.5" font-size="13" text-anchor="end" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">2000</text>
+<line x1="400" y1="200.7" x2="395" y2="200.7" stroke="currentColor"/>
+<text x="392" y="204.7" font-size="13" text-anchor="end" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">3000</text>
+<line x1="400" y1="250.9" x2="395" y2="250.9" stroke="currentColor"/>
+<text x="392" y="254.9" font-size="13" text-anchor="end" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">4000</text>
+<line x1="400" y1="301.2" x2="395" y2="301.2" stroke="currentColor"/>
+<text x="392" y="305.2" font-size="13" text-anchor="end" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">5000</text>
+<line x1="400" y1="351.4" x2="395" y2="351.4" stroke="currentColor"/>
+<text x="392" y="355.4" font-size="13" text-anchor="end" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">6000</text>
+<line x1="400" y1="195.7" x2="640" y2="195.7" stroke="currentColor" stroke-dasharray="4 3" opacity="0.5"/>
+<line x1="400" y1="308.7" x2="640" y2="308.7" stroke="currentColor" stroke-dasharray="4 3" opacity="0.5"/>
+<polyline points="400.0,50.0 452.0,55.0 500.0,185.6 548.0,195.7 592.0,308.7 608.0,370.0" fill="none" stroke="#c0392b" stroke-width="2.2"/>
+<text x="520.0" y="394" font-size="14" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">(b) 地球全体</text>
+<text x="520.0" y="22" font-size="13" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">温度（℃）</text>
+<text x="352" y="210" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" transform="rotate(-90 352 210)" text-anchor="middle">深さ（km）</text>
+<text x="636.0" y="130.4" font-size="13" text-anchor="end" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">マントル</text>
+<text x="636.0" y="255.9" font-size="13" text-anchor="end" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">外核</text>
+<text x="636.0" y="346.4" font-size="13" text-anchor="end" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">内核</text>
+</svg>

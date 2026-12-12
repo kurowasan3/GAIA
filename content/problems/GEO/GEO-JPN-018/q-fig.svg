@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="none" stroke="currentColor">
+<rect x="30" y="20" width="700" height="340" stroke-width="1" opacity="0.5"/>
+<path d="M30,120 H200 C250,120 318,70 320,30" stroke-width="2"/>
+<path d="M730,120 H560 C510,120 442,70 440,30" stroke-width="2"/>
+<path d="M30,170 H225 C275,170 318,115 320,75" stroke-width="2"/>
+<path d="M730,170 H535 C485,170 442,115 440,75" stroke-width="2"/>
+<path d="M30,220 H250 C300,220 318,160 320,120" stroke-width="2"/>
+<path d="M730,220 H510 C460,220 442,160 440,120" stroke-width="2"/>
+<path d="M30,270 H275 C325,270 318,205 320,165" stroke-width="2"/>
+<path d="M730,270 H485 C435,270 442,205 440,165" stroke-width="2"/>
+<text x="90" y="150" text-anchor="middle" fill="currentColor" stroke="none" font-size="16">Ⅰ</text>
+<text x="670" y="150" text-anchor="middle" fill="currentColor" stroke="none" font-size="16">Ⅰ</text>
+<text x="90" y="200" text-anchor="middle" fill="currentColor" stroke="none" font-size="16">Ⅱ</text>
+<text x="670" y="200" text-anchor="middle" fill="currentColor" stroke="none" font-size="16">Ⅱ</text>
+<text x="90" y="250" text-anchor="middle" fill="currentColor" stroke="none" font-size="16">Ⅲ</text>
+<text x="670" y="250" text-anchor="middle" fill="currentColor" stroke="none" font-size="16">Ⅲ</text>
+<rect x="320" y="20" width="120" height="230" fill="currentColor" fill-opacity="0.1" stroke="none"/>
+<text x="380" y="110" text-anchor="middle" fill="currentColor" stroke="none" font-size="13">新しい地層・</text>
+<text x="380" y="128" text-anchor="middle" fill="currentColor" stroke="none" font-size="13">火山岩に</text>
+<text x="380" y="146" text-anchor="middle" fill="currentColor" stroke="none" font-size="13">おおわれる</text>
+<path d="M330,290 C330,255 430,255 430,290 C430,325 330,325 330,290 Z" stroke-width="2" fill="#c0392b" fill-opacity="0.15"/>
+<text x="380" y="296" text-anchor="middle" fill="currentColor" stroke="none" font-size="16">K</text>
+<text x="220" y="60" fill="currentColor" stroke="none" font-size="13" text-anchor="end">山脈 M</text>
+<path d="M225,56 l8,-6 l8,6 l8,-6 l8,6" stroke-width="1.5"/>
+<text x="700" y="345" fill="currentColor" stroke="none" text-anchor="end">海</text>
+<path d="M690,40 v-14 M684,34 l6,-10 l6,10" stroke-width="1.5"/><text x="702" y="44" fill="currentColor" stroke="none">N</text>
+<text x="40" y="388" fill="currentColor" stroke="none" font-size="13">黒線：帯の境界　Ⅰ〜Ⅲ：帯（北から順）　K：衝突した地塊</text>
+</svg>

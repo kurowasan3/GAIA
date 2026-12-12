@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 0 532 490" width="532" height="490" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<defs><clipPath id="q-c"><rect x="40" y="30" width="400" height="400"/></clipPath></defs>
+<line x1="80" y1="30" x2="80" y2="430" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="40" y1="390" x2="440" y2="390" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="120" y1="30" x2="120" y2="430" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="40" y1="350" x2="440" y2="350" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="160" y1="30" x2="160" y2="430" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="40" y1="310" x2="440" y2="310" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="200" y1="30" x2="200" y2="430" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="40" y1="270" x2="440" y2="270" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="240" y1="30" x2="240" y2="430" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="40" y1="230" x2="440" y2="230" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="280" y1="30" x2="280" y2="430" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="40" y1="190" x2="440" y2="190" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="320" y1="30" x2="320" y2="430" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="40" y1="150" x2="440" y2="150" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="360" y1="30" x2="360" y2="430" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="40" y1="110" x2="440" y2="110" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="400" y1="30" x2="400" y2="430" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="40" y1="70" x2="440" y2="70" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<rect x="40" y="30" width="400" height="400" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="240" cy="190" r="40" fill="none" stroke="currentColor" stroke-width="1.4" clip-path="url(#q-c)"/>
+<rect x="188.4" y="194.7" width="28" height="16" fill="white" fill-opacity="0.85"/><text x="202.4" y="207.7" text-anchor="middle" font-size="13">230</text>
+<circle cx="240" cy="190" r="80" fill="none" stroke="currentColor" stroke-width="1.4" clip-path="url(#q-c)"/>
+<rect x="150.8" y="208.4" width="28" height="16" fill="white" fill-opacity="0.85"/><text x="164.8" y="221.4" text-anchor="middle" font-size="13">220</text>
+<circle cx="240" cy="190" r="120" fill="none" stroke="currentColor" stroke-width="1.4" clip-path="url(#q-c)"/>
+<rect x="113.2" y="222.0" width="28" height="16" fill="white" fill-opacity="0.85"/><text x="127.2" y="235.0" text-anchor="middle" font-size="13">210</text>
+<circle cx="240" cy="190" r="160" fill="none" stroke="currentColor" stroke-width="1.4" clip-path="url(#q-c)"/>
+<rect x="75.6" y="235.7" width="28" height="16" fill="white" fill-opacity="0.85"/><text x="89.6" y="248.7" text-anchor="middle" font-size="13">200</text>
+<circle cx="240" cy="190" r="200" fill="none" stroke="currentColor" stroke-width="1.4" clip-path="url(#q-c)"/>
+<rect x="38.1" y="249.4" width="28" height="16" fill="white" fill-opacity="0.85"/><text x="52.1" y="262.4" text-anchor="middle" font-size="13">190</text>
+<text x="40" y="448" text-anchor="middle" font-size="13">0</text>
+<text x="34" y="434" text-anchor="end" font-size="13">0</text>
+<text x="120" y="448" text-anchor="middle" font-size="13">40</text>
+<text x="34" y="354" text-anchor="end" font-size="13">40</text>
+<text x="200" y="448" text-anchor="middle" font-size="13">80</text>
+<text x="34" y="274" text-anchor="end" font-size="13">80</text>
+<text x="280" y="448" text-anchor="middle" font-size="13">120</text>
+<text x="34" y="194" text-anchor="end" font-size="13">120</text>
+<text x="360" y="448" text-anchor="middle" font-size="13">160</text>
+<text x="34" y="114" text-anchor="end" font-size="13">160</text>
+<text x="440" y="448" text-anchor="middle" font-size="13">200</text>
+<text x="34" y="34" text-anchor="end" font-size="13">200</text>
+<text x="240" y="470" text-anchor="middle" font-size="13">西端からの距離（m）</text>
+<text x="0" y="230" text-anchor="middle" font-size="13" transform="rotate(-90 0 230)">南端からの距離（m）</text>
+<line x1="480" y1="110" x2="480" y2="60" stroke="currentColor" stroke-width="2"/><path d="M473,72 L480,56 L487,72 Z" fill="currentColor"/><text x="480" y="128" text-anchor="middle">北</text>
+<circle cx="240.0" cy="190.0" r="4.5" fill="currentColor"/>
+<text x="249.0" y="183.0" font-size="15" font-weight="bold">T</text>
+<circle cx="150.6" cy="270.0" r="4.5" fill="currentColor"/>
+<text x="159.6" y="263.0" font-size="15" font-weight="bold">K</text>
+<circle cx="240.0" cy="70.0" r="4.5" fill="currentColor"/>
+<text x="249.0" y="63.0" font-size="15" font-weight="bold">L</text>
+<circle cx="240.0" cy="310.0" r="4.5" fill="currentColor"/>
+<text x="249.0" y="303.0" font-size="15" font-weight="bold">M</text>
+<circle cx="394.9" cy="230.0" r="4.5" fill="currentColor"/>
+<text x="378.9" y="223.0" font-size="15" font-weight="bold">N</text>
+<text x="250" y="210" font-size="12">（標高 240 m）</text>
+</svg>

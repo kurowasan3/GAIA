@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" width="820" height="400" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<defs><pattern id="q-clay" width="6" height="5" patternUnits="userSpaceOnUse"><line x1="0" y1="2.5" x2="6" y2="2.5" stroke="currentColor" stroke-width="1"/></pattern><pattern id="q-sand" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="currentColor"/></pattern></defs>
+<path d="M 20,90 L 40,80 L 120,230 L 140,236 L 330,290 L 420,318 L 500,326 L 500,370 L 20,370 Z" fill="currentColor" fill-opacity="0.1"/>
+<path d="M 140,258 L 330,312 L 330,326 L 140,272 Z" fill="url(#q-clay)" stroke="currentColor" stroke-width="1"/>
+<text x="175" y="300" font-size="13" fill="currentColor">粘土層</text>
+<path d="M 420,318 L 500,326 L 500,360 L 420,360 Z" fill="url(#q-sand)" opacity="0.6"/>
+<line x1="420" y1="326" x2="500" y2="331" stroke="#1f5fbf" stroke-dasharray="4 3"/>
+<text x="430" y="378" font-size="13" fill="#1f5fbf">地下水面</text>
+<path d="M 20,90 L 40,80 L 120,230 L 140,236 L 330,290 L 420,318 L 500,326" fill="none" stroke="currentColor" stroke-width="2"/>
+<path d="M 500,326 L 520,336 L 520,370 L 500,370 Z" fill="#1f5fbf" fill-opacity="0.15"/>
+<line x1="500" y1="326" x2="530" y2="326" stroke="#1f5fbf" stroke-width="1.5"/>
+<text x="503" y="318" font-size="13" fill="#1f5fbf">海</text>
+<path d="M 40,80 L 120,230 L 113,232 L 34,86 Z" fill="currentColor" fill-opacity="0.35"/>
+<path d="M 352,303 l 0,-10 l 7,-7 l 7,7 l 0,10 Z" fill="none" stroke="currentColor" stroke-width="1.3"/>
+<path d="M 372,309 l 0,-10 l 7,-7 l 7,7 l 0,10 Z" fill="none" stroke="currentColor" stroke-width="1.3"/>
+<line x1="85" y1="160" x2="110" y2="114" stroke="currentColor" stroke-width="0.8" opacity="0.6"/>
+<text x="110" y="110" font-size="16" font-weight="bold" fill="#c0392b" text-anchor="start">A</text>
+<text x="126" y="110" font-size="13" fill="currentColor" text-anchor="start" dx="4">急斜面（約35°），</text>
+<text x="126" y="127" font-size="13" fill="currentColor" text-anchor="start" dx="4">表面は風化した土</text>
+<line x1="230" y1="262" x2="230" y2="199" stroke="currentColor" stroke-width="0.8" opacity="0.6"/>
+<text x="230" y="195" font-size="16" font-weight="bold" fill="#c0392b" text-anchor="start">B</text>
+<text x="246" y="195" font-size="13" fill="currentColor" text-anchor="start" dx="4">ゆるい斜面（約10°），</text>
+<text x="246" y="212" font-size="13" fill="currentColor" text-anchor="start" dx="4">地下に粘土層</text>
+<line x1="365" y1="290" x2="330" y2="244" stroke="currentColor" stroke-width="0.8" opacity="0.6"/>
+<text x="330" y="240" font-size="16" font-weight="bold" fill="#c0392b" text-anchor="start">C</text>
+<text x="346" y="240" font-size="13" fill="currentColor" text-anchor="start" dx="4">谷の出口の集落</text>
+<text x="346" y="257" font-size="13" fill="currentColor" text-anchor="start" dx="4">（上流の谷に土砂がたまる）</text>
+<line x1="460" y1="322" x2="410" y2="289" stroke="currentColor" stroke-width="0.8" opacity="0.6"/>
+<text x="410" y="285" font-size="16" font-weight="bold" fill="#c0392b" text-anchor="start">D</text>
+<text x="426" y="285" font-size="13" fill="currentColor" text-anchor="start" dx="4">海岸の埋立地</text>
+<text x="426" y="302" font-size="13" fill="currentColor" text-anchor="start" dx="4">（ゆるい砂）</text>
+<text x="20" y="30" font-size="14" fill="currentColor">［断面の模式図］</text>
+<text x="560" y="30" font-size="14" fill="currentColor">［海岸の平面図］</text>
+<path d="M 560,170 L 640,170 L 660,175 L 700,70 L 740,175 L 800,170 L 800,330 L 560,330 Z" fill="#1f5fbf" fill-opacity="0.12"/>
+<path d="M 560,170 L 640,170 L 660,175 L 700,70 L 740,175 L 800,170" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="568" y="60" font-size="13" fill="currentColor">陸</text>
+<text x="568" y="250" font-size="13" fill="#1f5fbf">海</text>
+<text x="700" y="125" font-size="16" font-weight="bold" fill="#c0392b" text-anchor="middle">E</text>
+<text x="700" y="145" font-size="12" fill="currentColor" text-anchor="middle">湾の奥</text>
+<text x="600" y="160" font-size="16" font-weight="bold" fill="#c0392b" text-anchor="middle">F</text>
+<text x="600" y="195" font-size="12" fill="currentColor" text-anchor="middle">直線的な海岸</text>
+<line x1="610" y1="300" x2="610" y2="230" stroke="currentColor" stroke-width="1.5"/>
+<path d="M 605,238 L 610,228 L 615,238" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="700" y1="300" x2="700" y2="230" stroke="currentColor" stroke-width="1.5"/>
+<path d="M 695,238 L 700,228 L 705,238" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="770" y1="300" x2="770" y2="230" stroke="currentColor" stroke-width="1.5"/>
+<path d="M 765,238 L 770,228 L 775,238" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="690" y="320" font-size="13" fill="currentColor" text-anchor="middle">↑ 津波の進む向き</text>
+</svg>

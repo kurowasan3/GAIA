@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 260" width="700" height="260" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="none">
+<defs>
+<pattern id="q-gc20050040-sd" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.9" fill="currentColor"/><circle cx="6.5" cy="6.5" r="0.9" fill="currentColor"/></pattern>
+<pattern id="q-gc20050040-tf" width="12" height="10" patternUnits="userSpaceOnUse"><path d="M2 2 L6 8 L10 2" stroke="currentColor" stroke-width="1"/></pattern>
+
+<clipPath id="q-gc20050040-c0"><rect x="30" y="50" width="140" height="120"/></clipPath>
+<clipPath id="q-gc20050040-c1"><rect x="200" y="50" width="140" height="120"/></clipPath>
+<clipPath id="q-gc20050040-c2"><rect x="370" y="50" width="140" height="120"/></clipPath>
+<clipPath id="q-gc20050040-c3"><rect x="540" y="50" width="140" height="120"/></clipPath>
+</defs>
+<mask id="q-gc20050040-m0" maskUnits="userSpaceOnUse" x="30" y="50" width="140" height="120"><rect x="30" y="50" width="140" height="120" fill="white"/><polygon points="-213.5,-138.7 399.3,375.5 413.5,358.7 -199.3,-155.5" fill="black"/></mask>
+<rect x="30" y="50" width="140" height="120" fill="url(#q-gc20050040-sd)" mask="url(#q-gc20050040-m0)"/>
+<g clip-path="url(#q-gc20050040-c0)"><polygon points="-213.5,-138.7 399.3,375.5 413.5,358.7 -199.3,-155.5" fill="url(#q-gc20050040-tf)" stroke="currentColor" stroke-width="1.4"/></g>
+<rect x="30" y="50" width="140" height="120" stroke="currentColor" stroke-width="1.6"/>
+<text x="30" y="36" fill="currentColor" font-size="16">ア</text>
+<text x="30" y="192" fill="currentColor" font-size="13">左</text>
+<text x="170" y="192" text-anchor="end" fill="currentColor" font-size="13">右</text>
+<mask id="q-gc20050040-m1" maskUnits="userSpaceOnUse" x="200" y="50" width="140" height="120"><rect x="200" y="50" width="140" height="120" fill="white"/><polygon points="-29.3,375.5 583.5,-138.7 569.3,-155.5 -43.5,358.7" fill="black"/></mask>
+<rect x="200" y="50" width="140" height="120" fill="url(#q-gc20050040-sd)" mask="url(#q-gc20050040-m1)"/>
+<g clip-path="url(#q-gc20050040-c1)"><polygon points="-29.3,375.5 583.5,-138.7 569.3,-155.5 -43.5,358.7" fill="url(#q-gc20050040-tf)" stroke="currentColor" stroke-width="1.4"/></g>
+<rect x="200" y="50" width="140" height="120" stroke="currentColor" stroke-width="1.6"/>
+<text x="200" y="36" fill="currentColor" font-size="16">イ</text>
+<text x="200" y="192" fill="currentColor" font-size="13">左</text>
+<text x="340" y="192" text-anchor="end" fill="currentColor" font-size="13">右</text>
+<mask id="q-gc20050040-m2" maskUnits="userSpaceOnUse" x="370" y="50" width="140" height="120"><rect x="370" y="50" width="140" height="120" fill="white"/><polygon points="40.0,121.0 840.0,121.0 840.0,99.0 40.0,99.0" fill="black"/></mask>
+<rect x="370" y="50" width="140" height="120" fill="url(#q-gc20050040-sd)" mask="url(#q-gc20050040-m2)"/>
+<g clip-path="url(#q-gc20050040-c2)"><polygon points="40.0,121.0 840.0,121.0 840.0,99.0 40.0,99.0" fill="url(#q-gc20050040-tf)" stroke="currentColor" stroke-width="1.4"/></g>
+<rect x="370" y="50" width="140" height="120" stroke="currentColor" stroke-width="1.6"/>
+<text x="370" y="36" fill="currentColor" font-size="16">ウ</text>
+<text x="370" y="192" fill="currentColor" font-size="13">左</text>
+<text x="510" y="192" text-anchor="end" fill="currentColor" font-size="13">右</text>
+<mask id="q-gc20050040-m3" maskUnits="userSpaceOnUse" x="540" y="50" width="140" height="120"><rect x="540" y="50" width="140" height="120" fill="white"/><polygon points="599.0,-290.0 599.0,510.0 621.0,510.0 621.0,-290.0" fill="black"/></mask>
+<rect x="540" y="50" width="140" height="120" fill="url(#q-gc20050040-sd)" mask="url(#q-gc20050040-m3)"/>
+<g clip-path="url(#q-gc20050040-c3)"><polygon points="599.0,-290.0 599.0,510.0 621.0,510.0 621.0,-290.0" fill="url(#q-gc20050040-tf)" stroke="currentColor" stroke-width="1.4"/></g>
+<rect x="540" y="50" width="140" height="120" stroke="currentColor" stroke-width="1.6"/>
+<text x="540" y="36" fill="currentColor" font-size="16">エ</text>
+<text x="540" y="192" fill="currentColor" font-size="13">左</text>
+<text x="680" y="192" text-anchor="end" fill="currentColor" font-size="13">右</text>
+<text x="350" y="232" text-anchor="middle" fill="currentColor" font-size="13">（左・右は，崖に向かって立った観察者から見た向き。V 字の模様の層が凝灰岩層）</text>
+</svg>

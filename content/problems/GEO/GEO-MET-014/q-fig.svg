@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 420" width="540" height="420">
+<defs><marker id="q-ar" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M0,1 L11,5 L0,9 z" fill="#1f5fbf"/></marker></defs>
+<rect x="80" y="30" width="420" height="340" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<line x1="80.0" y1="370" x2="80.0" y2="375" stroke="currentColor"/>
+<text x="80.0" y="390" font-size="13" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">200</text>
+<line x1="140.0" y1="370" x2="140.0" y2="375" stroke="currentColor"/>
+<text x="140.0" y="390" font-size="13" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">300</text>
+<line x1="200.0" y1="370" x2="200.0" y2="375" stroke="currentColor"/>
+<text x="200.0" y="390" font-size="13" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">400</text>
+<line x1="260.0" y1="370" x2="260.0" y2="375" stroke="currentColor"/>
+<text x="260.0" y="390" font-size="13" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">500</text>
+<line x1="320.0" y1="370" x2="320.0" y2="375" stroke="currentColor"/>
+<text x="320.0" y="390" font-size="13" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">600</text>
+<line x1="380.0" y1="370" x2="380.0" y2="375" stroke="currentColor"/>
+<text x="380.0" y="390" font-size="13" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">700</text>
+<line x1="440.0" y1="370" x2="440.0" y2="375" stroke="currentColor"/>
+<text x="440.0" y="390" font-size="13" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">800</text>
+<line x1="500.0" y1="370" x2="500.0" y2="375" stroke="currentColor"/>
+<text x="500.0" y="390" font-size="13" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">900</text>
+<line x1="80" y1="370.0" x2="75" y2="370.0" stroke="currentColor"/>
+<text x="72" y="374.0" font-size="13" text-anchor="end" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">0.0</text>
+<line x1="80" y1="302.0" x2="75" y2="302.0" stroke="currentColor"/>
+<text x="72" y="306.0" font-size="13" text-anchor="end" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">0.2</text>
+<line x1="80" y1="234.0" x2="75" y2="234.0" stroke="currentColor"/>
+<text x="72" y="238.0" font-size="13" text-anchor="end" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">0.4</text>
+<line x1="80" y1="166.0" x2="75" y2="166.0" stroke="currentColor"/>
+<text x="72" y="170.0" font-size="13" text-anchor="end" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">0.6</text>
+<line x1="80" y1="98.0" x2="75" y2="98.0" stroke="currentColor"/>
+<text x="72" y="102.0" font-size="13" text-anchor="end" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">0.8</text>
+<line x1="80" y1="30.0" x2="75" y2="30.0" stroke="currentColor"/>
+<text x="72" y="34.0" font-size="13" text-anchor="end" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">1.0</text>
+<text x="290.0" y="412" font-size="14" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">温度（℃）</text>
+<text x="24" y="200.0" font-size="14" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" transform="rotate(-90 24 200.0)">圧力（GPa）</text>
+<line x1="80.0" y1="356.4" x2="260.0" y2="234.0" stroke="currentColor" stroke-width="2"/>
+<line x1="260.0" y1="234.0" x2="428.0" y2="370.0" stroke="currentColor" stroke-width="2"/>
+<line x1="260.0" y1="234.0" x2="500.0" y2="57.2" stroke="currentColor" stroke-width="2"/>
+<text x="152.0" y="115.0" font-size="15" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">らん晶石</text>
+<text x="176.0" y="342.8" font-size="15" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">紅柱石</text>
+<text x="416.0" y="268.0" font-size="15" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">珪線石</text>
+<line x1="200.0" y1="132.0" x2="440.0" y2="132.0" stroke="#1f5fbf" stroke-width="2.2" marker-end="url(#q-ar)"/>
+<circle cx="200.0" cy="132.0" r="3.5" fill="#1f5fbf"/>
+<text x="306.0" y="126.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f5fbf" font-family="Noto Sans CJK JP, sans-serif">a</text>
+<line x1="380.0" y1="81.0" x2="380.0" y2="285.0" stroke="#1f5fbf" stroke-width="2.2" marker-end="url(#q-ar)"/>
+<circle cx="380.0" cy="81.0" r="3.5" fill="#1f5fbf"/>
+<text x="390.0" y="183.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f5fbf" font-family="Noto Sans CJK JP, sans-serif">b</text>
+<line x1="368.0" y1="302.0" x2="212.0" y2="302.0" stroke="#1f5fbf" stroke-width="2.2" marker-end="url(#q-ar)"/>
+<circle cx="368.0" cy="302.0" r="3.5" fill="#1f5fbf"/>
+<text x="290.0" y="292.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f5fbf" font-family="Noto Sans CJK JP, sans-serif">c</text>
+<line x1="188.0" y1="319.0" x2="188.0" y2="166.0" stroke="#1f5fbf" stroke-width="2.2" marker-end="url(#q-ar)"/>
+<circle cx="188.0" cy="319.0" r="3.5" fill="#1f5fbf"/>
+<text x="174.0" y="242.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f5fbf" font-family="Noto Sans CJK JP, sans-serif">d</text>
+</svg>

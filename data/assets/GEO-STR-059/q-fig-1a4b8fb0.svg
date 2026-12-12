@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 600" width="660" height="600">
+<defs><pattern id="q-dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="currentColor"/><circle cx="6" cy="6" r="1.1" fill="currentColor"/></pattern><pattern id="q-hl" width="8" height="6" patternUnits="userSpaceOnUse"><line x1="0" y1="3" x2="8" y2="3" stroke="currentColor" stroke-width="0.8"/></pattern></defs>
+<text x="20" y="28" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">平面図（南北方向の測線）</text>
+<line x1="56.0" y1="70" x2="548.0" y2="70" stroke="currentColor" stroke-width="1.5"/>
+<text x="50.0" y="75" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" text-anchor="end">南</text>
+<text x="554.0" y="75" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">北</text>
+<line x1="224.0" y1="45" x2="224.0" y2="95" stroke="#c0392b" stroke-width="2.5"/>
+<text x="224.0" y="40" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="#c0392b" text-anchor="middle">断層 F（東西方向）</text>
+<circle cx="80.0" cy="70" r="5" fill="currentColor"/>
+<text x="80.0" y="58" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" text-anchor="middle">W1</text>
+<circle cx="272.0" cy="70" r="5" fill="currentColor"/>
+<text x="272.0" y="58" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" text-anchor="middle">W2</text>
+<circle cx="416.0" cy="70" r="5" fill="currentColor"/>
+<text x="416.0" y="58" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" text-anchor="middle">W3</text>
+<circle cx="512.0" cy="70" r="5" fill="currentColor"/>
+<text x="512.0" y="58" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" text-anchor="middle">W4</text>
+<line x1="80.0" y1="105" x2="224.0" y2="105" stroke="currentColor" stroke-width="1"/>
+<line x1="80.0" y1="100" x2="80.0" y2="110" stroke="currentColor" stroke-width="1"/>
+<line x1="224.0" y1="100" x2="224.0" y2="110" stroke="currentColor" stroke-width="1"/>
+<text x="152.0" y="123" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" text-anchor="middle">60 m</text>
+<line x1="224.0" y1="105" x2="272.0" y2="105" stroke="currentColor" stroke-width="1"/>
+<line x1="224.0" y1="100" x2="224.0" y2="110" stroke="currentColor" stroke-width="1"/>
+<line x1="272.0" y1="100" x2="272.0" y2="110" stroke="currentColor" stroke-width="1"/>
+<text x="248.0" y="123" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" text-anchor="middle">20 m</text>
+<line x1="272.0" y1="105" x2="416.0" y2="105" stroke="currentColor" stroke-width="1"/>
+<line x1="272.0" y1="100" x2="272.0" y2="110" stroke="currentColor" stroke-width="1"/>
+<line x1="416.0" y1="100" x2="416.0" y2="110" stroke="currentColor" stroke-width="1"/>
+<text x="344.0" y="123" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" text-anchor="middle">60 m</text>
+<line x1="416.0" y1="105" x2="512.0" y2="105" stroke="currentColor" stroke-width="1"/>
+<line x1="416.0" y1="100" x2="416.0" y2="110" stroke="currentColor" stroke-width="1"/>
+<line x1="512.0" y1="100" x2="512.0" y2="110" stroke="currentColor" stroke-width="1"/>
+<text x="464.0" y="123" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" text-anchor="middle">40 m</text>
+<text x="20" y="145" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">深さ(m)</text>
+<line x1="50" y1="175.0" x2="50" y2="487.0" stroke="currentColor" stroke-width="1"/>
+<line x1="45" y1="175.0" x2="50" y2="175.0" stroke="currentColor"/>
+<text x="42" y="180.0" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" text-anchor="end">0</text>
+<line x1="45" y1="223.0" x2="50" y2="223.0" stroke="currentColor"/>
+<text x="42" y="228.0" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" text-anchor="end">20</text>
+<line x1="45" y1="271.0" x2="50" y2="271.0" stroke="currentColor"/>
+<text x="42" y="276.0" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" text-anchor="end">40</text>
+<line x1="45" y1="319.0" x2="50" y2="319.0" stroke="currentColor"/>
+<text x="42" y="324.0" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" text-anchor="end">60</text>
+<line x1="45" y1="367.0" x2="50" y2="367.0" stroke="currentColor"/>
+<text x="42" y="372.0" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" text-anchor="end">80</text>
+<line x1="45" y1="415.0" x2="50" y2="415.0" stroke="currentColor"/>
+<text x="42" y="420.0" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" text-anchor="end">100</text>
+<line x1="45" y1="463.0" x2="50" y2="463.0" stroke="currentColor"/>
+<text x="42" y="468.0" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" text-anchor="end">120</text>
+<text x="80.0" y="167" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" text-anchor="middle">W1</text>
+<rect x="62.0" y="175.0" width="36" height="120.0" fill="url(#q-dots)" fill-opacity="0.6"/>
+<rect x="62.0" y="295.0" width="36" height="192.0" fill="url(#q-hl)" fill-opacity="0.7"/>
+<rect x="62.0" y="175.0" width="36" height="312.0" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<polyline points="62.0,292.5 66.5,297.5 71.0,292.5 75.5,297.5 80.0,292.5 84.5,297.5 89.0,292.5 93.5,297.5 98.0,292.5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+<line x1="62.0" y1="271.0" x2="98.0" y2="271.0" stroke="#2e8b57" stroke-width="2.2" stroke-dasharray="5,3"/>
+<polyline points="62.0,420.6 68.0,428.6 74.0,420.6 80.0,428.6 86.0,420.6 92.0,428.6 98.0,420.6" fill="none" stroke="#c0392b" stroke-width="2.2"/>
+<text x="104.0" y="300.0" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">50 m</text>
+<text x="104.0" y="276.0" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">40 m</text>
+<text x="104.0" y="429.6" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">104 m</text>
+<text x="272.0" y="167" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" text-anchor="middle">W2</text>
+<rect x="254.0" y="175.0" width="36" height="48.0" fill="url(#q-dots)" fill-opacity="0.6"/>
+<rect x="254.0" y="223.0" width="36" height="264.0" fill="url(#q-hl)" fill-opacity="0.7"/>
+<rect x="254.0" y="175.0" width="36" height="312.0" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<polyline points="254.0,220.5 258.5,225.5 263.0,220.5 267.5,225.5 272.0,220.5 276.5,225.5 281.0,220.5 285.5,225.5 290.0,220.5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+<line x1="254.0" y1="199.0" x2="290.0" y2="199.0" stroke="#2e8b57" stroke-width="2.2" stroke-dasharray="5,3"/>
+<rect x="254.0" y="316.5" width="36" height="5" fill="#1f5fbf"/>
+<text x="296.0" y="228.0" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">20 m</text>
+<text x="296.0" y="204.0" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">10 m</text>
+<text x="296.0" y="324.0" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">60 m</text>
+<text x="416.0" y="167" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" text-anchor="middle">W3</text>
+<rect x="398.0" y="175.0" width="36" height="48.0" fill="url(#q-dots)" fill-opacity="0.6"/>
+<rect x="398.0" y="223.0" width="36" height="264.0" fill="url(#q-hl)" fill-opacity="0.7"/>
+<rect x="398.0" y="175.0" width="36" height="312.0" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<polyline points="398.0,220.5 402.5,225.5 407.0,220.5 411.5,225.5 416.0,220.5 420.5,225.5 425.0,220.5 429.5,225.5 434.0,220.5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+<line x1="398.0" y1="199.0" x2="434.0" y2="199.0" stroke="#2e8b57" stroke-width="2.2" stroke-dasharray="5,3"/>
+<rect x="398.0" y="460.5" width="36" height="5" fill="#1f5fbf"/>
+<text x="440.0" y="228.0" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">20 m</text>
+<text x="440.0" y="204.0" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">10 m</text>
+<text x="440.0" y="468.0" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">120 m</text>
+<rect x="40" y="505.0" width="26" height="16" fill="url(#q-dots)" fill-opacity="0.6" stroke="currentColor"/><text x="72" y="518.0" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">A層（礫岩・砂岩）</text>
+<rect x="210" y="505.0" width="26" height="16" fill="url(#q-hl)" fill-opacity="0.7" stroke="currentColor"/><text x="242" y="518.0" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">B層（泥岩・砂岩）</text>
+<polyline points="380.0,510.5 383.2,515.5 386.5,510.5 389.8,515.5 393.0,510.5 396.2,515.5 399.5,510.5 402.8,515.5 406.0,510.5" fill="none" stroke="currentColor" stroke-width="1.8"/><text x="412" y="518.0" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">不整合面</text>
+<line x1="40" y1="539.0" x2="66" y2="539.0" stroke="#2e8b57" stroke-width="2.2" stroke-dasharray="5,3"/><text x="72" y="544.0" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">火山灰層 K</text>
+<rect x="210" y="536.0" width="26" height="5" fill="#1f5fbf"/><text x="242" y="544.0" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">凝灰岩層 T</text>
+<polyline points="380.0,535.0 384.3,543.0 388.7,535.0 393.0,543.0 397.3,535.0 401.7,543.0 406.0,535.0" fill="none" stroke="#c0392b" stroke-width="2.2"/><text x="412" y="544.0" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">断層面（破砕帯）</text>
+</svg>

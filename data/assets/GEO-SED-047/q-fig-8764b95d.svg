@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 410" width="600" height="410" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="none">
+<rect x="80.0" y="40.0" width="240.0" height="270.0" fill="#1f5fbf" fill-opacity="0.12"/>
+<rect x="416.0" y="40.0" width="144.0" height="180.0" fill="#c0392b" fill-opacity="0.12"/>
+<rect x="80.0" y="310.0" width="480.0" height="30.0" fill="currentColor" fill-opacity="0.15"/>
+<path d="M320.0 40.0 V310.0" stroke="currentColor" stroke-width="1.2"/>
+<path d="M80.0 310.0 H560.0" stroke="currentColor" stroke-width="1.2"/>
+<path d="M416.0 40.0 V220.0 H560.0" stroke="currentColor" stroke-width="1.2"/>
+<rect x="80" y="40" width="480" height="300" stroke="currentColor" stroke-width="1.5"/>
+<line x1="80.0" y1="340" x2="80.0" y2="345" stroke="currentColor"/><text x="80.0" y="361" text-anchor="middle" font-size="13" fill="currentColor">-20</text>
+<line x1="128.0" y1="340" x2="128.0" y2="345" stroke="currentColor"/><text x="128.0" y="361" text-anchor="middle" font-size="13" fill="currentColor">-15</text>
+<line x1="176.0" y1="340" x2="176.0" y2="345" stroke="currentColor"/><text x="176.0" y="361" text-anchor="middle" font-size="13" fill="currentColor">-10</text>
+<line x1="224.0" y1="340" x2="224.0" y2="345" stroke="currentColor"/><text x="224.0" y="361" text-anchor="middle" font-size="13" fill="currentColor">-5</text>
+<line x1="272.0" y1="340" x2="272.0" y2="345" stroke="currentColor"/><text x="272.0" y="361" text-anchor="middle" font-size="13" fill="currentColor">0</text>
+<line x1="320.0" y1="340" x2="320.0" y2="345" stroke="currentColor"/><text x="320.0" y="361" text-anchor="middle" font-size="13" fill="currentColor">5</text>
+<line x1="368.0" y1="340" x2="368.0" y2="345" stroke="currentColor"/><text x="368.0" y="361" text-anchor="middle" font-size="13" fill="currentColor">10</text>
+<line x1="416.0" y1="340" x2="416.0" y2="345" stroke="currentColor"/><text x="416.0" y="361" text-anchor="middle" font-size="13" fill="currentColor">15</text>
+<line x1="464.0" y1="340" x2="464.0" y2="345" stroke="currentColor"/><text x="464.0" y="361" text-anchor="middle" font-size="13" fill="currentColor">20</text>
+<line x1="512.0" y1="340" x2="512.0" y2="345" stroke="currentColor"/><text x="512.0" y="361" text-anchor="middle" font-size="13" fill="currentColor">25</text>
+<line x1="560.0" y1="340" x2="560.0" y2="345" stroke="currentColor"/><text x="560.0" y="361" text-anchor="middle" font-size="13" fill="currentColor">30</text>
+<line x1="75" y1="340.0" x2="80" y2="340.0" stroke="currentColor"/><text x="71" y="345.0" text-anchor="end" font-size="13" fill="currentColor">0</text>
+<line x1="75" y1="280.0" x2="80" y2="280.0" stroke="currentColor"/><text x="71" y="285.0" text-anchor="end" font-size="13" fill="currentColor">500</text>
+<line x1="75" y1="220.0" x2="80" y2="220.0" stroke="currentColor"/><text x="71" y="225.0" text-anchor="end" font-size="13" fill="currentColor">1000</text>
+<line x1="75" y1="160.0" x2="80" y2="160.0" stroke="currentColor"/><text x="71" y="165.0" text-anchor="end" font-size="13" fill="currentColor">1500</text>
+<line x1="75" y1="100.0" x2="80" y2="100.0" stroke="currentColor"/><text x="71" y="105.0" text-anchor="end" font-size="13" fill="currentColor">2000</text>
+<line x1="75" y1="40.0" x2="80" y2="40.0" stroke="currentColor"/><text x="71" y="45.0" text-anchor="end" font-size="13" fill="currentColor">2500</text>
+<text x="320" y="385" text-anchor="middle" font-size="14" fill="currentColor">年平均気温〔℃〕</text>
+<text x="22" y="190" text-anchor="middle" font-size="14" fill="currentColor" transform="rotate(-90 22 190)">年降水量〔mm〕</text>
+<text x="320.0" y="350.0" text-anchor="middle" font-size="12" fill="currentColor"> </text>
+<text x="200.0" y="100" text-anchor="middle" font-size="14" fill="currentColor">物理的風化</text><text x="200.0" y="118" text-anchor="middle" font-size="14" fill="currentColor">（凍結破砕）が強い</text>
+<text x="488.0" y="125" text-anchor="middle" font-size="14" fill="currentColor">化学的風化</text><text x="488.0" y="143" text-anchor="middle" font-size="14" fill="currentColor">が強い</text>
+<text x="388.0" y="270" text-anchor="middle" font-size="14" fill="currentColor">化学的風化が中程度</text>
+<text x="195.2" y="330.6" text-anchor="middle" font-size="13" fill="currentColor">乾燥：風化がおそい</text>
+<circle cx="521.5999999999999" cy="76.0" r="4.5" fill="currentColor"/><text x="529.5999999999999" y="70.0" font-size="15" font-weight="bold" fill="currentColor">A</text>
+<circle cx="214.4" cy="256.0" r="4.5" fill="currentColor"/><text x="222.4" y="250.0" font-size="15" font-weight="bold" fill="currentColor">B</text>
+<circle cx="502.4" cy="325.6" r="4.5" fill="currentColor"/><text x="510.4" y="319.6" font-size="15" font-weight="bold" fill="currentColor">C</text>
+<circle cx="368.0" cy="196.0" r="4.5" fill="currentColor"/><text x="376.0" y="190.0" font-size="15" font-weight="bold" fill="currentColor">D</text>
+</svg>

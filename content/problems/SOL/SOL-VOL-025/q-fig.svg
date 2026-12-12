@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 400" width="620" height="400" role="img"><path d="M40,60 L170,60 Q200,90 240,90 L380,90 Q420,90 450,60 L580,60 L580,180.0 L460,180.0 Q420,135.0 370,135.0 L250,135.0 Q200,135.0 160,180.0 L40,180.0 Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.6"/>
+<text x="110.00" y="155.00" font-size="14" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" >地殻（密度 ρc）</text>
+<text x="110.00" y="240.00" font-size="14" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" >マントル（密度 ρm）</text>
+<rect x="306" y="90" width="8" height="222.0" fill="#c0392b" fill-opacity="0.25" stroke="none"/>
+<line x1="306.00" y1="90.00" x2="306.00" y2="312.00" stroke="currentColor" stroke-width="1.2"/>
+<line x1="314.00" y1="90.00" x2="314.00" y2="312.00" stroke="currentColor" stroke-width="1.2"/>
+<rect x="306" y="120.0" width="8" height="192.0" fill="#c0392b" fill-opacity="0.75"/>
+<line x1="40.00" y1="60.00" x2="580.00" y2="60.00" stroke="currentColor" stroke-width="0.8" stroke-dasharray="5 4" opacity="0.5"/>
+<line x1="160.00" y1="120.00" x2="304.00" y2="120.00" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.5"/>
+<text x="298.00" y="114.00" font-size="14" text-anchor="end" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" >マグマの上端（深さ x）</text>
+<text x="322.00" y="108.00" font-size="14" text-anchor="start" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" >盆地の底（深さ d）</text>
+<rect x="190" y="309.0" width="240" height="6" fill="#c0392b" fill-opacity="0.75"/>
+<text x="182.00" y="317.00" font-size="14" text-anchor="end" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" >マグマ（深さ L）</text>
+<circle cx="310.00" cy="312.00" r="4" fill="currentColor" stroke="none" stroke-width="1.2" />
+<text x="300.00" y="334.00" font-size="15" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" >A</text>
+<circle cx="490.00" cy="312.00" r="4" fill="currentColor" stroke="none" stroke-width="1.2" />
+<text x="490.00" y="334.00" font-size="15" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" >B</text>
+<line x1="490.00" y1="60.00" x2="490.00" y2="312.00" stroke="currentColor" stroke-width="1.0" stroke-dasharray="5 4" opacity="0.5"/>
+<line x1="545.00" y1="120.00" x2="545.00" y2="62.00" stroke="currentColor" stroke-width="1.2"/>
+<polygon points="545.00,62.00 547.34,67.53 542.66,67.53" fill="currentColor"/>
+<line x1="545.00" y1="120.00" x2="545.00" y2="178.00" stroke="currentColor" stroke-width="1.2"/>
+<polygon points="545.00,178.00 542.66,172.47 547.34,172.47" fill="currentColor"/>
+<text x="560.00" y="125.00" font-size="15" text-anchor="start" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" >H</text>
+<text x="60.00" y="50.00" font-size="14" text-anchor="start" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" >高地の地表（深さの基準）</text>
+<text x="310.00" y="392.00" font-size="13" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" >図は模式図で，縮尺は正確ではない</text></svg>

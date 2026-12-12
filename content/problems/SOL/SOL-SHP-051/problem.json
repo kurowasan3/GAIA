@@ -1,0 +1,123 @@
+{
+ "id": "SOL-SHP-051",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-01",
+ "topic": "標高差と地殻の厚さの差からマントルの密度を逆算する",
+ "course": "地学",
+ "level": 1,
+ "minutes": 10,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，アイソスタシーが成り立っている2つの地域 P，Q の地殻とマントルを模式的に示したものである。地震波の観測から，地表からモホ面までの地殻の厚さは P で $33.0\\,\\mathrm{km}$，Q で $49.5\\,\\mathrm{km}$ と求められている。P の標高は $0.3\\,\\mathrm{km}$，Q の標高は $2.8\\,\\mathrm{km}$ である。地殻の密度はどちらも $\\rho_\\mathrm{c}=2.80\\,\\mathrm{g/cm^3}$ で一様とし，マントルの密度 $\\rho_\\mathrm{m}$ も一様とする。"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "2つの地域の標高の差を $\\Delta h$，地殻の厚さの差を $\\Delta t$ とするとき，$\\Delta h$ を $\\Delta t$，$\\rho_\\mathrm{c}$，$\\rho_\\mathrm{m}$ で表せ。"
+     },
+     {
+      "id": "2",
+      "tex": "P，Q のデータから，マントルの密度 $\\rho_\\mathrm{m}$ を有効数字2桁で求めよ。"
+     },
+     {
+      "id": "3",
+      "tex": "同じ地方の地域 R では，地殻の厚さが $42.9\\,\\mathrm{km}$ と求められた。R もアイソスタシーが成り立っているとすると，R の標高は何 $\\mathrm{km}$ と予想されるか。有効数字2桁で答えよ。"
+     },
+     {
+      "id": "4",
+      "tex": "仮にマントルの密度が $3.50\\,\\mathrm{g/cm^3}$ であったとすると，P と Q の標高差 $2.5\\,\\mathrm{km}$ を生じるのに必要な地殻の厚さの差は何 $\\mathrm{km}$ になるか。有効数字2桁で答え，実際の値（$16.5\\,\\mathrm{km}$）と比べて大小を述べよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：標高差と地殻の厚さの差からマントルの密度を逆算する",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$\\Delta h=\\left(1-\\dfrac{\\rho_\\mathrm{c}}{\\rho_\\mathrm{m}}\\right)\\Delta t$"
+   },
+   {
+    "id": "2",
+    "tex": "$\\boldsymbol{3.3\\,\\mathrm{g/cm^3}}$"
+   },
+   {
+    "id": "3",
+    "tex": "$\\boldsymbol{1.8\\,\\mathrm{km}}$"
+   },
+   {
+    "id": "4",
+    "tex": "$\\boldsymbol{13\\,\\mathrm{km}}$（$12.5\\,\\mathrm{km}$）で，実際の $16.5\\,\\mathrm{km}$ より小さい"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} Q の地殻の下面（補償面）で，単位面積あたりの柱の質量が等しい。Q の柱は地殻 $t_\\mathrm{Q}$ だけ，P の柱は地殻 $t_\\mathrm{P}$ の下にマントルが $(h_\\mathrm{P}-t_\\mathrm{P})-(h_\\mathrm{Q}-t_\\mathrm{Q})=\\Delta t-\\Delta h$ だけある。\n\\[ \\rho_\\mathrm{c}t_\\mathrm{Q}=\\rho_\\mathrm{c}t_\\mathrm{P}+\\rho_\\mathrm{m}(\\Delta t-\\Delta h) \\quad\\Rightarrow\\quad \\Delta h=\\left(1-\\frac{\\rho_\\mathrm{c}}{\\rho_\\mathrm{m}}\\right)\\Delta t \\]\n厚い地殻の「余分な厚さ」のうち，$1-\\rho_\\mathrm{c}/\\rho_\\mathrm{m}$ の割合だけが地表に出て標高差になり，残りは根としてマントルに沈む。\n\n\\textbf{(2)} $\\Delta h=2.8-0.3=2.5\\,\\mathrm{km}$，$\\Delta t=49.5-33.0=16.5\\,\\mathrm{km}$ より\n\\[ 1-\\frac{\\rho_\\mathrm{c}}{\\rho_\\mathrm{m}}=\\frac{2.5}{16.5},\\qquad \\rho_\\mathrm{m}=\\frac{2.80}{1-2.5/16.5}=\\frac{2.80\\times16.5}{14.0}=\\boldsymbol{3.3\\,\\mathrm{g/cm^3}} \\]\n\n\\textbf{(3)} P との厚さの差は $42.9-33.0=9.9\\,\\mathrm{km}$ なので，標高差は $9.9\\times\\dfrac{2.5}{16.5}=1.5\\,\\mathrm{km}$。R の標高は $0.3+1.5=\\boldsymbol{1.8\\,\\mathrm{km}}$。\n\n\\textbf{(4)} $\\Delta t=\\dfrac{\\Delta h}{1-\\rho_\\mathrm{c}/\\rho_\\mathrm{m}}=\\dfrac{2.5}{1-2.80/3.50}=\\dfrac{2.5}{0.20}=12.5\\,\\mathrm{km}\\approx\\boldsymbol{13\\,\\mathrm{km}}$。マントルが重いほど，地殻とマントルの密度差が大きくなって少しの根で大きな浮力が得られるので，同じ標高差に必要な地殻の厚さの差は\\textbf{小さく}なる。逆にいえば，観測された厚さの差が大きいことが，マントルの密度を $3.3\\,\\mathrm{g/cm^3}$ 程度に決める手がかりになっている。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "アイソスタシーのもとでは，同じ密度の地殻の厚さの差のうち (1−ρc/ρm) の割合だけが標高差として地表に現れる。地震波で求めた地殻の厚さの差と標高差の比から，逆にマントルの密度を推定でき，その値で別の地域の標高を予想できる。"
+ },
+ "concepts": [
+  "earth-shape",
+  "isostasy",
+  "earthquake-types"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "アイソスタシー",
+  "地殻の厚さ",
+  "モホ面",
+  "マントルの密度",
+  "標高差"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

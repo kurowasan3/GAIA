@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<line x1="80.0" y1="300" x2="80.0" y2="40" stroke="currentColor" opacity="0.2"/>
+<text x="80.0" y="320" fill="currentColor" text-anchor="middle">0</text>
+<line x1="145.7" y1="300" x2="145.7" y2="40" stroke="currentColor" opacity="0.2"/>
+<text x="145.7" y="320" fill="currentColor" text-anchor="middle">10</text>
+<line x1="211.4" y1="300" x2="211.4" y2="40" stroke="currentColor" opacity="0.2"/>
+<text x="211.4" y="320" fill="currentColor" text-anchor="middle">20</text>
+<line x1="277.1" y1="300" x2="277.1" y2="40" stroke="currentColor" opacity="0.2"/>
+<text x="277.1" y="320" fill="currentColor" text-anchor="middle">30</text>
+<line x1="342.9" y1="300" x2="342.9" y2="40" stroke="currentColor" opacity="0.2"/>
+<text x="342.9" y="320" fill="currentColor" text-anchor="middle">40</text>
+<line x1="408.6" y1="300" x2="408.6" y2="40" stroke="currentColor" opacity="0.2"/>
+<text x="408.6" y="320" fill="currentColor" text-anchor="middle">50</text>
+<line x1="474.3" y1="300" x2="474.3" y2="40" stroke="currentColor" opacity="0.2"/>
+<text x="474.3" y="320" fill="currentColor" text-anchor="middle">60</text>
+<line x1="540.0" y1="300" x2="540.0" y2="40" stroke="currentColor" opacity="0.2"/>
+<text x="540.0" y="320" fill="currentColor" text-anchor="middle">70</text>
+<line x1="80" y1="300.0" x2="540" y2="300.0" stroke="currentColor" opacity="0.2"/>
+<text x="72" y="305.0" fill="currentColor" text-anchor="end">0</text>
+<line x1="80" y1="256.7" x2="540" y2="256.7" stroke="currentColor" opacity="0.2"/>
+<text x="72" y="261.7" fill="currentColor" text-anchor="end">2</text>
+<line x1="80" y1="213.3" x2="540" y2="213.3" stroke="currentColor" opacity="0.2"/>
+<text x="72" y="218.3" fill="currentColor" text-anchor="end">4</text>
+<line x1="80" y1="170.0" x2="540" y2="170.0" stroke="currentColor" opacity="0.2"/>
+<text x="72" y="175.0" fill="currentColor" text-anchor="end">6</text>
+<line x1="80" y1="126.7" x2="540" y2="126.7" stroke="currentColor" opacity="0.2"/>
+<text x="72" y="131.7" fill="currentColor" text-anchor="end">8</text>
+<line x1="80" y1="83.3" x2="540" y2="83.3" stroke="currentColor" opacity="0.2"/>
+<text x="72" y="88.3" fill="currentColor" text-anchor="end">10</text>
+<line x1="80" y1="40.0" x2="540" y2="40.0" stroke="currentColor" opacity="0.2"/>
+<text x="72" y="45.0" fill="currentColor" text-anchor="end">12</text>
+<line x1="80" y1="300" x2="540" y2="300" stroke="currentColor" stroke-width="1.5"/>
+<line x1="80" y1="300" x2="80" y2="40" stroke="currentColor" stroke-width="1.5"/>
+<line x1="80.0" y1="268.8" x2="507.1" y2="43.5" stroke="#1f5fbf" stroke-width="2"/>
+<circle cx="80.0" cy="268.8" r="5" fill="currentColor"/>
+<circle cx="106.3" cy="255.2" r="5" fill="currentColor"/>
+<circle cx="185.1" cy="213.3" r="5" fill="currentColor"/>
+<circle cx="316.6" cy="144.4" r="5" fill="currentColor"/>
+<circle cx="500.6" cy="46.5" r="5" fill="currentColor"/>
+<text x="310.0" y="345" fill="currentColor" text-anchor="middle">x² （km²）</text>
+<text x="20" y="26" fill="currentColor">T² （s²）</text>
+<text x="224.6" y="94.2" fill="#1f5fbf">傾き 0.16 s²/km² ＝ 1/v₁²</text>
+<text x="224.6" y="118.0" fill="#1f5fbf">切片 1.44 s² ＝ (2d/v₁)²</text>
+</svg>

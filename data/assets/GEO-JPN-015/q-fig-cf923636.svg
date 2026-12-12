@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 470" width="600" height="470">
+<defs>
+<pattern id="q-pa" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 10 L10 0 M0 0 L10 10" stroke="currentColor" stroke-width="1"/></pattern>
+<pattern id="q-pb" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M2.5 0 V5" stroke="currentColor" stroke-width="1"/></pattern>
+<pattern id="q-pc" width="12" height="6" patternUnits="userSpaceOnUse"><path d="M1 3 H7" stroke="currentColor" stroke-width="1"/></pattern>
+<pattern id="q-pd" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="currentColor"/><circle cx="6" cy="6" r="1.1" fill="currentColor"/></pattern>
+</defs>
+<line x1="110" y1="40.0" x2="110" y2="433.0" stroke="currentColor" stroke-width="1.5"/>
+<line x1="102" y1="50.0" x2="110" y2="50.0" stroke="currentColor" stroke-width="1"/>
+<text x="98" y="55.0" font-size="14" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">80</text>
+<line x1="110" y1="50.0" x2="390" y2="50.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="106" y1="58.4" x2="110" y2="58.4" stroke="currentColor" stroke-width="1"/>
+<line x1="106" y1="66.8" x2="110" y2="66.8" stroke="currentColor" stroke-width="1"/>
+<line x1="106" y1="75.2" x2="110" y2="75.2" stroke="currentColor" stroke-width="1"/>
+<line x1="106" y1="83.6" x2="110" y2="83.6" stroke="currentColor" stroke-width="1"/>
+<line x1="102" y1="92.0" x2="110" y2="92.0" stroke="currentColor" stroke-width="1"/>
+<text x="98" y="97.0" font-size="14" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">90</text>
+<line x1="110" y1="92.0" x2="390" y2="92.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="106" y1="100.4" x2="110" y2="100.4" stroke="currentColor" stroke-width="1"/>
+<line x1="106" y1="108.8" x2="110" y2="108.8" stroke="currentColor" stroke-width="1"/>
+<line x1="106" y1="117.2" x2="110" y2="117.2" stroke="currentColor" stroke-width="1"/>
+<line x1="106" y1="125.6" x2="110" y2="125.6" stroke="currentColor" stroke-width="1"/>
+<line x1="102" y1="134.0" x2="110" y2="134.0" stroke="currentColor" stroke-width="1"/>
+<text x="98" y="139.0" font-size="14" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">100</text>
+<line x1="110" y1="134.0" x2="390" y2="134.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="106" y1="142.4" x2="110" y2="142.4" stroke="currentColor" stroke-width="1"/>
+<line x1="106" y1="150.8" x2="110" y2="150.8" stroke="currentColor" stroke-width="1"/>
+<line x1="106" y1="159.2" x2="110" y2="159.2" stroke="currentColor" stroke-width="1"/>
+<line x1="106" y1="167.6" x2="110" y2="167.6" stroke="currentColor" stroke-width="1"/>
+<line x1="102" y1="176.0" x2="110" y2="176.0" stroke="currentColor" stroke-width="1"/>
+<text x="98" y="181.0" font-size="14" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">110</text>
+<line x1="110" y1="176.0" x2="390" y2="176.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="106" y1="184.4" x2="110" y2="184.4" stroke="currentColor" stroke-width="1"/>
+<line x1="106" y1="192.8" x2="110" y2="192.8" stroke="currentColor" stroke-width="1"/>
+<line x1="106" y1="201.2" x2="110" y2="201.2" stroke="currentColor" stroke-width="1"/>
+<line x1="106" y1="209.6" x2="110" y2="209.6" stroke="currentColor" stroke-width="1"/>
+<line x1="102" y1="218.0" x2="110" y2="218.0" stroke="currentColor" stroke-width="1"/>
+<text x="98" y="223.0" font-size="14" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">120</text>
+<line x1="110" y1="218.0" x2="390" y2="218.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="106" y1="226.4" x2="110" y2="226.4" stroke="currentColor" stroke-width="1"/>
+<line x1="106" y1="234.8" x2="110" y2="234.8" stroke="currentColor" stroke-width="1"/>
+<line x1="106" y1="243.2" x2="110" y2="243.2" stroke="currentColor" stroke-width="1"/>
+<line x1="106" y1="251.6" x2="110" y2="251.6" stroke="currentColor" stroke-width="1"/>
+<line x1="102" y1="260.0" x2="110" y2="260.0" stroke="currentColor" stroke-width="1"/>
+<text x="98" y="265.0" font-size="14" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">130</text>
+<line x1="110" y1="260.0" x2="390" y2="260.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="106" y1="268.4" x2="110" y2="268.4" stroke="currentColor" stroke-width="1"/>
+<line x1="106" y1="276.8" x2="110" y2="276.8" stroke="currentColor" stroke-width="1"/>
+<line x1="106" y1="285.2" x2="110" y2="285.2" stroke="currentColor" stroke-width="1"/>
+<line x1="106" y1="293.6" x2="110" y2="293.6" stroke="currentColor" stroke-width="1"/>
+<line x1="102" y1="302.0" x2="110" y2="302.0" stroke="currentColor" stroke-width="1"/>
+<text x="98" y="307.0" font-size="14" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">140</text>
+<line x1="110" y1="302.0" x2="390" y2="302.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="106" y1="310.4" x2="110" y2="310.4" stroke="currentColor" stroke-width="1"/>
+<line x1="106" y1="318.8" x2="110" y2="318.8" stroke="currentColor" stroke-width="1"/>
+<line x1="106" y1="327.2" x2="110" y2="327.2" stroke="currentColor" stroke-width="1"/>
+<line x1="106" y1="335.6" x2="110" y2="335.6" stroke="currentColor" stroke-width="1"/>
+<line x1="102" y1="344.0" x2="110" y2="344.0" stroke="currentColor" stroke-width="1"/>
+<text x="98" y="349.0" font-size="14" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">150</text>
+<line x1="110" y1="344.0" x2="390" y2="344.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="106" y1="352.4" x2="110" y2="352.4" stroke="currentColor" stroke-width="1"/>
+<line x1="106" y1="360.8" x2="110" y2="360.8" stroke="currentColor" stroke-width="1"/>
+<line x1="106" y1="369.2" x2="110" y2="369.2" stroke="currentColor" stroke-width="1"/>
+<line x1="106" y1="377.6" x2="110" y2="377.6" stroke="currentColor" stroke-width="1"/>
+<line x1="102" y1="386.0" x2="110" y2="386.0" stroke="currentColor" stroke-width="1"/>
+<text x="98" y="391.0" font-size="14" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">160</text>
+<line x1="110" y1="386.0" x2="390" y2="386.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="106" y1="394.4" x2="110" y2="394.4" stroke="currentColor" stroke-width="1"/>
+<line x1="106" y1="402.8" x2="110" y2="402.8" stroke="currentColor" stroke-width="1"/>
+<line x1="106" y1="411.2" x2="110" y2="411.2" stroke="currentColor" stroke-width="1"/>
+<line x1="106" y1="419.6" x2="110" y2="419.6" stroke="currentColor" stroke-width="1"/>
+<line x1="102" y1="428.0" x2="110" y2="428.0" stroke="currentColor" stroke-width="1"/>
+<text x="98" y="433.0" font-size="14" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">170</text>
+<line x1="110" y1="428.0" x2="390" y2="428.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<text x="20" y="24" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">年代（百万年前）</text>
+<text x="175" y="30" font-size="15" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">地点X</text>
+<rect x="150" y="402.8" width="50" height="25.2" fill="url(#q-pa)" stroke="currentColor" stroke-width="1.2"/>
+<rect x="150" y="167.6" width="50" height="235.2" fill="url(#q-pb)" stroke="currentColor" stroke-width="1.2"/>
+<rect x="150" y="142.4" width="50" height="25.2" fill="url(#q-pc)" stroke="currentColor" stroke-width="1.2"/>
+<rect x="150" y="134.0" width="50" height="8.4" fill="url(#q-pd)" stroke="currentColor" stroke-width="1.2"/>
+<text x="260" y="30" font-size="15" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">地点Y</text>
+<rect x="235" y="234.8" width="50" height="16.8" fill="url(#q-pa)" stroke="currentColor" stroke-width="1.2"/>
+<rect x="235" y="108.8" width="50" height="126.0" fill="url(#q-pb)" stroke="currentColor" stroke-width="1.2"/>
+<rect x="235" y="92.0" width="50" height="16.8" fill="url(#q-pc)" stroke="currentColor" stroke-width="1.2"/>
+<rect x="235" y="83.6" width="50" height="8.4" fill="url(#q-pd)" stroke="currentColor" stroke-width="1.2"/>
+<text x="345" y="30" font-size="15" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">地点Z</text>
+<rect x="320" y="117.2" width="50" height="16.8" fill="url(#q-pa)" stroke="currentColor" stroke-width="1.2"/>
+<rect x="320" y="66.8" width="50" height="50.4" fill="url(#q-pb)" stroke="currentColor" stroke-width="1.2"/>
+<rect x="320" y="58.4" width="50" height="8.4" fill="url(#q-pc)" stroke="currentColor" stroke-width="1.2"/>
+<rect x="320" y="50.0" width="50" height="8.4" fill="url(#q-pd)" stroke="currentColor" stroke-width="1.2"/>
+<rect x="410" y="280" width="34" height="24" fill="url(#q-pa)" stroke="currentColor"/>
+<text x="452" y="297" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">岩石種 a</text>
+<rect x="410" y="320" width="34" height="24" fill="url(#q-pb)" stroke="currentColor"/>
+<text x="452" y="337" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">岩石種 b</text>
+<rect x="410" y="360" width="34" height="24" fill="url(#q-pc)" stroke="currentColor"/>
+<text x="452" y="377" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">岩石種 c（珪質泥岩）</text>
+<rect x="410" y="400" width="34" height="24" fill="url(#q-pd)" stroke="currentColor"/>
+<text x="452" y="417" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">岩石種 d</text>
+<text x="300" y="460" font-size="13" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">縦軸は年代を表し，層の厚さとは一致しない</text>
+</svg>

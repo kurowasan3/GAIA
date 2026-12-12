@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540">
+<defs><pattern id="q-dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="currentColor" fill-opacity="0.55"/><circle cx="6" cy="6" r="1.6" fill="currentColor" fill-opacity="0.55"/></pattern><pattern id="q-sand" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="0.9" fill="currentColor" fill-opacity="0.6"/><circle cx="8" cy="7" r="0.9" fill="currentColor" fill-opacity="0.6"/></pattern><pattern id="q-hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="currentColor" stroke-width="1" stroke-opacity="0.45"/></pattern></defs>
+<polygon points="70.0,480.0 70.0,40.0 198.3,40.0 205.7,51.0 213.0,62.0 220.3,73.0 227.7,84.0 235.0,95.0 242.3,106.0 249.7,117.0 257.0,128.0 264.3,139.0 271.7,150.0 279.0,161.0 286.3,172.0 293.7,183.0 301.0,194.0 308.3,205.0 315.7,216.0 323.0,227.0 330.3,238.0 337.7,249.0 345.0,260.0 337.7,271.0 330.3,282.0 323.0,293.0 315.7,304.0 308.3,315.0 301.0,326.0 293.7,337.0 286.3,348.0 279.0,359.0 271.7,370.0 264.3,381.0 257.0,392.0 249.7,403.0 242.3,414.0 235.0,425.0 227.7,436.0 220.3,447.0 213.0,458.0 205.7,469.0 198.3,480.0" fill="url(#q-dots)" stroke="none"/>
+<polygon points="198.3,480.0 205.7,469.0 213.0,458.0 220.3,447.0 227.7,436.0 235.0,425.0 242.3,414.0 249.7,403.0 257.0,392.0 264.3,381.0 271.7,370.0 279.0,359.0 286.3,348.0 293.7,337.0 301.0,326.0 308.3,315.0 315.7,304.0 323.0,293.0 330.3,282.0 337.7,271.0 345.0,260.0 337.7,249.0 330.3,238.0 323.0,227.0 315.7,216.0 308.3,205.0 301.0,194.0 293.7,183.0 286.3,172.0 279.0,161.0 271.7,150.0 264.3,139.0 257.0,128.0 249.7,117.0 242.3,106.0 235.0,95.0 227.7,84.0 220.3,73.0 213.0,62.0 205.7,51.0 198.3,40.0 308.3,40.0 315.7,51.0 323.0,62.0 330.3,73.0 337.7,84.0 345.0,95.0 352.3,106.0 359.7,117.0 367.0,128.0 374.3,139.0 381.7,150.0 389.0,161.0 396.3,172.0 403.7,183.0 411.0,194.0 418.3,205.0 425.7,216.0 433.0,227.0 440.3,238.0 447.7,249.0 455.0,260.0 447.7,271.0 440.3,282.0 433.0,293.0 425.7,304.0 418.3,315.0 411.0,326.0 403.7,337.0 396.3,348.0 389.0,359.0 381.7,370.0 374.3,381.0 367.0,392.0 359.7,403.0 352.3,414.0 345.0,425.0 337.7,436.0 330.3,447.0 323.0,458.0 315.7,469.0 308.3,480.0" fill="url(#q-sand)" stroke="none"/>
+<polygon points="308.3,480.0 315.7,469.0 323.0,458.0 330.3,447.0 337.7,436.0 345.0,425.0 352.3,414.0 359.7,403.0 367.0,392.0 374.3,381.0 381.7,370.0 389.0,359.0 396.3,348.0 403.7,337.0 411.0,326.0 418.3,315.0 425.7,304.0 433.0,293.0 440.3,282.0 447.7,271.0 455.0,260.0 447.7,249.0 440.3,238.0 433.0,227.0 425.7,216.0 418.3,205.0 411.0,194.0 403.7,183.0 396.3,172.0 389.0,161.0 381.7,150.0 374.3,139.0 367.0,128.0 359.7,117.0 352.3,106.0 345.0,95.0 337.7,84.0 330.3,73.0 323.0,62.0 315.7,51.0 308.3,40.0 565.0,40.0 565.0,480.0" fill="url(#q-hatch)" stroke="none"/>
+<line x1="70.0" y1="480.00000000000006" x2="70.0" y2="40.0" stroke="currentColor" stroke-width="0.6" opacity="0.35"/>
+<text x="70.0" y="498.00000000000006" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">0</text>
+<line x1="125.0" y1="480.00000000000006" x2="125.0" y2="40.0" stroke="currentColor" stroke-width="0.6" opacity="0.35"/>
+<text x="125.0" y="498.00000000000006" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">100</text>
+<line x1="180.0" y1="480.00000000000006" x2="180.0" y2="40.0" stroke="currentColor" stroke-width="0.6" opacity="0.35"/>
+<text x="180.0" y="498.00000000000006" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">200</text>
+<line x1="235.0" y1="480.00000000000006" x2="235.0" y2="40.0" stroke="currentColor" stroke-width="0.6" opacity="0.35"/>
+<text x="235.0" y="498.00000000000006" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">300</text>
+<line x1="290.0" y1="480.00000000000006" x2="290.0" y2="40.0" stroke="currentColor" stroke-width="0.6" opacity="0.35"/>
+<text x="290.0" y="498.00000000000006" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">400</text>
+<line x1="345.0" y1="480.00000000000006" x2="345.0" y2="40.0" stroke="currentColor" stroke-width="0.6" opacity="0.35"/>
+<text x="345.0" y="498.00000000000006" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">500</text>
+<line x1="400.0" y1="480.00000000000006" x2="400.0" y2="40.0" stroke="currentColor" stroke-width="0.6" opacity="0.35"/>
+<text x="400.0" y="498.00000000000006" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">600</text>
+<line x1="455.00000000000006" y1="480.00000000000006" x2="455.00000000000006" y2="40.0" stroke="currentColor" stroke-width="0.6" opacity="0.35"/>
+<text x="455.00000000000006" y="498.00000000000006" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">700</text>
+<line x1="510.00000000000006" y1="480.00000000000006" x2="510.00000000000006" y2="40.0" stroke="currentColor" stroke-width="0.6" opacity="0.35"/>
+<text x="510.00000000000006" y="498.00000000000006" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">800</text>
+<line x1="565.0" y1="480.00000000000006" x2="565.0" y2="40.0" stroke="currentColor" stroke-width="0.6" opacity="0.35"/>
+<text x="565.0" y="498.00000000000006" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">900</text>
+<line x1="70.0" y1="480.00000000000006" x2="565.0" y2="480.00000000000006" stroke="currentColor" stroke-width="0.6" opacity="0.35"/>
+<text x="64.0" y="484.00000000000006" text-anchor="end" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">0</text>
+<line x1="70.0" y1="425.00000000000006" x2="565.0" y2="425.00000000000006" stroke="currentColor" stroke-width="0.6" opacity="0.35"/>
+<text x="64.0" y="429.00000000000006" text-anchor="end" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">100</text>
+<line x1="70.0" y1="370.0" x2="565.0" y2="370.0" stroke="currentColor" stroke-width="0.6" opacity="0.35"/>
+<text x="64.0" y="374.0" text-anchor="end" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">200</text>
+<line x1="70.0" y1="315.0" x2="565.0" y2="315.0" stroke="currentColor" stroke-width="0.6" opacity="0.35"/>
+<text x="64.0" y="319.0" text-anchor="end" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">300</text>
+<line x1="70.0" y1="260.0" x2="565.0" y2="260.0" stroke="currentColor" stroke-width="0.6" opacity="0.35"/>
+<text x="64.0" y="264.0" text-anchor="end" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">400</text>
+<line x1="70.0" y1="205.0" x2="565.0" y2="205.0" stroke="currentColor" stroke-width="0.6" opacity="0.35"/>
+<text x="64.0" y="209.0" text-anchor="end" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">500</text>
+<line x1="70.0" y1="150.0" x2="565.0" y2="150.0" stroke="currentColor" stroke-width="0.6" opacity="0.35"/>
+<text x="64.0" y="154.0" text-anchor="end" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">600</text>
+<line x1="70.0" y1="95.0" x2="565.0" y2="95.0" stroke="currentColor" stroke-width="0.6" opacity="0.35"/>
+<text x="64.0" y="99.0" text-anchor="end" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">700</text>
+<line x1="70.0" y1="40.0" x2="565.0" y2="40.0" stroke="currentColor" stroke-width="0.6" opacity="0.35"/>
+<text x="64.0" y="44.0" text-anchor="end" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">800</text>
+<line x1="70.0" y1="260.0" x2="565.0" y2="260.0" stroke="currentColor" stroke-width="1.3" stroke-dasharray="6,4" opacity="0.8"/>
+<rect x="526.0" y="251.0" width="34" height="17" fill="white" fill-opacity="0.9"/><text x="543.0" y="265.0" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">150</text>
+<line x1="70.0" y1="315.0" x2="565.0" y2="315.0" stroke="currentColor" stroke-width="1.3" stroke-dasharray="6,4" opacity="0.8"/>
+<rect x="526.0" y="306.0" width="34" height="17" fill="white" fill-opacity="0.9"/><text x="543.0" y="320.0" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">200</text>
+<line x1="70.0" y1="205.0" x2="565.0" y2="205.0" stroke="currentColor" stroke-width="1.3" stroke-dasharray="6,4" opacity="0.8"/>
+<rect x="526.0" y="196.0" width="34" height="17" fill="white" fill-opacity="0.9"/><text x="543.0" y="210.0" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">200</text>
+<line x1="70.0" y1="370.0" x2="565.0" y2="370.0" stroke="currentColor" stroke-width="1.3" stroke-dasharray="6,4" opacity="0.8"/>
+<rect x="526.0" y="361.0" width="34" height="17" fill="white" fill-opacity="0.9"/><text x="543.0" y="375.0" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">250</text>
+<line x1="70.0" y1="150.0" x2="565.0" y2="150.0" stroke="currentColor" stroke-width="1.3" stroke-dasharray="6,4" opacity="0.8"/>
+<rect x="526.0" y="141.0" width="34" height="17" fill="white" fill-opacity="0.9"/><text x="543.0" y="155.0" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">250</text>
+<line x1="70.0" y1="425.00000000000006" x2="565.0" y2="425.00000000000006" stroke="currentColor" stroke-width="1.3" stroke-dasharray="6,4" opacity="0.8"/>
+<rect x="526.0" y="416.00000000000006" width="34" height="17" fill="white" fill-opacity="0.9"/><text x="543.0" y="430.00000000000006" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">300</text>
+<line x1="70.0" y1="95.0" x2="565.0" y2="95.0" stroke="currentColor" stroke-width="1.3" stroke-dasharray="6,4" opacity="0.8"/>
+<rect x="526.0" y="86.0" width="34" height="17" fill="white" fill-opacity="0.9"/><text x="543.0" y="100.0" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">300</text>
+<line x1="70.0" y1="480.00000000000006" x2="565.0" y2="480.00000000000006" stroke="currentColor" stroke-width="1.3" stroke-dasharray="6,4" opacity="0.8"/>
+<line x1="70.0" y1="40.0" x2="565.0" y2="40.0" stroke="currentColor" stroke-width="1.3" stroke-dasharray="6,4" opacity="0.8"/>
+<polyline points="198.3,480.0 205.7,469.0 213.0,458.0 220.3,447.0 227.7,436.0 235.0,425.0 242.3,414.0 249.7,403.0 257.0,392.0 264.3,381.0 271.7,370.0 279.0,359.0 286.3,348.0 293.7,337.0 301.0,326.0 308.3,315.0 315.7,304.0 323.0,293.0 330.3,282.0 337.7,271.0 345.0,260.0 337.7,249.0 330.3,238.0 323.0,227.0 315.7,216.0 308.3,205.0 301.0,194.0 293.7,183.0 286.3,172.0 279.0,161.0 271.7,150.0 264.3,139.0 257.0,128.0 249.7,117.0 242.3,106.0 235.0,95.0 227.7,84.0 220.3,73.0 213.0,62.0 205.7,51.0 198.3,40.0" fill="none" stroke="currentColor" stroke-width="3"/>
+<polyline points="308.3,480.0 315.7,469.0 323.0,458.0 330.3,447.0 337.7,436.0 345.0,425.0 352.3,414.0 359.7,403.0 367.0,392.0 374.3,381.0 381.7,370.0 389.0,359.0 396.3,348.0 403.7,337.0 411.0,326.0 418.3,315.0 425.7,304.0 433.0,293.0 440.3,282.0 447.7,271.0 455.0,260.0 447.7,249.0 440.3,238.0 433.0,227.0 425.7,216.0 418.3,205.0 411.0,194.0 403.7,183.0 396.3,172.0 389.0,161.0 381.7,150.0 374.3,139.0 367.0,128.0 359.7,117.0 352.3,106.0 345.0,95.0 337.7,84.0 330.3,73.0 323.0,62.0 315.7,51.0 308.3,40.0" fill="none" stroke="currentColor" stroke-width="3"/>
+<rect x="70.0" y="40.0" width="495.0" height="440.00000000000006" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="575" y1="100" x2="575" y2="55" stroke="currentColor" stroke-width="2"/><polygon points="575,48 570,60 580,60" fill="currentColor"/><text x="575" y="118" text-anchor="middle" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">北</text>
+<rect x="615.0" y="160" width="34" height="22" fill="url(#q-dots)" stroke="currentColor"/><text x="659.0" y="176" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">礫岩</text>
+<rect x="615.0" y="196" width="34" height="22" fill="url(#q-sand)" stroke="currentColor"/><text x="659.0" y="212" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">砂岩</text>
+<rect x="615.0" y="232" width="34" height="22" fill="url(#q-hatch)" stroke="currentColor"/><text x="659.0" y="248" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">泥岩</text>
+<line x1="615.0" y1="288" x2="649.0" y2="288" stroke="currentColor" stroke-width="1.3" stroke-dasharray="6,4"/><text x="659.0" y="293" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">等高線</text>
+<line x1="615.0" y1="324" x2="649.0" y2="324" stroke="currentColor" stroke-width="3"/><text x="659.0" y="329" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">地層境界</text>
+<text x="615.0" y="370" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">目盛り・標高の</text><text x="615.0" y="388" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">単位は m</text>
+</svg>

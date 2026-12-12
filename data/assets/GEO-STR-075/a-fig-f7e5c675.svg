@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360">
+<line x1="70.0" y1="85.0" x2="700.0" y2="85.0" stroke="currentColor" stroke-width="2"/>
+<text x="70.0" y="77.0" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">地表（標高 300 m）</text>
+<line x1="280.0" y1="85.0" x2="560.0" y2="295.0" stroke="currentColor" stroke-width="3"/>
+<text x="274.0" y="77.0" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">礫岩／砂岩</text>
+<line x1="420.0" y1="85.0" x2="700.0" y2="295.0" stroke="currentColor" stroke-width="3"/>
+<text x="414.0" y="77.0" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">砂岩／泥岩</text>
+<text x="210.0" y="190.0" text-anchor="middle" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">礫岩</text>
+<text x="448.0" y="162.0" text-anchor="middle" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">砂岩</text>
+<text x="630.0" y="120.0" text-anchor="middle" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">泥岩</text>
+<line x1="420.0" y1="85.0" x2="420.0" y2="190.0" stroke="#1f5fbf" stroke-width="1.8" stroke-dasharray="5,4"/>
+<text x="428.0" y="137.5" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="#1f5fbf">150 m</text>
+<text x="350.0" y="103.0" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="#1f5fbf">200 m</text>
+<text x="314.0" y="99.0" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="#1f5fbf">θ</text>
+<line x1="420.0" y1="85.0" x2="369.6" y2="152.2" stroke="#c0392b" stroke-width="2"/>
+<text x="351.6" y="156.2" text-anchor="end" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="#c0392b">層厚 120 m</text>
+<text x="70.0" y="313.0" text-anchor="middle" font-size="12" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">0</text>
+<text x="140.0" y="313.0" text-anchor="middle" font-size="12" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">100</text>
+<text x="210.0" y="313.0" text-anchor="middle" font-size="12" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">200</text>
+<text x="280.0" y="313.0" text-anchor="middle" font-size="12" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">300</text>
+<text x="350.0" y="313.0" text-anchor="middle" font-size="12" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">400</text>
+<text x="420.0" y="313.0" text-anchor="middle" font-size="12" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">500</text>
+<text x="490.0" y="313.0" text-anchor="middle" font-size="12" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">600</text>
+<text x="560.0" y="313.0" text-anchor="middle" font-size="12" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">700</text>
+<text x="630.0" y="313.0" text-anchor="middle" font-size="12" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">800</text>
+<text x="700.0" y="313.0" text-anchor="middle" font-size="12" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">900</text>
+<line x1="70.0" y1="295.0" x2="700.0" y2="295.0" stroke="currentColor" stroke-width="1" opacity="0.5" stroke-dasharray="4,4"/>
+<text x="64.0" y="299.0" text-anchor="end" font-size="12" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">標高 0 m</text>
+<text x="380" y="345" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">南から 100 m の線に沿う東西断面（西→東，単位 m）</text>
+</svg>

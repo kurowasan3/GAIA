@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="q-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+  </defs>
+  <!-- ground -->
+  <path d="M60,300 L540,300 L500,250 L100,250 z" fill="currentColor" fill-opacity="0.1" stroke-width="1.2"/>
+  <ellipse cx="300" cy="275" rx="120" ry="16" fill="currentColor" fill-opacity="0.15" stroke-width="1.5"/>
+  <text x="300" y="280" text-anchor="middle" fill="currentColor" stroke="none" font-size="13">面積 S の領域</text>
+  <!-- column -->
+  <line x1="180" y1="40" x2="180" y2="275" stroke-dasharray="5 4" stroke-width="1.2"/>
+  <line x1="420" y1="40" x2="420" y2="275" stroke-dasharray="5 4" stroke-width="1.2"/>
+  <!-- boxes -->
+  <ellipse cx="245" cy="110" rx="48" ry="20" stroke-dasharray="3 3" stroke-width="1.5"/>
+  <text x="245" y="115" text-anchor="middle" fill="currentColor" stroke="none">水蒸気</text>
+  <ellipse cx="355" cy="110" rx="40" ry="20" stroke-dasharray="3 3" stroke-width="1.5"/>
+  <text x="355" y="115" text-anchor="middle" fill="currentColor" stroke="none">雲</text>
+  <!-- condensation -->
+  <path d="M260,88 Q300,50 340,88" stroke-width="1.5" marker-end="url(#q-ah)"/>
+  <text x="300" y="56" text-anchor="middle" fill="currentColor" stroke="none" font-size="13">凝結 C</text>
+  <!-- evaporation & precipitation -->
+  <line x1="245" y1="262" x2="245" y2="134" stroke-width="1.5" marker-end="url(#q-ah)"/>
+  <text x="238" y="200" text-anchor="end" fill="currentColor" stroke="none" font-size="13">蒸発 E</text>
+  <line x1="355" y1="134" x2="355" y2="262" stroke-width="1.5" marker-end="url(#q-ah)"/>
+  <text x="362" y="200" fill="currentColor" stroke="none" font-size="13">降水 P</text>
+  <!-- horizontal transports -->
+  <line x1="100" y1="110" x2="194" y2="110" stroke-width="1.5" marker-start="url(#q-ah)" marker-end="url(#q-ah)"/>
+  <text x="20" y="96" fill="currentColor" stroke="none" font-size="13">水蒸気の水平輸送</text>
+  <line x1="406" y1="110" x2="500" y2="110" stroke-width="1.5" marker-start="url(#q-ah)" marker-end="url(#q-ah)"/>
+  <text x="432" y="96" fill="currentColor" stroke="none" font-size="13">雲の水平輸送</text>
+  <text x="80" y="325" fill="currentColor" stroke="none" font-size="13">E，P は領域で平均した1年間の量（m），C は1年間に凝結した水の質量（kg）</text>
+</svg>

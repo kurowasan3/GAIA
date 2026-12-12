@@ -1,0 +1,129 @@
+{
+ "id": "GEO-STR-074",
+ "schema": "gaia.problem/1",
+ "field": "GEO",
+ "unit": "GEO-02",
+ "topic": "水平な不整合面の下の傾いた地層を掘削で貫く深さ",
+ "course": "地学",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，ある地域の地質図である．破線は $50\\,\\mathrm{m}$ 間隔の等高線（数字は標高 $\\mathrm{m}$），太い実線は地層の境界，細い格子線は $50\\,\\mathrm{m}$ 間隔の目盛り線を表す．地層 A・B・C は泥岩・砂岩からなり，A→B→C の順に整合に重なっていて，それぞれの境界面はたがいに平行な平面である．地層 D は礫岩と砂岩からなり，A〜C の上にのっている．地層の逆転や断層はない．地点 X の標高は $300\\,\\mathrm{m}$ である．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "地層 D と地層 A〜C の境界線は，地図上でどのような特徴をもつか．そこから分かる境界面の形と標高，および D と A〜C の関係（地層の重なり方の名称）を答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "地層 A と B の境界面の走向と傾斜を求めよ．傾斜は $5^\\circ$ 単位で答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "地点 X で鉛直に掘削すると，どの地層境界がどの深さで現れるか．地表から近い順に，境界をつくる2つの地層と地表からの深さ（$\\mathrm{m}$）を答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：水平な不整合面の下の傾いた地層を掘削で貫く深さ",
+   "caption": ""
+  },
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "解答図：水平な不整合面の下の傾いた地層を掘削で貫く深さ",
+   "caption": "解答図"
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "境界線は標高 $250\\,\\mathrm{m}$ の等高線と一致する．境界面は\\textbf{標高 250 m の水平な面}で，D は傾いた A〜C を\\textbf{不整合（傾斜不整合）}で覆う．"
+   },
+   {
+    "id": "2",
+    "tex": "走向\\textbf{東西}，傾斜 \\textbf{45°北}"
+   },
+   {
+    "id": "3",
+    "tex": "\\textbf{D と C の境界（不整合面）：50 m，C と B の境界：150 m，B と A の境界：250 m}"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig"
+    },
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} D の分布域の縁の太線は，どこでも標高 $250\\,\\mathrm{m}$ の等高線に重なっている．境界線が等高線と平行になるのは境界面が水平なときなので，D の下面は標高 $250\\,\\mathrm{m}$ の水平面である．一方 A〜C の境界は等高線を横切っていて傾いている．傾いた地層が侵食されたのち，その上に水平に D が堆積したので，D は A〜C を\\textbf{傾斜不整合}で覆う（D が最も新しい）．\n\n\\textbf{(2)} A/B 境界が $150\\,\\mathrm{m}$ の等高線と交わる2点は南から $100\\,\\mathrm{m}$ の線上（東へ $150\\,\\mathrm{m}$ と $250\\,\\mathrm{m}$）に，$200\\,\\mathrm{m}$ の等高線と交わる2点は南から $50\\,\\mathrm{m}$ の線上にある．同じ高さの点を結んだ走向線はどちらも東西方向なので走向は東西．$200\\,\\mathrm{m}$ の走向線のほうが南にあるので面は北へ下がり，水平距離 $50\\,\\mathrm{m}$ で $50\\,\\mathrm{m}$ 下がるから\n\\[ \\tan\\delta=\\frac{50}{50}=1,\\quad \\delta=45^\\circ \\]\nよって\\textbf{走向東西・45°北傾斜}．\n\n\\textbf{(3)} X は南から $200\\,\\mathrm{m}$ の位置にある．\n・D の下面（不整合面）は標高 $250\\,\\mathrm{m}$ → 深さ $300-250=50\\,\\mathrm{m}$．\n・A/B 境界面は南から $100\\,\\mathrm{m}$ で標高 $150\\,\\mathrm{m}$，北へ $1\\,\\mathrm{m}$ ごとに $1\\,\\mathrm{m}$ 下がるので，X の真下では $150-100=50\\,\\mathrm{m}$ → 深さ $250\\,\\mathrm{m}$．\n・B/C 境界面は A/B と平行で，南から $150\\,\\mathrm{m}$ で標高 $200\\,\\mathrm{m}$（青の走向線）．X の真下では $200-50=150\\,\\mathrm{m}$ → 深さ $150\\,\\mathrm{m}$．\n不整合面の高さ $250\\,\\mathrm{m}$ は B/C 境界（$150\\,\\mathrm{m}$）より上なので，X では D のすぐ下に\\textbf{C} がある（地表で D の縁に接している B ではない）．よって上から\\textbf{D/C：50 m，C/B：150 m，B/A：250 m}．\n\n\\textbf{ポイント}：不整合面の下で接する地層は場所によって変わる．不整合面の標高と，傾いた各境界面のその地点での標高を比べて決める．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "地質図で境界線が等高線に一致すれば境界面は水平で，傾いた地層を水平な不整合面が覆っていると読める。傾いた境界面は走向線から走向・傾斜を求め，掘削地点の真下での標高を計算して不整合面の標高と比べると，D の直下の地層と各境界の深さが決まる。"
+ },
+ "concepts": [
+  "stratigraphy",
+  "unconformity",
+  "geologic-structures"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "地質図",
+  "不整合",
+  "走向線",
+  "走向・傾斜",
+  "掘削",
+  "地下の予測"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

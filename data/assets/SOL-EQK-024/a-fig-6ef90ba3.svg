@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 400" width="460" height="400" font-family="Noto Sans CJK JP, sans-serif">
+<circle cx="220" cy="205" r="150" fill="none" stroke="currentColor" opacity="0.5" stroke-dasharray="4 4"/>
+<path d="M220,205 L70,205 A150,150 0 0 1 220,55 Z" fill="#1f5fbf" fill-opacity="0.12"/>
+<path d="M220,205 L370,205 A150,150 0 0 1 220,355 Z" fill="#1f5fbf" fill-opacity="0.12"/>
+<line x1="60" y1="205" x2="380" y2="205" stroke="currentColor" stroke-width="3"/>
+<line x1="220" y1="45" x2="220" y2="365" stroke="currentColor" stroke-dasharray="5 4" opacity="0.5"/>
+<text x="372.0" y="197.0" font-size="14" text-anchor="end" fill="currentColor" >断層</text>
+<defs><marker id="a-ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="currentColor"/></marker><marker id="a-ahr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#c0392b"/></marker></defs>
+<line x1="280" y1="191" x2="190" y2="191" stroke="currentColor" stroke-width="2" marker-end="url(#a-ah)"/>
+<line x1="160" y1="219" x2="250" y2="219" stroke="currentColor" stroke-width="2" marker-end="url(#a-ah)"/>
+<text x="140.0" y="145.0" font-size="15" text-anchor="middle" fill="currentColor" >押し（＋）</text>
+<text x="300.0" y="280.0" font-size="15" text-anchor="middle" fill="currentColor" >押し（＋）</text>
+<text x="300.0" y="145.0" font-size="15" text-anchor="middle" fill="currentColor" >引き（−）</text>
+<text x="140.0" y="280.0" font-size="15" text-anchor="middle" fill="currentColor" >引き（−）</text>
+<line x1="220" y1="205" x2="160.0" y2="101.1" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="5 3"/>
+<line x1="160.0" y1="101.1" x2="145.0" y2="75.1" stroke="#c0392b" stroke-width="2" marker-end="url(#a-ahr)"/>
+<circle cx="160.0" cy="101.1" r="5" fill="#c0392b"/>
+<text x="170.0" y="105.1" font-size="14" text-anchor="start" fill="#c0392b" >観測点 S</text>
+<text x="226.0" y="237.0" font-size="13" text-anchor="start" fill="currentColor" >震央</text>
+<circle cx="220" cy="205" r="4" fill="currentColor"/>
+<text x="202.0" y="135.0" font-size="13" text-anchor="end" fill="currentColor" >30°</text>
+<line x1="410" y1="70" x2="410" y2="30" stroke="currentColor" stroke-width="1.5" marker-end="url(#a-ah)"/>
+<text x="410.0" y="22.0" font-size="14" text-anchor="middle" fill="currentColor" >北</text>
+<text x="14.0" y="390.0" font-size="13" text-anchor="start" fill="currentColor" >青：押し波の象限　矢印：断層の両側の岩盤の動き</text>
+</svg>

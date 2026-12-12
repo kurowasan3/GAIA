@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 300" width="670" height="300" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<rect x="70" y="40" width="230" height="210" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<text x="185.0" y="28.0" font-size="15" text-anchor="middle" fill="currentColor" font-weight="bold">星団 P</text>
+<line x1="65" y1="250.0" x2="70" y2="250.0" stroke="currentColor"/>
+<text x="62.0" y="255.0" font-size="13" text-anchor="end" fill="currentColor" >0.01</text>
+<line x1="65" y1="220.0" x2="70" y2="220.0" stroke="currentColor"/>
+<text x="62.0" y="225.0" font-size="13" text-anchor="end" fill="currentColor" >0.1</text>
+<line x1="65" y1="190.0" x2="70" y2="190.0" stroke="currentColor"/>
+<text x="62.0" y="195.0" font-size="13" text-anchor="end" fill="currentColor" >1</text>
+<line x1="65" y1="160.0" x2="70" y2="160.0" stroke="currentColor"/>
+<text x="62.0" y="165.0" font-size="13" text-anchor="end" fill="currentColor" >10</text>
+<line x1="65" y1="130.0" x2="70" y2="130.0" stroke="currentColor"/>
+<text x="62.0" y="135.0" font-size="13" text-anchor="end" fill="currentColor" >100</text>
+<line x1="65" y1="100.0" x2="70" y2="100.0" stroke="currentColor"/>
+<text x="62.0" y="105.0" font-size="13" text-anchor="end" fill="currentColor" >1000</text>
+<line x1="65" y1="70.0" x2="70" y2="70.0" stroke="currentColor"/>
+<text x="62.0" y="75.0" font-size="13" text-anchor="end" fill="currentColor" >10⁴</text>
+<line x1="65" y1="40.0" x2="70" y2="40.0" stroke="currentColor"/>
+<text x="62.0" y="45.0" font-size="13" text-anchor="end" fill="currentColor" >10⁵</text>
+<line x1="93.9" y1="250" x2="93.9" y2="255" stroke="currentColor"/><text x="93.9" y="270.0" font-size="13" text-anchor="middle" fill="currentColor" >30000</text>
+<line x1="185.0" y1="250" x2="185.0" y2="255" stroke="currentColor"/><text x="185.0" y="270.0" font-size="13" text-anchor="middle" fill="currentColor" >10000</text>
+<line x1="242.5" y1="250" x2="242.5" y2="255" stroke="currentColor"/><text x="242.5" y="270.0" font-size="13" text-anchor="middle" fill="currentColor" >5000</text>
+<line x1="284.9" y1="250" x2="284.9" y2="255" stroke="currentColor"/><text x="284.9" y="270.0" font-size="13" text-anchor="middle" fill="currentColor" >3000</text>
+<text x="185.0" y="290.0" font-size="14" text-anchor="middle" fill="currentColor" >表面温度［K］</text>
+<circle cx="272.0" cy="237.8" r="3.2" fill="currentColor"/>
+<circle cx="266.4" cy="231.4" r="3.2" fill="currentColor"/>
+<circle cx="260.8" cy="225.0" r="3.2" fill="currentColor"/>
+<circle cx="255.3" cy="218.6" r="3.2" fill="currentColor"/>
+<circle cx="249.7" cy="212.3" r="3.2" fill="currentColor"/>
+<circle cx="244.1" cy="205.9" r="3.2" fill="currentColor"/>
+<circle cx="238.5" cy="199.5" r="3.2" fill="currentColor"/>
+<circle cx="233.0" cy="193.2" r="3.2" fill="currentColor"/>
+<circle cx="227.4" cy="186.8" r="3.2" fill="currentColor"/>
+<circle cx="221.8" cy="180.4" r="3.2" fill="currentColor"/>
+<circle cx="216.2" cy="174.1" r="3.2" fill="currentColor"/>
+<circle cx="210.7" cy="167.7" r="3.2" fill="currentColor"/>
+<circle cx="205.1" cy="161.3" r="3.2" fill="currentColor"/>
+<circle cx="199.5" cy="155.0" r="3.2" fill="currentColor"/>
+<circle cx="193.9" cy="148.6" r="3.2" fill="currentColor"/>
+<circle cx="188.4" cy="142.2" r="3.2" fill="currentColor"/>
+<circle cx="182.8" cy="135.8" r="3.2" fill="currentColor"/>
+<circle cx="180.1" cy="132.7" r="3.2" fill="currentColor"/>
+<circle cx="239.2" cy="136.7" r="3.2" fill="currentColor"/>
+<circle cx="244.2" cy="131.4" r="3.2" fill="currentColor"/>
+<circle cx="247.6" cy="126.6" r="3.2" fill="currentColor"/>
+<circle cx="251.2" cy="122.3" r="3.2" fill="currentColor"/>
+<circle cx="255.0" cy="117.6" r="3.2" fill="currentColor"/>
+<circle cx="259.0" cy="112.6" r="3.2" fill="currentColor"/>
+<circle cx="242.5" cy="134.6" r="3.2" fill="currentColor"/>
+<rect x="400" y="40" width="230" height="210" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<text x="515.0" y="28.0" font-size="15" text-anchor="middle" fill="currentColor" font-weight="bold">星団 Q</text>
+<line x1="395" y1="250.0" x2="400" y2="250.0" stroke="currentColor"/>
+<text x="392.0" y="255.0" font-size="13" text-anchor="end" fill="currentColor" >0.01</text>
+<line x1="395" y1="220.0" x2="400" y2="220.0" stroke="currentColor"/>
+<text x="392.0" y="225.0" font-size="13" text-anchor="end" fill="currentColor" >0.1</text>
+<line x1="395" y1="190.0" x2="400" y2="190.0" stroke="currentColor"/>
+<text x="392.0" y="195.0" font-size="13" text-anchor="end" fill="currentColor" >1</text>
+<line x1="395" y1="160.0" x2="400" y2="160.0" stroke="currentColor"/>
+<text x="392.0" y="165.0" font-size="13" text-anchor="end" fill="currentColor" >10</text>
+<line x1="395" y1="130.0" x2="400" y2="130.0" stroke="currentColor"/>
+<text x="392.0" y="135.0" font-size="13" text-anchor="end" fill="currentColor" >100</text>
+<line x1="395" y1="100.0" x2="400" y2="100.0" stroke="currentColor"/>
+<text x="392.0" y="105.0" font-size="13" text-anchor="end" fill="currentColor" >1000</text>
+<line x1="395" y1="70.0" x2="400" y2="70.0" stroke="currentColor"/>
+<text x="392.0" y="75.0" font-size="13" text-anchor="end" fill="currentColor" >10⁴</text>
+<line x1="395" y1="40.0" x2="400" y2="40.0" stroke="currentColor"/>
+<text x="392.0" y="45.0" font-size="13" text-anchor="end" fill="currentColor" >10⁵</text>
+<line x1="423.9" y1="250" x2="423.9" y2="255" stroke="currentColor"/><text x="423.9" y="270.0" font-size="13" text-anchor="middle" fill="currentColor" >30000</text>
+<line x1="515.0" y1="250" x2="515.0" y2="255" stroke="currentColor"/><text x="515.0" y="270.0" font-size="13" text-anchor="middle" fill="currentColor" >10000</text>
+<line x1="572.5" y1="250" x2="572.5" y2="255" stroke="currentColor"/><text x="572.5" y="270.0" font-size="13" text-anchor="middle" fill="currentColor" >5000</text>
+<line x1="614.9" y1="250" x2="614.9" y2="255" stroke="currentColor"/><text x="614.9" y="270.0" font-size="13" text-anchor="middle" fill="currentColor" >3000</text>
+<text x="515.0" y="290.0" font-size="14" text-anchor="middle" fill="currentColor" >表面温度［K］</text>
+<circle cx="602.0" cy="237.8" r="3.2" fill="currentColor"/>
+<circle cx="596.4" cy="231.4" r="3.2" fill="currentColor"/>
+<circle cx="590.8" cy="225.0" r="3.2" fill="currentColor"/>
+<circle cx="585.3" cy="218.6" r="3.2" fill="currentColor"/>
+<circle cx="579.7" cy="212.3" r="3.2" fill="currentColor"/>
+<circle cx="574.1" cy="205.9" r="3.2" fill="currentColor"/>
+<circle cx="568.5" cy="199.5" r="3.2" fill="currentColor"/>
+<circle cx="563.0" cy="193.2" r="3.2" fill="currentColor"/>
+<circle cx="557.4" cy="186.8" r="3.2" fill="currentColor"/>
+<circle cx="551.8" cy="180.4" r="3.2" fill="currentColor"/>
+<circle cx="546.2" cy="174.1" r="3.2" fill="currentColor"/>
+<circle cx="540.7" cy="167.7" r="3.2" fill="currentColor"/>
+<circle cx="535.1" cy="161.3" r="3.2" fill="currentColor"/>
+<circle cx="529.5" cy="155.0" r="3.2" fill="currentColor"/>
+<circle cx="523.9" cy="148.6" r="3.2" fill="currentColor"/>
+<circle cx="518.4" cy="142.2" r="3.2" fill="currentColor"/>
+<circle cx="512.8" cy="135.8" r="3.2" fill="currentColor"/>
+<circle cx="507.2" cy="129.5" r="3.2" fill="currentColor"/>
+<circle cx="501.6" cy="123.1" r="3.2" fill="currentColor"/>
+<circle cx="496.0" cy="116.7" r="3.2" fill="currentColor"/>
+<circle cx="490.5" cy="110.4" r="3.2" fill="currentColor"/>
+<circle cx="484.9" cy="104.0" r="3.2" fill="currentColor"/>
+<circle cx="479.3" cy="97.6" r="3.2" fill="currentColor"/>
+<circle cx="473.7" cy="91.3" r="3.2" fill="currentColor"/>
+<circle cx="468.2" cy="84.9" r="3.2" fill="currentColor"/>
+<circle cx="462.6" cy="78.5" r="3.2" fill="currentColor"/>
+<circle cx="457.0" cy="72.1" r="3.2" fill="currentColor"/>
+<circle cx="455.1" cy="70.0" r="3.2" fill="currentColor"/>
+<text x="22.0" y="145.0" font-size="14" text-anchor="middle" fill="currentColor" transform="rotate(-90 22 145)">光度（太陽 = 1）</text>
+</svg>

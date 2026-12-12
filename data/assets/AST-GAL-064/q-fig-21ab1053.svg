@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 215" width="660" height="215">
+<circle cx="90" cy="110" r="46" fill="currentColor" fill-opacity="0.08"/>
+<circle cx="90" cy="110" r="32" fill="currentColor" fill-opacity="0.1"/>
+<circle cx="90" cy="110" r="18" fill="currentColor" fill-opacity="0.15"/>
+<circle cx="90" cy="110" r="8" fill="currentColor" fill-opacity="0.25"/>
+<ellipse cx="250" cy="110" rx="62.5" ry="25.0" fill="currentColor" fill-opacity="0.08"/>
+<ellipse cx="250" cy="110" rx="43.8" ry="17.5" fill="currentColor" fill-opacity="0.1"/>
+<ellipse cx="250" cy="110" rx="25.0" ry="10.0" fill="currentColor" fill-opacity="0.15"/>
+<ellipse cx="250" cy="110" rx="11.2" ry="4.5" fill="currentColor" fill-opacity="0.25"/>
+<ellipse cx="250" cy="110" rx="62.5" ry="25" fill="none" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<ellipse cx="410" cy="110" rx="70" ry="10" fill="currentColor" fill-opacity="0.12"/>
+<ellipse cx="410" cy="110" rx="22" ry="17" fill="currentColor" fill-opacity="0.15"/>
+<ellipse cx="410" cy="110" rx="10" ry="8" fill="currentColor" fill-opacity="0.2"/>
+<line x1="342" y1="111" x2="478" y2="111" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+<ellipse cx="570" cy="110" rx="50" ry="50" fill="currentColor" fill-opacity="0.05"/>
+<ellipse cx="570" cy="110" rx="30" ry="8" fill="currentColor" fill-opacity="0.2"/>
+<circle cx="570" cy="110" r="9" fill="currentColor" fill-opacity="0.3"/>
+<path d="M 600 110 C 622 106, 620 70, 588 64 C 568 60, 548 64, 536 72" fill="none" stroke="currentColor" stroke-width="5" stroke-opacity="0.45" stroke-linecap="round"/>
+<path d="M 540 110 C 518 114, 520 150, 552 156 C 572 160, 592 156, 604 148" fill="none" stroke="currentColor" stroke-width="5" stroke-opacity="0.45" stroke-linecap="round"/>
+<text x="90" y="200" font-size="16" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">A</text>
+<text x="250" y="200" font-size="16" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">B</text>
+<text x="410" y="200" font-size="16" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">C</text>
+<text x="570" y="200" font-size="16" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">D</text>
+<text x="250" y="76" font-size="13" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">長径：短径＝5：2</text>
+<text x="410" y="80" font-size="13" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">暗い帯</text>
+<line x1="430" y1="84" x2="448" y2="108" stroke="currentColor" opacity="0.5"/>
+</svg>

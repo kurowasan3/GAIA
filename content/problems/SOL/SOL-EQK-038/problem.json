@@ -1,0 +1,131 @@
+{
+ "id": "SOL-EQK-038",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-04",
+ "topic": "ひずみエネルギーと海岸の沈降から見積もる地震の周期",
+ "course": "地学",
+ "level": 3,
+ "minutes": 20,
+ "format": [
+  "calc",
+  "figure"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "沈み込み帯では，沈み込むプレートが上盤側のプレートを引きずり，上盤側のプレートがたわんでひずみエネルギーをためる．プレート境界の長さ $L$，幅 $W$ の長方形の断層面にはたらく引きずりの力 $F$ は，ひずみ $\\varepsilon$ と断層面の面積に比例し，比例定数（剛性率）を $G$ とする．ひずみは，プレート境界での上盤側の沈下量 $d$ と，たわみが及ぶ範囲の長さ $D$ を用いて $\\varepsilon=\\dfrac{d}{D}$ で表される．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "$F$ を $G$，$\\varepsilon$，$L$，$W$ で表せ．"
+     },
+     {
+      "id": "2",
+      "tex": "力が $0$ から $F$ まで一様に増える間に，平均の力 $\\dfrac{F}{2}$ が沈下量 $d$ だけ仕事をし，それが体積 $DLW$ の岩盤にひずみエネルギーとしてたまる．単位体積あたりのひずみエネルギーを $G$ と $\\varepsilon$ で表せ．"
+     },
+     {
+      "id": "3",
+      "tex": "ある大地震で $3.6\\times10^{16}\\,\\mathrm{J}$ の地震波エネルギーが放出された．ひずみエネルギーの $60\\,\\%$ が地震波エネルギーになり，$L=120\\,\\mathrm{km}$，$W=100\\,\\mathrm{km}$，$G=4.0\\times10^{10}\\,\\mathrm{N/m^2}$，限界ひずみ $\\varepsilon=5.0\\times10^{-5}$ であった．$D$ と $d$ を求めよ（有効数字2桁）．"
+     },
+     {
+      "id": "4",
+      "tex": "図は，プレート境界に近い海岸の地点 P と，境界から遠い内陸の地点 Q の高さの差を，繰り返し測量した結果である．P と Q の距離は $25\\,\\mathrm{km}$ である．P の平均の沈下速度は 1 年あたり何 mm か．また，$\\dfrac{\\text{沈下速度}}{\\text{P と Q の距離}}$ を1年あたりのひずみの増加とみなすと，その値はいくらか（有効数字2桁）．"
+     },
+     {
+      "id": "5",
+      "tex": "この地域では 150 年前に大地震が起こり，そのときにたまっていたひずみはすべて解放されたとする．ひずみが限界ひずみ $5.0\\times10^{-5}$ に達するのは，今から約何年後と見積もられるか（有効数字2桁）．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：ひずみエネルギーと海岸の沈降から見積もる地震の周期",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$F=G\\varepsilon LW$"
+   },
+   {
+    "id": "2",
+    "tex": "$\\dfrac{1}{2}G\\varepsilon^2$"
+   },
+   {
+    "id": "3",
+    "tex": "$D=1.0\\times10^{2}\\,\\mathrm{km}$，$d=5.0\\,\\mathrm{m}$"
+   },
+   {
+    "id": "4",
+    "tex": "5.0 mm，$2.0\\times10^{-7}$"
+   },
+   {
+    "id": "5",
+    "tex": "$1.0\\times10^{2}$ 年後"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)}　$F$ は $\\varepsilon$ と面積 $LW$ に比例するので $\\boldsymbol{F=G\\varepsilon LW}$．\n\n\\textbf{(2)}　仕事は $\\dfrac{F}{2}\\times d=\\dfrac12G\\varepsilon LW\\times\\varepsilon D=\\dfrac12G\\varepsilon^2\\,DLW$．体積 $DLW$ で割って，単位体積あたり $\\boldsymbol{\\dfrac12G\\varepsilon^2}$．\n\n\\textbf{(3)}　ひずみエネルギーは $\\dfrac{3.6\\times10^{16}}{0.60}=6.0\\times10^{16}\\,\\mathrm{J}$．単位体積あたり $\\dfrac12\\times4.0\\times10^{10}\\times(5.0\\times10^{-5})^2=50\\,\\mathrm{J/m^3}$ なので\n\\[ D=\\frac{6.0\\times10^{16}}{50\\times1.2\\times10^{5}\\times1.0\\times10^{5}}=1.0\\times10^{5}\\,\\mathrm{m}=\\boldsymbol{1.0\\times10^{2}}\\ \\mathrm{km},\\qquad d=\\varepsilon D=5.0\\times10^{-5}\\times1.0\\times10^{5}=\\boldsymbol{5.0}\\ \\mathrm{m} \\]\n\\textbf{(4)}　図から，P は 30 年間で約 $15\\,\\mathrm{cm}$ 沈下している（季節による上下のゆれは平均してならす）．沈下速度は $\\dfrac{150\\,\\mathrm{mm}}{30\\,\\text{年}}=\\boldsymbol{5.0}\\,\\mathrm{mm}$/年．ひずみの増加は\n\\[ \\frac{5.0\\times10^{-3}\\,\\mathrm{m}}{2.5\\times10^{4}\\,\\mathrm{m}}=\\boldsymbol{2.0\\times10^{-7}}\\ /\\text{年} \\]\n\\textbf{(5)}　限界ひずみに達するまでの時間は，前の地震から $\\dfrac{5.0\\times10^{-5}}{2.0\\times10^{-7}}=250$ 年．すでに 150 年たっているので，残りは $250-150=\\boldsymbol{1.0\\times10^{2}}$ 年．海岸の地点が一定の速さで沈み続けていることは，上盤側のプレートが引きずり込まれてひずみをため続けている証拠で，その速さから次の地震までの時間を見積もることができる（実際の限界ひずみには幅があるので，見積もりにも幅がある）．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "引きずりの力がした仕事が上盤プレートにひずみエネルギー（単位体積あたり Gε²/2）としてたまり，地震で解放される．海岸の地点が一定の速さで沈降するデータからひずみの増加速度がわかり，限界ひずみに達するまでの時間を見積もれる．"
+ },
+ "concepts": [
+  "seismic-waves",
+  "plate-boundaries",
+  "earthquake-types"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "プレート境界地震",
+  "ひずみエネルギー",
+  "地殻変動",
+  "沈降",
+  "地震の周期"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

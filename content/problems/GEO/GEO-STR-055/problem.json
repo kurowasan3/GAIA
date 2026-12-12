@@ -1,0 +1,136 @@
+{
+ "id": "GEO-STR-055",
+ "schema": "gaia.problem/1",
+ "field": "GEO",
+ "unit": "GEO-02",
+ "topic": "走向・傾斜から断層の落差を求める",
+ "course": "地学",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc",
+  "figure"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，東西にのびる沢に沿った地形の断面（縦横の縮尺は同じ）である．この地域には，下位の石灰岩層と上位の砂岩層が整合に重なって分布し，地層の逆転はない．地点 P（標高 $300\\,\\mathrm{m}$）と地点 R（標高 $340\\,\\mathrm{m}$）では，石灰岩層と砂岩層の境界面が地表に現れている．境界面の走向・傾斜は，P でも R でも NS，$45^\\circ\\mathrm{E}$ であった．P と R の間の地点 Q（標高 $320\\,\\mathrm{m}$）を，走向 NS で鉛直な断層 f が通っている．P から Q までの水平距離は $120\\,\\mathrm{m}$，Q から R までは $60\\,\\mathrm{m}$ である．断層の両側で境界面は平面とし，断層は境界面を上下にずらしただけ（横ずれなし）とする．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "断層 f の西側のブロックで，断層面の位置（Q の真下）での境界面の標高を求めよ．"
+     },
+     {
+      "id": "2",
+      "tex": "断層 f の東側のブロックで，断層面の位置での境界面の標高を求めよ．"
+     },
+     {
+      "id": "3",
+      "tex": "断層 f の落差を求め，東側と西側のどちらが上がったかを答えよ．"
+     },
+     {
+      "id": "4",
+      "tex": "地点 Q の断層のすぐ西側と，すぐ東側の地表に分布する地層を，それぞれ「石灰岩層」「砂岩層」から選べ．また，この結果から，地表で断層をはさんで古い地層が出ているのは上がった側か下がった側かを答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：走向・傾斜から断層の落差を求める",
+   "caption": ""
+  },
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "解答図：走向・傾斜から断層の落差を求める",
+   "caption": "解答図"
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$180\\,\\mathrm{m}$"
+   },
+   {
+    "id": "2",
+    "tex": "$400\\,\\mathrm{m}$"
+   },
+   {
+    "id": "3",
+    "tex": "落差 $220\\,\\mathrm{m}$，東側が上がった"
+   },
+   {
+    "id": "4",
+    "tex": "西側：砂岩層，東側：石灰岩層．古い地層が出ているのは上がった側"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig"
+    },
+    {
+     "type": "text",
+     "tex": "\\textbf{考え方}　傾斜 $45^\\circ$ の面は，傾斜の向きに水平に $1\\,\\mathrm{m}$ 進むと $1\\,\\mathrm{m}$ 低くなる．走向が NS なので，東西方向の断面では見かけの傾斜も $45^\\circ$ のままである．\n\n(1) 西側ブロックの境界面は P（標高 $300\\,\\mathrm{m}$）を通り，東へ $45^\\circ$ 傾く．P から東へ $120\\,\\mathrm{m}$ の断層面では\n\\[ 300-120\\tan45^\\circ=180\\ \\mathrm{m} \\]\nよって $\\boldsymbol{180\\,\\mathrm{m}}$．\n\n(2) 東側ブロックの境界面は R（標高 $340\\,\\mathrm{m}$）を通る．断層面は R の西 $60\\,\\mathrm{m}$ にあり，西へ行くほど面は高くなるので\n\\[ 340+60\\tan45^\\circ=400\\ \\mathrm{m} \\]\nよって $\\boldsymbol{400\\,\\mathrm{m}}$（地表より上にあたり，侵食で失われている）．\n\n(3) 同じ境界面が，断層面上で東側 $400\\,\\mathrm{m}$，西側 $180\\,\\mathrm{m}$ にあるので，落差は $400-180=\\boldsymbol{220\\,\\mathrm{m}}$，\\textbf{東側が上がった}（西側が下がった）．\n\n(4) Q の地表の標高は $320\\,\\mathrm{m}$．西側では境界面（$180\\,\\mathrm{m}$）より地表が上にあるので，地表は上位の\\textbf{砂岩層}．東側では境界面（$400\\,\\mathrm{m}$）より地表が下にあるので，地表は下位の\\textbf{石灰岩層}．上がった側は，より深い（古い）地層が侵食で地表に出てくる．つまり地表で断層の両側を比べると，\\textbf{古い地層が出ている側が上がった側}である．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "傾斜した境界面を断層の両側でそれぞれ断層面まで延長し，同じ面の高さの差から落差を求める．上がった側には侵食によって古い地層が地表に現れる．"
+ },
+ "concepts": [
+  "stratigraphy",
+  "faults",
+  "geologic-structures"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "走向・傾斜",
+  "断層",
+  "落差",
+  "地質断面図",
+  "ルートマップ"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

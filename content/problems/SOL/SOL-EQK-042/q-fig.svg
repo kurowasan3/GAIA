@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="Noto Sans CJK JP, sans-serif">
+<line x1="40" y1="80" x2="740" y2="80" stroke="#1f5fbf" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="735" y="72" font-size="14" text-anchor="end" fill="#1f5fbf">海面</text>
+<polygon points="40,60 150,62 220,85 470,150 380,185 280,240 180,310 120,360 40,360" fill="currentColor" fill-opacity="0.08" stroke="none"/>
+<polyline points="40,60 150,62 220,85 470,150" fill="none" stroke="currentColor" stroke-width="1.6"/>
+<polygon points="470,150 520,135 600,122 670,126 740,130 740,200 670,196 600,192 520,205 450,240 360,295 270,360 240,385 120,360 180,310 280,240 380,185" fill="currentColor" fill-opacity="0.2" stroke="none"/>
+<polyline points="470,150 520,135 600,122 670,126 740,130" fill="none" stroke="currentColor" stroke-width="1.6"/>
+<polyline points="470,150 380,185 280,240 180,310 120,360" fill="none" stroke="currentColor" stroke-width="1.6"/>
+<polyline points="740,200 670,196 600,192 520,205 450,240 360,295 270,360 240,385" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<text x="80" y="120" font-size="15" fill="currentColor">陸側のプレート</text>
+<text x="660" y="158" font-size="15" text-anchor="middle" fill="currentColor">海洋プレート</text>
+<text x="470" y="128" font-size="14" text-anchor="middle" fill="currentColor">海溝</text>
+<line x1="470" y1="132" x2="470" y2="146" stroke="currentColor" stroke-width="1"/>
+<defs><marker id="q-ah" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="currentColor"/></marker></defs>
+<line x1="730" y1="180" x2="650" y2="180" stroke="currentColor" stroke-width="2" marker-end="url(#q-ah)"/>
+<text x="690" y="222" font-size="13" text-anchor="middle" fill="currentColor">8.0 cm/年</text>
+<circle cx="330" cy="212" r="7" fill="#c0392b"/>
+<text x="318" y="200" font-size="16" font-weight="bold" text-anchor="end" fill="#c0392b">X</text>
+<circle cx="585" cy="142" r="7" fill="#c0392b"/>
+<text x="585" y="112" font-size="16" font-weight="bold" text-anchor="middle" fill="#c0392b">Y</text>
+<text x="40" y="392" font-size="13" fill="currentColor" opacity="0.8">（左が西・右が東，縦方向は誇張している）</text>
+</svg>

@@ -1,0 +1,123 @@
+{
+ "id": "AST-SUN-015",
+ "schema": "gaia.problem/1",
+ "field": "AST",
+ "unit": "AST-04",
+ "topic": "ドップラー効果で太陽の自転を測る",
+ "course": "地学",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "figure",
+  "calc",
+  "written"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "太陽が南中するころ，太陽の円盤の中央と，赤道の両端（縁 K，縁 L）で，本来の波長 $\\lambda=525\\,\\mathrm{nm}$ の吸収線を観測した。図は，本来の波長からのずれ $\\Delta\\lambda$ と吸収線の形を重ねたものである。視線速度（遠ざかる向きを正）を $v$，光速を $c=3.0\\times10^{5}\\,\\mathrm{km/s}$ とすると $\\dfrac{\\Delta\\lambda}{\\lambda}=\\dfrac{v}{c}$ が成り立つ。太陽の自転以外の効果は無視できるとする。"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "縁 K の吸収線のずれから，縁 K の自転速度（視線速度の大きさ）を求めよ（有効数字2桁）。"
+     },
+     {
+      "id": "2",
+      "tex": "太陽半径を $7.0\\times10^{5}\\,\\mathrm{km}$，1 日を $8.64\\times10^{4}$ 秒として，太陽の自転周期を求めよ（有効数字2桁）。"
+     },
+     {
+      "id": "3",
+      "tex": "縁 K は地球から見て東・西のどちらの縁か。太陽の黒点が東から西へ移動していくことをもとに答えよ。"
+     },
+     {
+      "id": "4",
+      "tex": "同じ観測を夕方（太陽が西の地平線に近いとき）に行うと，3本の吸収線はすべて同じ向きに少しずれていた。どちらの向きにずれたか。理由とともに述べよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：ドップラー効果で太陽の自転を測る",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$2.0\\,\\mathrm{km/s}$"
+   },
+   {
+    "id": "2",
+    "tex": "$25$ 日"
+   },
+   {
+    "id": "3",
+    "tex": "東の縁"
+   },
+   {
+    "id": "4",
+    "tex": "長い波長の側（$\\Delta\\lambda$ が正の向き）。夕方には，地球の自転によって観測者は東向きに運ばれ，西にある太陽から遠ざかるので，ドップラー効果で波長が長くなる。"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 縁 K の吸収線は $\\Delta\\lambda=-0.0035\\,\\mathrm{nm}$ にある。$|v|=c\\dfrac{|\\Delta\\lambda|}{\\lambda}=3.0\\times10^{5}\\times\\dfrac{0.0035}{525}=$ $\\boldsymbol{2.0\\,\\mathrm{km/s}}$（近づいている）。\n\n\\textbf{(2)} 赤道の1周 $2\\pi\\times7.0\\times10^{5}\\,\\mathrm{km}$ を 2.0 km/s で回るので，\n\\[ P=\\frac{2\\pi\\times7.0\\times10^{5}}{2.0}=2.2\\times10^{6}\\,\\mathrm{s}=\\frac{2.2\\times10^{6}}{8.64\\times10^{4}}\\fallingdotseq25.4\\ \\text{日} \\]\nよって \\textbf{25 日}。中央の線はずれていないので，中央は視線に垂直に動いている。\n\n\\textbf{(3)} 黒点は東の縁に現れて西の縁へ動く。つまり東の縁の表面は地球に近づき，西の縁は遠ざかる。縁 K は青い側（短い波長）にずれていて近づいているので \\textbf{東の縁}。\n\n\\textbf{(4)} 地球は西から東へ自転しているので，観測者は東向きに動いている。夕方，太陽は西の地平線近くにあり，観測者は太陽からほぼまっすぐ遠ざかる向きに動いている。そのため3本の線はすべて \\textbf{長い波長の側} にずれる（朝なら逆に短い波長の側）。北緯 35° では自転の速さは約 0.38 km/s で，$525\\times\\dfrac{0.38}{3.0\\times10^{5}}\\fallingdotseq7\\times10^{-4}\\,\\mathrm{nm}$ 程度のずれになる。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "太陽の両縁の吸収線のドップラーずれから自転速度と周期を求める。近づく縁（青方偏移）が東の縁であることを黒点の動きと結びつけ，観測者自身の自転運動による全体のずれも向きで判断する。"
+ },
+ "concepts": [
+  "sun"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "ドップラー効果",
+  "太陽の自転",
+  "吸収線",
+  "黒点",
+  "地球の自転",
+  "図の読み取り"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

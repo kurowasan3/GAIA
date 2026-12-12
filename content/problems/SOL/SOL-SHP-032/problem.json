@@ -41,7 +41,17 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "解答図：氷床の融解後の隆起と海面上昇の差し引き",
+   "caption": "解答図"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -67,6 +77,10 @@
    "id": "main",
    "kind": "main",
    "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig"
+    },
     {
      "type": "text",
      "tex": "\\textbf{(1)} 補償面より上の柱の重さが変わらないように，取り除かれた氷の質量の分だけマントルが流れこんで地殻が持ち上がる。隆起量を $x$ とすると\n\\[ 0.90\\times2.2\\,\\mathrm{km} = 3.3\\times x \\quad\\Rightarrow\\quad x=0.60\\,\\mathrm{km}=\\boldsymbol{6.0\\times10^{2}\\,\\mathrm{m}} \\]\n\n\\textbf{(2)} 融けた水の体積は $2.4\\times10^{7}\\times0.90=2.16\\times10^{7}\\,\\mathrm{km^3}$。海洋の面積で割ると\n\\[ \\frac{2.16\\times10^{7}}{3.6\\times10^{8}}=0.060\\,\\mathrm{km}=\\boldsymbol{60\\,\\mathrm{m}} \\]\n氷のまま体積を割ると 67 m となり大きすぎる（密度の換算を忘れない）。\n\n\\textbf{(3)} 標高は「岩盤の表面の高さ − 海面の高さ」なので，変化は隆起量から海面上昇量を引いたものになる。\n\\[ 600-60=540\\,\\mathrm{m} \\]\nよって \\textbf{$5.4\\times10^{2}\\,\\mathrm{m}$ 上がる}。\n\n\\textbf{(4)} 地殻が動かない海岸では，海面だけが上がるので標高は \\textbf{60 m 下がり}，低地や谷が海に沈む。一方，氷床が融けた地域では荷重がなくなって地殻が隆起し（後氷期の隆起），その量（数百 m）が海面上昇（数十 m）を上回る。このため相対的に陸が海から抜け出し，\\textbf{かつての海岸線が現在の海面より高い所に残る}。スカンジナビア半島やカナダのハドソン湾周辺では，現在も隆起が続いている。\\hfill$\\square$"

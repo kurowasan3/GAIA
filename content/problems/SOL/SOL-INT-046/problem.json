@@ -1,0 +1,123 @@
+{
+ "id": "SOL-INT-046",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-02",
+ "topic": "かんらん石の相転移の深さと沈み込むプレートでの境界のずれ",
+ "course": "地学",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "化学組成 $\\ce{Mg2SiO4}$ の鉱物は，温度・圧力によって結晶構造の異なる2つの鉱物 P（密度 $3.2\\,\\mathrm{g/cm^3}$）と Q（密度 $3.5\\,\\mathrm{g/cm^3}$）のどちらかになる．図は P と Q が安定な温度・圧力の領域 A，B を示したもので，境界は $0\\,^\\circ\\mathrm{C}$ で $10.0\\,\\mathrm{GPa}$，$2000\\,^\\circ\\mathrm{C}$ で $15.0\\,\\mathrm{GPa}$ を結ぶ直線である．地殻の密度を $2.8\\,\\mathrm{g/cm^3}$，厚さを $35\\,\\mathrm{km}$，その下のマントルの密度を $3.3\\,\\mathrm{g/cm^3}$，重力加速度を $9.8\\,\\mathrm{m/s^2}$（深さによらない）とする．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "領域 A，B で安定な鉱物は P，Q のどちらか．理由とともに答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "マントルの温度が $1200\\,^\\circ\\mathrm{C}$ のとき，B の鉱物が安定になる深さを有効数字2桁で求めよ．"
+     },
+     {
+      "id": "3",
+      "tex": "沈み込むプレートの内部は周囲より低温で，同じ深さで $700\\,^\\circ\\mathrm{C}$ であった．プレートの内部で B の鉱物が安定になる深さを有効数字2桁で求め，周囲のマントルと比べて境界が浅くなるか深くなるかを答えよ．"
+     },
+     {
+      "id": "4",
+      "tex": "(3) の結果は，沈み込むプレートが沈み続けるはたらきを強めるか弱めるか．理由とともに答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：かんらん石の相転移の深さと沈み込むプレートでの境界のずれ",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "A が P，B が Q．同じ組成なら高い圧力のもとでは体積の小さい（密度の大きい）鉱物が安定になるから．"
+   },
+   {
+    "id": "2",
+    "tex": "約 $4.1\\times10^{2}\\,\\mathrm{km}$"
+   },
+   {
+    "id": "3",
+    "tex": "約 $3.7\\times10^{2}\\,\\mathrm{km}$，周囲より浅くなる"
+   },
+   {
+    "id": "4",
+    "tex": "強める．プレート内部では周囲より浅い所から密度の大きい Q に変わるので，その深さの範囲でプレートが周囲のマントルより重くなり，下向きに引く力が加わるから．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 圧力が高い領域 B では，同じ質量でより体積の小さい（密度の大きい）構造が安定．よって \\textbf{A＝P（密度 3.2），B＝Q（密度 3.5）}．\n\\textbf{(2)} $1200\\,^\\circ\\mathrm{C}$ の境界の圧力は $10.0+0.0025\\times1200=13.0\\,\\mathrm{GPa}$．地殻の底の圧力は $\\rho g h=2800\\times9.8\\times35\\times10^{3}=0.96\\,\\mathrm{GPa}$．残り $12.04\\,\\mathrm{GPa}$ をマントルで $3300\\times9.8$ で割ると $372\\,\\mathrm{km}$．深さは $35+372=407\\,\\mathrm{km}\\approx\\boldsymbol{4.1\\times10^{2}\\,\\mathrm{km}}$（実際の地震波速度の不連続面「約 410 km」に対応）．\n\\textbf{(3)} $700\\,^\\circ\\mathrm{C}$ では $10.0+0.0025\\times700=11.75\\,\\mathrm{GPa}$，深さ $35+(11.75-0.96)\\times10^{9}/(3300\\times9.8)/10^{3}=369\\,\\mathrm{km}\\approx\\boldsymbol{3.7\\times10^{2}\\,\\mathrm{km}}$．境界の傾きが正なので，低温ほど低い圧力で変わり，\\textbf{境界は浅くなる}．\n\\textbf{(4)} 深さ約 $370\\sim410\\,\\mathrm{km}$ の範囲では，プレートは密度 3.5 の Q，周囲は密度 3.2 の P なので，プレートが重く\\textbf{沈み込みを強める}．（逆に周囲より高温のプルームでは境界が深くなる．）\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "同じ組成の鉱物では密度の大きい構造が高圧側で安定であり，相境界の圧力を地殻とマントルの重さで深さに換算すると相転移の深さが求まる．境界の圧力が温度とともに高くなるので，低温の沈み込むプレート内では転移が浅くなり，重くなったプレートが沈み込みを強める．"
+ },
+ "concepts": [
+  "earth-interior",
+  "plate-boundaries",
+  "rock-forming-minerals"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "相転移",
+  "かんらん石",
+  "マントル遷移層",
+  "沈み込むプレート",
+  "圧力と深さ"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

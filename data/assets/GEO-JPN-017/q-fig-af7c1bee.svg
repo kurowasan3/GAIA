@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="none" stroke="currentColor">
+<line x1="60" y1="80" x2="740" y2="80" stroke="#1f5fbf" stroke-width="1.5"/>
+<text x="735" y="72" text-anchor="end" fill="#1f5fbf" stroke="none">海面</text>
+<polygon points="60,110.0 660,240.0 60,360.0" fill="currentColor" fill-opacity="0.08" stroke="none"/>
+<line x1="60" y1="110.0" x2="660" y2="240.0" stroke-width="2"/>
+<line x1="660" y1="240" x2="740" y2="232" stroke-width="2"/>
+<line x1="60" y1="360.0" x2="660" y2="240" stroke-width="2.5"/>
+<line x1="60" y1="415.0" x2="740" y2="287" stroke-width="1.5"/>
+<polygon points="60,360.0 660,240 740,232 740,287 60,415.0" fill="currentColor" fill-opacity="0.18" stroke="none"/>
+<text x="430" y="318" fill="currentColor" stroke="none">海洋プレート</text>
+<path d="M660,290 L570,308" stroke-width="2"/><path d="M579,300 L568,308 L581,314" stroke-width="2"/>
+<line x1="230" y1="146.8" x2="60.0" y2="248.8" stroke-width="2" stroke="#c0392b"/>
+<line x1="380" y1="179.3" x2="88.3" y2="354.3" stroke-width="2" stroke="#c0392b"/>
+<line x1="520" y1="209.7" x2="374.2" y2="297.2" stroke-width="2" stroke="#c0392b"/>
+<text x="110" y="165" text-anchor="middle" fill="currentColor" stroke="none" font-size="16">A</text>
+<text x="250" y="225" text-anchor="middle" fill="currentColor" stroke="none" font-size="16">B</text>
+<text x="420" y="245" text-anchor="middle" fill="currentColor" stroke="none" font-size="16">C</text>
+<text x="585" y="247" text-anchor="middle" fill="currentColor" stroke="none" font-size="16">D</text>
+<line x1="660" y1="240" x2="660" y2="205" opacity="0.5" stroke-dasharray="3 3"/>
+<text x="660" y="200" text-anchor="middle" fill="currentColor" stroke="none">海溝</text>
+<line x1="150" y1="104.5" x2="150" y2="342.0" stroke="#2e8b57" stroke-width="3" stroke-dasharray="6 3"/>
+<text x="150" y="99.5" text-anchor="middle" fill="#2e8b57" stroke="none">掘削 X</text>
+<text x="64" y="40" fill="currentColor" stroke="none">← 陸側</text>
+<text x="736" y="40" text-anchor="end" fill="currentColor" stroke="none">海側 →</text>
+<text x="70" y="455" fill="currentColor" stroke="none" font-size="13">赤線：岩体 A〜D の境界の断層　（縦方向を誇張した模式図）</text>
+</svg>

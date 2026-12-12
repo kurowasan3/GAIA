@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 640 360" width="640" height="360" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<text x="20" y="30">八面体を4個の O を通る正方形で切った断面</text>
+<circle cx="110" cy="120" r="60" fill="#c0392b" fill-opacity="0.12" stroke="#c0392b"/>
+<circle cx="230" cy="120" r="60" fill="#c0392b" fill-opacity="0.12" stroke="#c0392b"/>
+<circle cx="230" cy="240" r="60" fill="#c0392b" fill-opacity="0.12" stroke="#c0392b"/>
+<circle cx="110" cy="240" r="60" fill="#c0392b" fill-opacity="0.12" stroke="#c0392b"/>
+<circle cx="170" cy="180" r="24.9" fill="#1f5fbf" fill-opacity="0.35" stroke="#1f5fbf"/>
+<line x1="110" y1="120" x2="230" y2="240" stroke="currentColor" stroke-dasharray="5 4" opacity="0.5"/>
+<line x1="110" y1="314" x2="230" y2="314" stroke="currentColor"/><text x="170" y="332" text-anchor="middle">1辺 2R</text>
+<text x="330" y="80">対角線の半分 ＝ √2 R</text><text x="330" y="106">すきまの半径 ＝ √2 R − R ＝ 0.41R</text><text x="330" y="150">四面体：中心から頂点 ＝ (√6/2) R</text><text x="330" y="176">すきまの半径 ＝ 0.22R</text><text x="330" y="220">Si－O の距離の比</text><text x="330" y="246">√2 ÷ (√6/2) ＝ 2/√3 ≒ 1.2</text><text x="330" y="290">O を共有する多面体の数</text><text x="330" y="316">四面体 4÷2＝2，八面体 6÷3＝2</text>
+</svg>

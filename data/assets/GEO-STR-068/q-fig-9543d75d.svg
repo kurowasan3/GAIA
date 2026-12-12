@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 380" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+  <defs>
+    <pattern id="q-dots" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.1" fill="#c0392b"/>
+    </pattern>
+  </defs>
+  <!-- 地図 -->
+  <rect x="15" y="40" width="355" height="270" fill="none" stroke="currentColor" stroke-width="1.2"/>
+  <ellipse cx="190" cy="172" rx="150" ry="62" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+  <ellipse cx="150" cy="170" rx="100" ry="40" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+  <ellipse cx="110" cy="170" rx="50" ry="22" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+  <text x="300" y="128" fill="#c0392b" font-size="13">10</text>
+  <text x="222" y="146" fill="#c0392b" font-size="13">30</text>
+  <text x="138" y="162" fill="#c0392b" font-size="13">100</text>
+  <polygon points="70,160 62,176 78,176" fill="currentColor"/>
+  <text x="58" y="196" fill="currentColor" font-size="14">V</text>
+  <circle cx="200" cy="160" r="4" fill="currentColor"/><text x="207" y="157" fill="currentColor" font-weight="bold">P</text>
+  <circle cx="300" cy="190" r="4" fill="currentColor"/><text x="307" y="187" fill="currentColor" font-weight="bold">Q</text>
+  <circle cx="35" cy="110" r="4" fill="currentColor"/><text x="42" y="107" fill="currentColor" font-weight="bold">R</text>
+  <!-- 方位と縮尺 -->
+  <line x1="340" y1="95" x2="340" y2="60" stroke="currentColor" stroke-width="1.5"/>
+  <polygon points="340,52 335,64 345,64" fill="currentColor"/>
+  <text x="335" y="110" fill="currentColor" font-size="13">N</text>
+  <line x1="30" y1="285" x2="130" y2="285" stroke="currentColor" stroke-width="2"/>
+  <line x1="30" y1="279" x2="30" y2="291" stroke="currentColor"/><line x1="130" y1="279" x2="130" y2="291" stroke="currentColor"/>
+  <text x="58" y="278" fill="currentColor" font-size="13">50 km</text>
+  <text x="192" y="300" fill="currentColor" font-size="13" text-anchor="middle">等層厚線（cm）</text>
+  <text x="192" y="30" fill="currentColor" text-anchor="middle">（地図）</text>
+  <text x="550" y="30" fill="currentColor" text-anchor="middle">（柱状図）</text>
+  <text x="438.0" y="56" fill="currentColor" text-anchor="middle" font-weight="bold">P</text>
+  <rect x="420" y="70.0" width="36" height="18.0" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1"/>
+  <rect x="420" y="88.0" width="36" height="30.0" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1"/>
+  <rect x="420" y="118.0" width="36" height="9.0" fill="currentColor" fill-opacity="0.45" stroke="currentColor" stroke-width="1"/>
+  <text x="461" y="127.5" fill="currentColor" font-size="14">b</text>
+  <rect x="420" y="127.0" width="36" height="36.0" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1"/>
+  <rect x="420" y="163.0" width="36" height="27.0" fill="url(#q-dots)" stroke="currentColor" stroke-width="1"/>
+  <text x="461" y="181.5" fill="#c0392b" font-size="14">T</text>
+  <rect x="420" y="190.0" width="36" height="30.0" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1"/>
+  <rect x="420" y="220.0" width="36" height="9.0" fill="currentColor" fill-opacity="0.45" stroke="currentColor" stroke-width="1"/>
+  <text x="461" y="229.5" fill="currentColor" font-size="14">a</text>
+  <rect x="420" y="229.0" width="36" height="21.0" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1"/>
+  <text x="438.0" y="268.0" fill="currentColor" text-anchor="middle" font-size="13">（3.0 m）</text>
+  <text x="538.0" y="56" fill="currentColor" text-anchor="middle" font-weight="bold">Q</text>
+  <rect x="520" y="70.0" width="36" height="18.0" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1"/>
+  <rect x="520" y="88.0" width="36" height="9.0" fill="currentColor" fill-opacity="0.45" stroke="currentColor" stroke-width="1"/>
+  <text x="561" y="97.5" fill="currentColor" font-size="14">d</text>
+  <rect x="520" y="97.0" width="36" height="48.0" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1"/>
+  <rect x="520" y="145.0" width="36" height="9.0" fill="url(#q-dots)" stroke="currentColor" stroke-width="1"/>
+  <text x="561" y="154.5" fill="#c0392b" font-size="14">T</text>
+  <rect x="520" y="154.0" width="36" height="54.0" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1"/>
+  <rect x="520" y="208.0" width="36" height="9.0" fill="currentColor" fill-opacity="0.45" stroke="currentColor" stroke-width="1"/>
+  <text x="561" y="217.5" fill="currentColor" font-size="14">c</text>
+  <rect x="520" y="217.0" width="36" height="33.0" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1"/>
+  <text x="538.0" y="268.0" fill="currentColor" text-anchor="middle" font-size="13">（3.0 m）</text>
+  <text x="638.0" y="56" fill="currentColor" text-anchor="middle" font-weight="bold">R</text>
+  <rect x="620" y="70.0" width="36" height="18.0" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1"/>
+  <rect x="620" y="88.0" width="36" height="9.0" fill="currentColor" fill-opacity="0.45" stroke="currentColor" stroke-width="1"/>
+  <text x="661" y="97.5" fill="currentColor" font-size="14">f</text>
+  <rect x="620" y="97.0" width="36" height="78.0" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1"/>
+  <rect x="620" y="175.0" width="36" height="9.0" fill="currentColor" fill-opacity="0.45" stroke="currentColor" stroke-width="1"/>
+  <text x="661" y="184.5" fill="currentColor" font-size="14">e</text>
+  <rect x="620" y="184.0" width="36" height="66.0" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1"/>
+  <text x="638.0" y="268.0" fill="currentColor" text-anchor="middle" font-size="13">（3.0 m）</text>
+  <!-- 凡例 -->
+  <rect x="400" y="345" width="14" height="10" fill="currentColor" fill-opacity="0.45" stroke="currentColor"/>
+  <text x="418" y="355" fill="currentColor" font-size="13">石器層</text>
+  <rect x="470" y="345" width="14" height="10" fill="url(#q-dots)" stroke="currentColor"/>
+  <text x="488" y="355" fill="currentColor" font-size="13">火山灰</text>
+  <rect x="540" y="345" width="14" height="10" fill="currentColor" fill-opacity="0.08" stroke="currentColor"/>
+  <text x="558" y="355" fill="currentColor" font-size="13">ローム</text>
+  <rect x="610" y="345" width="14" height="10" fill="currentColor" fill-opacity="0.25" stroke="currentColor"/>
+  <text x="628" y="355" fill="currentColor" font-size="13">表土</text>
+</svg>

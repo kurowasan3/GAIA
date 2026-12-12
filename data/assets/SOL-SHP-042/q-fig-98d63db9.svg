@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<defs><marker id="q-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs>
+<rect x="55.0" y="90" width="546.0" height="170" fill="currentColor" fill-opacity="0.08"/>
+<line x1="55.0" y1="90" x2="601.0" y2="90" stroke="currentColor" stroke-width="2"/>
+<text x="60.0" y="115" fill="currentColor" font-size="13">地表</text>
+<text x="55.0" y="30" fill="currentColor">西</text><text x="587.0" y="30" fill="currentColor">東</text>
+<circle cx="300" cy="230.0" r="14" fill="currentColor" fill-opacity="0.35" stroke="currentColor"/>
+<text x="320" y="235.0" fill="currentColor">P（密度の大きい球）</text>
+<line x1="300" y1="90" x2="300" y2="216.0" stroke="currentColor" stroke-dasharray="5 4" opacity="0.5"/>
+<text x="240" y="165.0" fill="currentColor" font-size="13">2.0 km</text>
+<path d="M 153.0 76 L 167.0 76 L 160.0 90 z" fill="currentColor"/>
+<text x="155.0" y="70" fill="currentColor" font-size="16">A</text>
+<path d="M 293.0 76 L 307.0 76 L 300.0 90 z" fill="currentColor"/>
+<text x="295.0" y="70" fill="currentColor" font-size="16">B</text>
+<path d="M 363.0 76 L 377.0 76 L 370.0 90 z" fill="currentColor"/>
+<text x="365.0" y="70" fill="currentColor" font-size="16">C</text>
+<path d="M 573.0 76 L 587.0 76 L 580.0 90 z" fill="currentColor"/>
+<text x="575.0" y="70" fill="currentColor" font-size="16">D</text>
+<line x1="520" y1="272" x2="590" y2="272" stroke="currentColor"/>
+<line x1="520" y1="266" x2="520" y2="278" stroke="currentColor"/><line x1="590" y1="266" x2="590" y2="278" stroke="currentColor"/>
+<text x="540" y="262" fill="currentColor" font-size="13">1 km</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<line x1="80" y1="330.0" x2="660" y2="330.0" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5" stroke-width="0.6"/>
+<text x="72" y="335.0" text-anchor="end" fill="currentColor" font-size="13">5350</text>
+<line x1="80" y1="284.7" x2="660" y2="284.7" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5" stroke-width="0.6"/>
+<text x="72" y="289.7" text-anchor="end" fill="currentColor" font-size="13">5400</text>
+<line x1="80" y1="239.4" x2="660" y2="239.4" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5" stroke-width="0.6"/>
+<text x="72" y="244.4" text-anchor="end" fill="currentColor" font-size="13">5450</text>
+<line x1="80" y1="194.1" x2="660" y2="194.1" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5" stroke-width="0.6"/>
+<text x="72" y="199.1" text-anchor="end" fill="currentColor" font-size="13">5500</text>
+<line x1="80" y1="148.8" x2="660" y2="148.8" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5" stroke-width="0.6"/>
+<text x="72" y="153.8" text-anchor="end" fill="currentColor" font-size="13">5550</text>
+<line x1="80" y1="103.4" x2="660" y2="103.4" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5" stroke-width="0.6"/>
+<text x="72" y="108.4" text-anchor="end" fill="currentColor" font-size="13">5600</text>
+<line x1="80" y1="58.1" x2="660" y2="58.1" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5" stroke-width="0.6"/>
+<text x="72" y="63.1" text-anchor="end" fill="currentColor" font-size="13">5650</text>
+<text x="80.0" y="352" text-anchor="middle" fill="currentColor" font-size="12">0°</text>
+<text x="128.3" y="352" text-anchor="middle" fill="currentColor" font-size="12">30°E</text>
+<text x="176.7" y="352" text-anchor="middle" fill="currentColor" font-size="12">60°E</text>
+<text x="225.0" y="352" text-anchor="middle" fill="currentColor" font-size="12">90°E</text>
+<text x="273.3" y="352" text-anchor="middle" fill="currentColor" font-size="12">120°E</text>
+<text x="321.7" y="352" text-anchor="middle" fill="currentColor" font-size="12">150°E</text>
+<text x="370.0" y="352" text-anchor="middle" fill="currentColor" font-size="12">180°</text>
+<text x="418.3" y="352" text-anchor="middle" fill="currentColor" font-size="12">150°W</text>
+<text x="466.7" y="352" text-anchor="middle" fill="currentColor" font-size="12">120°W</text>
+<text x="515.0" y="352" text-anchor="middle" fill="currentColor" font-size="12">90°W</text>
+<text x="563.3" y="352" text-anchor="middle" fill="currentColor" font-size="12">60°W</text>
+<text x="611.7" y="352" text-anchor="middle" fill="currentColor" font-size="12">30°W</text>
+<text x="660.0" y="352" text-anchor="middle" fill="currentColor" font-size="12">0°</text>
+<rect x="80" y="40" width="580" height="290" fill="none" stroke="currentColor"/>
+<polyline points="80.0,103.4 128.3,121.6 176.7,139.7 225.0,175.9 273.3,248.4 321.7,302.8 370.0,230.3 418.3,139.7 466.7,67.2 515.0,175.9 563.3,266.6 611.7,175.9 660.0,103.4" fill="none" stroke="#c0392b" stroke-width="2.2"/>
+<polyline points="80.0,139.7 128.3,130.6 176.7,139.7 225.0,148.8 273.3,139.7 321.7,130.6 370.0,139.7 418.3,148.8 466.7,139.7 515.0,130.6 563.3,139.7 611.7,148.8 660.0,139.7" fill="none" stroke="#1f5fbf" stroke-width="2.2" stroke-dasharray="7 4"/>
+<circle cx="80.0" cy="103.4" r="3.5" fill="#c0392b"/>
+<circle cx="128.3" cy="121.6" r="3.5" fill="#c0392b"/>
+<circle cx="176.7" cy="139.7" r="3.5" fill="#c0392b"/>
+<circle cx="225.0" cy="175.9" r="3.5" fill="#c0392b"/>
+<circle cx="273.3" cy="248.4" r="3.5" fill="#c0392b"/>
+<circle cx="321.7" cy="302.8" r="3.5" fill="#c0392b"/>
+<circle cx="370.0" cy="230.3" r="3.5" fill="#c0392b"/>
+<circle cx="418.3" cy="139.7" r="3.5" fill="#c0392b"/>
+<circle cx="466.7" cy="67.2" r="3.5" fill="#c0392b"/>
+<circle cx="515.0" cy="175.9" r="3.5" fill="#c0392b"/>
+<circle cx="563.3" cy="266.6" r="3.5" fill="#c0392b"/>
+<circle cx="611.7" cy="175.9" r="3.5" fill="#c0392b"/>
+<circle cx="660.0" cy="103.4" r="3.5" fill="#c0392b"/>
+<circle cx="80.0" cy="139.7" r="3.5" fill="#1f5fbf"/>
+<circle cx="128.3" cy="130.6" r="3.5" fill="#1f5fbf"/>
+<circle cx="176.7" cy="139.7" r="3.5" fill="#1f5fbf"/>
+<circle cx="225.0" cy="148.8" r="3.5" fill="#1f5fbf"/>
+<circle cx="273.3" cy="139.7" r="3.5" fill="#1f5fbf"/>
+<circle cx="321.7" cy="130.6" r="3.5" fill="#1f5fbf"/>
+<circle cx="370.0" cy="139.7" r="3.5" fill="#1f5fbf"/>
+<circle cx="418.3" cy="148.8" r="3.5" fill="#1f5fbf"/>
+<circle cx="466.7" cy="139.7" r="3.5" fill="#1f5fbf"/>
+<circle cx="515.0" cy="130.6" r="3.5" fill="#1f5fbf"/>
+<circle cx="563.3" cy="139.7" r="3.5" fill="#1f5fbf"/>
+<circle cx="611.7" cy="148.8" r="3.5" fill="#1f5fbf"/>
+<circle cx="660.0" cy="139.7" r="3.5" fill="#1f5fbf"/>
+<text x="321.7" y="326.8" text-anchor="middle" fill="#c0392b" font-size="13">谷（日本付近）</text>
+<text x="563.3" y="290.6" text-anchor="middle" fill="#c0392b" font-size="13">谷（北米東岸）</text>
+<text x="466.7" y="57.2" text-anchor="middle" fill="#c0392b" font-size="13">尾根</text>
+<line x1="430" y1="368" x2="465" y2="368" stroke="#c0392b" stroke-width="2.2"/><text x="472" y="373" fill="currentColor" font-size="13">45°N（1月）</text>
+<line x1="570" y1="368" x2="605" y2="368" stroke="#1f5fbf" stroke-width="2.2" stroke-dasharray="7 4"/><text x="612" y="373" fill="currentColor" font-size="13">45°S（7月）</text>
+<text x="22" y="185.0" text-anchor="middle" fill="currentColor" transform="rotate(-90 22 185.0)">500 hPa 高度（m）</text>
+<text x="80" y="373" fill="currentColor" font-size="13">経度</text>
+</svg>

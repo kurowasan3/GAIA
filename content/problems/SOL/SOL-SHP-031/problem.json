@@ -1,0 +1,115 @@
+{
+ "id": "SOL-SHP-031",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-01",
+ "topic": "厚くなる海洋プレートと水深",
+ "course": "地学",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc",
+  "written"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "海洋プレート（リソスフェア）は，海嶺から離れて冷えるにつれ，その下のアセノスフェアが冷えて付け加わり，しだいに厚くなる。図は，年代が古い地点 X と，年代が新しい地点 Y の海水・プレート・アセノスフェアを柱で表したものである。X の水深を $h$，プレートの厚さを $L$ とし，Y では水深が $\\Delta h$，プレートの厚さが $\\Delta L$ だけ小さい。X のプレートの底の深さを補償面とし，アイソスタシーが成り立っているとする。海水・プレート・アセノスフェアの密度をそれぞれ $\\rho_w$，$\\rho_p$，$\\rho_a$ とし，それぞれ一定とする。堆積物と大気圧は考えない。"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "$\\Delta h$ を $\\rho_w$，$\\rho_p$，$\\rho_a$，$\\Delta L$ を用いて表せ。"
+     },
+     {
+      "id": "2",
+      "tex": "$\\rho_w=1.0\\ \\mathrm{g/cm^3}$，$\\rho_p=3.3\\ \\mathrm{g/cm^3}$，$\\rho_a=3.2\\ \\mathrm{g/cm^3}$ とする。X のプレートの厚さが $90\\ \\mathrm{km}$，Y のプレートの厚さが $60\\ \\mathrm{km}$ のとき，X は Y より何 km 深いか。有効数字2桁で求めよ。"
+     },
+     {
+      "id": "3",
+      "tex": "実際の海洋底は年代が古いほど深い。もし，冷えたプレートの密度がアセノスフェアの密度より小さい（$\\rho_p<\\rho_a$）とすると，プレートが厚くなるにつれて水深はどう変わることになるか。(1) の式をもとに理由とともに述べよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：厚くなる海洋プレートと水深",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$\\Delta h=\\dfrac{\\rho_p-\\rho_a}{\\rho_a-\\rho_w}\\,\\Delta L$"
+   },
+   {
+    "id": "2",
+    "tex": "$1.4\\ \\mathrm{km}$"
+   },
+   {
+    "id": "3",
+    "tex": "浅くなる（$\\rho_p-\\rho_a<0$ なので $\\Delta h<0$，つまり厚い X のほうが浅くなる）"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 補償面での圧力は X と Y で等しい。単位面積の柱の重さをくらべて\n\\[ \\rho_w g h+\\rho_p g L=\\rho_w g(h-\\Delta h)+\\rho_p g(L-\\Delta L)+\\rho_a g(\\Delta h+\\Delta L) \\]\n整理すると $\\rho_w\\Delta h+\\rho_p\\Delta L=\\rho_a\\Delta h+\\rho_a\\Delta L$，すなわち $(\\rho_a-\\rho_w)\\Delta h=(\\rho_p-\\rho_a)\\Delta L$ より\n\\[ \\boldsymbol{\\Delta h=\\dfrac{\\rho_p-\\rho_a}{\\rho_a-\\rho_w}\\,\\Delta L} \\]\n\\textbf{(2)} $\\Delta L=90-60=30\\ \\mathrm{km}$ なので\n\\[ \\Delta h=\\dfrac{3.3-3.2}{3.2-1.0}\\times30=\\dfrac{0.1}{2.2}\\times30=1.36\\cdots\\ \\mathrm{km} \\]\nよって X は Y より \\textbf{約 1.4 km 深い}。\n\\textbf{(3)} X は Y にくらべて，深さ $\\Delta h+\\Delta L$ の部分のアセノスフェア（$\\rho_a$）の一部がプレート（$\\rho_p$）に置きかわり，残りが海水（$\\rho_w$）になっている。冷えたプレートがアセノスフェアより重い（$\\rho_p>\\rho_a$）ので，柱が重くなった分を軽い海水で埋め合わせる必要があり，古いほど深くなる。逆に $\\rho_p<\\rho_a$ なら $\\Delta h<0$ となり，プレートが厚くなるほど海底は\\textbf{浅く}なるはずである。実際に古い海洋底ほど深いことは，冷えたプレートがアセノスフェアより密度が大きいことを示している。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "海洋プレートは冷えて厚くなり，しかも下のアセノスフェアより密度が大きいので，アイソスタシーから古い海洋底ほど深くなる。密度の大小関係を逆にすると水深の変化も逆になる。"
+ },
+ "concepts": [
+  "earth-shape",
+  "isostasy",
+  "plate-boundaries"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "アイソスタシー",
+  "海洋プレート",
+  "リソスフェア",
+  "アセノスフェア",
+  "海洋底の深さ"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

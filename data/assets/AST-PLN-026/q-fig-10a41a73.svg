@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 430" font-family="Noto Sans CJK JP, sans-serif" font-size="15">
+<defs><marker id="q-ar" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#1f5fbf"/></marker></defs>
+<circle cx="300" cy="215" r="165" fill="none" stroke="currentColor"/>
+<circle cx="300" cy="215" r="118.8" fill="none" stroke="currentColor"/>
+<circle cx="300" cy="215" r="13" fill="currentColor" fill-opacity="0.15" stroke="currentColor"/>
+<text x="300" y="220" text-anchor="middle" fill="currentColor" font-size="13">太陽</text>
+<circle cx="300.0" cy="96.2" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="300.0" y="125.2" text-anchor="middle" fill="currentColor">A</text>
+<circle cx="197.1" cy="155.6" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="217.9" y="172.6" text-anchor="middle" fill="currentColor">B</text>
+<circle cx="217.6" cy="300.6" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="234.3" y="288.3" text-anchor="middle" fill="currentColor">C</text>
+<circle cx="263.3" cy="328.0" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="270.7" y="310.2" text-anchor="middle" fill="currentColor">D</text>
+<circle cx="340.6" cy="326.6" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="332.4" y="309.1" text-anchor="middle" fill="currentColor">E</text>
+<circle cx="418.8" cy="215.0" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="394.8" y="220.0" text-anchor="middle" fill="currentColor">F</text>
+<circle cx="300" cy="380" r="8" fill="currentColor" fill-opacity="0.3" stroke="currentColor"/>
+<text x="314" y="400" fill="currentColor">地球</text>
+<path d="M426.4,108.9 A165.0,165.0 0 0 0 387.4,75.1" fill="none" stroke="#1f5fbf" stroke-width="2.5" marker-end="url(#q-ar)"/>
+<path d="M359.4,112.1 A118.8,118.8 0 0 0 324.7,98.8" fill="none" stroke="#1f5fbf" stroke-width="2.5" marker-end="url(#q-ar)"/>
+<text x="440.0" y="93.0" fill="#1f5fbf" font-size="13">公転の向き</text>
+<text x="12" y="24" fill="currentColor" font-size="13">地球の北極側から見た図</text>
+</svg>

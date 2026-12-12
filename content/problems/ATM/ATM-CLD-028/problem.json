@@ -1,0 +1,130 @@
+{
+ "id": "ATM-CLD-028",
+ "schema": "gaia.problem/1",
+ "field": "ATM",
+ "unit": "ATM-02",
+ "topic": "斜面を上る空気が降らせる雨の強さ",
+ "course": "地学",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc",
+  "figure"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "湿った空気が海から山脈に向かって吹き，山脈の風上側の斜面に沿って上昇して雨を降らせる場合を考える（図）。山脈に沿った幅 $1\\,\\mathrm{m}$ あたり，毎秒 $3000\\,\\mathrm{m^3}$ の空気が斜面を上昇していく（空気の体積は，地上の気圧での体積に換算して数える）。\n海面付近の空気の気温は $24\\,^\\circ\\mathrm{C}$ で，この空気は高さ $800\\,\\mathrm{m}$ で飽和に達し，そこから山頂（高さ $2000\\,\\mathrm{m}$）まで飽和を保ったまま上昇する。乾燥断熱減率を $1.0\\,^\\circ\\mathrm{C}/100\\,\\mathrm{m}$，湿潤断熱減率を $0.50\\,^\\circ\\mathrm{C}/100\\,\\mathrm{m}$ とする。凝結した水はすべて，高さ $800\\,\\mathrm{m}$ から山頂までの斜面（水平距離 $12\\,\\mathrm{km}$）に一様に雨として降るものとする。また，飽和している空気 $1\\,\\mathrm{m^3}$（地上の気圧に換算した体積）にふくまれる水蒸気の量は，そのときの気温の飽和水蒸気量（下の表）に等しいとみなす。水の密度は $1.0\\times10^{3}\\,\\mathrm{kg/m^3}$ とする。\n\\[\\begin{array}{c|ccccccccc} \\text{気温}\\,[^\\circ\\mathrm{C}] & 8 & 10 & 12 & 14 & 16 & 18 & 20 & 22 & 24 \\\\ \\hline \\text{飽和水蒸気量}\\,[\\mathrm{g/m^3}] & 8.3 & 9.4 & 10.7 & 12.1 & 13.6 & 15.4 & 17.3 & 19.4 & 21.8 \\\\ \\end{array}\\]"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "高さ $800\\,\\mathrm{m}$ での空気の気温と，山頂での空気の気温をそれぞれ求めよ。"
+     },
+     {
+      "id": "2",
+      "tex": "空気 $1\\,\\mathrm{m^3}$（地上の気圧に換算）が高さ $800\\,\\mathrm{m}$ から山頂まで上昇するあいだに凝結する水は何 $\\mathrm{g}$ か。"
+     },
+     {
+      "id": "3",
+      "tex": "山脈に沿った幅 $1\\,\\mathrm{m}$ あたり，1 秒間に凝結する水は何 $\\mathrm{kg}$ か。有効数字2桁で求めよ。"
+     },
+     {
+      "id": "4",
+      "tex": "斜面に降る雨の強さ（1 時間あたりの降水量）は何 $\\mathrm{mm}$ か。有効数字2桁で求めよ。"
+     },
+     {
+      "id": "5",
+      "tex": "別の日に，気温の条件（海面で $24\\,^\\circ\\mathrm{C}$，高さ $800\\,\\mathrm{m}$ で飽和）は同じで，斜面に降る雨の強さは 1 時間あたり $6.3\\,\\mathrm{mm}$ であった。このとき，幅 $1\\,\\mathrm{m}$ あたり毎秒何 $\\mathrm{m^3}$ の空気が斜面を上昇していたと考えられるか。有効数字2桁で求めよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：斜面を上る空気が降らせる雨の強さ",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "高さ $800\\,\\mathrm{m}$：$16\\,^\\circ\\mathrm{C}$，山頂：$10\\,^\\circ\\mathrm{C}$"
+   },
+   {
+    "id": "2",
+    "tex": "$4.2\\,\\mathrm{g}$"
+   },
+   {
+    "id": "3",
+    "tex": "$13\\,\\mathrm{kg}$"
+   },
+   {
+    "id": "4",
+    "tex": "$3.8\\,\\mathrm{mm}$"
+   },
+   {
+    "id": "5",
+    "tex": "$5.0\\times10^{3}\\,\\mathrm{m^3}$"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 飽和するまでは乾燥断熱減率で下がるので，$24-1.0\\times8=\\boldsymbol{16\\,^\\circ\\mathrm{C}}$．そこから山頂までの $1200\\,\\mathrm{m}$ は湿潤断熱減率で下がるので，$16-0.50\\times12=\\boldsymbol{10\\,^\\circ\\mathrm{C}}$．\n\n\\textbf{(2)} 高さ $800\\,\\mathrm{m}$ で飽和したとき，空気 $1\\,\\mathrm{m^3}$ には $16\\,^\\circ\\mathrm{C}$ の飽和水蒸気量 $13.6\\,\\mathrm{g}$ の水蒸気がある．山頂では $10\\,^\\circ\\mathrm{C}$ の飽和水蒸気量 $9.4\\,\\mathrm{g}$ しかふくめないので，差の\n\\[ 13.6-9.4=\\boldsymbol{4.2\\,\\mathrm{g}} \\]\nが凝結する．\n\n\\textbf{(3)} 毎秒 $3000\\,\\mathrm{m^3}$ の空気のそれぞれから $4.2\\,\\mathrm{g}$ ずつ凝結するので，\n\\[ 4.2\\times3000=1.26\\times10^{4}\\,\\mathrm{g/s}=12.6\\,\\mathrm{kg/s}\\fallingdotseq\\boldsymbol{13\\,\\mathrm{kg}} \\]\n\n\\textbf{(4)} 1 時間に凝結する水は $12.6\\times3600=4.536\\times10^{4}\\,\\mathrm{kg}$，体積で $45.36\\,\\mathrm{m^3}$．これが幅 $1\\,\\mathrm{m}$・水平距離 $12\\,\\mathrm{km}$ の面積 $1.2\\times10^{4}\\,\\mathrm{m^2}$ に一様に降るので，\n\\[ \\frac{45.36}{1.2\\times10^{4}}=3.78\\times10^{-3}\\,\\mathrm{m}\\fallingdotseq\\boldsymbol{3.8\\,\\mathrm{mm}} \\]\n（雨の強さ＝流れこむ空気の量×1 m³ あたりの凝結量÷雨の降る面積）．\n\n\\textbf{(5)} 気温の条件が同じなら 1 m³ あたりの凝結量 $4.2\\,\\mathrm{g}$ も雨の降る範囲も同じなので，雨の強さは上昇する空気の量に比例する．\n\\[ 3000\\times\\frac{6.3}{3.78}=\\boldsymbol{5.0\\times10^{3}\\,\\mathrm{m^3}} \\]\n風が強く，斜面を上る空気が多いほど，同じ山でも雨は強くなる．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "斜面を上昇する空気の流量に，飽和した高さと山頂での飽和水蒸気量の差（1 m³ あたりの凝結量）をかけると毎秒の凝結量が出て，雨の降る面積で割れば降水強度になる。気温の条件が同じなら降水強度は流量に比例するので，逆に降水強度から上昇する空気の量を推定できる。"
+ },
+ "concepts": [
+  "adiabatic",
+  "humidity"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "地形性降雨",
+  "湿潤断熱減率",
+  "飽和水蒸気量",
+  "降水強度",
+  "凝結"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

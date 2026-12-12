@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 380" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<line x1="70" y1="320.0" x2="500" y2="320.0" stroke="currentColor" opacity="0.15"/>
+<text x="62" y="325.0" text-anchor="end" font-size="13">0</text>
+<line x1="70" y1="270.0" x2="500" y2="270.0" stroke="currentColor" opacity="0.15"/>
+<text x="62" y="275.0" text-anchor="end" font-size="13">300</text>
+<line x1="70" y1="220.0" x2="500" y2="220.0" stroke="currentColor" opacity="0.15"/>
+<text x="62" y="225.0" text-anchor="end" font-size="13">600</text>
+<line x1="70" y1="170.0" x2="500" y2="170.0" stroke="currentColor" opacity="0.15"/>
+<text x="62" y="175.0" text-anchor="end" font-size="13">900</text>
+<line x1="70" y1="120.0" x2="500" y2="120.0" stroke="currentColor" opacity="0.15"/>
+<text x="62" y="125.0" text-anchor="end" font-size="13">1200</text>
+<line x1="70" y1="70.0" x2="500" y2="70.0" stroke="currentColor" opacity="0.15"/>
+<text x="62" y="75.0" text-anchor="end" font-size="13">1500</text>
+<line x1="70" y1="20.0" x2="500" y2="20.0" stroke="currentColor" opacity="0.15"/>
+<text x="62" y="25.0" text-anchor="end" font-size="13">1800</text>
+<line x1="70.0" y1="320" x2="70.0" y2="325" stroke="currentColor"/>
+<text x="70.0" y="342" text-anchor="middle" font-size="13">0°</text>
+<line x1="141.7" y1="320" x2="141.7" y2="325" stroke="currentColor"/>
+<text x="141.7" y="342" text-anchor="middle" font-size="13">30°</text>
+<line x1="213.3" y1="320" x2="213.3" y2="325" stroke="currentColor"/>
+<text x="213.3" y="342" text-anchor="middle" font-size="13">60°</text>
+<line x1="285.0" y1="320" x2="285.0" y2="325" stroke="currentColor"/>
+<text x="285.0" y="342" text-anchor="middle" font-size="13">90°</text>
+<line x1="356.7" y1="320" x2="356.7" y2="325" stroke="currentColor"/>
+<text x="356.7" y="342" text-anchor="middle" font-size="13">120°</text>
+<line x1="428.3" y1="320" x2="428.3" y2="325" stroke="currentColor"/>
+<text x="428.3" y="342" text-anchor="middle" font-size="13">150°</text>
+<line x1="500.0" y1="320" x2="500.0" y2="325" stroke="currentColor"/>
+<text x="500.0" y="342" text-anchor="middle" font-size="13">180°</text>
+<line x1="70" y1="320" x2="500" y2="320" stroke="currentColor" stroke-width="1.5"/>
+<line x1="70" y1="320" x2="70" y2="20" stroke="currentColor" stroke-width="1.5"/>
+<text x="285.0" y="368" text-anchor="middle">震央距離 Δ</text>
+<text x="18" y="170.0" text-anchor="middle" transform="rotate(-90 18 170.0)">走時 [s]</text>
+<polyline points="70.0,320.0 77.2,313.0 84.3,306.0 91.5,299.1 98.7,292.1 105.8,285.2 113.0,278.3 120.2,271.4 127.3,264.6 134.5,257.7 141.7,251.0 148.8,244.3 156.0,237.6 163.2,231.0 170.3,224.4 177.5,218.0 184.7,211.5 191.8,205.2 199.0,198.9 206.2,192.8 213.3,186.7 220.5,180.7 227.7,174.8 234.8,169.0 242.0,163.3 249.2,157.7 256.3,152.2 263.5,146.8 270.7,141.6 277.8,136.4 285.0,131.4 292.2,126.6 299.3,121.8 306.5,117.2 313.7,112.8 320.8,108.4 328.0,104.3 335.2,100.2 342.3,96.4 349.5,92.6 356.7,89.1 363.8,85.6 371.0,82.4 378.2,79.3 385.3,76.4 392.5,73.6 399.7,71.0 406.8,68.6 414.0,66.4 421.2,64.3 428.3,62.4 435.5,60.7 442.7,59.2 449.8,57.8 457.0,56.6 464.2,55.6 471.3,54.8 478.5,54.2 485.7,53.7 492.8,53.4 500.0,53.3" fill="none" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="70.0" y1="320.0" x2="356.7" y2="40.7" stroke="currentColor" stroke-dasharray="5 4" opacity="0.5" stroke-width="1.5"/>
+<text x="351.9" y="32.7" text-anchor="end" font-size="13">Δ=0 での接線</text>
+<text x="428.3" y="49.3" text-anchor="middle" font-size="13" fill="#1f5fbf">一様な球（v=8 km/s）</text>
+<circle cx="213.3" cy="186.7" r="4.5" fill="#1f5fbf"/>
+<circle cx="356.7" cy="89.1" r="4.5" fill="#1f5fbf"/>
+<text x="221.3" y="206.7" font-size="13">800 s</text>
+<text x="364.7" y="109.0" font-size="13">1.39×10³ s</text>
+<rect x="208.3" y="215.0" width="10" height="10" fill="#c0392b"/>
+<text x="223.3" y="238.0" font-size="13" fill="#c0392b">実際の P 波 600 s</text>
+</svg>

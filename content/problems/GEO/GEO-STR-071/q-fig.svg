@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400">
+<defs><pattern id="q-dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.1" fill="currentColor" fill-opacity="0.55"/></pattern><pattern id="q-brick" width="16" height="10" patternUnits="userSpaceOnUse"><path d="M0,0H16M0,5H16M4,0V5M12,5V10" stroke="currentColor" stroke-opacity="0.35" fill="none"/></pattern></defs>
+<rect x="60.0" y="50.0" width="100.0" height="250.0" fill="currentColor" fill-opacity="0.18"/>
+<rect x="160.0" y="50.0" width="150.0" height="250.0" fill="url(#q-dots)"/>
+<rect x="310.0" y="50.0" width="350.0" height="250.0" fill="url(#q-brick)"/>
+<rect x="60.0" y="50.0" width="600.0" height="250.0" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="160.0" y1="50.0" x2="160.0" y2="300.0" stroke="currentColor" stroke-width="2.5"/>
+<line x1="310.0" y1="50.0" x2="310.0" y2="300.0" stroke="currentColor" stroke-width="2.5"/>
+<rect x="76.0" y="66.0" width="68" height="20" fill="white" fill-opacity="0.85"/>
+<text x="110.0" y="81.0" text-anchor="middle" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">A 泥岩</text>
+<rect x="201.0" y="66.0" width="68" height="20" fill="white" fill-opacity="0.85"/>
+<text x="235.0" y="81.0" text-anchor="middle" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">B 砂岩</text>
+<rect x="526.0" y="66.0" width="68" height="20" fill="white" fill-opacity="0.85"/>
+<text x="560.0" y="81.0" text-anchor="middle" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">C 石灰岩</text>
+<line x1="497.5" y1="123.0" x2="497.5" y2="167.0" stroke="currentColor" stroke-width="2.5"/>
+<line x1="497.5" y1="145.0" x2="509.5" y2="145.0" stroke="currentColor" stroke-width="2.5"/>
+<rect x="511.5" y="134.0" width="22" height="18" fill="white" fill-opacity="0.85"/>
+<text x="513.5" y="150.0" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">30</text>
+<circle cx="410.0" cy="225.0" r="5" fill="currentColor"/>
+<rect x="416.0" y="201.0" width="18" height="20" fill="white" fill-opacity="0.85"/>
+<text x="418.0" y="216.0" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">R</text>
+<line x1="60.0" y1="225.0" x2="660.0" y2="225.0" stroke="#1f5fbf" stroke-width="2" stroke-dasharray="8,5"/>
+<rect x="65.0" y="229.0" width="150" height="19" fill="white" fill-opacity="0.85"/>
+<text x="67.5" y="243.0" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">トンネル T（深さ 40 m）</text>
+<line x1="690.0" y1="150.0" x2="690.0" y2="62.5" stroke="currentColor" stroke-width="1.8"/>
+<path d="M684.0,72.5 L690.0,62.5 L696.0,72.5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+<text x="690.0" y="168.0" text-anchor="middle" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">N</text>
+<line x1="60.0" y1="300.0" x2="60.0" y2="306.0" stroke="currentColor"/>
+<text x="60.0" y="322.0" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">-40</text>
+<line x1="110.0" y1="300.0" x2="110.0" y2="306.0" stroke="currentColor"/>
+<text x="110.0" y="322.0" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">-20</text>
+<line x1="160.0" y1="300.0" x2="160.0" y2="306.0" stroke="currentColor"/>
+<text x="160.0" y="322.0" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">0</text>
+<line x1="210.0" y1="300.0" x2="210.0" y2="306.0" stroke="currentColor"/>
+<text x="210.0" y="322.0" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">20</text>
+<line x1="260.0" y1="300.0" x2="260.0" y2="306.0" stroke="currentColor"/>
+<text x="260.0" y="322.0" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">40</text>
+<line x1="310.0" y1="300.0" x2="310.0" y2="306.0" stroke="currentColor"/>
+<text x="310.0" y="322.0" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">60</text>
+<line x1="360.0" y1="300.0" x2="360.0" y2="306.0" stroke="currentColor"/>
+<text x="360.0" y="322.0" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">80</text>
+<line x1="410.0" y1="300.0" x2="410.0" y2="306.0" stroke="currentColor"/>
+<text x="410.0" y="322.0" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">100</text>
+<line x1="460.0" y1="300.0" x2="460.0" y2="306.0" stroke="currentColor"/>
+<text x="460.0" y="322.0" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">120</text>
+<line x1="510.0" y1="300.0" x2="510.0" y2="306.0" stroke="currentColor"/>
+<text x="510.0" y="322.0" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">140</text>
+<line x1="560.0" y1="300.0" x2="560.0" y2="306.0" stroke="currentColor"/>
+<text x="560.0" y="322.0" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">160</text>
+<line x1="610.0" y1="300.0" x2="610.0" y2="306.0" stroke="currentColor"/>
+<text x="610.0" y="322.0" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">180</text>
+<line x1="660.0" y1="300.0" x2="660.0" y2="306.0" stroke="currentColor"/>
+<text x="660.0" y="322.0" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">200</text>
+<text x="360.0" y="344.0" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">A と B の境界からの東向きの水平距離（m）</text>
+<text x="60.0" y="28" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">地表は水平．走向・傾斜の記号：長い線が走向，短い線が傾斜の向き，数字が傾斜角（°）</text>
+</svg>

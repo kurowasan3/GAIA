@@ -1,0 +1,114 @@
+{
+ "id": "ATM-CLD-026",
+ "schema": "gaia.problem/1",
+ "field": "ATM",
+ "unit": "ATM-02",
+ "topic": "気温の高度分布から層ごとの安定度を判定",
+ "course": "地学",
+ "level": 1,
+ "minutes": 7,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，ある日の上空の気温の高度分布（観測値を直線で結んだもの）である．乾燥断熱減率を $1.0\\,^\\circ\\mathrm{C}/100\\,\\mathrm{m}$，湿潤断熱減率を $0.50\\,^\\circ\\mathrm{C}/100\\,\\mathrm{m}$ とする．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "層Ⅰ（高度 0〜1.0 km）の気温減率を $^\\circ\\mathrm{C}/100\\,\\mathrm{m}$ 単位で求め，この層が「絶対安定」「条件付き不安定」「絶対不安定」のどれにあたるか答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "層Ⅱ（高度 1.0〜2.5 km）について，(1) と同様に答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "層Ⅲ（高度 2.5〜4.0 km）は「絶対安定」「条件付き不安定」「絶対不安定」のどれにあたるか．また，このように上空ほど気温が高い層を何というか．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：気温の高度分布から層ごとの安定度を判定",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$1.2\\,^\\circ\\mathrm{C}/100\\,\\mathrm{m}$，絶対不安定"
+   },
+   {
+    "id": "2",
+    "tex": "$0.60\\,^\\circ\\mathrm{C}/100\\,\\mathrm{m}$，条件付き不安定"
+   },
+   {
+    "id": "3",
+    "tex": "絶対安定，逆転層（気温の逆転層）"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "周囲の気温減率 $\\Gamma$ を断熱減率と比べる．$\\Gamma>$ 乾燥断熱減率なら絶対不安定，湿潤断熱減率 $<\\Gamma<$ 乾燥断熱減率なら条件付き不安定，$\\Gamma<$ 湿潤断熱減率なら絶対安定．\n(1) $(20-8)\\,^\\circ\\mathrm{C}\\div1000\\,\\mathrm{m}=1.2\\,^\\circ\\mathrm{C}/100\\,\\mathrm{m}$．乾燥断熱減率より大きいので，持ち上げられた空気塊は飽和していなくても周囲より暖かくなり，上昇が加速される．\\textbf{絶対不安定}．\n(2) $(8-(-1))\\div1500\\,\\mathrm{m}=0.60\\,^\\circ\\mathrm{C}/100\\,\\mathrm{m}$．$0.50<0.60<1.0$ なので\\textbf{条件付き不安定}（飽和した空気塊にとってだけ不安定）．\n(3) 上空ほど気温が高く（$\\Gamma<0$），湿潤断熱減率よりも小さいので\\textbf{絶対安定}．この層を\\textbf{逆転層}という．上昇してきた空気塊はこの層で周囲より冷たくなって上昇をおさえられるので，雲や汚れた空気がその下にたまりやすい．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "気温の高度分布の図から層ごとの気温減率を読み取り，乾燥・湿潤断熱減率と比べて絶対不安定・条件付き不安定・絶対安定（逆転層）を判定する。"
+ },
+ "concepts": [
+  "adiabatic",
+  "stability"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "大気の安定性",
+  "気温減率",
+  "条件付き不安定",
+  "逆転層",
+  "図の読み取り"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

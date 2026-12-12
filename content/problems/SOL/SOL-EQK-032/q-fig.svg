@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" width="520" height="420" role="img" aria-label="地震前後のGPS観測点の水平移動">
+<defs><marker id="q-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1f5fbf"/></marker></defs>
+<rect x="20" y="20" width="480" height="380" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="260" y1="60" x2="260" y2="360" stroke="#c0392b" stroke-width="2.5" stroke-dasharray="10 6"/>
+<text x="268" y="60" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="#c0392b">地表に現れた断層</text>
+<path d="M260.0 198.0 L257.1 206.0 L248.6 206.3 L255.2 211.5 L252.9 219.7 L260.0 215.0 L267.1 219.7 L264.8 211.5 L271.4 206.3 L262.9 206.0 Z" fill="currentColor"/>
+<text x="274" y="234" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">震央</text>
+<path d="M351.9 110.1 L358.9 123.1 L344.9 123.1 Z" fill="currentColor"/>
+<text x="361.9" y="140.1" font-size="16" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" font-weight="bold">A</text>
+<line x1="351.9" y1="118.1" x2="390.8" y2="79.2" stroke="#1f5fbf" stroke-width="2.5" marker-end="url(#q-ar)"/>
+<path d="M351.9 293.9 L358.9 306.9 L344.9 306.9 Z" fill="currentColor"/>
+<text x="361.9" y="291.9" font-size="16" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" font-weight="bold">B</text>
+<line x1="351.9" y1="301.9" x2="313.0" y2="263.0" stroke="#1f5fbf" stroke-width="2.5" marker-end="url(#q-ar)"/>
+<path d="M168.1 293.9 L175.1 306.9 L161.1 306.9 Z" fill="currentColor"/>
+<text x="178.1" y="291.9" font-size="16" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" font-weight="bold">C</text>
+<line x1="168.1" y1="301.9" x2="129.2" y2="340.8" stroke="#1f5fbf" stroke-width="2.5" marker-end="url(#q-ar)"/>
+<path d="M168.1 110.1 L175.1 123.1 L161.1 123.1 Z" fill="currentColor"/>
+<text x="142.1" y="112.1" font-size="16" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" font-weight="bold">D</text>
+<line x1="168.1" y1="118.1" x2="207.0" y2="157.0" stroke="#1f5fbf" stroke-width="2.5" marker-end="url(#q-ar)"/>
+<path d="M360.0 202.0 L367.0 215.0 L353.0 215.0 Z" fill="currentColor"/>
+<text x="370.0" y="232.0" font-size="16" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" font-weight="bold">E</text>
+<line x1="360.0" y1="210.0" x2="360.0" y2="177.0" stroke="#1f5fbf" stroke-width="2.5" marker-end="url(#q-ar)"/>
+<path d="M160.0 202.0 L167.0 215.0 L153.0 215.0 Z" fill="currentColor"/>
+<text x="138.0" y="232.0" font-size="16" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" font-weight="bold">W</text>
+<line x1="160.0" y1="210.0" x2="160.0" y2="243.0" stroke="#1f5fbf" stroke-width="2.5" marker-end="url(#q-ar)"/>
+<line x1="470" y1="100" x2="470" y2="70" stroke="currentColor" stroke-width="2"/><path d="M470 64 L476 76 L464 76 Z" fill="currentColor"/><text x="470" y="60" text-anchor="middle" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">北</text>
+<text x="40" y="385" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">矢印：地震の前後での水平移動（向きだけを示す）</text>
+</svg>

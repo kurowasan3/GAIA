@@ -1,0 +1,131 @@
+{
+ "id": "SOL-SHP-034",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-01",
+ "topic": "人工衛星が2地点の天頂を通る時刻差から地球の大きさと質量を求める",
+ "course": "地学",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "地球を球とみなし，人工衛星の観測から地球の大きさと質量を求めよう。赤道上に2つの観測点 P，Q があり，Q は P の真東に，赤道に沿って $4300\\,\\mathrm{km}$ 離れている。赤道の真上を，周期 $1.60$ 時間の円軌道で西から東へ（地球の自転と同じ向きに）回る人工衛星が，P の天頂を通ってから $11.0$ 分後に Q の天頂を通った（図）。地球の自転周期は $24.0$ 時間とする。"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "地上の観測点から見て，衛星は地球の中心のまわりを1時間あたり何度の割合で東へ進んで見えるか。"
+     },
+     {
+      "id": "2",
+      "tex": "地球の半径を有効数字2桁で求めよ。"
+     },
+     {
+      "id": "3",
+      "tex": "地球の自転を考えに入れずに計算すると，地球の半径は何 $\\mathrm{km}$ になるか（有効数字2桁）。また，そのとき半径は真の値より大きく出るか，小さく出るか。"
+     },
+     {
+      "id": "4",
+      "tex": "同じ周期 $1.60$ 時間で東から西へ（自転と逆向きに）回る衛星があったとすると，この衛星は P と Q のどちらの天頂を先に通るか。また，2点の天頂を通る時刻の差は何分か（有効数字2桁）。"
+     },
+     {
+      "id": "5",
+      "tex": "P で測った重力加速度は $9.80\\,\\mathrm{m/s^2}$ であった。万有引力定数を $6.67\\times10^{-11}\\,\\mathrm{N\\cdot m^2/kg^2}$ とし，自転による遠心力を無視して，(2) の半径を用いて地球の質量と平均密度をそれぞれ有効数字2桁で求めよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：人工衛星が2地点の天頂を通る時刻差から地球の大きさと質量を求める",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$210^\\circ$"
+   },
+   {
+    "id": "2",
+    "tex": "$6.4\\times10^{3}\\,\\mathrm{km}$"
+   },
+   {
+    "id": "3",
+    "tex": "$6.0\\times10^{3}\\,\\mathrm{km}$，小さく出る"
+   },
+   {
+    "id": "4",
+    "tex": "Q が先，$9.6$ 分"
+   },
+   {
+    "id": "5",
+    "tex": "質量 $6.0\\times10^{24}\\,\\mathrm{kg}$，平均密度 $5.5\\times10^{3}\\,\\mathrm{kg/m^3}$"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 衛星は1時間に $360^\\circ/1.60=225^\\circ$，地球は $360^\\circ/24.0=15^\\circ$ 東へ回る。観測点も同じ向きに回っているので，地上から見た衛星の進み方は差の\n\\[ 225^\\circ-15^\\circ=\\boldsymbol{210^\\circ}\\ \\text{（1時間あたり）} \\]\n\n\\textbf{(2)} P の天頂から Q の天頂までの $11.0$ 分間に，衛星は観測点に対して $210^\\circ\\times\\dfrac{11.0}{60}=38.5^\\circ$ 進んだ。これが P と Q の中心角なので，赤道の弧の長さ $4300\\,\\mathrm{km}$ との比から\n\\[ R=\\frac{4300}{38.5^\\circ\\times\\dfrac{\\pi}{180^\\circ}}\\fallingdotseq6.40\\times10^{3}\\,\\mathrm{km}\\quad\\to\\quad\\boldsymbol{6.4\\times10^{3}\\,\\mathrm{km}} \\]\n\n\\textbf{(3)} 自転を無視すると中心角を $225^\\circ\\times\\dfrac{11.0}{60}=41.25^\\circ$ と大きく見積もるので\n\\[ R=\\frac{4300}{41.25^\\circ\\times\\pi/180^\\circ}\\fallingdotseq\\boldsymbol{6.0\\times10^{3}\\,\\mathrm{km}} \\]\nと\\textbf{小さく出る}。衛星を追いかけるように Q が東へ動いているぶん，衛星は実際の中心角より多く回ってから Q の天頂に着くからである。\n\n\\textbf{(4)} 西へ回る衛星は東の \\textbf{Q を先に}通る。観測点は衛星と逆向きに動くので，見かけの角速度は和の $225^\\circ+15^\\circ=240^\\circ$（1時間あたり）になり\n\\[ t=\\frac{38.5^\\circ}{240^\\circ}\\times60\\fallingdotseq\\boldsymbol{9.6\\ \\text{分}} \\]\n同じ周期でも，回る向きで観測点の間を通る時間が変わる。\n\n\\textbf{(5)} 地表の物体にはたらく重力は万有引力 $GMm/R^2$ に等しいので $mg=GMm/R^2$，\n\\[ M=\\frac{gR^2}{G}=\\frac{9.80\\times(6.40\\times10^{6})^2}{6.67\\times10^{-11}}\\fallingdotseq\\boldsymbol{6.0\\times10^{24}\\,\\mathrm{kg}} \\]\n\\[ \\bar\\rho=\\frac{M}{\\frac43\\pi R^3}=\\frac{3g}{4\\pi GR}\\fallingdotseq\\boldsymbol{5.5\\times10^{3}\\,\\mathrm{kg/m^3}} \\]\n地表の岩石（約 $2.7\\times10^{3}\\,\\mathrm{kg/m^3}$）の2倍ほどあり，内部に密度の大きい物質（核）があることを示す。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "赤道上空の衛星が2地点の天頂を通る時間差から2地点の中心角が求まり，弧の長さとの比で地球の半径が決まる。観測点も自転で動くので，地上から見た衛星の角速度は公転と自転の角速度の差（逆行なら和）になり，自転を無視すると半径を小さく見積もる。求めた半径と重力加速度・万有引力定数から地球の質量と平均密度が決まる。"
+ },
+ "concepts": [
+  "earth-shape",
+  "gravity-earth"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "地球の大きさ",
+  "人工衛星",
+  "自転",
+  "角速度",
+  "地球の質量",
+  "平均密度"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

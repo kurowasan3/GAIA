@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 400" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+  <!-- 海面 -->
+  <line x1="40" y1="60" x2="580" y2="60" stroke="currentColor" stroke-width="2"/>
+  <text x="44" y="52" fill="currentColor">海面</text>
+  <!-- 左の柱：古い海洋底 -->
+  <rect x="110" y="60" width="130" height="80" fill="currentColor" fill-opacity="0.05" stroke="currentColor"/>
+  <text x="175" y="105" fill="currentColor" text-anchor="middle">海水 1.03</text>
+  <rect x="110" y="140" width="130" height="200" fill="currentColor" fill-opacity="0.25" stroke="currentColor"/>
+  <text x="175" y="235" fill="currentColor" text-anchor="middle">低温の岩石</text>
+  <text x="175" y="257" fill="currentColor" text-anchor="middle">3.30</text>
+  <text x="175" y="372" fill="currentColor" text-anchor="middle">古い海洋底</text>
+  <!-- 右の柱：海嶺 -->
+  <rect x="360" y="60" width="130" height="40" fill="currentColor" fill-opacity="0.05" stroke="currentColor"/>
+  <rect x="360" y="100" width="130" height="240" fill="currentColor" fill-opacity="0.12" stroke="currentColor"/>
+  <text x="425" y="225" fill="currentColor" text-anchor="middle">高温の岩石</text>
+  <text x="425" y="247" fill="currentColor" text-anchor="middle"><tspan font-style="italic">ρ</tspan><tspan baseline-shift="sub" font-size="11">h</tspan></text>
+  <text x="425" y="372" fill="currentColor" text-anchor="middle">海嶺</text>
+  <!-- 寸法：左 -->
+  <line x1="90" y1="62" x2="90" y2="138" stroke="currentColor" stroke-width="1"/>
+  <polygon points="90,62 86,72 94,72" fill="currentColor"/><polygon points="90,138 86,128 94,128" fill="currentColor"/>
+  <text x="84" y="105" fill="currentColor" text-anchor="end">5.5 km</text>
+  <line x1="90" y1="142" x2="90" y2="338" stroke="currentColor" stroke-width="1"/>
+  <polygon points="90,142 86,152 94,152" fill="currentColor"/><polygon points="90,338 86,328 94,328" fill="currentColor"/>
+  <text x="84" y="245" fill="currentColor" text-anchor="end">100 km</text>
+  <!-- 寸法：右 d -->
+  <line x1="510" y1="62" x2="510" y2="98" stroke="currentColor" stroke-width="1"/>
+  <polygon points="510,62 506,72 514,72" fill="currentColor"/><polygon points="510,98 506,88 514,88" fill="currentColor"/>
+  <text x="518" y="85" fill="currentColor" font-style="italic">d</text>
+  <!-- 補償面 -->
+  <line x1="40" y1="340" x2="580" y2="340" stroke="currentColor" stroke-dasharray="7 5" opacity="0.5" stroke-width="1.5"/>
+  <text x="500" y="332" fill="currentColor" font-size="13">補償面</text>
+  <text x="300" y="392" fill="currentColor" font-size="13" text-anchor="middle">数値は密度（g/cm³）。縦の長さは正確な縮尺ではない。</text>
+</svg>

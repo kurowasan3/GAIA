@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 440" width="520" height="440">
+<defs><marker id="a-arB" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M0,1 L11,5 L0,9 z" fill="#1f5fbf"/></marker><marker id="a-arR" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M0,1 L11,5 L0,9 z" fill="#c0392b"/></marker><marker id="a-arG" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M0,1 L11,5 L0,9 z" fill="#2e8b57"/></marker></defs>
+<circle cx="230" cy="230" r="150" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-width="1.5"/>
+<line x1="230" y1="50" x2="230" y2="410" stroke="currentColor" stroke-dasharray="5 4" opacity="0.5"/>
+<line x1="60" y1="230" x2="400" y2="230" stroke="currentColor" stroke-dasharray="5 4" opacity="0.5"/>
+<text x="236" y="66" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">自転軸（北極）</text>
+<text x="384" y="248" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">赤道面</text>
+<line x1="230" y1="230" x2="344.9" y2="133.6" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<path d="M270,230 A40,40 0 0 0 260.6,204.3" fill="none" stroke="currentColor"/>
+<text x="278" y="220" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">φ</text>
+<circle cx="344.9" cy="133.6" r="4" fill="currentColor"/>
+<line x1="344.9" y1="133.6" x2="260.6" y2="204.3" stroke="#1f5fbf" stroke-width="2.2" marker-end="url(#a-arB)"/>
+<line x1="344.9" y1="133.6" x2="389.9" y2="133.6" stroke="#c0392b" stroke-width="2.2" marker-end="url(#a-arR)"/>
+<line x1="344.9" y1="133.6" x2="305.6" y2="204.3" stroke="#2e8b57" stroke-width="2.4" marker-end="url(#a-arG)"/>
+<line x1="260.6" y1="204.3" x2="305.6" y2="204.3" stroke="#c0392b" stroke-dasharray="4 3" opacity="0.6"/>
+<line x1="305.6" y1="204.3" x2="230" y2="340.5" stroke="#2e8b57" stroke-dasharray="4 3" opacity="0.8"/>
+<circle cx="230" cy="340.5" r="3" fill="#2e8b57"/>
+<text x="222" y="356.5" font-size="13" text-anchor="end" fill="#2e8b57" font-family="Noto Sans CJK JP, sans-serif">中心より南で軸と交わる</text>
+<text x="395.9" y="137.6" font-size="13" fill="#c0392b" font-family="Noto Sans CJK JP, sans-serif">遠心力</text>
+<text x="190.6" y="196.3" font-size="13" fill="#1f5fbf" font-family="Noto Sans CJK JP, sans-serif">引力</text>
+<text x="311.6" y="222.3" font-size="13" fill="#2e8b57" font-family="Noto Sans CJK JP, sans-serif">重力（鉛直下向き）</text>
+<text x="20" y="425" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">（遠心力は大きく誇張してある）</text>
+</svg>

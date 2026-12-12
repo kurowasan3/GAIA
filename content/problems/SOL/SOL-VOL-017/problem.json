@@ -1,0 +1,125 @@
+{
+ "id": "SOL-VOL-017",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-05",
+ "topic": "沈み込むスラブの含水鉱物が水を放出する深さ",
+ "course": "地学",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "figure",
+  "calc",
+  "choice"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図の灰色の領域では含水鉱物 H が安定であり，太線を高温側へこえると H は分解して鉱物 D と水になる。青線は，ある沈み込み帯で沈み込む海洋プレート（スラブ）の上面の温度と圧力の関係で，スラブ上面の H はこの線に沿って温度・圧力が変化する。圧力 $P$ と深さ $h$ の関係は $P=\\rho gh$ とし，岩石の平均密度を $\\rho=3.3\\times10^{3}\\,\\mathrm{kg/m^3}$，$g=9.8\\,\\mathrm{m/s^2}$ とする。"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "スラブ上面の H が分解して水を放出し始めるときの圧力〔$\\mathrm{GPa}$〕を図から読み取れ。"
+     },
+     {
+      "id": "2",
+      "tex": "(1) の圧力に相当する深さ〔$\\mathrm{km}$〕を有効数字2桁で求めよ。"
+     },
+     {
+      "id": "3",
+      "tex": "若くて温かいプレートが沈み込む別の沈み込み帯では，スラブ上面の温度が同じ圧力で図の青線より $150\\,{}^\\circ\\mathrm{C}$ 高い。この場合，H が水を放出し始める圧力〔$\\mathrm{GPa}$〕と深さ〔$\\mathrm{km}$〕を有効数字2桁で求めよ。また，このとき火山前線（火山の分布の海溝側の限界）の位置は (1) の場合とくらべて海溝に近づくか遠ざかるか答えよ。スラブの傾きは同じとする。"
+     },
+     {
+      "id": "4",
+      "tex": "放出された水がスラブの上のマントル（ウェッジマントル）に入るとマグマができやすくなる。その主な理由として最も適当なものを選べ。\nア　水が入るとマントルの温度が上がるから　イ　水が入るとマントルをつくる岩石がとけ始める温度が下がるから　ウ　水が入るとマントルの圧力が上がるから　エ　水がマントルの鉱物 D と反応して発熱するから"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：沈み込むスラブの含水鉱物が水を放出する深さ",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "約 $3.5\\,\\mathrm{GPa}$"
+   },
+   {
+    "id": "2",
+    "tex": "$1.1\\times10^{2}\\,\\mathrm{km}$"
+   },
+   {
+    "id": "3",
+    "tex": "約 $2.0\\,\\mathrm{GPa}$，約 $62\\,\\mathrm{km}$，海溝に近づく"
+   },
+   {
+    "id": "4",
+    "tex": "イ"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 青線と太線の交点を読むと，\\textbf{約 3.5 GPa}（約 $675\\,{}^\\circ\\mathrm{C}$）。青線上の点は 1.0 GPa で 300 ℃，2.0 GPa で 450 ℃，… と 1 GPa ごとに 150 ℃ 上がり，太線は 0 GPa で 500 ℃，4.0 GPa で 700 ℃ と 1 GPa ごとに 50 ℃ 上がる。$300+150(P-1)=500+50P$ より $P=3.5$。\n\n\\textbf{(2)} $h=\\dfrac{P}{\\rho g}=\\dfrac{3.5\\times10^{9}}{3.3\\times10^{3}\\times9.8}\\fallingdotseq1.08\\times10^{5}\\,\\mathrm{m}=\\mathbf{1.1\\times10^{2}\\,km}$．\n\n\\textbf{(3)} 温かいスラブの線は $T=450+150(P-1)$。$450+150(P-1)=500+50P$ より $P=\\mathbf{2.0\\,GPa}$。深さは $\\dfrac{2.0\\times10^{9}}{3.3\\times10^{3}\\times9.8}\\fallingdotseq\\mathbf{62\\,km}$。水が浅いところで放出されるので，マグマができる場所も浅く（海溝寄りに）なり，火山前線は\\textbf{海溝に近づく}。\n\n\\textbf{(4)} 水を含むと，かんらん岩がとけ始める温度（融点）が数百 ℃ 下がる。ウェッジマントルの温度は変わらなくても，融点が下がって部分的にとけ始める。よって \\textbf{イ}。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "沈み込むスラブ上面の温度・圧力の経路が含水鉱物の分解曲線をこえる点で水が放出され，その圧力から深さが決まる。温かいスラブほど浅いところで水を放出し，その水がマントルの融点を下げてマグマをつくる。"
+ },
+ "concepts": [
+  "volcano-forms",
+  "plate-boundaries",
+  "magma-generation"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "沈み込み帯",
+  "含水鉱物",
+  "脱水分解",
+  "相図",
+  "マグマの発生",
+  "火山前線"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

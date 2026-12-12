@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+  <defs>
+    <marker id="a-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+  </defs>
+  <text x="20" y="22" fill="currentColor" font-size="15">仮説Ⅰ：球形の地球・平行光線</text>
+  <path d="M 79.6 195.4 A 165 165 0 0 1 300.4 195.4" fill="none" stroke="currentColor" stroke-width="2"/>
+  <circle cx="190" cy="318" r="3" fill="currentColor"/>
+  <text x="198" y="322" fill="currentColor">中心</text>
+  <line x1="190" y1="318" x2="161.3" y2="155.5" stroke="currentColor" stroke-dasharray="5 4" opacity="0.5"/>
+  <line x1="190" y1="318" x2="251.8" y2="165.0" stroke="currentColor" stroke-dasharray="5 4" opacity="0.5"/>
+  <path d="M 184.8 288.5 A 30 30 0 0 1 201.2 290.2" fill="none" stroke="currentColor"/>
+  <text x="192" y="280" fill="currentColor">θ</text>
+  <line x1="143.1" y1="52.1" x2="161.3" y2="155.5" stroke="#c0392b" stroke-width="1.5" marker-end="url(#a-ar)"/>
+  <line x1="233.6" y1="61.6" x2="251.8" y2="165.0" stroke="#c0392b" stroke-width="1.5" marker-end="url(#a-ar)"/>
+  <text x="141.3" y="159.5" fill="currentColor">B</text>
+  <text x="259.8" y="167.0" fill="currentColor">A</text>
+  <text x="200" y="70" fill="#c0392b">太陽光（平行）</text>
+  <text x="20" y="300" fill="currentColor" font-size="13">弧 BA ＝ Rθ</text>
+  <text x="390" y="22" fill="currentColor" font-size="15">仮説Ⅱ：平らな地表・近い太陽</text>
+  <line x1="400" y1="270" x2="705" y2="270" stroke="currentColor" stroke-width="2"/>
+  <circle cx="430" cy="60" r="12" fill="#c0392b" fill-opacity="0.3" stroke="#c0392b"/>
+  <text x="450" y="58" fill="currentColor">太陽</text>
+  <line x1="430" y1="72" x2="430" y2="270" stroke="#c0392b" stroke-width="1.5"/>
+  <line x1="430" y1="72" x2="540" y2="270" stroke="#c0392b" stroke-width="1.5"/>
+  <line x1="430" y1="72" x2="690" y2="270" stroke="#c0392b" stroke-width="1.5"/>
+  <text x="424" y="292" fill="currentColor">B</text>
+  <text x="535" y="292" fill="currentColor">A</text>
+  <text x="685" y="292" fill="currentColor">C</text>
+  <text x="410" y="180" fill="currentColor">D</text>
+  <text x="438" y="125" fill="currentColor">θ</text>
+  <text x="390" y="320" fill="currentColor" font-size="13">tan θ ＝ BA／D（遠くほど θ の増え方が鈍る）</text>
+</svg>

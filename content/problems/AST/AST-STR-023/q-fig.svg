@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 430" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<rect x="80" y="30" width="380" height="340" fill="none" stroke="currentColor"/>
+<line x1="110.0" y1="370" x2="110.0" y2="375" stroke="currentColor"/>
+<text x="110.0" y="392" text-anchor="middle" fill="currentColor">O</text>
+<line x1="163.3" y1="370" x2="163.3" y2="375" stroke="currentColor"/>
+<text x="163.3" y="392" text-anchor="middle" fill="currentColor">B</text>
+<line x1="216.7" y1="370" x2="216.7" y2="375" stroke="currentColor"/>
+<text x="216.7" y="392" text-anchor="middle" fill="currentColor">A</text>
+<line x1="270.0" y1="370" x2="270.0" y2="375" stroke="currentColor"/>
+<text x="270.0" y="392" text-anchor="middle" fill="currentColor">F</text>
+<line x1="323.3" y1="370" x2="323.3" y2="375" stroke="currentColor"/>
+<text x="323.3" y="392" text-anchor="middle" fill="currentColor">G</text>
+<line x1="376.7" y1="370" x2="376.7" y2="375" stroke="currentColor"/>
+<text x="376.7" y="392" text-anchor="middle" fill="currentColor">K</text>
+<line x1="430.0" y1="370" x2="430.0" y2="375" stroke="currentColor"/>
+<text x="430.0" y="392" text-anchor="middle" fill="currentColor">M</text>
+<line x1="75" y1="30.0" x2="80" y2="30.0" stroke="currentColor"/>
+<text x="71" y="35.0" text-anchor="end" fill="currentColor">−10</text>
+<line x1="75" y1="98.0" x2="80" y2="98.0" stroke="currentColor"/>
+<text x="71" y="103.0" text-anchor="end" fill="currentColor">−5</text>
+<line x1="75" y1="166.0" x2="80" y2="166.0" stroke="currentColor"/>
+<text x="71" y="171.0" text-anchor="end" fill="currentColor">0</text>
+<line x1="75" y1="234.0" x2="80" y2="234.0" stroke="currentColor"/>
+<text x="71" y="239.0" text-anchor="end" fill="currentColor">+5</text>
+<line x1="75" y1="302.0" x2="80" y2="302.0" stroke="currentColor"/>
+<text x="71" y="307.0" text-anchor="end" fill="currentColor">+10</text>
+<line x1="75" y1="370.0" x2="80" y2="370.0" stroke="currentColor"/>
+<text x="71" y="375.0" text-anchor="end" fill="currentColor">+15</text>
+<text x="270.0" y="415" text-anchor="middle" fill="currentColor">スペクトル型</text>
+<text x="22" y="200.0" text-anchor="middle" fill="currentColor" transform="rotate(-90 22 200.0)">絶対等級（等）</text>
+<polygon points="110.0,68.1 163.3,108.9 216.7,163.3 270.0,190.5 323.3,217.7 376.7,244.9 430.0,299.3 430.0,331.9 376.7,277.5 323.3,250.3 270.0,223.1 216.7,195.9 163.3,141.5 110.0,100.7" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-dasharray="4 3"/>
+<text x="195.3" y="227.2" fill="currentColor" font-size="16">ア</text>
+<ellipse cx="376.7" cy="159.2" rx="80.0" ry="34.0" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-dasharray="4 3"/>
+<text x="376.7" y="98.0" text-anchor="middle" fill="currentColor" font-size="16">イ</text>
+<polygon points="163.3,302.0 270.0,318.3 355.3,340.1 366.0,368.6 270.0,368.6 163.3,337.4" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-dasharray="4 3"/>
+<text x="131.3" y="336.0" fill="currentColor" font-size="16">ウ</text>
+</svg>

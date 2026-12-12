@@ -1,0 +1,121 @@
+{
+ "id": "AST-STR-026",
+ "schema": "gaia.problem/1",
+ "field": "AST",
+ "unit": "AST-05",
+ "topic": "見かけの等級と絶対等級の図で距離を比べる",
+ "course": "地学",
+ "level": 1,
+ "minutes": 8,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，同じ星座をつくる明るい恒星 A〜E の見かけの等級 $m$ と絶対等級 $M$ を示したものである。図中の破線は，地球からの距離が $100\\,\\mathrm{pc}$（パーセク）の恒星が並ぶ線である。距離 $d$ [pc] の恒星では $m-M=5\\log_{10}d-5$ が成り立つ。必要なら $10^{0.2}=1.58$，$10^{0.4}=2.51$ を用いよ。"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "A〜E のうち，地球からの距離が $100\\,\\mathrm{pc}$ より近いものをすべて選べ。"
+     },
+     {
+      "id": "2",
+      "tex": "A〜E を地球から遠いものから順に並べよ。"
+     },
+     {
+      "id": "3",
+      "tex": "A までの距離を有効数字2桁で求めよ。"
+     },
+     {
+      "id": "4",
+      "tex": "C の光は，途中の星間物質（ちり）によって $1.0$ 等級だけ暗くなっていたことがわかった。このことを考えずに求めた C の距離にくらべて，実際の距離は何倍か。有効数字2桁で求めよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：見かけの等級と絶対等級の図で距離を比べる",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "D，E"
+   },
+   {
+    "id": "2",
+    "tex": "A→B→C→D→E"
+   },
+   {
+    "id": "3",
+    "tex": "$2.5\\times10^{2}\\,\\mathrm{pc}$"
+   },
+   {
+    "id": "4",
+    "tex": "0.63 倍"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{考え方}　$m-M$（距離指数）が同じ恒星は同じ距離にあり，図では傾き 1 の直線（破線と平行）の上に並ぶ。同じ $m$ で比べると，$M$ が小さい（図の上にある）星ほど本当は明るいのに同じ明るさに見えているので，遠い。つまり，\\textbf{破線より上にある星ほど遠い}。\n\n図から読むと\n\\[\\begin{array}{c|ccccc} & \\text{A} & \\text{B} & \\text{C} & \\text{D} & \\text{E} \\\\ \\hline m & 1.0 & 0.0 & 2.0 & 3.0 & 1.5 \\\\ M & -6.0 & -6.5 & -4.0 & -1.0 & -2.0 \\\\ m-M & 7.0 & 6.5 & 6.0 & 4.0 & 3.5 \\\\ \\end{array}\\]\n\n\\textbf{(1)} $100\\,\\mathrm{pc}$ では $m-M=5\\log_{10}100-5=5$。$m-M<5$ の星，すなわち破線より下にある \\textbf{D，E} が $100\\,\\mathrm{pc}$ より近い。\n\n\\textbf{(2)} $m-M$ が大きいほど遠いので，\\textbf{A→B→C→D→E}。見かけの明るさの順（B が最も明るい）とも，絶対等級の順とも一致しない。\n\n\\textbf{(3)} A は $m-M=7.0$ より $5\\log_{10}d=12$，\n\\[ d=10^{2.4}=10^{2}\\times10^{0.4}=251\\fallingdotseq\\boldsymbol{2.5\\times10^{2}\\,\\mathrm{pc}} \\]\n\n\\textbf{(4)} ちりがなければ C の見かけの等級は $2.0-1.0=1.0$ 等で，本当の距離指数は $1.0-(-4.0)=5.0$。ちりを考えずに求めた距離指数 $6.0$ より $1.0$ 小さいので，距離の比は\n\\[ \\frac{d_{\\text{実際}}}{d_{\\text{見積もり}}}=10^{-1.0/5}=\\frac{1}{10^{0.2}}=\\frac{1}{1.58}\\fallingdotseq\\boldsymbol{0.63} \\]\nちりで暗くなった星は，実際より遠くに見積もられる。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "見かけの等級と絶対等級の図では，同じ距離の星が傾き1の直線に並び，その線より上（同じ見かけの等級で絶対等級が小さい）ほど遠い。距離指数から距離を求め，星間吸収で暗くなった分だけ距離を過大に見積もることを確かめる。"
+ },
+ "concepts": [
+  "stellar-properties"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "見かけの等級",
+  "絶対等級",
+  "距離指数",
+  "パーセク",
+  "星間吸収"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

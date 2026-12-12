@@ -1,0 +1,122 @@
+{
+ "id": "AST-GAL-061",
+ "schema": "gaia.problem/1",
+ "field": "AST",
+ "unit": "AST-06",
+ "topic": "長軸に沿ったHα線の波長から後退速度・回転速度・質量",
+ "course": "地学",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ある渦巻銀河の円盤は，視線に対して傾いているため楕円形の像として見える（図上）．像の下側が観測者に近い側，上側が遠い側であることがわかっている．像の長軸に沿って星間物質の水素の H$\\alpha$ 輝線の波長を測ったところ，図下のようになった．波長は，長軸の左端付近では $663.4\\,\\mathrm{nm}$，銀河中心では $662.9\\,\\mathrm{nm}$，右端付近では $662.4\\,\\mathrm{nm}$ であった．H$\\alpha$ 輝線の本来の波長を $656.3\\,\\mathrm{nm}$，光の速さを $3.0\\times10^{5}\\,\\mathrm{km/s}$ とする．円盤の傾きのため，長軸上で測った視線速度（銀河全体の後退速度を差し引いたもの）は回転速度の $0.80$ 倍になっているとする．回転は円運動とし，数値は有効数字 2 桁で答えよ．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "この銀河の後退速度は何 $\\mathrm{km/s}$ か．"
+     },
+     {
+      "id": "2",
+      "tex": "長軸の両端付近での銀河の回転速度は何 $\\mathrm{km/s}$ か．"
+     },
+     {
+      "id": "3",
+      "tex": "長軸の右端では，円盤の物質は像の上側（遠い側）から下側（近い側）へ向かって動いているか，下側から上側へ向かって動いているか．また，この像の上で見た円盤の回転の向きは時計回りか反時計回りか．理由とともに答えよ．"
+     },
+     {
+      "id": "4",
+      "tex": "銀河中心から $5.0$ 万光年の円軌道を (2) の速さで回る星間物質にはたらく遠心力と万有引力がつり合っているとして，半径 $5.0$ 万光年の球の内側にある質量は太陽の何倍か．万有引力定数を $6.7\\times10^{-11}\\,\\mathrm{N\\,m^{2}/kg^{2}}$，1 光年を $9.5\\times10^{15}\\,\\mathrm{m}$，太陽の質量を $2.0\\times10^{30}\\,\\mathrm{kg}$ とする．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：長軸に沿ったHα線の波長から後退速度・回転速度・質量",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$3.0\\times10^{3}\\,\\mathrm{km/s}$"
+   },
+   {
+    "id": "2",
+    "tex": "$2.9\\times10^{2}\\,\\mathrm{km/s}$"
+   },
+   {
+    "id": "3",
+    "tex": "上側（遠い側）から下側（近い側）へ向かって動いている．像の上では時計回り．"
+   },
+   {
+    "id": "4",
+    "tex": "$2.9\\times10^{11}$ 倍"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 中心の波長のずれが銀河全体の後退による．$v=c\\,\\Delta\\lambda/\\lambda_0=3.0\\times10^{5}\\times\\dfrac{662.9-656.3}{656.3}\\fallingdotseq\\boldsymbol{3.0\\times10^{3}\\,\\mathrm{km/s}}$．\n\n\\textbf{(2)} 両端の波長は中心から $\\pm0.5\\,\\mathrm{nm}$ ずれている．これが回転による視線速度で $3.0\\times10^{5}\\times\\dfrac{0.5}{656.3}\\fallingdotseq 2.29\\times10^{2}\\,\\mathrm{km/s}$．回転速度はこれを $0.80$ で割って $\\fallingdotseq\\boldsymbol{2.9\\times10^{2}\\,\\mathrm{km/s}}$．\n\n\\textbf{(3)} 右端は中心より波長が短い（青方偏移）ので，観測者に近づいている．観測者に近いのは像の下側だから，右端の物質は\\textbf{上側（遠い側）から下側（近い側）へ}動いている．左端は赤方偏移で遠ざかるので下側から上側へ動く．右端が下向き，左端が上向きに動くので，像の上では\\textbf{時計回り}．\n\n\\textbf{(4)} $\\dfrac{mV^{2}}{R}=\\dfrac{GMm}{R^{2}}$ より $M=\\dfrac{V^{2}R}{G}$．$V=2.86\\times10^{5}\\,\\mathrm{m/s}$，$R=5.0\\times10^{4}\\times9.5\\times10^{15}=4.75\\times10^{20}\\,\\mathrm{m}$ より\n\\[ M=\\frac{(2.86\\times10^{5})^{2}\\times4.75\\times10^{20}}{6.7\\times10^{-11}}\\fallingdotseq5.8\\times10^{41}\\,\\mathrm{kg} \\]\n太陽の $\\dfrac{5.8\\times10^{41}}{2.0\\times10^{30}}\\fallingdotseq\\boldsymbol{2.9\\times10^{11}}$ 倍．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "長軸に沿った輝線の波長分布では，中心の偏移が銀河全体の後退速度，両端の偏移の差の半分が回転による視線速度を表す．青方偏移する端が観測者に近づく向きであることと，像のどちらが近い側かを組み合わせると回転の向きが決まり，回転速度から内側の質量が求まる．"
+ },
+ "concepts": [
+  "cosmology",
+  "galaxy"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "ドップラー効果",
+  "回転曲線",
+  "後退速度",
+  "銀河の質量",
+  "Hα線"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

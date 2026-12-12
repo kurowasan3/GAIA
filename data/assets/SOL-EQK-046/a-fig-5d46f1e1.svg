@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-40 0 600 640" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<defs><marker id="a-ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker><marker id="a-ab" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="5" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#c0392b"/></marker></defs>
+<line x1="40" y1="440" x2="490" y2="440" stroke="currentColor" stroke-width="1" marker-end="url(#a-ar)"/>
+<line x1="260" y1="620" x2="260" y2="30" stroke="currentColor" stroke-width="1" marker-end="url(#a-ar)"/>
+<text x="484" y="432" text-anchor="end">x（東）</text><text x="268" y="36">y（北）</text>
+<circle cx="260" cy="440" r="156" fill="none" stroke="#1f5fbf" stroke-width="1.5" stroke-dasharray="6 4"/>
+<circle cx="260" cy="272" r="180" fill="none" stroke="#2e8b57" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="40" y="600" fill="#1f5fbf">A から 78 km</text>
+<text x="390" y="100" fill="#2e8b57">B から 90 km</text>
+<circle cx="260" cy="440" r="5" fill="currentColor"/><text x="250" y="460" text-anchor="end">A</text>
+<circle cx="260" cy="272" r="5" fill="currentColor"/><text x="250" y="264" text-anchor="end">B</text>
+<circle cx="116" cy="380" r="7" fill="#c0392b"/><text x="102" y="386" fill="#c0392b" text-anchor="end">P₁（−72, 30）</text><text x="102" y="406" fill="#c0392b" text-anchor="end">衝突地点</text>
+<circle cx="404" cy="380" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="418" y="386">P₂（72, 30）</text>
+<line x1="260" y1="440" x2="306.15384615384613" y2="459.2307692307692" stroke="#c0392b" stroke-width="2.5" marker-end="url(#a-ab)"/>
+<line x1="260" y1="272" x2="300.0" y2="242.0" stroke="#c0392b" stroke-width="2.5" marker-end="url(#a-ab)"/>
+<line x1="116" y1="380" x2="260" y2="440" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<line x1="116" y1="380" x2="260" y2="272" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="330" y="480" fill="#c0392b" font-size="13">初動：東・南向き</text>
+<text x="318" y="238" fill="#c0392b" font-size="13">初動：東・北向き</text>
+</svg>

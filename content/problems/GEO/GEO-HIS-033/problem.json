@@ -1,0 +1,114 @@
+{
+ "id": "GEO-HIS-033",
+ "schema": "gaia.problem/1",
+ "field": "GEO",
+ "unit": "GEO-05",
+ "topic": "海退と浅い海の生息域",
+ "course": "地学",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，ある大陸の縁の海底の断面を模式的に表したものである（縦方向を大きく拡大している）。海岸から $120\\ \\mathrm{km}$ までは大陸棚で，1 km につき $1.5\\ \\mathrm{m}$ ずつ深くなり，その先の大陸斜面では 1 km につき $80\\ \\mathrm{m}$ ずつ深くなる。海の生物の多くは水深 $100\\ \\mathrm{m}$ より浅い海にすむものとし，その「すみかの幅」を，水深 $0\\ \\mathrm{m}$ から $100\\ \\mathrm{m}$ までの水平距離で表す。海水準が下がっても海底の地形は変わらないものとする。"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "現在のすみかの幅は何 km か。有効数字2桁で答えよ。"
+     },
+     {
+      "id": "2",
+      "tex": "海水準が $60\\ \\mathrm{m}$ 下がったとき，すみかの幅は何 km になるか。有効数字2桁で答えよ。"
+     },
+     {
+      "id": "3",
+      "tex": "海水準が $150\\ \\mathrm{m}$ 下がったとき，すみかの幅は現在より何 % 減るか。有効数字2桁で答えよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：海退と浅い海の生息域",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$67\\ \\mathrm{km}$"
+   },
+   {
+    "id": "2",
+    "tex": "$67\\ \\mathrm{km}$（変わらない）"
+   },
+   {
+    "id": "3",
+    "tex": "$69\\ \\%$"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 水深 100 m は大陸棚の上で $\\dfrac{100}{1.5}=66.7\\ \\mathrm{km}$。すみかの幅は $\\boldsymbol{67\\ \\mathrm{km}}$。\n\\textbf{(2)} 海水準が 60 m 下がると，もとの水深 60 m の地点（$40\\ \\mathrm{km}$）が新しい海岸になり，新しい水深 100 m はもとの水深 160 m の地点 $\\dfrac{160}{1.5}=106.7\\ \\mathrm{km}$（まだ大陸棚の上）。幅は $106.7-40=\\boldsymbol{67\\ \\mathrm{km}}$ で\\textbf{変わらない}。傾きが一定の大陸棚の上で海岸線とすみかが一緒に沖へずれるだけだからである。\n\\textbf{(3)} 海水準が 150 m 下がると，新しい海岸はもとの水深 150 m の地点（$100\\ \\mathrm{km}$）。大陸棚の外縁（120 km）はもとの水深 180 m なので，新しい水深は 30 m しかない。その先は大陸斜面で，新しい水深 100 m になるのは外縁から $\\dfrac{100-30}{80}=0.875\\ \\mathrm{km}$ 先。\n幅は $(120-100)+0.875=20.9\\ \\mathrm{km}$。減少の割合は\n\\[ \\dfrac{66.7-20.9}{66.7}\\times100=68.7\\approx\\boldsymbol{69\\ \\%} \\]\n海退が大量絶滅の原因になりうるのは，海水準が\\textbf{大陸棚の外縁より下まで}下がり，浅い海がせまい大陸斜面に追いやられるときである。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "浅い海の生息域は大陸棚の上にあるので，海水準が下がっても大陸棚の上にとどまるうちは生息域の幅は変わらないが，大陸棚の外縁より下がると傾斜の急な大陸斜面にしか浅い海がなくなり，生息域が激減する。"
+ },
+ "concepts": [
+  "life-history",
+  "geologic-structures"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "海退",
+  "大陸棚",
+  "大量絶滅",
+  "海水準変動",
+  "生息域"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

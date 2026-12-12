@@ -1,0 +1,131 @@
+{
+ "id": "GEO-STR-043",
+ "schema": "gaia.problem/1",
+ "field": "GEO",
+ "unit": "GEO-02",
+ "topic": "ボーリングでの鍵層の深さから褶曲の形を読む",
+ "course": "地学",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "平らな平野の地下にある褶曲した地層を調べるため，図の地点 P，Q，T，R，S でボーリングを行い，鍵層となる石炭層の上面の深さを測った（地表の標高はどこも同じ）。この地域の褶曲は，褶曲軸が水平で，褶曲軸面をはさんで両側の地層の傾斜が対称である。また，それぞれの翼（褶曲軸面の片側の部分）では地層は平面で，地層の逆転はない。\n\\[\\begin{array}{cccccc} \\text{地点} & \\mathrm{P} & \\mathrm{Q} & \\mathrm{T} & \\mathrm{R} & \\mathrm{S} \\\\ \\text{石炭層の深さ（m）} & 400 & 200 & 300 & 400 & 200 \\\\ \\end{array}\\]"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "褶曲軸の方向を答えよ。"
+     },
+     {
+      "id": "2",
+      "tex": "Q より東側の翼の石炭層の走向と傾斜を答えよ。"
+     },
+     {
+      "id": "3",
+      "tex": "この褶曲は背斜と向斜のどちらか。また，褶曲軸面は地表でどの地点を通るか。"
+     },
+     {
+      "id": "4",
+      "tex": "地点 V で石炭層の上面に達する深さを求めよ。"
+     },
+     {
+      "id": "5",
+      "tex": "この地域の地表がそのまま侵食されて，地下の地層が地表に現れたとする。P–R の東西の線に沿って最も古い地層が現れるのはどこか。次から選べ。\nア　P 付近，イ　Q 付近，ウ　R 付近，エ　どこでも同じ時代の地層"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：ボーリングでの鍵層の深さから褶曲の形を読む",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "南北"
+   },
+   {
+    "id": "2",
+    "tex": "走向 NS（南北），傾斜 $45^\\circ$E"
+   },
+   {
+    "id": "3",
+    "tex": "背斜，Q（と S）を通る"
+   },
+   {
+    "id": "4",
+    "tex": "$350\\,\\mathrm{m}$"
+   },
+   {
+    "id": "5",
+    "tex": "イ"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)}　Q と S は南北に並び，石炭層の深さが同じ（$200\\,\\mathrm{m}$）。褶曲軸が水平なので，同じ深さの点を結んだ\\textbf{南北}が褶曲軸（地層の走向）の方向である。\n\n\\textbf{(2)}　Q，T，R は東西に $100\\,\\mathrm{m}$ おきに並び，深さは $200 \\to 300 \\to 400\\,\\mathrm{m}$ と一定の割合で深くなる。平面の翼で，東へ $100\\,\\mathrm{m}$ 進むと $100\\,\\mathrm{m}$ 深くなるので\n\\[ \\tan\\delta=\\frac{100}{100}=1 \\quad\\Rightarrow\\quad \\delta=45^\\circ \\]\n\\textbf{走向 NS}，\\textbf{傾斜} $\\boldsymbol{45^\\circ}$\\textbf{E}（東へ傾く）。\n\n\\textbf{(3)}　Q がいちばん浅く，東の R も西の P も深いので，上に凸の\\textbf{背斜}である。傾斜は対称なので西の翼も $45^\\circ$ で西へ傾く。西の翼で P（$400\\,\\mathrm{m}$）から東へ進むと $1\\,\\mathrm{m}$ につき $1\\,\\mathrm{m}$ 浅くなり，$200\\,\\mathrm{m}$ 東の Q で $200\\,\\mathrm{m}$ になって東の翼とつながる。よって褶曲軸面は \\textbf{Q（と S）} を通る南北の面である。\n\n\\textbf{(4)}　V は Q より $150\\,\\mathrm{m}$ 西にある（南北の位置は深さに関係しない）。西の翼では軸から $1\\,\\mathrm{m}$ 離れるごとに $1\\,\\mathrm{m}$ 深くなるので\n\\[ 200+150\\times1=\\boldsymbol{350\\,\\mathrm{m}} \\]\n\n\\textbf{(5)}　背斜では，軸の部分ほど下位（古い）地層が高い位置まで持ち上がっている。地表を平らに削ると，軸の付近に最も古い地層が現れ，両翼に向かって新しくなる。よって\\textbf{イ}。（向斜なら逆に軸の付近に最も新しい地層が現れる。）\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "水平な褶曲軸では同じ深さの点を結んだ方向が軸の方向，翼に沿った深さの変化の割合が傾斜（tan）になる。最も浅い所が軸の背斜では，削られた地表の軸付近に最も古い地層が現れる。"
+ },
+ "concepts": [
+  "stratigraphy",
+  "geologic-structures",
+  "correlation"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "褶曲",
+  "背斜",
+  "ボーリング",
+  "走向・傾斜",
+  "鍵層"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

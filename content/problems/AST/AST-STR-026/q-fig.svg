@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 480" width="560" height="480" font-family="Noto Sans CJK JP, sans-serif">
+<line x1="80.0" y1="30.0" x2="80.0" y2="400.0" stroke="currentColor" stroke-width="0.8" opacity="0.6"/>
+<text x="80.0" y="420.0" font-size="13" text-anchor="middle" fill="currentColor">-1</text>
+<line x1="124.0" y1="30.0" x2="124.0" y2="400.0" stroke="currentColor" stroke-width="0.8" opacity="0.35"/>
+<line x1="168.0" y1="30.0" x2="168.0" y2="400.0" stroke="currentColor" stroke-width="0.8" opacity="0.6"/>
+<text x="168.0" y="420.0" font-size="13" text-anchor="middle" fill="currentColor">0</text>
+<line x1="212.0" y1="30.0" x2="212.0" y2="400.0" stroke="currentColor" stroke-width="0.8" opacity="0.35"/>
+<line x1="256.0" y1="30.0" x2="256.0" y2="400.0" stroke="currentColor" stroke-width="0.8" opacity="0.6"/>
+<text x="256.0" y="420.0" font-size="13" text-anchor="middle" fill="currentColor">1</text>
+<line x1="300.0" y1="30.0" x2="300.0" y2="400.0" stroke="currentColor" stroke-width="0.8" opacity="0.35"/>
+<line x1="344.0" y1="30.0" x2="344.0" y2="400.0" stroke="currentColor" stroke-width="0.8" opacity="0.6"/>
+<text x="344.0" y="420.0" font-size="13" text-anchor="middle" fill="currentColor">2</text>
+<line x1="388.0" y1="30.0" x2="388.0" y2="400.0" stroke="currentColor" stroke-width="0.8" opacity="0.35"/>
+<line x1="432.0" y1="30.0" x2="432.0" y2="400.0" stroke="currentColor" stroke-width="0.8" opacity="0.6"/>
+<text x="432.0" y="420.0" font-size="13" text-anchor="middle" fill="currentColor">3</text>
+<line x1="476.0" y1="30.0" x2="476.0" y2="400.0" stroke="currentColor" stroke-width="0.8" opacity="0.35"/>
+<line x1="520.0" y1="30.0" x2="520.0" y2="400.0" stroke="currentColor" stroke-width="0.8" opacity="0.6"/>
+<text x="520.0" y="420.0" font-size="13" text-anchor="middle" fill="currentColor">4</text>
+<line x1="80.0" y1="30.0" x2="520.0" y2="30.0" stroke="currentColor" stroke-width="0.8" opacity="0.6"/>
+<text x="72.0" y="35.0" font-size="13" text-anchor="end" fill="currentColor">-8</text>
+<line x1="80.0" y1="53.1" x2="520.0" y2="53.1" stroke="currentColor" stroke-width="0.8" opacity="0.35"/>
+<line x1="80.0" y1="76.2" x2="520.0" y2="76.2" stroke="currentColor" stroke-width="0.8" opacity="0.6"/>
+<text x="72.0" y="81.2" font-size="13" text-anchor="end" fill="currentColor">-7</text>
+<line x1="80.0" y1="99.4" x2="520.0" y2="99.4" stroke="currentColor" stroke-width="0.8" opacity="0.35"/>
+<line x1="80.0" y1="122.5" x2="520.0" y2="122.5" stroke="currentColor" stroke-width="0.8" opacity="0.6"/>
+<text x="72.0" y="127.5" font-size="13" text-anchor="end" fill="currentColor">-6</text>
+<line x1="80.0" y1="145.6" x2="520.0" y2="145.6" stroke="currentColor" stroke-width="0.8" opacity="0.35"/>
+<line x1="80.0" y1="168.8" x2="520.0" y2="168.8" stroke="currentColor" stroke-width="0.8" opacity="0.6"/>
+<text x="72.0" y="173.8" font-size="13" text-anchor="end" fill="currentColor">-5</text>
+<line x1="80.0" y1="191.9" x2="520.0" y2="191.9" stroke="currentColor" stroke-width="0.8" opacity="0.35"/>
+<line x1="80.0" y1="215.0" x2="520.0" y2="215.0" stroke="currentColor" stroke-width="0.8" opacity="0.6"/>
+<text x="72.0" y="220.0" font-size="13" text-anchor="end" fill="currentColor">-4</text>
+<line x1="80.0" y1="238.1" x2="520.0" y2="238.1" stroke="currentColor" stroke-width="0.8" opacity="0.35"/>
+<line x1="80.0" y1="261.2" x2="520.0" y2="261.2" stroke="currentColor" stroke-width="0.8" opacity="0.6"/>
+<text x="72.0" y="266.2" font-size="13" text-anchor="end" fill="currentColor">-3</text>
+<line x1="80.0" y1="284.4" x2="520.0" y2="284.4" stroke="currentColor" stroke-width="0.8" opacity="0.35"/>
+<line x1="80.0" y1="307.5" x2="520.0" y2="307.5" stroke="currentColor" stroke-width="0.8" opacity="0.6"/>
+<text x="72.0" y="312.5" font-size="13" text-anchor="end" fill="currentColor">-2</text>
+<line x1="80.0" y1="330.6" x2="520.0" y2="330.6" stroke="currentColor" stroke-width="0.8" opacity="0.35"/>
+<line x1="80.0" y1="353.8" x2="520.0" y2="353.8" stroke="currentColor" stroke-width="0.8" opacity="0.6"/>
+<text x="72.0" y="358.8" font-size="13" text-anchor="end" fill="currentColor">-1</text>
+<line x1="80.0" y1="376.9" x2="520.0" y2="376.9" stroke="currentColor" stroke-width="0.8" opacity="0.35"/>
+<line x1="80.0" y1="400.0" x2="520.0" y2="400.0" stroke="currentColor" stroke-width="0.8" opacity="0.6"/>
+<text x="72.0" y="405.0" font-size="13" text-anchor="end" fill="currentColor">0</text>
+<rect x="80" y="30" width="440" height="370" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<line x1="80.0" y1="122.5" x2="520.0" y2="353.8" stroke="#1f5fbf" stroke-width="1.8" stroke-dasharray="8 5"/>
+<text x="87.0" y="113.2" font-size="14" text-anchor="start" fill="#1f5fbf">100 pc</text>
+<circle cx="256.0" cy="122.5" r="5.5" fill="currentColor" stroke="none" stroke-width="1.2"/>
+<text x="266.0" y="115.5" font-size="15" text-anchor="start" fill="currentColor">A</text>
+<circle cx="168.0" cy="99.4" r="5.5" fill="currentColor" stroke="none" stroke-width="1.2"/>
+<text x="178.0" y="92.4" font-size="15" text-anchor="start" fill="currentColor">B</text>
+<circle cx="344.0" cy="215.0" r="5.5" fill="currentColor" stroke="none" stroke-width="1.2"/>
+<text x="354.0" y="208.0" font-size="15" text-anchor="start" fill="currentColor">C</text>
+<circle cx="432.0" cy="353.8" r="5.5" fill="currentColor" stroke="none" stroke-width="1.2"/>
+<text x="442.0" y="346.8" font-size="15" text-anchor="start" fill="currentColor">D</text>
+<circle cx="300.0" cy="307.5" r="5.5" fill="currentColor" stroke="none" stroke-width="1.2"/>
+<text x="310.0" y="300.5" font-size="15" text-anchor="start" fill="currentColor">E</text>
+<text x="300.0" y="444.0" font-size="14" text-anchor="middle" fill="currentColor">見かけの等級 m</text>
+<text x="28.0" y="215.0" font-size="14" text-anchor="middle" fill="currentColor" transform="rotate(-90 28 215.0)">絶対等級 M</text>
+</svg>

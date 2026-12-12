@@ -1,0 +1,115 @@
+{
+ "id": "GEO-MET-015",
+ "schema": "gaia.problem/1",
+ "field": "GEO",
+ "unit": "GEO-03",
+ "topic": "接触変成帯の珪線石・紅柱石の境界から温度を読む",
+ "course": "地学",
+ "level": 3,
+ "minutes": 10,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ある地域で，深さ 4.0 km に貫入した花こう岩のまわりに接触変成帯ができている．花こう岩に近い内側の帯の変成岩には珪線石が，外側の帯の変成岩には紅柱石がふくまれ，2つの帯の境界は花こう岩との境界からほぼ一定の距離にある．図は，$\\ce{Al2SiO5}$ の多形（同質異像）である紅柱石と珪線石が安定な領域を簡略化して示したもので，境界は直線とする．岩石の密度を $2.7\\ \\mathrm{g/cm^3}$，重力加速度を $9.8\\ \\mathrm{m/s^2}$ とし，変成作用の圧力はその深さの岩石の重さによる圧力に等しいとする．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "深さ 4.0 km での圧力は何 Pa か（有効数字2桁）．"
+     },
+     {
+      "id": "2",
+      "tex": "珪線石の帯と紅柱石の帯の境界では，変成作用の最高温度は何 ℃ だったか．図の直線の式を求めて計算せよ（有効数字2桁）．"
+     },
+     {
+      "id": "3",
+      "tex": "同じ温度の花こう岩マグマが深さ 7.0 km に貫入した場合，2つの帯の境界の温度は (2) と比べてどうなるか．また，珪線石の帯の幅はどうなると考えられるか．最も適当な組合せを選べ．　ア　高くなる・広くなる　　イ　高くなる・狭くなる　ウ　低くなる・広くなる　　エ　低くなる・狭くなる"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：接触変成帯の珪線石・紅柱石の境界から温度を読む",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$1.1\\times10^{8}\\ \\mathrm{Pa}$"
+   },
+   {
+    "id": "2",
+    "tex": "$7.0\\times10^{2}$ ℃"
+   },
+   {
+    "id": "3",
+    "tex": "ウ"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} $P=\\rho gh=2.7\\times10^{3}\\times9.8\\times4.0\\times10^{3}=1.06\\times10^{8}\\fallingdotseq\\boldsymbol{1.1\\times10^{8}\\ \\mathrm{Pa}}$．\n\\textbf{(2)} 図の直線は $(550\\ ℃,\\ 4.0\\times10^{8}\\ \\mathrm{Pa})$ と $(750\\ ℃,\\ 0)$ を通るので\n\\[ P=2.0\\times10^{6}\\times(750-T)\\quad(P\\ [\\mathrm{Pa}],\\ T\\ [℃]) \\]\n$P=1.06\\times10^{8}$ Pa を代入すると $750-T=53$，$T\\fallingdotseq697\\fallingdotseq\\boldsymbol{7.0\\times10^{2}\\ ℃}$．\n境界より花こう岩に近い側はこれより高温になって珪線石が，遠い側は低温で紅柱石ができた．\n\\textbf{(3)} 深さ 7.0 km では $P=2.7\\times10^{3}\\times9.8\\times7.0\\times10^{3}=1.85\\times10^{8}$ Pa で，境界の温度は $750-92.6\\fallingdotseq657$ ℃ に\\textbf{下がる}．花こう岩からの距離とともに最高温度は下がっていくので，より低い温度まで珪線石ができることになり，珪線石の帯は\\textbf{広くなる}（深い所ではまわりの岩石ももともと高温なので，熱が逃げにくいことも広がる向きにはたらく）．よって \\textbf{ウ}．\nこのように，同質異像の鉱物の組み合わせと深さ（圧力）がわかれば，変成作用の温度を見積もることができる．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "同質異像の鉱物の安定境界は温度と圧力で決まるので，貫入の深さから圧力を求めれば，鉱物の帯の境界の温度が読める．境界の傾きが負なら，深い所ほど低い温度で高温型の鉱物ができ，その帯が広がる．"
+ },
+ "concepts": [
+  "metamorphism",
+  "rock-forming-minerals",
+  "stability"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "接触変成作用",
+  "同質異像",
+  "珪線石",
+  "紅柱石",
+  "圧力と深さ"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

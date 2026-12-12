@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<defs><marker id="q-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
+<defs><marker id="q-tri" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
+<line x1="70" y1="300" x2="610" y2="300" stroke="currentColor" stroke-width="1.5"/>
+<line x1="70" y1="300" x2="70" y2="55" stroke="currentColor" stroke-width="1.5" marker-end="url(#q-ah)"/>
+<text x="62.0" y="50.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor" text-anchor="end" >高さ</text>
+<line x1="70.0" y1="300" x2="70.0" y2="306" stroke="currentColor"/>
+<text x="70.0" y="324.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor" text-anchor="middle" >赤道</text>
+<line x1="330.0" y1="300" x2="330.0" y2="306" stroke="currentColor"/>
+<text x="330.0" y="324.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor" text-anchor="middle" >30°S</text>
+<line x1="590.0" y1="300" x2="590.0" y2="306" stroke="currentColor"/>
+<text x="590.0" y="324.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor" text-anchor="middle" >60°S</text>
+<text x="610.0" y="344.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor" text-anchor="end" >→ 南極側</text>
+<rect x="84.0" y="95" width="238.0" height="175" rx="22" fill="none" stroke="currentColor" stroke-width="1.8" />
+<rect x="338.0" y="95" width="238.0" height="175" rx="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="7 5"/>
+<line x1="84.0" y1="200.0" x2="84.0" y2="165.0" stroke="currentColor" stroke-width="2.2" marker-end="url(#q-ah)"/>
+<line x1="163.0" y1="95.0" x2="213.0" y2="95.0" stroke="currentColor" stroke-width="2.2" marker-end="url(#q-ah)"/>
+<line x1="322.0" y1="165.0" x2="322.0" y2="200.0" stroke="currentColor" stroke-width="2.2" marker-end="url(#q-ah)"/>
+<line x1="243.0" y1="270.0" x2="193.0" y2="270.0" stroke="currentColor" stroke-width="2.2" marker-end="url(#q-ah)"/>
+<line x1="338.0" y1="165.0" x2="338.0" y2="200.0" stroke="currentColor" stroke-width="2.2" marker-end="url(#q-ah)"/>
+<line x1="417.0" y1="270.0" x2="467.0" y2="270.0" stroke="currentColor" stroke-width="2.2" marker-end="url(#q-ah)"/>
+<line x1="576.0" y1="200.0" x2="576.0" y2="165.0" stroke="currentColor" stroke-width="2.2" marker-end="url(#q-ah)"/>
+<line x1="497.0" y1="95.0" x2="447.0" y2="95.0" stroke="currentColor" stroke-width="2.2" marker-end="url(#q-ah)"/>
+<text x="203.0" y="190.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor" text-anchor="middle" >ハドレー循環</text>
+<text x="457.0" y="190.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor" text-anchor="middle" >フェレル循環</text>
+<circle cx="263.0" cy="95" r="6" fill="#c0392b"/>
+<text x="263.0" y="83.0" font-family="Noto Sans CJK JP, sans-serif" font-size="15" fill="currentColor" text-anchor="middle" font-weight="bold">P</text>
+<circle cx="143.0" cy="270" r="6" fill="#c0392b"/>
+<text x="143.0" y="296.0" font-family="Noto Sans CJK JP, sans-serif" font-size="15" fill="currentColor" text-anchor="middle" font-weight="bold">Q</text>
+<circle cx="397.0" cy="95" r="6" fill="#c0392b"/>
+<text x="397.0" y="83.0" font-family="Noto Sans CJK JP, sans-serif" font-size="15" fill="currentColor" text-anchor="middle" font-weight="bold">R</text>
+<circle cx="517.0" cy="270" r="6" fill="#c0392b"/>
+<text x="517.0" y="296.0" font-family="Noto Sans CJK JP, sans-serif" font-size="15" fill="currentColor" text-anchor="middle" font-weight="bold">S</text>
+<text x="340.0" y="30.0" font-family="Noto Sans CJK JP, sans-serif" font-size="15" fill="currentColor" text-anchor="middle" >南半球の東西平均の子午面循環（模式図）</text>
+</svg>

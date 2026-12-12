@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 400" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<defs><marker id="q-ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
+<line x1="60" y1="330" x2="470" y2="330" stroke="currentColor" stroke-width="1.2" marker-end="url(#q-ar)"/>
+<line x1="260" y1="380" x2="260" y2="40" stroke="currentColor" stroke-width="1.2" marker-end="url(#q-ar)"/>
+<text x="474" y="335">x（東）</text><text x="268" y="44">y（北）</text>
+<line x1="100" y1="326" x2="100" y2="334" stroke="currentColor"/>
+<text x="100" y="350" text-anchor="middle" font-size="13">-80</text>
+<line x1="140" y1="326" x2="140" y2="334" stroke="currentColor"/>
+<text x="140" y="350" text-anchor="middle" font-size="13">-60</text>
+<line x1="180" y1="326" x2="180" y2="334" stroke="currentColor"/>
+<text x="180" y="350" text-anchor="middle" font-size="13">-40</text>
+<line x1="220" y1="326" x2="220" y2="334" stroke="currentColor"/>
+<text x="220" y="350" text-anchor="middle" font-size="13">-20</text>
+<line x1="300" y1="326" x2="300" y2="334" stroke="currentColor"/>
+<text x="300" y="350" text-anchor="middle" font-size="13">20</text>
+<line x1="340" y1="326" x2="340" y2="334" stroke="currentColor"/>
+<text x="340" y="350" text-anchor="middle" font-size="13">40</text>
+<line x1="380" y1="326" x2="380" y2="334" stroke="currentColor"/>
+<text x="380" y="350" text-anchor="middle" font-size="13">60</text>
+<line x1="420" y1="326" x2="420" y2="334" stroke="currentColor"/>
+<text x="420" y="350" text-anchor="middle" font-size="13">80</text>
+<line x1="460" y1="326" x2="460" y2="334" stroke="currentColor"/>
+<text x="460" y="350" text-anchor="middle" font-size="13">100</text>
+<line x1="256" y1="290" x2="264" y2="290" stroke="currentColor"/>
+<text x="250" y="295" text-anchor="end" font-size="13">20</text>
+<line x1="256" y1="250" x2="264" y2="250" stroke="currentColor"/>
+<text x="250" y="255" text-anchor="end" font-size="13">40</text>
+<line x1="256" y1="210" x2="264" y2="210" stroke="currentColor"/>
+<text x="250" y="215" text-anchor="end" font-size="13">60</text>
+<line x1="256" y1="170" x2="264" y2="170" stroke="currentColor"/>
+<text x="250" y="175" text-anchor="end" font-size="13">80</text>
+<line x1="256" y1="130" x2="264" y2="130" stroke="currentColor"/>
+<text x="250" y="135" text-anchor="end" font-size="13">100</text>
+<line x1="256" y1="90" x2="264" y2="90" stroke="currentColor"/>
+<text x="250" y="95" text-anchor="end" font-size="13">120</text>
+<line x1="256" y1="50" x2="264" y2="50" stroke="currentColor"/>
+<text x="250" y="55" text-anchor="end" font-size="13">140</text>
+<text x="250" y="350" text-anchor="end" font-size="13">0</text>
+<circle cx="260" cy="330" r="6" fill="currentColor"/><text x="272" y="320" font-size="15">観測点 A</text>
+<circle cx="260" cy="162" r="6" fill="currentColor"/><text x="272" y="154" font-size="15">観測点 B（0, 84）</text>
+<text x="470" y="370" text-anchor="end" font-size="13">単位：km</text>
+</svg>

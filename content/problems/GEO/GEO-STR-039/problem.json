@@ -1,0 +1,115 @@
+{
+ "id": "GEO-STR-039",
+ "schema": "gaia.problem/1",
+ "field": "GEO",
+ "unit": "GEO-02",
+ "topic": "直交する2つの崖での見かけの傾斜から走向・傾斜を求める",
+ "course": "地学",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc",
+  "figure"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図のように，丘の南側に東西方向にのびる鉛直な崖 P（南に面する）が，丘の東側に南北方向にのびる鉛直な崖 Q（東に面する）がある。どちらの崖でも，下部に砂岩の層 X，上部に礫岩の層 Y が見られる。地層面はどれも平面で，褶曲や断層はない。\n\n・崖 P の面では，層 X の層理面は東に向かって下がって見え，その見かけの傾斜角の正接（tan）は $0.50$ であった。層 Y との境界面は水平に見えた。\n・崖 Q の面では，層 X の層理面は南に向かって下がって見え，見かけの傾斜角の正接は $0.50$ であった。層 Y との境界面は南に向かって $20^\\circ$ 下がって見えた。\n\n崖の面で見える傾斜は，崖の面と地層面の交線が水平面となす角（見かけの傾斜）である。必要なら $\\sqrt{2}=1.41$，$\\tan35^\\circ=0.70$ を用いよ。"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "層 X の走向を「N○°E」「N○°W」の形で答えよ。また，傾斜の向きを8方位で答えよ。"
+     },
+     {
+      "id": "2",
+      "tex": "層 X の真の傾斜角を整数で求めよ。また，真の傾斜角は崖の面で見える傾斜角より大きいか小さいか答えよ。"
+     },
+     {
+      "id": "3",
+      "tex": "層 X と層 Y の境界面の走向と傾斜を「N○°E，○°S」のような形で答えよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：直交する2つの崖での見かけの傾斜から走向・傾斜を求める",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "走向 N45°E，傾斜の向きは南東"
+   },
+   {
+    "id": "2",
+    "tex": "$35^\\circ$，見かけの傾斜角より大きい"
+   },
+   {
+    "id": "3",
+    "tex": "N90°E（東西），$20^\\circ$S"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{考え方}　地層面の最大傾斜の向きを東から南へ $\\varphi$ 回った向き，真の傾斜角を $\\delta$ とする。地層面を，傾斜の向きと角 $\\theta$ をなす鉛直面で切ると，見かけの傾斜は $\\tan(\\text{見かけ})=\\tan\\delta\\cos\\theta$ となる。\n\n\\textbf{(1)}　崖 P（東西の面）では東へ下がり，崖 Q（南北の面）では南へ下がるので，最大傾斜の向きは東と南の間，すなわち南東側にある。\n\\[ \\tan\\delta\\cos\\varphi=0.50,\\quad \\tan\\delta\\sin\\varphi=0.50 \\]\nより $\\tan\\varphi=1$，$\\varphi=45^\\circ$。傾斜の向きは\\textbf{南東}，走向はそれと直交する\\textbf{N45°E} である。\n\n\\textbf{(2)}　2式を2乗して足すと\n\\[ \\tan^2\\delta=0.50^2+0.50^2=0.50 \\quad\\Rightarrow\\quad \\tan\\delta=0.50\\times\\sqrt{2}=0.705 \\]\n$\\tan35^\\circ=0.70$ なので $\\boldsymbol{\\delta\\fallingdotseq35^\\circ}$。見かけの傾斜角（$\\tan=0.50$，約 $27^\\circ$）より\\textbf{大きい}。鉛直面が最大傾斜の向きからずれるほど，見かけの傾斜は小さくなる。真の傾斜はどの面で見える傾斜よりも大きい（または等しい）。\n\n\\textbf{(3)}　崖 P（東西の面）で境界面が水平に見えるのは，東西の線が境界面上の水平線，つまり走向だからである。走向は \\textbf{N90°E（東西）}。このとき崖 Q（南北の面）は走向に直交し，最大傾斜の向きを含むので，見える傾斜がそのまま真の傾斜 $\\boldsymbol{20^\\circ}$（南へ）になる。\n\n層 X と層 Y で走向・傾斜がちがうので，層 X が傾いたあとに侵食され，その上に層 Y が積もったと考えられる（傾斜不整合）。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "直交する2つの鉛直面での見かけの傾斜 $\\tan\\alpha_1=\\tan\\delta\\cos\\varphi$，$\\tan\\alpha_2=\\tan\\delta\\sin\\varphi$ から真の走向・傾斜を求める。一方の面で水平に見えればその方向が走向で，もう一方の面の傾斜が真の傾斜になる。"
+ },
+ "concepts": [
+  "stratigraphy",
+  "unconformity",
+  "geologic-structures"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "走向・傾斜",
+  "見かけの傾斜",
+  "露頭",
+  "クリノメーター",
+  "傾斜不整合"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

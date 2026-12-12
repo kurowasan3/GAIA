@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 330" width="560" height="330">
+<defs><marker id="q-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
+<defs><marker id="q-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f5fbf"/></marker></defs>
+<rect x="40" y="45" width="480" height="260" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<line x1="40" y1="175" x2="520" y2="175" stroke="#c0392b" stroke-width="1.6"/>
+<text x="46.0" y="169.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13"  text-anchor="start" fill="#c0392b">赤道</text>
+<line x1="40" y1="75" x2="520" y2="75" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="36.0" y="80.0" font-family="Noto Sans CJK JP, sans-serif" font-size="12" fill="currentColor" text-anchor="end" >20°N</text>
+<line x1="40" y1="125" x2="520" y2="125" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="36.0" y="130.0" font-family="Noto Sans CJK JP, sans-serif" font-size="12" fill="currentColor" text-anchor="end" >10°N</text>
+<line x1="40" y1="225" x2="520" y2="225" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="36.0" y="230.0" font-family="Noto Sans CJK JP, sans-serif" font-size="12" fill="currentColor" text-anchor="end" >10°S</text>
+<line x1="40" y1="275" x2="520" y2="275" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="36.0" y="280.0" font-family="Noto Sans CJK JP, sans-serif" font-size="12" fill="currentColor" text-anchor="end" >20°S</text>
+<text x="280.0" y="30.0" font-family="Noto Sans CJK JP, sans-serif" font-size="15" fill="currentColor" text-anchor="middle" >7 月の地上気圧の分布（模式図）</text>
+<text x="280.0" y="70.0" font-family="Noto Sans CJK JP, sans-serif" font-size="16" fill="currentColor" text-anchor="middle" font-weight="bold">L　大陸上の低気圧</text>
+<text x="280.0" y="300.0" font-family="Noto Sans CJK JP, sans-serif" font-size="16" fill="currentColor" text-anchor="middle" font-weight="bold">H　南インド洋の高気圧</text>
+<circle cx="280" cy="125" r="5" fill="currentColor"/>
+<text x="292.0" y="119.0" font-family="Noto Sans CJK JP, sans-serif" font-size="15" fill="currentColor" text-anchor="start" font-weight="bold">P</text>
+<circle cx="280" cy="225" r="5" fill="currentColor"/>
+<text x="292.0" y="219.0" font-family="Noto Sans CJK JP, sans-serif" font-size="15" fill="currentColor" text-anchor="start" font-weight="bold">Q</text>
+<text x="500.0" y="98.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor" text-anchor="middle" >北</text>
+<line x1="500" y1="140" x2="500" y2="106" stroke="currentColor" stroke-width="1.5" marker-end="url(#q-ah)"/>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 330" font-family="Noto Sans CJK JP, sans-serif" font-size="15">
+  <rect x="30" y="60" width="560" height="140" fill="currentColor" fill-opacity="0.06"/>
+  <rect x="30" y="200" width="560" height="100" fill="currentColor" fill-opacity="0.16"/>
+  <line x1="30" y1="60" x2="590" y2="60" stroke="currentColor" stroke-width="2"/>
+  <line x1="30" y1="200" x2="590" y2="200" stroke="currentColor" stroke-width="1.5"/>
+  <text x="280" y="40" fill="currentColor">海水</text>
+  <text x="44" y="135" fill="currentColor">第1層（速度 v₁）</text>
+  <text x="44" y="275" fill="currentColor">第2層（速度 v₂）</text>
+  <!-- 直接波 -->
+  <line x1="80" y1="66" x2="520" y2="66" stroke="currentColor" stroke-width="2"/>
+  <text x="250" y="84" fill="currentColor" font-size="14">直接波</text>
+  <!-- 反射波 -->
+  <polyline points="80,60 300,200 520,60" fill="none" stroke="#1f5fbf" stroke-width="2"/>
+  <text x="318" y="150" fill="#1f5fbf" font-size="14">反射波</text>
+  <!-- 屈折波 -->
+  <polyline points="80,60 160.8,200 439.2,200 520,60" fill="none" stroke="#c0392b" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="380" y="222" fill="#c0392b" font-size="14">屈折波</text>
+  <polygon points="80,60 70,44 90,44" fill="currentColor"/>
+  <text x="58" y="30" fill="currentColor" font-size="14">震源 S</text>
+  <polygon points="520,60 512,46 528,46" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <text x="500" y="30" fill="currentColor" font-size="14">観測点</text>
+  <!-- 寸法 -->
+  <line x1="570" y1="62" x2="570" y2="198" stroke="currentColor" opacity="0.5" stroke-dasharray="4 3"/>
+  <text x="576" y="135" fill="currentColor" font-style="italic">d</text>
+  <line x1="80" y1="320" x2="520" y2="320" stroke="currentColor" opacity="0.5" stroke-dasharray="4 3"/>
+  <line x1="80" y1="305" x2="80" y2="325" stroke="currentColor" opacity="0.5"/>
+  <line x1="520" y1="305" x2="520" y2="325" stroke="currentColor" opacity="0.5"/>
+  <text x="262" y="312" fill="currentColor">震央距離 x</text>
+</svg>

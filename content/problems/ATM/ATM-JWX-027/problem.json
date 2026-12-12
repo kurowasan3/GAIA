@@ -1,0 +1,123 @@
+{
+ "id": "ATM-JWX-027",
+ "schema": "gaia.problem/1",
+ "field": "ATM",
+ "unit": "ATM-05",
+ "topic": "移動する低気圧の位置と発達を気圧の記録から推定する",
+ "course": "地学",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ある日の 0 時に，中心気圧 $998\\,\\mathrm{hPa}$ の低気圧の中心が，観測点 X から西南西へ $600\\,\\mathrm{km}$ の位置にあった．この低気圧は東北東へ時速 $40\\,\\mathrm{km}$ で，X の真上を通る直線上をまっすぐ進むと予想されていた．図は，X で 0 時から 24 時間にわたって 3 時間ごとに測った気圧（海面気圧に補正した値）である．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "予想どおりに進んだとすると，低気圧の中心が X を通過するのは 0 時から何時間後か．また，その時刻と図の記録が矛盾しないことを確かめよ．"
+     },
+     {
+      "id": "2",
+      "tex": "X の気圧の記録から，低気圧は 0 時から X の通過までの間に発達したか衰弱したかを判断し，中心気圧の変化量を答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "実際には，低気圧の中心は X の真上ではなく，X から少し北にずれた所を通過したことがわかった．この場合，(2) の中心気圧の変化量の答えはどのように言いかえるべきか．理由とともに述べよ．"
+     },
+     {
+      "id": "4",
+      "tex": "24 時間後の低気圧の中心は，X から見てどの方向へ何 km の位置にあると推定されるか．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：移動する低気圧の位置と発達を気圧の記録から推定する",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "15 時間後．図で X の気圧は 15 時間後に最も低く（$988\\,\\mathrm{hPa}$），中心の通過と一致する．"
+   },
+   {
+    "id": "2",
+    "tex": "発達した．中心気圧は $998\\,\\mathrm{hPa}$ から $988\\,\\mathrm{hPa}$ に $10\\,\\mathrm{hPa}$ 下がった．"
+   },
+   {
+    "id": "3",
+    "tex": "「少なくとも $10\\,\\mathrm{hPa}$ 下がった（発達した）」とすべき．X は中心から離れた地点なので，X の最低気圧 $988\\,\\mathrm{hPa}$ は中心気圧より高く，実際の中心気圧は $988\\,\\mathrm{hPa}$ 以下だったから．"
+   },
+   {
+    "id": "4",
+    "tex": "東北東へ $360\\,\\mathrm{km}$"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "(1) $\\dfrac{600\\,\\mathrm{km}}{40\\,\\mathrm{km/h}}=\\boldsymbol{15\\ \\text{時間後}}$．低気圧の中心が近づくと X の気圧は下がり，通過後は上がる．図では 15 時間後に $988\\,\\mathrm{hPa}$ で最低となっており，予想と矛盾しない．\n\n(2) 中心が X の真上を通過したとき，X の気圧は中心気圧に等しい．0 時の中心気圧 $998\\,\\mathrm{hPa}$ に対し，15 時間後の中心気圧は $988\\,\\mathrm{hPa}$．中心気圧が $\\boldsymbol{10\\,\\mathrm{hPa}}$ 下がったので\\textbf{発達した}．\n\n(3) 低気圧の中心が最も気圧が低い．X が中心から離れていれば，X の最低気圧（$988\\,\\mathrm{hPa}$）は中心気圧より高い．つまり通過時の中心気圧は $988\\,\\mathrm{hPa}$ 以下であり，「\\textbf{少なくとも} $\\boldsymbol{10\\,\\mathrm{hPa}}$ \\textbf{下がった}」としか言えない（発達したという結論は変わらない）．\n\n(4) 24 時間で $40\\times24=960\\,\\mathrm{km}$ 進む．X までの $600\\,\\mathrm{km}$ を引くと，X から\\textbf{東北東へ} $\\boldsymbol{360\\,\\mathrm{km}}$．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "移動速度から低気圧の中心の通過時刻と位置を推定し，通過地点の最低気圧と元の中心気圧を比べて発達を判断する．中心が真上を通らなければ観測点の最低気圧は中心気圧の上限にすぎない．"
+ },
+ "concepts": [
+  "japan-weather",
+  "atm-pressure",
+  "weather-systems"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "温帯低気圧",
+  "気圧の時間変化",
+  "低気圧の発達",
+  "天気図",
+  "移動速度"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

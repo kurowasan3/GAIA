@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 460" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<rect x="90" y="60" width="410" height="360" fill="none" stroke="currentColor"/>
+<line x1="90.0" y1="60" x2="90.0" y2="55" stroke="currentColor"/>
+<text x="90.0" y="50" text-anchor="middle" fill="currentColor" font-size="13">1022</text>
+<line x1="90.0" y1="60" x2="90.0" y2="420" stroke="currentColor" stroke-dasharray="2 4" opacity="0.3"/>
+<line x1="148.6" y1="60" x2="148.6" y2="55" stroke="currentColor"/>
+<text x="148.6" y="50" text-anchor="middle" fill="currentColor" font-size="13">1023</text>
+<line x1="148.6" y1="60" x2="148.6" y2="420" stroke="currentColor" stroke-dasharray="2 4" opacity="0.3"/>
+<line x1="207.1" y1="60" x2="207.1" y2="55" stroke="currentColor"/>
+<text x="207.1" y="50" text-anchor="middle" fill="currentColor" font-size="13">1024</text>
+<line x1="207.1" y1="60" x2="207.1" y2="420" stroke="currentColor" stroke-dasharray="2 4" opacity="0.3"/>
+<line x1="265.7" y1="60" x2="265.7" y2="55" stroke="currentColor"/>
+<text x="265.7" y="50" text-anchor="middle" fill="currentColor" font-size="13">1025</text>
+<line x1="265.7" y1="60" x2="265.7" y2="420" stroke="currentColor" stroke-dasharray="2 4" opacity="0.3"/>
+<line x1="324.3" y1="60" x2="324.3" y2="55" stroke="currentColor"/>
+<text x="324.3" y="50" text-anchor="middle" fill="currentColor" font-size="13">1026</text>
+<line x1="324.3" y1="60" x2="324.3" y2="420" stroke="currentColor" stroke-dasharray="2 4" opacity="0.3"/>
+<line x1="382.9" y1="60" x2="382.9" y2="55" stroke="currentColor"/>
+<text x="382.9" y="50" text-anchor="middle" fill="currentColor" font-size="13">1027</text>
+<line x1="382.9" y1="60" x2="382.9" y2="420" stroke="currentColor" stroke-dasharray="2 4" opacity="0.3"/>
+<line x1="441.4" y1="60" x2="441.4" y2="55" stroke="currentColor"/>
+<text x="441.4" y="50" text-anchor="middle" fill="currentColor" font-size="13">1028</text>
+<line x1="441.4" y1="60" x2="441.4" y2="420" stroke="currentColor" stroke-dasharray="2 4" opacity="0.3"/>
+<line x1="500.0" y1="60" x2="500.0" y2="55" stroke="currentColor"/>
+<text x="500.0" y="50" text-anchor="middle" fill="currentColor" font-size="13">1029</text>
+<line x1="500.0" y1="60" x2="500.0" y2="420" stroke="currentColor" stroke-dasharray="2 4" opacity="0.3"/>
+<line x1="85" y1="60.0" x2="90" y2="60.0" stroke="currentColor"/>
+<text x="81" y="65.0" text-anchor="end" fill="currentColor" font-size="13">0</text>
+<line x1="90" y1="60.0" x2="500" y2="60.0" stroke="currentColor" stroke-dasharray="2 4" opacity="0.3"/>
+<line x1="85" y1="105.0" x2="90" y2="105.0" stroke="currentColor"/>
+<text x="81" y="110.0" text-anchor="end" fill="currentColor" font-size="13">250</text>
+<line x1="90" y1="105.0" x2="500" y2="105.0" stroke="currentColor" stroke-dasharray="2 4" opacity="0.3"/>
+<line x1="85" y1="150.0" x2="90" y2="150.0" stroke="currentColor"/>
+<text x="81" y="155.0" text-anchor="end" fill="currentColor" font-size="13">500</text>
+<line x1="90" y1="150.0" x2="500" y2="150.0" stroke="currentColor" stroke-dasharray="2 4" opacity="0.3"/>
+<line x1="85" y1="195.0" x2="90" y2="195.0" stroke="currentColor"/>
+<text x="81" y="200.0" text-anchor="end" fill="currentColor" font-size="13">750</text>
+<line x1="90" y1="195.0" x2="500" y2="195.0" stroke="currentColor" stroke-dasharray="2 4" opacity="0.3"/>
+<line x1="85" y1="240.0" x2="90" y2="240.0" stroke="currentColor"/>
+<text x="81" y="245.0" text-anchor="end" fill="currentColor" font-size="13">1000</text>
+<line x1="90" y1="240.0" x2="500" y2="240.0" stroke="currentColor" stroke-dasharray="2 4" opacity="0.3"/>
+<line x1="85" y1="285.0" x2="90" y2="285.0" stroke="currentColor"/>
+<text x="81" y="290.0" text-anchor="end" fill="currentColor" font-size="13">1250</text>
+<line x1="90" y1="285.0" x2="500" y2="285.0" stroke="currentColor" stroke-dasharray="2 4" opacity="0.3"/>
+<line x1="85" y1="330.0" x2="90" y2="330.0" stroke="currentColor"/>
+<text x="81" y="335.0" text-anchor="end" fill="currentColor" font-size="13">1500</text>
+<line x1="90" y1="330.0" x2="500" y2="330.0" stroke="currentColor" stroke-dasharray="2 4" opacity="0.3"/>
+<line x1="85" y1="375.0" x2="90" y2="375.0" stroke="currentColor"/>
+<text x="81" y="380.0" text-anchor="end" fill="currentColor" font-size="13">1750</text>
+<line x1="90" y1="375.0" x2="500" y2="375.0" stroke="currentColor" stroke-dasharray="2 4" opacity="0.3"/>
+<line x1="85" y1="420.0" x2="90" y2="420.0" stroke="currentColor"/>
+<text x="81" y="425.0" text-anchor="end" fill="currentColor" font-size="13">2000</text>
+<line x1="90" y1="420.0" x2="500" y2="420.0" stroke="currentColor" stroke-dasharray="2 4" opacity="0.3"/>
+<text x="295.0" y="28" text-anchor="middle" fill="currentColor">海水の密度（kg/m³）</text>
+<text x="35" y="240.0" text-anchor="middle" fill="currentColor" transform="rotate(-90 35 240.0)">水深（m）</text>
+<polyline points="148.6,60.0 265.7,78.0 382.9,150.0 412.1,240.0 441.4,420.0" fill="none" stroke="#1f5fbf" stroke-width="2.2"/>
+<circle cx="148.6" cy="60.0" r="4" fill="#1f5fbf"/>
+<circle cx="265.7" cy="78.0" r="4" fill="#1f5fbf"/>
+<text x="275.7" y="83.0" text-anchor="start" fill="currentColor" font-size="13">（100 m，1025.0）</text>
+<circle cx="382.9" cy="150.0" r="4" fill="#1f5fbf"/>
+<text x="372.9" y="155.0" text-anchor="end" fill="currentColor" font-size="13">（500 m，1027.0）</text>
+<circle cx="412.1" cy="240.0" r="4" fill="#1f5fbf"/>
+<text x="402.1" y="245.0" text-anchor="end" fill="currentColor" font-size="13">（1000 m，1027.5）</text>
+<circle cx="441.4" cy="420.0" r="4" fill="#1f5fbf"/>
+<text x="431.4" y="412.0" text-anchor="end" fill="currentColor" font-size="13">（2000 m，1028.0）</text>
+</svg>

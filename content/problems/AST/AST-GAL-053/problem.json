@@ -1,0 +1,123 @@
+{
+ "id": "AST-GAL-053",
+ "schema": "gaia.problem/1",
+ "field": "AST",
+ "unit": "AST-06",
+ "topic": "差動回転がつくる近くの星の視線速度",
+ "course": "地学",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "銀河系の円盤の中で，太陽 S の近くの星の運動を考える．図の左のように，S を原点とし，銀河中心の方向を $x$ 軸，太陽の運動方向を $y$ 軸にとる．太陽の近くでは軌道を直線とみなし，星はすべて $y$ 方向に運動していて，その速さ $V$ は $x$ だけで決まり\n\\[ V = V_0 + kx \\]\n（$V_0$ は太陽の速さ，$k$ は定数）と近似できるとする．S から距離 $r$，$x$ 軸から反時計回りに測った角 $l$ の方向にある星 P の，S に対する相対速度の視線方向の成分を視線速度 $V_\\mathrm{r}$（遠ざかる向きを正）とする．図の右は，$r = 2.0\\,\\mathrm{kpc}$ の星について観測された $V_\\mathrm{r}$ を $l$ に対して示したもので，曲線は (2) の式をデータに合わせたものである．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "$k>0$ のとき，図の左の星 A（$l=0^\\circ$），B（$l=90^\\circ$），C（$l=45^\\circ$），D（$l=135^\\circ$）のそれぞれについて，S から見て「遠ざかる」「近づく」「視線速度は $0$」のどれにあたるか答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "$V_\\mathrm{r}$ を $k$，$r$，$l$ で表せ．"
+     },
+     {
+      "id": "3",
+      "tex": "図の右から $k$ の値を $\\mathrm{km/s/kpc}$ の単位で有効数字2桁で求めよ．"
+     },
+     {
+      "id": "4",
+      "tex": "別の銀河の円盤で同じ観測をしたところ，$V_\\mathrm{r}$ の曲線は図の右と同じ形で正負だけが逆（$l=45^\\circ$ で負の最小）になった．この銀河の円盤では，その場所の内側の星と外側の星のどちらが速く運動しているか．理由とともに答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：差動回転がつくる近くの星の視線速度",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "A：$0$，B：$0$，C：遠ざかる，D：近づく"
+   },
+   {
+    "id": "2",
+    "tex": "$V_\\mathrm{r} = kr\\sin l\\cos l = \\dfrac{kr}{2}\\sin 2l$"
+   },
+   {
+    "id": "3",
+    "tex": "$k = 15\\,\\mathrm{km/s/kpc}$"
+   },
+   {
+    "id": "4",
+    "tex": "外側の星のほうが速い（$k<0$ になるため）"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{相対速度}　星 P の位置は $x = r\\cos l$，$y = r\\sin l$．P の速さは $V_0 + kx$，太陽の速さは $V_0$ なので，S に対する P の相対速度は $y$ 方向に $kx = kr\\cos l$ である．\n\n\\textbf{(1)}　A は $x=r$ で相対速度は $+y$ 向きだが，視線（$x$ 方向）に垂直なので視線速度は $0$．B は $x=0$ で相対速度そのものが $0$．C は $x>0$ で $+y$ 向きに動き，視線は $+y$ 成分をもつので遠ざかる．D は $x<0$ で $-y$ 向きに動き，視線は $+y$ 成分をもつので近づく．\n\n\\textbf{(2)}　視線方向の単位ベクトルは $(\\cos l,\\ \\sin l)$ だから，相対速度 $(0,\\ kr\\cos l)$ との内積をとって\n\\[ V_\\mathrm{r} = kr\\cos l\\sin l = \\frac{kr}{2}\\sin 2l \\]\n$l$ に対して周期 $180^\\circ$ でくり返し，$l=45^\\circ,\\ 225^\\circ$ で最大となる．\n\n\\textbf{(3)}　曲線の最大値は $l=45^\\circ$ で $15\\,\\mathrm{km/s}$ なので $\\dfrac{kr}{2} = 15$，$r=2.0\\,\\mathrm{kpc}$ より\n\\[ k = \\frac{2\\times 15}{2.0} = \\boldsymbol{15\\,\\mathrm{km/s/kpc}} \\]\nデータのばらつきがあるので，1点ではなく曲線の振幅で読む．\n\n\\textbf{(4)}　$V_\\mathrm{r}$ の符号は $k$ の符号で決まるので，正負が逆なら $k<0$．$x$ は銀河中心の方向（内側）が正なので，$k<0$ は内側ほど遅い，すなわち\\textbf{外側の星のほうが速い}ことを表す．観測から星の相対運動のずれ方の向きまで読み取れる．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "太陽の近くで公転の速さが銀河中心からの距離とともに一次関数的に変わるとき，近くの星の相対速度の視線成分は方向 l に対して sin2l の形で変わる．その振幅から速さの変化率を，符号から内側と外側のどちらが速いかを読み取る．"
+ },
+ "concepts": [
+  "cosmology",
+  "sun",
+  "galaxy"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "差動回転",
+  "視線速度",
+  "銀河回転",
+  "ベクトルの成分",
+  "グラフの読み取り"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "id": "AST-STR-084",
+ "schema": "gaia.problem/1",
+ "field": "AST",
+ "unit": "AST-05",
+ "topic": "恒星面通過中の吸収線のドップラー効果から惑星の速度を求める",
+ "course": "地学",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc",
+  "figure"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "恒星 Q のまわりを公転する惑星 Y は大気をもち，地球から見て恒星 Q の手前を通過する（恒星面通過）．恒星 Q，惑星 Y，地球の大気にはいずれも元素 A が含まれ，元素 A は静止した状態で波長 $\\lambda_0=500.00\\,\\mathrm{nm}$ の吸収線をつくる．恒星 Q は地球から見て視線方向に一定の速さ $v$ で遠ざかっており，地球と恒星 Q を結ぶ直線と垂直な方向の相対速度はないものとする．\n図の (a) は恒星面通過の直前に，(b) は恒星面通過中に惑星 Y の大気を通った恒星 Q の光を地球で観測したスペクトルの一部で，(a) には $500.00\\,\\mathrm{nm}$ と $500.05\\,\\mathrm{nm}$，(b) にはさらに $499.98\\,\\mathrm{nm}$ に吸収線が現れた．速さ $u$ で観測者から遠ざかる物体の大気による吸収線の波長は $\\lambda_0(1+u/c)$ に変わるものとし（近づくときは $u<0$），光の速さを $c=3.00\\times10^{5}\\,\\mathrm{km/s}$ とする．天体の自転の影響は無視する．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "(b) の3本の吸収線（$499.98\\,\\mathrm{nm}$，$500.00\\,\\mathrm{nm}$，$500.05\\,\\mathrm{nm}$）は，それぞれ地球・恒星 Q・惑星 Y のどの天体の大気でできたものか．"
+     },
+     {
+      "id": "2",
+      "tex": "恒星 Q が地球から遠ざかる速さ $v$ を有効数字2桁で求めよ．"
+     },
+     {
+      "id": "3",
+      "tex": "恒星面通過中に，惑星 Y が恒星 Q に対して地球の向きに近づく速さ $V_1$（惑星の速度の視線方向の成分）を有効数字2桁で求めよ．"
+     },
+     {
+      "id": "4",
+      "tex": "仮に惑星 Y の上の観測者が恒星 Q のスペクトルを観測したとすると，恒星 Q の大気による元素 A の吸収線は何 $\\mathrm{nm}$ に見えるか．小数第2位まで求めよ．"
+     },
+     {
+      "id": "5",
+      "tex": "恒星面通過中に惑星 Y が恒星 Q に対して地球に近づいているか遠ざかっているかを判断するには，惑星 Y の吸収線の波長 $\\lambda_2$ を次のどちらと比べればよいか．記号で答え，理由を1行で述べよ．ア　$\\lambda_0=500.00\\,\\mathrm{nm}$，イ　恒星 Q の吸収線の波長 $500.05\\,\\mathrm{nm}$"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：恒星面通過中の吸収線のドップラー効果から惑星の速度を求める",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$499.98\\,\\mathrm{nm}$：惑星 Y，$500.00\\,\\mathrm{nm}$：地球，$500.05\\,\\mathrm{nm}$：恒星 Q"
+   },
+   {
+    "id": "2",
+    "tex": "$v=3.0\\times10\\,\\mathrm{km/s}$"
+   },
+   {
+    "id": "3",
+    "tex": "$V_1=4.2\\times10\\,\\mathrm{km/s}$"
+   },
+   {
+    "id": "4",
+    "tex": "$500.07\\,\\mathrm{nm}$"
+   },
+   {
+    "id": "5",
+    "tex": "イ（$\\lambda_2-500.05\\,\\mathrm{nm}=-\\lambda_0V_1/c$ は地球の運動 $v$ によらず，惑星の恒星に対する運動だけで決まるから）"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 地球の大気は観測者に対して静止しているので，その吸収線はずれずに $\\lambda_0=500.00\\,\\mathrm{nm}$ に現れる．恒星面通過の前から見えている残りの線 $500.05\\,\\mathrm{nm}$ が恒星 Q，通過中だけ現れる $499.98\\,\\mathrm{nm}$ が惑星 Y の大気によるものである．\n\\textbf{(2)} $\\lambda_1=\\lambda_0(1+v/c)$ より\n\\[ v=c\\,\\frac{\\lambda_1-\\lambda_0}{\\lambda_0}=3.00\\times10^{5}\\times\\frac{0.05}{500.00}=30\\,\\mathrm{km/s}. \\]\nよって $\\boldsymbol{v=3.0\\times10\\,\\mathrm{km/s}}$．\n\\textbf{(3)} 惑星 Y は恒星 Q に対して $V_1$ で地球に近づき，恒星 Q は地球から $v$ で遠ざかるので，惑星 Y が地球から遠ざかる速さは $v-V_1$ である．\n\\[ v-V_1=c\\,\\frac{\\lambda_2-\\lambda_0}{\\lambda_0}=3.00\\times10^{5}\\times\\frac{-0.02}{500.00}=-12\\,\\mathrm{km/s} \\]\nより $V_1=30+12=42\\,\\mathrm{km/s}$，すなわち $\\boldsymbol{V_1=4.2\\times10\\,\\mathrm{km/s}}$．惑星は地球に近づいている（$v-V_1<0$）ので，$\\lambda_2$ は $\\lambda_0$ より短い．\n\\textbf{(4)} 惑星 Y から見ると，恒星 Q は $V_1$ で遠ざかる（惑星が恒星から離れて地球側へ動くため）．\n\\[ \\lambda_3=\\lambda_0\\left(1+\\frac{V_1}{c}\\right)=500.00\\times\\left(1+\\frac{42}{3.00\\times10^{5}}\\right)=500.07\\,\\mathrm{nm}. \\]\n\\textbf{確かめ}：惑星 Y を，波長 $\\lambda_3$ の吸収線をもつ光源とみなして地球から観測すると，光源は $v-V_1$ で遠ざかるので $\\lambda_3\\left(1+\\frac{v-V_1}{c}\\right)\\fallingdotseq\\lambda_0\\left(1+\\frac{V_1}{c}+\\frac{v-V_1}{c}\\right)=\\lambda_0\\left(1+\\frac{v}{c}\\right)=\\lambda_1$ となり（2次の微小量は無視），(a) の恒星 Q の線の位置と一致する．\n\\textbf{(5)} $\\lambda_2-\\lambda_0=\\lambda_0(v-V_1)/c$ には地球に対する恒星の運動 $v$ が混ざる．一方 $\\lambda_2-\\lambda_1=-\\lambda_0V_1/c$ は惑星の恒星に対する運動だけで決まる．よって \\textbf{イ}．本問では $\\lambda_2<\\lambda_1$ なので惑星は恒星に対して地球に近づいている．$\\lambda_2<\\lambda_0$ であっても，それだけでは「恒星に対して近づく」とは言えない（例えば $v$ が $V_1$ より大きければ $\\lambda_2>\\lambda_0$ になる）．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "ドップラー効果による波長のずれは観測者と吸収した大気の視線方向の相対速度だけで決まるので，地球大気・恒星・通過中の惑星大気の3本の吸収線から，恒星の後退速度と惑星の恒星に対する速度を分けて求められる．惑星の恒星に対する運動は，静止波長ではなく恒星の吸収線と比べて判断する．"
+ },
+ "concepts": [
+  "stellar-properties",
+  "planet-motion"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "ドップラー効果",
+  "系外惑星",
+  "恒星面通過",
+  "吸収線",
+  "視線速度"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

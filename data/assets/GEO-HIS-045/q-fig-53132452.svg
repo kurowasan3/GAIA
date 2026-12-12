@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 640" width="720" height="640">
+<rect x="80" y="20" width="620" height="100" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<line x1="144.2" y1="20" x2="144.2" y2="120" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="191.2" y1="20" x2="191.2" y2="120" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="219.8" y1="20" x2="219.8" y2="120" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="288.6" y1="20" x2="288.6" y2="120" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="357.3" y1="20" x2="357.3" y2="120" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="411.2" y1="20" x2="411.2" y2="120" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="469.6" y1="20" x2="469.6" y2="120" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="533.8" y1="20" x2="533.8" y2="120" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="624.4" y1="20" x2="624.4" y2="120" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="673.6" y1="20" x2="673.6" y2="120" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<polyline points="81.1,83.2 149.9,78.4 195.7,76.0 218.7,73.6 241.6,66.4 287.4,54.4 333.3,40.0 356.2,35.2 390.6,47.2 411.2,64.0 436.4,73.6 470.8,76.0 505.2,66.4 539.6,59.2 585.4,54.4 624.4,56.8 654.2,59.2 700.0,61.6" fill="none" stroke="currentColor" stroke-width="1.8"/>
+<text x="30" y="76.0" font-size="16" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">A</text>
+<text x="58" y="34" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">大</text>
+<text x="58" y="118" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">小</text>
+<rect x="80" y="148" width="620" height="100" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<line x1="144.2" y1="148" x2="144.2" y2="248" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="191.2" y1="148" x2="191.2" y2="248" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="219.8" y1="148" x2="219.8" y2="248" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="288.6" y1="148" x2="288.6" y2="248" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="357.3" y1="148" x2="357.3" y2="248" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="411.2" y1="148" x2="411.2" y2="248" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="469.6" y1="148" x2="469.6" y2="248" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="533.8" y1="148" x2="533.8" y2="248" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="624.4" y1="148" x2="624.4" y2="248" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="673.6" y1="148" x2="673.6" y2="248" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<polyline points="81.1,238.3 104.1,227.4 138.4,223.2 184.3,200.5 191.2,212.3 207.2,208.1 241.6,206.4 270.2,207.2 287.4,214.8 321.8,212.3 356.2,212.3 402.0,214.0 411.2,229.9 436.4,223.2 459.3,219.0 469.6,224.9 505.2,214.8 562.5,203.9 619.8,189.6 624.4,200.5 654.2,187.9 700.0,164.4" fill="none" stroke="currentColor" stroke-width="1.8"/>
+<text x="30" y="204.0" font-size="16" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">B</text>
+<text x="58" y="162" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">大</text>
+<text x="58" y="246" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">小</text>
+<rect x="80" y="276" width="620" height="100" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<line x1="144.2" y1="276" x2="144.2" y2="376" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="191.2" y1="276" x2="191.2" y2="376" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="219.8" y1="276" x2="219.8" y2="376" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="288.6" y1="276" x2="288.6" y2="376" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="357.3" y1="276" x2="357.3" y2="376" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="411.2" y1="276" x2="411.2" y2="376" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="469.6" y1="276" x2="469.6" y2="376" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="533.8" y1="276" x2="533.8" y2="376" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="624.4" y1="276" x2="624.4" y2="376" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="673.6" y1="276" x2="673.6" y2="376" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<polyline points="81.1,294.1 127.0,300.8 172.8,310.9 190.0,317.6 218.7,321.0 241.6,327.7 264.5,337.8 287.4,351.2 321.8,361.3 356.2,364.6 379.1,363.0 411.2,347.8 447.9,344.5 470.8,347.8 505.2,351.2 539.6,352.9 585.4,354.6 624.4,357.9 642.7,357.9 665.6,363.0 700.0,364.6" fill="none" stroke="currentColor" stroke-width="1.8"/>
+<text x="30" y="332.0" font-size="16" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">C</text>
+<text x="58" y="290" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">大</text>
+<text x="58" y="374" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">小</text>
+<rect x="80" y="404" width="620" height="100" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<line x1="144.2" y1="404" x2="144.2" y2="504" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="191.2" y1="404" x2="191.2" y2="504" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="219.8" y1="404" x2="219.8" y2="504" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="288.6" y1="404" x2="288.6" y2="504" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="357.3" y1="404" x2="357.3" y2="504" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="411.2" y1="404" x2="411.2" y2="504" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="469.6" y1="404" x2="469.6" y2="504" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="533.8" y1="404" x2="533.8" y2="504" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="624.4" y1="404" x2="624.4" y2="504" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="673.6" y1="404" x2="673.6" y2="504" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<polyline points="81.1,445.6 149.9,437.2 178.6,441.4 187.7,445.6 191.2,483.4 218.7,445.6 241.6,441.4 287.4,445.6 321.8,470.8 356.2,491.8 379.1,487.6 402.0,458.2 411.2,428.8 436.4,437.2 469.6,445.6 528.1,441.4 585.4,428.8 596.9,420.4 624.4,426.3 635.8,417.9 659.9,454.0 682.8,458.2 700.0,487.6" fill="none" stroke="currentColor" stroke-width="1.8"/>
+<text x="30" y="460.0" font-size="16" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">D</text>
+<text x="58" y="418" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">大</text>
+<text x="58" y="502" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">小</text>
+<rect x="80" y="524" width="620" height="28" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<line x1="144.2" y1="524" x2="144.2" y2="552" stroke="currentColor"/>
+<line x1="191.2" y1="524" x2="191.2" y2="552" stroke="currentColor"/>
+<line x1="219.8" y1="524" x2="219.8" y2="552" stroke="currentColor"/>
+<line x1="288.6" y1="524" x2="288.6" y2="552" stroke="currentColor"/>
+<line x1="357.3" y1="524" x2="357.3" y2="552" stroke="currentColor"/>
+<line x1="411.2" y1="524" x2="411.2" y2="552" stroke="currentColor"/>
+<line x1="469.6" y1="524" x2="469.6" y2="552" stroke="currentColor"/>
+<line x1="533.8" y1="524" x2="533.8" y2="552" stroke="currentColor"/>
+<line x1="624.4" y1="524" x2="624.4" y2="552" stroke="currentColor"/>
+<line x1="673.6" y1="524" x2="673.6" y2="552" stroke="currentColor"/>
+<text x="112.1" y="543" text-anchor="middle" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">カ</text>
+<text x="167.7" y="543" text-anchor="middle" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">オ</text>
+<text x="205.5" y="543" text-anchor="middle" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">シ</text>
+<text x="254.2" y="543" text-anchor="middle" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">デ</text>
+<text x="323.0" y="543" text-anchor="middle" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">石</text>
+<text x="384.3" y="543" text-anchor="middle" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">ペ</text>
+<text x="440.4" y="543" text-anchor="middle" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">三</text>
+<text x="501.7" y="543" text-anchor="middle" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">ジ</text>
+<text x="579.1" y="543" text-anchor="middle" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">白</text>
+<text x="649.0" y="543" text-anchor="middle" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">古</text>
+<text x="686.8" y="543" text-anchor="middle" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">新</text>
+<line x1="127.0" y1="552" x2="127.0" y2="559" stroke="currentColor"/>
+<text x="127.0" y="574" text-anchor="middle" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">500</text>
+<line x1="241.6" y1="552" x2="241.6" y2="559" stroke="currentColor"/>
+<text x="241.6" y="574" text-anchor="middle" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">400</text>
+<line x1="356.2" y1="552" x2="356.2" y2="559" stroke="currentColor"/>
+<text x="356.2" y="574" text-anchor="middle" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">300</text>
+<line x1="470.8" y1="552" x2="470.8" y2="559" stroke="currentColor"/>
+<text x="470.8" y="574" text-anchor="middle" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">200</text>
+<line x1="585.4" y1="552" x2="585.4" y2="559" stroke="currentColor"/>
+<text x="585.4" y="574" text-anchor="middle" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">100</text>
+<line x1="700.0" y1="552" x2="700.0" y2="559" stroke="currentColor"/>
+<text x="700.0" y="574" text-anchor="middle" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">0</text>
+<text x="700" y="594" text-anchor="end" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">年代〔百万年前〕</text>
+</svg>

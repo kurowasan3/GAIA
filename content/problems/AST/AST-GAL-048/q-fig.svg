@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 330" width="560" height="330" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<rect x="101.4" y="40" width="88.0" height="210" fill="currentColor" fill-opacity="0.08"/>
+<path d="M145.4 40 V250" stroke="currentColor" stroke-opacity="0.5" stroke-dasharray="4 4"/>
+<text x="145.4" y="30" text-anchor="middle" fill="currentColor">U（360 nm）</text>
+<rect x="202.0" y="40" width="88.0" height="210" fill="currentColor" fill-opacity="0.08"/>
+<path d="M246.0 40 V250" stroke="currentColor" stroke-opacity="0.5" stroke-dasharray="4 4"/>
+<text x="246.0" y="30" text-anchor="middle" fill="currentColor">B（440 nm）</text>
+<rect x="321.4" y="40" width="125.7" height="210" fill="currentColor" fill-opacity="0.08"/>
+<path d="M384.3 40 V250" stroke="currentColor" stroke-opacity="0.5" stroke-dasharray="4 4"/>
+<text x="384.3" y="30" text-anchor="middle" fill="currentColor">V（550 nm）</text>
+<path d="M70 40 V250 H510" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<path d="M70.0 250 v6" stroke="currentColor"/>
+<text x="70.0" y="272" text-anchor="middle" fill="currentColor" font-size="13">300</text>
+<path d="M132.9 250 v6" stroke="currentColor"/>
+<text x="132.9" y="272" text-anchor="middle" fill="currentColor" font-size="13">350</text>
+<path d="M195.7 250 v6" stroke="currentColor"/>
+<text x="195.7" y="272" text-anchor="middle" fill="currentColor" font-size="13">400</text>
+<path d="M258.6 250 v6" stroke="currentColor"/>
+<text x="258.6" y="272" text-anchor="middle" fill="currentColor" font-size="13">450</text>
+<path d="M321.4 250 v6" stroke="currentColor"/>
+<text x="321.4" y="272" text-anchor="middle" fill="currentColor" font-size="13">500</text>
+<path d="M384.3 250 v6" stroke="currentColor"/>
+<text x="384.3" y="272" text-anchor="middle" fill="currentColor" font-size="13">550</text>
+<path d="M447.1 250 v6" stroke="currentColor"/>
+<text x="447.1" y="272" text-anchor="middle" fill="currentColor" font-size="13">600</text>
+<path d="M510.0 250 v6" stroke="currentColor"/>
+<text x="510.0" y="272" text-anchor="middle" fill="currentColor" font-size="13">650</text>
+<text x="290.0" y="298" text-anchor="middle" fill="currentColor">観測される波長〔nm〕</text>
+<text x="36" y="145.0" text-anchor="middle" fill="currentColor" transform="rotate(-90 36 145.0)">光の強さ</text>
+<path d="M70.0 247 H208.3 V120 L510.0 110" fill="none" stroke="#1f5fbf" stroke-width="2.5"/>
+<text x="214.3" y="145" fill="#1f5fbf">吸収の端</text>
+</svg>

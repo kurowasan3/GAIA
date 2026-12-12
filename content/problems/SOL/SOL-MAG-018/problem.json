@@ -1,0 +1,122 @@
+{
+ "id": "SOL-MAG-018",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-07",
+ "topic": "磁気嵐の記録を読む",
+ "course": "地学",
+ "level": 1,
+ "minutes": 10,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，中緯度のある観測所で4日間にわたって記録された地磁気の水平分力の変化である。第1日の 0 時に，太陽面で大規模なフレアが観測された。"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "磁気嵐が始まった（水平分力が急に増加した）のは，第何日の何時ごろか。"
+     },
+     {
+      "id": "2",
+      "tex": "磁気嵐のあいだに，水平分力は嵐の前の値から最大で約何 $\\mathrm{nT}$ 減少したか。また，その減少は嵐の前の値の約何\\% か。有効数字1桁で答えよ。"
+     },
+     {
+      "id": "3",
+      "tex": "フレアと同時に放出された高温のプラズマが地球に届いて磁気嵐を起こしたとする。太陽と地球の距離を $1.5\\times10^{8}\\,\\mathrm{km}$ として，プラズマの平均の速さ〔$\\mathrm{km/s}$〕を有効数字2桁で求めよ。"
+     },
+     {
+      "id": "4",
+      "tex": "次のア〜ウのうち，フレアの発生から 10 分以内に起こるものと，(3) のプラズマが届いてから起こるものを，それぞれすべて選べ。ア　デリンジャー現象（短波通信の障害），イ　ふだんより低い緯度でのオーロラの出現，ウ　水平分力の大きな減少"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：磁気嵐の記録を読む",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "第2日の 6 時ごろ"
+   },
+   {
+    "id": "2",
+    "tex": "約 $200\\,\\mathrm{nT}$，約 $0.7\\%$"
+   },
+   {
+    "id": "3",
+    "tex": "$1.4\\times10^{3}\\,\\mathrm{km/s}$"
+   },
+   {
+    "id": "4",
+    "tex": "10 分以内：ア，プラズマが届いてから：イ，ウ"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} グラフで水平分力が急に跳ね上がるのは経過時間 30 時間，すなわち\\textbf{第2日の 6 時ごろ}（急始部）．\n\n\\textbf{(2)} 嵐の前は約 $30250\\,\\mathrm{nT}$，最も小さくなったのは経過時間 42 時間ごろの約 $30050\\,\\mathrm{nT}$．減少は\\textbf{約} $\\boldsymbol{200\\,\\mathrm{nT}}$．$200\\div30250\\times100\\fallingdotseq0.66$ より\\textbf{約} $\\boldsymbol{0.7\\%}$．磁気嵐の変化は地磁気全体から見るとごく小さい．\n\n\\textbf{(3)} フレア（第1日 0 時）から磁気嵐の開始まで 30 時間 $=1.08\\times10^{5}\\,\\mathrm{s}$．\n\\[ v=\\frac{1.5\\times10^{8}\\,\\mathrm{km}}{1.08\\times10^{5}\\,\\mathrm{s}}\\fallingdotseq\\mathbf{1.4\\times10^{3}\\,km/s} \\]\n\n\\textbf{(4)} フレアの X 線や紫外線は光の速さで約 8 分で届き，昼側の電離層を乱して\\textbf{デリンジャー現象（ア）}を起こす．プラズマ（太陽風の強い流れ）は 1 日以上かかって届き，磁気圏を乱して\\textbf{磁気嵐（ウ）}や\\textbf{低緯度オーロラ（イ）}を起こす．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "磁気嵐の記録から急始部・主相・回復相を読み取り，フレアから急始までの時間差でプラズマの速さを求める。光で届く影響（デリンジャー現象）とプラズマで届く影響（磁気嵐・オーロラ）を時間差で区別する。"
+ },
+ "concepts": [
+  "geomagnetism",
+  "sun"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "磁気嵐",
+  "フレア",
+  "デリンジャー現象",
+  "オーロラ",
+  "グラフの読み取り"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

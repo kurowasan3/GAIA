@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 360" width="460" height="360">
+<line x1="110" y1="300" x2="110" y2="120.0" stroke="currentColor" stroke-dasharray="5 4" opacity="0.5"/>
+<line x1="110" y1="120.0" x2="350.0" y2="120.0" stroke="currentColor" stroke-dasharray="5 4" opacity="0.5"/>
+<line x1="110" y1="300" x2="350.0" y2="120.0" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="110" cy="300" r="5" fill="currentColor"/>
+<text x="102" y="322" font-size="16" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">A</text>
+<circle cx="350.0" cy="120.0" r="5" fill="currentColor"/>
+<text x="360.0" y="112.0" font-size="16" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">B</text>
+<text x="100" y="210.0" font-size="14" text-anchor="end" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">450 km</text>
+<text x="230.0" y="110.0" font-size="14" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">600 km</text>
+<text x="248.0" y="238.0" font-size="14" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">直線距離 750 km</text>
+<line x1="420" y1="110" x2="420" y2="50" stroke="currentColor" stroke-width="1.5"/>
+<polygon points="420,42 414,56 426,56" fill="currentColor"/>
+<text x="420" y="128" font-size="14" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">北</text>
+</svg>

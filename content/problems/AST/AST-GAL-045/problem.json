@@ -1,0 +1,122 @@
+{
+ "id": "AST-GAL-045",
+ "schema": "gaia.problem/1",
+ "field": "AST",
+ "unit": "AST-06",
+ "topic": "回転曲線から見えない質量の割合",
+ "course": "地学",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，ある渦巻銀河の回転速度 $v$ と中心からの距離 $r$ の関係（回転曲線）を観測した結果である．この銀河の見える星の大部分は，中心の半径 $R=4.0\\,\\mathrm{kpc}$ の球（バルジ）の中に一様な密度で分布しているとし，バルジより外の星の質量は無視する．半径 $r$ の円運動の速さ $v$ は，半径 $r$ の内側の質量 $M(r)$ で $v=\\sqrt{\\dfrac{GM(r)}{r}}$ と決まる．$G=6.7\\times10^{-11}\\,\\mathrm{N\\cdot m^2/kg^2}$，$1\\,\\mathrm{kpc}=3.1\\times10^{19}\\,\\mathrm{m}$，太陽質量を $2.0\\times10^{30}\\,\\mathrm{kg}$ とする．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "バルジの内側（$r\\leqq R$）で $v$ は $r$ の何乗に比例するか．図の $r\\leqq4\\,\\mathrm{kpc}$ の部分がそれと合うことを確かめよ．"
+     },
+     {
+      "id": "2",
+      "tex": "図から $r=R$ での回転速度を読み取り，バルジの質量を太陽質量の単位で有効数字2桁で求めよ．"
+     },
+     {
+      "id": "3",
+      "tex": "もし銀河の質量がバルジだけなら，$r=12\\,\\mathrm{kpc}$ での回転速度はいくらになるはずか．有効数字2桁で求めよ．必要なら $\\sqrt3=1.73$ を用いよ．"
+     },
+     {
+      "id": "4",
+      "tex": "図から，$r=20\\,\\mathrm{kpc}$ より内側の質量はバルジの質量の何倍か．また，その質量のうち見えない物質（ダークマター）が占める割合は何％か．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：回転曲線から見えない質量の割合",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$1$ 乗（$v\\propto r$）．図では $r\\leqq4\\,\\mathrm{kpc}$ で原点を通る直線になっている"
+   },
+   {
+    "id": "2",
+    "tex": "$200\\,\\mathrm{km/s}$，$3.7\\times10^{10}$ 太陽質量"
+   },
+   {
+    "id": "3",
+    "tex": "$1.2\\times10^{2}\\,\\mathrm{km/s}$"
+   },
+   {
+    "id": "4",
+    "tex": "$5$ 倍，$80$ ％"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 一様な密度 $\\rho$ なら $M(r)=\\frac43\\pi r^3\\rho$ で，$v=\\sqrt{\\dfrac{4\\pi G\\rho}{3}}\\,r\\propto\\boldsymbol{r}$（\\textbf{1乗}）．図の $r\\leqq4\\,\\mathrm{kpc}$ では原点を通る直線（$2\\,\\mathrm{kpc}$ で $100$，$4\\,\\mathrm{kpc}$ で $200\\,\\mathrm{km/s}$）になっている．\n\n\\textbf{(2)} $v(R)=200\\,\\mathrm{km/s}$．$M=\\dfrac{v^2R}{G}=\\dfrac{(2.0\\times10^5)^2\\times4.0\\times3.1\\times10^{19}}{6.7\\times10^{-11}}=7.4\\times10^{40}\\,\\mathrm{kg}$，$\\boldsymbol{3.7\\times10^{10}}$ \\textbf{太陽質量}．\n\n\\textbf{(3)} 外側の質量がなければ $v\\propto r^{-1/2}$（ケプラー回転）．$v=200\\times\\sqrt{\\dfrac{4}{12}}=\\dfrac{200}{1.73}\\fallingdotseq\\boldsymbol{1.2\\times10^{2}\\,\\mathrm{km/s}}$．\n\n\\textbf{(4)} 図では $r\\geqq4\\,\\mathrm{kpc}$ で $v=200\\,\\mathrm{km/s}$ のまま一定．$M(r)=\\dfrac{v^2r}{G}\\propto r$ なので，$M(20\\,\\mathrm{kpc})$ はバルジの $\\dfrac{20}{4.0}=\\boldsymbol{5}$ \\textbf{倍}．見える質量はバルジ分（全体の $\\frac15$）だけなので，見えない物質の割合は $\\boldsymbol{80}$ \\textbf{％}．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "一様な球の内側では回転速度は半径に比例し，外側に質量がなければ半径の−1/2乗で遅くなる．観測された回転曲線が平らなら内側の質量は半径に比例して増え，見える質量との差から見えない物質の割合がわかる．"
+ },
+ "concepts": [
+  "cosmology",
+  "kepler"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "回転曲線",
+  "ダークマター",
+  "ケプラー回転",
+  "万有引力",
+  "グラフの読み取り"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

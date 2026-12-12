@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 470" width="740" height="470">
+<line x1="110.0" y1="40" x2="110.0" y2="400" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5" stroke-width="0.8"/>
+<text x="110.0" y="422" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle">140</text>
+<line x1="158.3" y1="40" x2="158.3" y2="400" stroke="currentColor" stroke-dasharray="3 3" opacity="0.25" stroke-width="0.8"/>
+<line x1="206.7" y1="40" x2="206.7" y2="400" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5" stroke-width="0.8"/>
+<text x="206.7" y="422" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle">150</text>
+<line x1="255.0" y1="40" x2="255.0" y2="400" stroke="currentColor" stroke-dasharray="3 3" opacity="0.25" stroke-width="0.8"/>
+<line x1="303.3" y1="40" x2="303.3" y2="400" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5" stroke-width="0.8"/>
+<text x="303.3" y="422" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle">160</text>
+<line x1="351.7" y1="40" x2="351.7" y2="400" stroke="currentColor" stroke-dasharray="3 3" opacity="0.25" stroke-width="0.8"/>
+<line x1="400.0" y1="40" x2="400.0" y2="400" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5" stroke-width="0.8"/>
+<text x="400.0" y="422" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle">170</text>
+<line x1="448.3" y1="40" x2="448.3" y2="400" stroke="currentColor" stroke-dasharray="3 3" opacity="0.25" stroke-width="0.8"/>
+<line x1="496.7" y1="40" x2="496.7" y2="400" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5" stroke-width="0.8"/>
+<text x="496.7" y="422" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle">180</text>
+<line x1="545.0" y1="40" x2="545.0" y2="400" stroke="currentColor" stroke-dasharray="3 3" opacity="0.25" stroke-width="0.8"/>
+<line x1="593.3" y1="40" x2="593.3" y2="400" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5" stroke-width="0.8"/>
+<text x="593.3" y="422" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle">190</text>
+<line x1="641.7" y1="40" x2="641.7" y2="400" stroke="currentColor" stroke-dasharray="3 3" opacity="0.25" stroke-width="0.8"/>
+<line x1="690.0" y1="40" x2="690.0" y2="400" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5" stroke-width="0.8"/>
+<text x="690.0" y="422" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle">200</text>
+<line x1="110" y1="400.0" x2="690" y2="400.0" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5" stroke-width="0.8"/>
+<text x="100" y="405.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="end">10<tspan dy="-7" font-size="11">-12</tspan></text>
+<line x1="110" y1="384.5" x2="116" y2="384.5" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="375.5" x2="116" y2="375.5" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="369.0" x2="116" y2="369.0" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="364.1" x2="116" y2="364.1" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="360.0" x2="116" y2="360.0" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="356.5" x2="116" y2="356.5" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="353.6" x2="116" y2="353.6" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="350.9" x2="116" y2="350.9" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="348.6" x2="690" y2="348.6" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5" stroke-width="0.8"/>
+<text x="100" y="353.6" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="end">10<tspan dy="-7" font-size="11">-11</tspan></text>
+<line x1="110" y1="333.1" x2="116" y2="333.1" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="324.0" x2="116" y2="324.0" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="317.6" x2="116" y2="317.6" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="312.6" x2="116" y2="312.6" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="308.6" x2="116" y2="308.6" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="305.1" x2="116" y2="305.1" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="302.1" x2="116" y2="302.1" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="299.5" x2="116" y2="299.5" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="297.1" x2="690" y2="297.1" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5" stroke-width="0.8"/>
+<text x="100" y="302.1" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="end">10<tspan dy="-7" font-size="11">-10</tspan></text>
+<line x1="110" y1="281.7" x2="116" y2="281.7" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="272.6" x2="116" y2="272.6" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="266.2" x2="116" y2="266.2" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="261.2" x2="116" y2="261.2" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="257.1" x2="116" y2="257.1" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="253.7" x2="116" y2="253.7" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="250.7" x2="116" y2="250.7" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="248.1" x2="116" y2="248.1" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="245.7" x2="690" y2="245.7" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5" stroke-width="0.8"/>
+<text x="100" y="250.7" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="end">10<tspan dy="-7" font-size="11">-9</tspan></text>
+<line x1="110" y1="230.2" x2="116" y2="230.2" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="221.2" x2="116" y2="221.2" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="214.8" x2="116" y2="214.8" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="209.8" x2="116" y2="209.8" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="205.7" x2="116" y2="205.7" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="202.3" x2="116" y2="202.3" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="199.3" x2="116" y2="199.3" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="196.6" x2="116" y2="196.6" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="194.3" x2="690" y2="194.3" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5" stroke-width="0.8"/>
+<text x="100" y="199.3" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="end">10<tspan dy="-7" font-size="11">-8</tspan></text>
+<line x1="110" y1="178.8" x2="116" y2="178.8" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="169.7" x2="116" y2="169.7" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="163.3" x2="116" y2="163.3" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="158.3" x2="116" y2="158.3" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="154.3" x2="116" y2="154.3" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="150.8" x2="116" y2="150.8" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="147.8" x2="116" y2="147.8" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="145.2" x2="116" y2="145.2" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="142.9" x2="690" y2="142.9" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5" stroke-width="0.8"/>
+<text x="100" y="147.9" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="end">10<tspan dy="-7" font-size="11">-7</tspan></text>
+<line x1="110" y1="127.4" x2="116" y2="127.4" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="118.3" x2="116" y2="118.3" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="111.9" x2="116" y2="111.9" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="106.9" x2="116" y2="106.9" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="102.8" x2="116" y2="102.8" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="99.4" x2="116" y2="99.4" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="96.4" x2="116" y2="96.4" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="93.8" x2="116" y2="93.8" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="91.4" x2="690" y2="91.4" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5" stroke-width="0.8"/>
+<text x="100" y="96.4" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="end">10<tspan dy="-7" font-size="11">-6</tspan></text>
+<line x1="110" y1="75.9" x2="116" y2="75.9" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="66.9" x2="116" y2="66.9" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="60.5" x2="116" y2="60.5" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="55.5" x2="116" y2="55.5" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="51.4" x2="116" y2="51.4" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="48.0" x2="116" y2="48.0" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="45.0" x2="116" y2="45.0" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="42.4" x2="116" y2="42.4" stroke="currentColor" stroke-width="0.8"/>
+<line x1="110" y1="40.0" x2="690" y2="40.0" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5" stroke-width="0.8"/>
+<text x="100" y="45.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="end">10<tspan dy="-7" font-size="11">-5</tspan></text>
+<rect x="110" y="40" width="580" height="360" fill="none" stroke="currentColor" stroke-width="1.3"/>
+<text x="400.0" y="448" font-family="Noto Sans CJK JP, sans-serif" font-size="15" text-anchor="middle">温度〔K〕</text>
+<text x="30" y="220.0" font-family="Noto Sans CJK JP, sans-serif" font-size="15" text-anchor="middle" transform="rotate(-90 30 220.0)">氷の飽和水蒸気圧〔気圧〕</text>
+<path d="M110.0,374.4 L114.8,370.9 L119.7,367.4 L124.5,364.0 L129.3,360.6 L134.2,357.2 L139.0,353.8 L143.8,350.5 L148.7,347.2 L153.5,343.9 L158.3,340.6 L163.2,337.3 L168.0,334.1 L172.8,330.9 L177.7,327.7 L182.5,324.6 L187.3,321.4 L192.2,318.3 L197.0,315.2 L201.8,312.1 L206.7,309.1 L211.5,306.0 L216.3,303.0 L221.2,300.0 L226.0,297.0 L230.8,294.1 L235.7,291.1 L240.5,288.2 L245.3,285.3 L250.2,282.4 L255.0,279.6 L259.8,276.7 L264.7,273.9 L269.5,271.1 L274.3,268.3 L279.2,265.5 L284.0,262.8 L288.8,260.0 L293.7,257.3 L298.5,254.6 L303.3,251.9 L308.2,249.2 L313.0,246.6 L317.8,244.0 L322.7,241.3 L327.5,238.7 L332.3,236.1 L337.2,233.6 L342.0,231.0 L346.8,228.5 L351.7,225.9 L356.5,223.4 L361.3,220.9 L366.2,218.5 L371.0,216.0 L375.8,213.5 L380.7,211.1 L385.5,208.7 L390.3,206.3 L395.2,203.9 L400.0,201.5 L404.8,199.1 L409.7,196.8 L414.5,194.4 L419.3,192.1 L424.2,189.8 L429.0,187.5 L433.8,185.2 L438.7,183.0 L443.5,180.7 L448.3,178.5 L453.2,176.2 L458.0,174.0 L462.8,171.8 L467.7,169.6 L472.5,167.4 L477.3,165.2 L482.2,163.1 L487.0,160.9 L491.8,158.8 L496.7,156.7 L501.5,154.6 L506.3,152.5 L511.2,150.4 L516.0,148.3 L520.8,146.2 L525.7,144.2 L530.5,142.2 L535.3,140.1 L540.2,138.1 L545.0,136.1 L549.8,134.1 L554.7,132.1 L559.5,130.1 L564.3,128.2 L569.2,126.2 L574.0,124.3 L578.8,122.3 L583.7,120.4 L588.5,118.5 L593.3,116.6 L598.2,114.7 L603.0,112.8 L607.8,110.9 L612.7,109.1 L617.5,107.2 L622.3,105.4 L627.2,103.5 L632.0,101.7 L636.8,99.9 L641.7,98.1 L646.5,96.3 L651.3,94.5 L656.2,92.7 L661.0,90.9 L665.8,89.2 L670.7,87.4 L675.5,85.7 L680.3,83.9 L685.2,82.2 L690.0,80.5" fill="none" stroke="#1f5fbf" stroke-width="2.2"/>
+<text x="168.0" y="112.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14">水蒸気の分圧が曲線より上：</text>
+<text x="168.0" y="132.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14">氷が生じる</text>
+<text x="400.0" y="328.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14">水蒸気の分圧が曲線より下：</text>
+<text x="400.0" y="348.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14">水蒸気のまま</text>
+</svg>

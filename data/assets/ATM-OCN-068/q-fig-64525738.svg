@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="none" stroke="none">
+<rect x="70" y="60" width="230" height="330" stroke="currentColor" stroke-width="1.2"/>
+<line x1="70" y1="115.0" x2="300" y2="115.0" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="70" y1="170.0" x2="300" y2="170.0" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="70" y1="225.0" x2="300" y2="225.0" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="70" y1="280.0" x2="300" y2="280.0" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="70" y1="335.0" x2="300" y2="335.0" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="70.0" y1="60" x2="70.0" y2="55" stroke="currentColor"/>
+<text x="70.0" y="51" text-anchor="middle" fill="currentColor" font-size="13">0</text>
+<line x1="116.0" y1="60" x2="116.0" y2="55" stroke="currentColor"/>
+<text x="116.0" y="51" text-anchor="middle" fill="currentColor" font-size="13">5</text>
+<line x1="116.0" y1="60" x2="116.0" y2="390" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="162.0" y1="60" x2="162.0" y2="55" stroke="currentColor"/>
+<text x="162.0" y="51" text-anchor="middle" fill="currentColor" font-size="13">10</text>
+<line x1="162.0" y1="60" x2="162.0" y2="390" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="208.0" y1="60" x2="208.0" y2="55" stroke="currentColor"/>
+<text x="208.0" y="51" text-anchor="middle" fill="currentColor" font-size="13">15</text>
+<line x1="208.0" y1="60" x2="208.0" y2="390" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="254.0" y1="60" x2="254.0" y2="55" stroke="currentColor"/>
+<text x="254.0" y="51" text-anchor="middle" fill="currentColor" font-size="13">20</text>
+<line x1="254.0" y1="60" x2="254.0" y2="390" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="300.0" y1="60" x2="300.0" y2="55" stroke="currentColor"/>
+<text x="300.0" y="51" text-anchor="middle" fill="currentColor" font-size="13">25</text>
+<text x="185.0" y="30" text-anchor="middle" fill="currentColor" font-size="15">水温〔℃〕</text>
+<text x="64" y="65.0" text-anchor="end" fill="currentColor" font-size="13">0</text>
+<text x="64" y="120.0" text-anchor="end" fill="currentColor" font-size="13">500</text>
+<text x="64" y="175.0" text-anchor="end" fill="currentColor" font-size="13">1000</text>
+<text x="64" y="230.0" text-anchor="end" fill="currentColor" font-size="13">1500</text>
+<text x="64" y="285.0" text-anchor="end" fill="currentColor" font-size="13">2000</text>
+<text x="64" y="340.0" text-anchor="end" fill="currentColor" font-size="13">2500</text>
+<text x="64" y="395.0" text-anchor="end" fill="currentColor" font-size="13">3000</text>
+<polyline points="272.4,60.0 198.8,65.5 143.6,71.0 93.0,82.0 79.2,93.0 74.6,115.0 72.3,170.0 71.4,225.0 70.9,280.0 70.7,335.0 70.6,390.0" stroke="#c0392b" stroke-width="2.2"/>
+<polyline points="254.0,60.0 180.4,65.5 143.6,71.0 120.6,82.0 111.4,93.0 105.0,115.0 95.8,170.0 91.2,225.0 87.5,280.0 85.6,335.0 84.7,390.0" stroke="#1f5fbf" stroke-width="2.2" stroke-dasharray="7 4"/>
+<rect x="390" y="60" width="230" height="330" stroke="currentColor" stroke-width="1.2"/>
+<line x1="390" y1="115.0" x2="620" y2="115.0" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="390" y1="170.0" x2="620" y2="170.0" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="390" y1="225.0" x2="620" y2="225.0" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="390" y1="280.0" x2="620" y2="280.0" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="390" y1="335.0" x2="620" y2="335.0" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="390.0" y1="60" x2="390.0" y2="55" stroke="currentColor"/>
+<text x="390.0" y="51" text-anchor="middle" fill="currentColor" font-size="13">33.5</text>
+<line x1="466.7" y1="60" x2="466.7" y2="55" stroke="currentColor"/>
+<text x="466.7" y="51" text-anchor="middle" fill="currentColor" font-size="13">34.0</text>
+<line x1="466.7" y1="60" x2="466.7" y2="390" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="543.3" y1="60" x2="543.3" y2="55" stroke="currentColor"/>
+<text x="543.3" y="51" text-anchor="middle" fill="currentColor" font-size="13">34.5</text>
+<line x1="543.3" y1="60" x2="543.3" y2="390" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="620.0" y1="60" x2="620.0" y2="55" stroke="currentColor"/>
+<text x="620.0" y="51" text-anchor="middle" fill="currentColor" font-size="13">35.0</text>
+<text x="505.0" y="30" text-anchor="middle" fill="currentColor" font-size="15">塩分</text>
+<text x="384" y="65.0" text-anchor="end" fill="currentColor" font-size="13">0</text>
+<text x="384" y="120.0" text-anchor="end" fill="currentColor" font-size="13">500</text>
+<text x="384" y="175.0" text-anchor="end" fill="currentColor" font-size="13">1000</text>
+<text x="384" y="230.0" text-anchor="end" fill="currentColor" font-size="13">1500</text>
+<text x="384" y="285.0" text-anchor="end" fill="currentColor" font-size="13">2000</text>
+<text x="384" y="340.0" text-anchor="end" fill="currentColor" font-size="13">2500</text>
+<text x="384" y="395.0" text-anchor="end" fill="currentColor" font-size="13">3000</text>
+<polyline points="436.0,60.0 505.0,65.5 512.7,71.0 485.1,82.0 477.4,93.0 477.4,115.0 477.4,170.0 477.4,225.0 477.4,280.0 477.4,335.0 477.4,390.0" stroke="#c0392b" stroke-width="2.2"/>
+<polyline points="436.0,60.0 443.7,65.5 451.3,71.0 459.0,82.0 459.0,93.0 451.3,115.0 459.0,137.0 512.7,170.0 543.3,225.0 558.7,280.0 564.8,335.0 567.9,390.0" stroke="#1f5fbf" stroke-width="2.2" stroke-dasharray="7 4"/>
+<text x="22" y="225.0" fill="currentColor" font-size="14" text-anchor="middle" transform="rotate(-90 22 225.0)">深さ〔m〕</text>
+<text x="125" y="329.5" fill="#1f5fbf" font-size="15">B</text>
+<text x="420" y="313.0" fill="#c0392b" font-size="15">A</text>
+<text x="575" y="313.0" fill="#1f5fbf" font-size="15">B</text>
+<line x1="160" y1="418" x2="200" y2="418" stroke="#c0392b" stroke-width="2.2"/><text x="206" y="423" fill="currentColor">A（日本海）</text>
+<line x1="350" y1="418" x2="390" y2="418" stroke="#1f5fbf" stroke-width="2.2" stroke-dasharray="7 4"/><text x="396" y="423" fill="currentColor">B（三陸沖の太平洋）</text>
+</svg>

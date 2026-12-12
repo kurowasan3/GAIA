@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420">
+<rect x="40" y="40" width="360" height="300" fill="none" stroke="currentColor"/>
+<polygon points="40,40 400,40 400,110 400,110 350,114 300,108 250,116 200,110 160,120 100,112 40,118" fill="currentColor" fill-opacity="0.12"/>
+<polyline points="40,118 100,112 160,120 200,110 250,116 300,108 350,114 400,110" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="220" y="80" font-family="Noto Sans CJK JP, sans-serif" font-size="15" fill="currentColor" text-anchor="middle">陸</text>
+<ellipse cx="220" cy="240" rx="16" ry="10" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="220" cy="114" r="4" fill="currentColor"/>
+<text x="232" y="134" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor">検潮所 M</text>
+<circle cx="220" cy="231" r="4" fill="currentColor"/>
+<text x="242" y="236" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor">島の検潮所 I</text>
+<path d="M40,190 C120,185 160,172 220,172 C290,172 330,168 392,160" fill="none" stroke="#1f5fbf" stroke-width="2.4"/>
+<polygon points="400,158 388,153 390,166" fill="#1f5fbf"/>
+<text x="60" y="180" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="#1f5fbf">経路α</text>
+<path d="M40,200 C110,215 140,300 220,305 C300,310 330,230 392,200" fill="none" stroke="#c0392b" stroke-width="2.4" stroke-dasharray="8,5"/>
+<polygon points="398,196 386,197 391,208" fill="#c0392b"/>
+<text x="160" y="322" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="#c0392b">経路β</text>
+<line x1="320" y1="328" x2="361" y2="328" stroke="currentColor" stroke-width="2"/>
+<text x="340" y="320" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor" text-anchor="middle">50 km</text>
+<text x="58" y="62" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor">北↑</text>
+<text x="220" y="372" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor" text-anchor="middle">図1　検潮所の位置と海流の2つの経路（模式図）</text>
+<rect x="530" y="50" width="420" height="280" fill="none" stroke="currentColor"/>
+<text x="524" y="335.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor" text-anchor="end">-0.2</text>
+<line x1="530" y1="274.0" x2="950" y2="274.0" stroke="currentColor" stroke-dasharray="3,3" opacity="0.5"/>
+<text x="524" y="279.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor" text-anchor="end">0.0</text>
+<line x1="530" y1="218.0" x2="950" y2="218.0" stroke="currentColor" stroke-dasharray="3,3" opacity="0.5"/>
+<text x="524" y="223.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor" text-anchor="end">0.2</text>
+<line x1="530" y1="162.0" x2="950" y2="162.0" stroke="currentColor" stroke-dasharray="3,3" opacity="0.5"/>
+<text x="524" y="167.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor" text-anchor="end">0.4</text>
+<line x1="530" y1="106.0" x2="950" y2="106.0" stroke="currentColor" stroke-dasharray="3,3" opacity="0.5"/>
+<text x="524" y="111.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor" text-anchor="end">0.6</text>
+<text x="524" y="55.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor" text-anchor="end">0.8</text>
+<line x1="530.0" y1="330" x2="530.0" y2="335" stroke="currentColor"/>
+<text x="565.0" y="350" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor" text-anchor="middle">2015</text>
+<line x1="600.0" y1="330" x2="600.0" y2="335" stroke="currentColor"/>
+<text x="635.0" y="350" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor" text-anchor="middle">2016</text>
+<line x1="600.0" y1="50" x2="600.0" y2="330" stroke="currentColor" stroke-dasharray="3,3" opacity="0.5"/>
+<line x1="670.0" y1="330" x2="670.0" y2="335" stroke="currentColor"/>
+<text x="705.0" y="350" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor" text-anchor="middle">2017</text>
+<line x1="670.0" y1="50" x2="670.0" y2="330" stroke="currentColor" stroke-dasharray="3,3" opacity="0.5"/>
+<line x1="740.0" y1="330" x2="740.0" y2="335" stroke="currentColor"/>
+<text x="775.0" y="350" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor" text-anchor="middle">2018</text>
+<line x1="740.0" y1="50" x2="740.0" y2="330" stroke="currentColor" stroke-dasharray="3,3" opacity="0.5"/>
+<line x1="810.0" y1="330" x2="810.0" y2="335" stroke="currentColor"/>
+<text x="845.0" y="350" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor" text-anchor="middle">2019</text>
+<line x1="810.0" y1="50" x2="810.0" y2="330" stroke="currentColor" stroke-dasharray="3,3" opacity="0.5"/>
+<line x1="880.0" y1="330" x2="880.0" y2="335" stroke="currentColor"/>
+<text x="915.0" y="350" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor" text-anchor="middle">2020</text>
+<line x1="880.0" y1="50" x2="880.0" y2="330" stroke="currentColor" stroke-dasharray="3,3" opacity="0.5"/>
+<line x1="950.0" y1="330" x2="950.0" y2="335" stroke="currentColor"/>
+<text x="740.0" y="370" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor" text-anchor="middle">年</text>
+<text x="486" y="190.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor" text-anchor="middle" transform="rotate(-90 486 190.0)">海面の高さの差（m）</text>
+<polyline points="530.0,150.9 531.3,144.4 532.7,147.8 534.0,151.4 535.4,161.0 536.7,160.1 538.1,144.6 539.4,140.7 540.8,130.9 542.1,132.4 543.5,131.9 544.8,133.8 546.2,156.0 547.5,144.5 548.8,139.7 550.2,136.2 551.5,158.1 552.9,175.1 554.2,178.3 555.6,175.9 556.9,165.5 558.3,161.7 559.6,152.4 561.0,158.5 562.3,152.4 563.7,146.9 565.0,154.6 566.3,133.7 567.7,131.0 569.0,121.9 570.4,135.4 571.7,146.8 573.1,151.0 574.4,151.4 575.8,143.5 577.1,141.8 578.5,148.4 579.8,159.0 581.2,162.1 582.5,144.9 583.8,154.7 585.2,150.3 586.5,144.9 587.9,162.4 589.2,158.3 590.6,141.1 591.9,165.4 593.3,164.6 594.6,161.7 596.0,167.4 597.3,157.0 598.7,155.4 600.0,170.0 601.3,155.2 602.7,145.9 604.0,135.8 605.4,122.7 606.7,125.0 608.1,129.4 609.4,148.6 610.8,141.6 612.1,150.0 613.5,154.6 614.8,167.1 616.2,173.2 617.5,172.8 618.8,152.2 620.2,173.9 621.5,183.7 622.9,172.1 624.2,149.9 625.6,143.0 626.9,165.5 628.3,189.3 629.6,175.0 631.0,176.5 632.3,181.9 633.7,162.5 635.0,146.5 636.3,145.1 637.7,143.1 639.0,139.5 640.4,123.7 641.7,122.9 643.1,123.3 644.4,123.4 645.8,147.1 647.1,133.0 648.5,126.0 649.8,125.6 651.2,153.3 652.5,159.1 653.8,146.9 655.2,167.4 656.5,164.6 657.9,149.1 659.2,163.5 660.6,141.6 661.9,137.0 663.3,141.4 664.6,139.4 666.0,134.3 667.3,136.4 668.7,126.5 670.0,139.2 671.3,146.1 672.7,134.9 674.0,137.9 675.4,150.3 676.7,139.1 678.1,124.9 679.4,135.7 680.8,154.2 682.1,154.2 683.5,154.3 684.8,156.1 686.2,138.3 687.5,152.2 688.8,137.1 690.2,154.0 691.5,161.3 692.9,150.9 694.2,137.5 695.6,130.5 696.9,131.0 698.3,133.7 699.6,135.6 701.0,132.2 702.3,138.1 703.7,137.5 705.0,133.7 706.3,137.3 707.7,131.4 709.0,129.2 710.4,111.4 711.7,116.9 713.1,194.4 714.4,233.0 715.8,250.7 717.1,255.7 718.5,263.5 719.8,264.3 721.2,258.6 722.5,274.3 723.8,276.1 725.2,271.2 726.5,268.1 727.9,267.3 729.2,269.6 730.6,266.3 731.9,266.1 733.3,269.5 734.6,258.7 736.0,262.1 737.3,267.6 738.7,268.4 740.0,269.3 741.3,269.1 742.7,280.2 744.0,276.4 745.4,268.1 746.7,273.2 748.1,271.1 749.4,265.7 750.8,263.5 752.1,259.7 753.5,271.2 754.8,271.3 756.2,271.3 757.5,267.2 758.8,263.2 760.2,277.1 761.5,268.2 762.9,274.4 764.2,268.5 765.6,274.7 766.9,270.8 768.3,264.6 769.6,267.1 771.0,267.0 772.3,264.3 773.7,265.8 775.0,267.5 776.3,261.5 777.7,260.5 779.0,265.7 780.4,255.5 781.7,266.8 783.1,263.7 784.4,267.2 785.8,267.2 787.1,264.9 788.5,265.7 789.8,264.4 791.2,272.8 792.5,276.9 793.8,270.1 795.2,273.3 796.5,275.2 797.9,278.0 799.2,267.9 800.6,265.0 801.9,260.5 803.3,268.4 804.6,268.4 806.0,273.2 807.3,267.6 808.7,261.3 810.0,268.6 811.3,261.9 812.7,261.0 814.0,265.5 815.4,275.2 816.7,265.9 818.1,267.6 819.4,270.5 820.8,267.8 822.1,266.4 823.5,261.1 824.8,269.0 826.2,263.9 827.5,259.9 828.8,258.1 830.2,264.0 831.5,269.3 832.9,264.6 834.2,266.0 835.6,266.7 836.9,261.6 838.3,266.1 839.6,276.9 841.0,274.3 842.3,279.1 843.7,270.3 845.0,268.0 846.3,270.8 847.7,269.6 849.0,265.5 850.4,266.6 851.7,261.9 853.1,265.4 854.4,262.5 855.8,259.2 857.1,257.0 858.5,265.5 859.8,263.3 861.2,273.7 862.5,275.6 863.8,280.2 865.2,269.8 866.5,274.3 867.9,271.4 869.2,270.7 870.6,269.7 871.9,271.5 873.3,269.0 874.6,261.2 876.0,264.6 877.3,264.3 878.7,262.1 880.0,266.1 881.3,272.5 882.7,272.8 884.0,266.1 885.4,274.2 886.7,273.8 888.1,266.9 889.4,264.3 890.8,266.3 892.1,264.0 893.5,265.5 894.8,271.9 896.2,276.7 897.5,275.2 898.8,267.9 900.2,270.5 901.5,273.3 902.9,274.1 904.2,277.7 905.6,273.5 906.9,275.9 908.3,270.6 909.6,279.4 911.0,272.5 912.3,273.2 913.7,278.9 915.0,270.6 916.3,270.7 917.7,278.9 919.0,277.3 920.4,271.6 921.7,271.9 923.1,266.9 924.4,264.5 925.8,263.7 927.1,264.7 928.5,260.9 929.8,261.9 931.2,263.3 932.5,274.6 933.8,267.7 935.2,262.6 936.5,266.7 937.9,269.5 939.2,260.8 940.6,272.0 941.9,268.2 943.3,258.1 944.6,267.2 946.0,264.9 947.3,258.7 948.7,264.1 950.0,263.9" fill="none" stroke="currentColor" stroke-width="1.3"/>
+<text x="740.0" y="392" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor" text-anchor="middle">図2　（I の海面の高さ）－（M の海面の高さ）の週平均</text>
+</svg>

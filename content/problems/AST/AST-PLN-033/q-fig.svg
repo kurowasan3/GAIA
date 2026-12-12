@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 480" width="560" height="480">
+<circle cx="260" cy="240" r="110" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="260" cy="240" r="176.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="7,4"/>
+<circle cx="260" cy="240" r="12" fill="currentColor" fill-opacity="0.15" stroke="currentColor"/>
+<text x="260" y="272" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" text-anchor="middle">太陽</text>
+<line x1="260" y1="240" x2="436.0" y2="240" stroke="currentColor" stroke-dasharray="3,3" opacity="0.5"/>
+<circle cx="370" cy="240" r="7" fill="#1f5fbf"/>
+<text x="366" y="226" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="#1f5fbf" text-anchor="end">地球</text>
+<circle cx="436.0" cy="240" r="6" fill="#c0392b"/>
+<text x="446.0" y="230" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="#c0392b">小惑星 A</text>
+<path d="M363.4,202.4 A110,110 0 0 0 330.7,155.7" fill="none" stroke="#1f5fbf" stroke-width="2.5"/>
+<polygon points="324.6,150.6 337.0,154.5 330.6,162.1" fill="#1f5fbf"/>
+<path d="M432.2,203.4 A176.0,176.0 0 0 0 412.4,152.0" fill="none" stroke="#c0392b" stroke-width="2.5"/>
+<polygon points="408.4,145.1 418.8,153.0 410.1,158.0" fill="#c0392b"/>
+<text x="260" y="120" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" text-anchor="middle">地球の軌道（1.0 AU，周期1年）</text>
+<text x="260" y="54.0" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" text-anchor="middle">小惑星 A の軌道（1.6 AU，周期2.0年）</text>
+<text x="20" y="465" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">時刻 0 の位置（衝）。どちらも同じ向きに公転する。</text>
+</svg>

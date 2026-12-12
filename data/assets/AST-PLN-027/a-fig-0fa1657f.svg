@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 420" width="470" height="420">
+<defs><marker id="a-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
+<circle cx="230" cy="230" r="110" fill="none" stroke="currentColor" stroke-dasharray="5 4" opacity="0.5"/>
+<circle cx="230" cy="230" r="167.2" fill="none" stroke="currentColor" stroke-dasharray="5 4" opacity="0.5"/>
+<line x1="230" y1="230" x2="340" y2="230" stroke="currentColor" stroke-width="1.6"/>
+<line x1="340" y1="230" x2="340.0" y2="104.1" stroke="currentColor" stroke-width="1.6"/>
+<line x1="230" y1="230" x2="340.0" y2="104.1" stroke="#1f5fbf" stroke-width="1.6"/>
+<circle cx="230" cy="230" r="10" fill="currentColor"/>
+<text x="216.0" y="254.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor" text-anchor="middle" >太陽</text>
+<circle cx="340" cy="230" r="6" fill="#1f5fbf"/>
+<text x="352.0" y="248.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor" text-anchor="start" >地球</text>
+<circle cx="340.0" cy="104.1" r="7" fill="#c0392b"/>
+<text x="352.0" y="98.1" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor" text-anchor="start" >火星</text>
+<path d="M328,230 L328,218 L340,218" fill="none" stroke="currentColor"/>
+<path d="M317.6,129.7 A34,34 0 0 1 340.0,138.1" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+<text x="318.0" y="154.1" font-family="Noto Sans CJK JP, sans-serif" font-size="16"  text-anchor="middle" fill="#c0392b">α</text>
+<text x="285.0" y="224.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor" text-anchor="middle" >1.00</text>
+<text x="259.0" y="167.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13"  text-anchor="middle" fill="#1f5fbf">1.52</text>
+<text x="230.0" y="22.0" font-family="Noto Sans CJK JP, sans-serif" font-size="15" fill="currentColor" text-anchor="middle" >位相角が最大になる配置（矩）</text>
+</svg>

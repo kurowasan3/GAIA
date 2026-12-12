@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520" font-family="Noto Sans CJK JP, sans-serif" font-size="15">
+  <circle cx="300" cy="260" r="200" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <circle cx="300" cy="260" r="100" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <circle cx="300" cy="260" r="14" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="1.5"/>
+  <text x="322" y="256" fill="currentColor">太陽</text>
+  <circle cx="300" cy="460" r="8" fill="#1f5fbf" stroke="currentColor" stroke-width="1"/>
+  <text x="316" y="482" fill="currentColor">地球</text>
+  <text x="150" y="150" fill="currentColor">惑星Q の軌道</text>
+  <line x1="215" y1="160" x2="240" y2="185" stroke="currentColor" stroke-width="1" opacity="0.5" stroke-dasharray="4 3"/>
+  <text x="440" y="70" fill="currentColor">地球の軌道</text>
+  <!-- 公転の向き（反時計回り） -->
+  <path d="M 475.4 163 A 200 200 0 0 0 441.4 118.6" fill="none" stroke="currentColor" stroke-width="2"/>
+  <polygon points="441.4,118.6 455,124 447,133" fill="currentColor"/>
+  <path d="M 386.6 210 A 100 100 0 0 0 350 173.4" fill="none" stroke="currentColor" stroke-width="2"/>
+  <polygon points="350,173.4 363,174 357,184" fill="currentColor"/>
+  <text x="20" y="505" fill="currentColor" font-size="13">地球の北極側から見た図（公転はどちらも矢印の向き）</text>
+</svg>

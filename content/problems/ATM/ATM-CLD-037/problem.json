@@ -1,0 +1,135 @@
+{
+ "id": "ATM-CLD-037",
+ "schema": "gaia.problem/1",
+ "field": "ATM",
+ "unit": "ATM-02",
+ "topic": "高層の気温分布から逆転層と対流の届く高さを読む",
+ "course": "地学",
+ "level": 1,
+ "minutes": 10,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，ある日の朝に観測した気温の高度分布である（縦の破線は $5\\,^\\circ\\mathrm{C}$ ごと，横の破線は $0.5\\,\\mathrm{km}$ ごと）．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "圏界面の高度を読み取れ．また，高度 $1.5\\,\\mathrm{km}$ から圏界面までの平均の気温減率（$1\\,\\mathrm{km}$ あたり）を求めよ．"
+     },
+     {
+      "id": "2",
+      "tex": "逆転層が現れている高度の範囲を答えよ．また，その層で高度が上がると気温は何 $^\\circ\\mathrm{C}$ 変化しているか．"
+     },
+     {
+      "id": "3",
+      "tex": "日中に地表が日射で暖められ，地表付近の空気塊が乾燥断熱減率 $1.0\\,^\\circ\\mathrm{C}/100\\,\\mathrm{m}$ で上昇するとする（途中で飽和しない）．この空気塊が逆転層の上端（高度 $1.5\\,\\mathrm{km}$）まで周囲より暖かいまま上昇するには，地表付近の空気塊の温度が何 $^\\circ\\mathrm{C}$ 以上になる必要があるか．"
+     },
+     {
+      "id": "4",
+      "tex": "地表付近の気温が (3) の温度まで上がらない日には，地表付近で出された煙や汚染物質はどうなりやすいか．理由とともに述べよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：高層の気温分布から逆転層と対流の届く高さを読む",
+   "caption": ""
+  },
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "解答図：高層の気温分布から逆転層と対流の届く高さを読む",
+   "caption": "解答図"
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "圏界面 $11.5\\,\\mathrm{km}$，気温減率 $6.5\\,^\\circ\\mathrm{C}/\\mathrm{km}$"
+   },
+   {
+    "id": "2",
+    "tex": "高度 $1.0\\sim1.5\\,\\mathrm{km}$，$5\\,^\\circ\\mathrm{C}$ 上昇している（$10\\,^\\circ\\mathrm{C}\\to15\\,^\\circ\\mathrm{C}$）"
+   },
+   {
+    "id": "3",
+    "tex": "$30\\,^\\circ\\mathrm{C}$ 以上"
+   },
+   {
+    "id": "4",
+    "tex": "地表から上昇した空気塊が逆転層の中で周囲より冷たくなって上昇できず，煙や汚染物質は逆転層より下にたまりやすい．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig"
+    },
+    {
+     "type": "text",
+     "tex": "(1) 気温が高度とともに下がる対流圏の上端，すなわち気温が下がらなくなる高度が圏界面で，図から $\\boldsymbol{11.5\\,\\mathrm{km}}$（気温 $-50\\,^\\circ\\mathrm{C}$）．高度 $1.5\\,\\mathrm{km}$ では $15\\,^\\circ\\mathrm{C}$ なので\n\\[ \\frac{15-(-50)}{11.5-1.5}=\\frac{65}{10}=\\boldsymbol{6.5\\,^\\circ\\mathrm{C}/\\mathrm{km}} \\]\n\n(2) 高度 $1.0\\,\\mathrm{km}$（$10\\,^\\circ\\mathrm{C}$）から $1.5\\,\\mathrm{km}$（$15\\,^\\circ\\mathrm{C}$）まで，高いほど気温が高い．$\\boldsymbol{1.0\\sim1.5\\,\\mathrm{km}}$ が逆転層で，気温は $\\boldsymbol{5\\,^\\circ\\mathrm{C}}$ 上昇している．\n\n(3) 地表で温度 $T_0$ の空気塊は，高度 $1.5\\,\\mathrm{km}$ で $T_0-15\\,^\\circ\\mathrm{C}$ になる．これが周囲の $15\\,^\\circ\\mathrm{C}$ 以上なら，途中でも周囲より冷たくならない（周囲の気温減率は逆転層より下で $6\\,^\\circ\\mathrm{C}/\\mathrm{km}$，逆転層では上昇なので，最も厳しいのは上端）．\n\\[ T_0-15\\ge15\\quad\\therefore\\quad T_0\\ge\\boldsymbol{30\\,^\\circ\\mathrm{C}} \\]\n\n(4) 地表の気温が $30\\,^\\circ\\mathrm{C}$ に達しないと，上昇した空気塊は逆転層の中で周囲より冷たく重くなり，それ以上上昇できない．逆転層はふたのように上下の混合をさまたげるので，\\textbf{煙や汚染物質は逆転層より下にたまりやすい}（スモッグなど）．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "気温の高度分布から圏界面・気温減率・逆転層を読み取り，乾燥断熱で上昇する空気塊と比べて，逆転層をこえるのに必要な地表の気温を求める．逆転層は対流と混合のふたになる．"
+ },
+ "concepts": [
+  "adiabatic",
+  "stability"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "逆転層",
+  "圏界面",
+  "気温減率",
+  "大気の安定",
+  "大気汚染"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

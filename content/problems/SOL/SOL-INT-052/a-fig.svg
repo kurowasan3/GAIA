@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 290" width="680" height="290" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="none" stroke="none">
+<line x1="40.0" y1="40.0" x2="640.0" y2="40.0" stroke="currentColor" stroke-width="2"/>
+<line x1="40.0" y1="100.0" x2="640.0" y2="100.0" stroke="currentColor" stroke-width="1.5"/>
+<line x1="40.0" y1="190.0" x2="640.0" y2="190.0" stroke="currentColor" stroke-width="1.5"/>
+<rect x="40" y="100" width="600" height="90" fill="currentColor" fill-opacity="0.1"/>
+<text x="635.0" y="78.0" font-size="13" text-anchor="end" fill="currentColor" >第1層 4.0 km/s（1.0 km）</text>
+<text x="635.0" y="150.0" font-size="13" text-anchor="end" fill="currentColor" >第2層（低速層）3.0 km/s（1.5 km）</text>
+<text x="635.0" y="230.0" font-size="13" text-anchor="end" fill="currentColor" >第3層 5.0 km/s</text>
+<polyline points="60.0,40.0 140.0,100.0 207.5,190.0 327.5,190.0 395.0,100.0 475.0,40.0" stroke="#c0392b" stroke-width="2" fill="none"/>
+<text x="60.0" y="30.0" font-size="13" text-anchor="middle" fill="currentColor" >震源</text>
+<text x="475.0" y="30.0" font-size="13" text-anchor="middle" fill="currentColor" >観測点</text>
+<text x="267.5" y="210.0" font-size="13" text-anchor="middle" fill="#c0392b" >第3層の上面に沿って進む</text>
+</svg>

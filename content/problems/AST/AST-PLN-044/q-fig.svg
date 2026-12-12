@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" width="560" height="420">
+<defs><marker id="q-ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="currentColor"/></marker></defs>
+<circle cx="260" cy="210" r="105" fill="none" stroke="currentColor" stroke-dasharray="5 4" opacity="0.5"/>
+<circle cx="260" cy="210" r="160" fill="none" stroke="currentColor" stroke-dasharray="5 4" opacity="0.5"/>
+<polygon points="260,210 336.3,282.1 420.0,210.0" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1.5"/>
+<line x1="260" y1="210" x2="420.0" y2="210.0" stroke="currentColor" stroke-width="1.5"/>
+<path d="M294.0,210.0 A34,34 0 0 1 284.7,233.4" fill="none" stroke="#1f5fbf" stroke-width="1.5"/>
+<text x="305.1" y="231.4" font-family="Noto Sans CJK JP, sans-serif" font-size="15" fill="#1f5fbf">α</text>
+<path d="M317.4,264.3 A26,26 0 0 0 356.0,265.2" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+<text x="331.3" y="245.2" font-family="Noto Sans CJK JP, sans-serif" font-size="15" fill="#c0392b">ε</text>
+<circle cx="260.0" cy="210.0" r="7" fill="currentColor"/>
+<circle cx="420.0" cy="210.0" r="5" fill="currentColor"/>
+<circle cx="365.0" cy="210.0" r="5" fill="currentColor"/>
+<circle cx="336.3" cy="282.1" r="5" fill="currentColor"/>
+<text x="198" y="216" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor">太陽 S</text>
+<text x="428.0" y="202.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor">火星 M</text>
+<text x="351.0" y="198.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor">E₀</text>
+<text x="302.3" y="302.1" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor">E₁</text>
+<path d="M249.6,91.5 A119,119 0 0 0 191.7,112.5" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#q-ah)"/>
+<text x="71.7" y="106.5" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor">公転の向き</text>
+<text x="220" y="123" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor">地球の軌道</text>
+<text x="220" y="42" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor">火星の軌道</text>
+<text x="14" y="406" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="currentColor">（北から見た図．E₀：衝のときの地球，E₁：火星の公転周期だけ後の地球）</text>
+</svg>

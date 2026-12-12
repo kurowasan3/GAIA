@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 340" width="780" height="340" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<path d="M 40,43.5 L 70,60.0 L 230,71.0 L 400,241.5 L 440,251.4 L 520,260.2 L 610,269.0 L 660,273.4 L 740,275.6 L 740,296.5 L 40,296.5 Z" fill="currentColor" fill-opacity="0.12" stroke="none"/>
+<path d="M 40,43.5 L 70,60.0 L 230,71.0 L 400,241.5 L 440,251.4 L 520,260.2 L 610,269.0 L 660,273.4 L 740,275.6" fill="none" stroke="currentColor" stroke-width="2"/>
+<line x1="70" y1="60" x2="740" y2="60" stroke="#1f5fbf" stroke-width="1.5"/>
+<text x="600" y="52" fill="#1f5fbf">海面</text>
+<text x="34" y="34" fill="currentColor">陸</text>
+<text x="80" y="52" fill="currentColor" font-size="13">河口</text>
+<line x1="760" y1="60.0" x2="760" y2="280.0" stroke="currentColor" stroke-width="1"/>
+<line x1="755" y1="60.0" x2="760" y2="60.0" stroke="currentColor"/>
+<text x="752" y="65.0" text-anchor="end" font-size="13" fill="currentColor">0</text>
+<line x1="755" y1="115.0" x2="760" y2="115.0" stroke="currentColor"/>
+<line x1="70" y1="115.0" x2="755" y2="115.0" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="752" y="120.0" text-anchor="end" font-size="13" fill="currentColor">1000</text>
+<line x1="755" y1="170.0" x2="760" y2="170.0" stroke="currentColor"/>
+<line x1="70" y1="170.0" x2="755" y2="170.0" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="752" y="175.0" text-anchor="end" font-size="13" fill="currentColor">2000</text>
+<line x1="755" y1="225.0" x2="760" y2="225.0" stroke="currentColor"/>
+<line x1="70" y1="225.0" x2="755" y2="225.0" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="752" y="230.0" text-anchor="end" font-size="13" fill="currentColor">3000</text>
+<line x1="755" y1="280.0" x2="760" y2="280.0" stroke="currentColor"/>
+<line x1="70" y1="280.0" x2="755" y2="280.0" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="752" y="285.0" text-anchor="end" font-size="13" fill="currentColor">4000</text>
+<text x="752" y="304.0" text-anchor="end" font-size="13" fill="currentColor">水深[m]</text>
+<text x="150" y="51.5" text-anchor="middle" font-size="16" fill="currentColor">ア</text>
+<text x="345" y="128.5" text-anchor="middle" font-size="16" fill="currentColor">イ</text>
+<text x="520" y="246.2" text-anchor="middle" font-size="16" fill="currentColor">ウ</text>
+<text x="700" y="260.5" text-anchor="middle" font-size="16" fill="currentColor">エ</text>
+<line x1="455" y1="207.1" x2="455" y2="247.1" stroke="#c0392b" stroke-width="1.8"/>
+<path d="M 450,240.1 L 455,249.1 L 460,240.1" fill="none" stroke="#c0392b" stroke-width="1.8"/>
+<text x="455" y="201.1" text-anchor="middle" fill="#c0392b" font-size="15">X</text>
+<line x1="545" y1="216.6" x2="545" y2="256.6" stroke="#c0392b" stroke-width="1.8"/>
+<path d="M 540,249.6 L 545,258.6 L 550,249.6" fill="none" stroke="#c0392b" stroke-width="1.8"/>
+<text x="545" y="210.6" text-anchor="middle" fill="#c0392b" font-size="15">Y</text>
+<line x1="640" y1="225.6" x2="640" y2="265.6" stroke="#c0392b" stroke-width="1.8"/>
+<path d="M 635,258.6 L 640,267.6 L 645,258.6" fill="none" stroke="#c0392b" stroke-width="1.8"/>
+<text x="640" y="219.6" text-anchor="middle" fill="#c0392b" font-size="15">Z</text>
+<text x="40" y="330" font-size="13" fill="currentColor">※ 縦方向を大きく拡大して描いてある（水平距離は全体で約 300 km）．</text>
+</svg>

@@ -1,0 +1,123 @@
+{
+ "id": "SOL-PLT-035",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-03",
+ "topic": "プレート上面の等深線から沈み込み角を読む",
+ "course": "地学",
+ "level": 1,
+ "minutes": 10,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，2つの沈み込み帯（地域 A・B）について，沈み込む海洋プレートの上面の深さを等深線で模式的に示した地図である．どちらの地域でも海溝は南北にのび，等深線は海溝に平行な直線とみなせる．海溝でのプレート上面の深さを $0\\,\\mathrm{km}$ とし，海溝から西への水平距離は図の縮尺で読み取れる（地域 A では海溝から $150\\,\\mathrm{km}$，$190\\,\\mathrm{km}$，$230\\,\\mathrm{km}$，$270\\,\\mathrm{km}$，地域 B では $250\\,\\mathrm{km}$，$400\\,\\mathrm{km}$，$550\\,\\mathrm{km}$ の位置に等深線がある）．必要なら次の値を使い，角度は最も近いものを答えよ．\n\\[\\begin{array}{c|ccccc} \\theta & 22^\\circ & 34^\\circ & 45^\\circ & 56^\\circ & 68^\\circ \\\\ \\hline \\tan\\theta & 0.40 & 0.67 & 1.00 & 1.48 & 2.48 \\\\ \\end{array}\\]"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "地域 A で，深さ $100\\,\\mathrm{km}$ から $400\\,\\mathrm{km}$ までのプレート上面の平均の傾斜角を求めよ．"
+     },
+     {
+      "id": "2",
+      "tex": "地域 B で，海溝から深さ $100\\,\\mathrm{km}$ までの傾斜角と，深さ $100\\,\\mathrm{km}$ から $300\\,\\mathrm{km}$ までの傾斜角をそれぞれ求めよ．"
+     },
+     {
+      "id": "3",
+      "tex": "地域 B の都市 C は海溝から西へ $320\\,\\mathrm{km}$ の位置にある．都市 C の真下のプレート上面の深さはおよそ何 km か．有効数字2桁で答えよ．"
+     },
+     {
+      "id": "4",
+      "tex": "図から読み取れることとして最も適当なものを選べ．ア　地域 A のほうが沈み込む角度が小さく，どちらの地域でも深くなるほど傾斜がゆるやかになる，イ　地域 A のほうが沈み込む角度が大きく，どちらの地域でも深くなるほど傾斜が急になる，ウ　等深線の間隔が広いほど，プレートは急な角度で沈み込んでいる，エ　2つの地域で深さ $100\\,\\mathrm{km}$ の等深線と海溝の距離は等しい"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：プレート上面の等深線から沈み込み角を読む",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$68^\\circ$"
+   },
+   {
+    "id": "2",
+    "tex": "海溝〜$100\\,\\mathrm{km}$：$22^\\circ$，$100\\,\\mathrm{km}$〜$300\\,\\mathrm{km}$：$34^\\circ$"
+   },
+   {
+    "id": "3",
+    "tex": "約 $1.5\\times10^{2}\\,\\mathrm{km}$"
+   },
+   {
+    "id": "4",
+    "tex": "イ"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{考え方}　等深線の深さの差を水平距離で割ると $\\tan\\theta$（傾斜角の正接）になる．等深線の間隔がせまいほど急傾斜．\n\n(1) 深さの差 $300\\,\\mathrm{km}$，水平距離 $270-150=120\\,\\mathrm{km}$ なので $\\tan\\theta=300/120=2.5$．表より $\\boldsymbol{68^\\circ}$．\n\n(2) 海溝〜$100\\,\\mathrm{km}$：$\\tan\\theta=100/250=0.40$ で $\\boldsymbol{22^\\circ}$．\n$100\\,\\mathrm{km}$〜$300\\,\\mathrm{km}$：$\\tan\\theta=200/(550-250)=0.67$ で $\\boldsymbol{34^\\circ}$．\n\n(3) $100\\,\\mathrm{km}$ と $200\\,\\mathrm{km}$ の等深線（$250\\,\\mathrm{km}$ と $400\\,\\mathrm{km}$ の位置）の間で比例配分すると\n\\[ 100+\\frac{320-250}{400-250}\\times100\\fallingdotseq147\\,\\mathrm{km}\\fallingdotseq\\boldsymbol{1.5\\times10^{2}}\\,\\mathrm{km} \\]\n\n(4) 地域 A は浅い部分でも $\\tan\\theta=100/150$ で $34^\\circ$，深い部分は $68^\\circ$．地域 B は $22^\\circ\\to34^\\circ$．どちらも A が急で，深くなるほど急になる．よって\\textbf{イ}．等深線の間隔が広いほど傾斜はゆるい（ウ×），深さ $100\\,\\mathrm{km}$ の等深線までの距離は A が $150\\,\\mathrm{km}$，B が $250\\,\\mathrm{km}$ で異なる（エ×）．火山前線はプレート上面が深さ約 $100\\,\\mathrm{km}$ に達する真上にできるので，沈み込みの急な地域ほど火山前線は海溝に近くなる．日本付近では，伊豆・小笠原弧が地域 A，東北日本弧が地域 B に近い．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "地図上のプレート上面の等深線の間隔（水平距離）と深さの差から，tanθ として沈み込み角を求める。等深線の間隔がせまいほど急傾斜で，同じ沈み込み帯でも深くなるほど角度が変わり，地域ごとの比較や任意の地点の下の深さの内挿ができる。"
+ },
+ "concepts": [
+  "plate-boundaries",
+  "volcano-forms",
+  "geologic-structures"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "沈み込み帯",
+  "等深線",
+  "傾斜角",
+  "海洋プレート",
+  "火山前線"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

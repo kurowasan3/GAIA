@@ -1,0 +1,114 @@
+{
+ "id": "AST-PLN-021",
+ "schema": "gaia.problem/1",
+ "field": "AST",
+ "unit": "AST-02",
+ "topic": "通過時間の差から離心率を求める",
+ "course": "地学",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc",
+  "figure"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，火星の公転軌道（楕円）の模式図である．S は太陽（楕円の焦点の1つ），O は楕円の中心，A は近日点，C は遠日点，B・D は短軸の両端，E・F は S を通り長軸に垂直な直線と軌道との交点である．火星は矢印の向きに公転し，公転周期は $687$ 日である．観測から，火星が E から C を経て F まで動く時間と，F から A を経て E まで動く時間には $81$ 日の差があることがわかった．\n\n楕円の長半径を $a$，短半径を $b$，離心率を $e$（$\\mathrm{OS}=ae$）とすると，楕円の面積は $\\pi ab$ である．離心率が小さいとき，図の灰色の部分 OSEB の面積は長方形の面積 $\\mathrm{OS}\\times\\mathrm{OB}=aeb$ で近似できる．$\\pi=3.14$ とする．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "E→C→F と F→A→E のうち，時間が長いのはどちらか．理由とともに答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "太陽と火星を結ぶ線分が灰色の部分 OSEB と同じ面積を掃くのにかかる時間は約何日か．整数で答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "火星の公転軌道の離心率 $e$ を有効数字2桁で求めよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：通過時間の差から離心率を求める",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "E→C→F．ケプラーの第2法則より，線分 SE・SF で分けた軌道の C 側は A 側より掃く面積が大きく，同じ面積速度では時間が長くかかる（遠日点側では速さも小さい）．"
+   },
+   {
+    "id": "2",
+    "tex": "約 $20$ 日"
+   },
+   {
+    "id": "3",
+    "tex": "$0.093$"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{考え方}　ケプラーの第2法則（面積速度一定）より，\\textbf{かかる時間は掃く面積に比例する}．\n\n(1) 直線 EF で楕円を2つに分けると，C 側の面積は「短軸 BD より左の半分 $\\dfrac{\\pi ab}{2}$」に「BD と EF にはさまれた帯（OSEB の2つ分）」を加えたもの，A 側は半分から帯を引いたものである．\n\\[ S_{C\\text{側}}=\\frac{\\pi ab}{2}+2\\,\\mathrm{OSEB},\\qquad S_{A\\text{側}}=\\frac{\\pi ab}{2}-2\\,\\mathrm{OSEB} \\]\nよって \\textbf{E→C→F の方が長い}．\n\n(2) 面積の差は $4\\,\\mathrm{OSEB}$ であり，これが時間差 81 日に対応する．したがって OSEB を掃く時間は $81\\div4\\fallingdotseq\\boldsymbol{20}$ 日．\n\n(3) 時間の比 = 面積の比 より\n\\[ \\frac{81}{687}=\\frac{4aeb}{\\pi ab}=\\frac{4e}{\\pi}\\quad\\therefore\\ e=\\frac{3.14\\times81}{4\\times687}\\fallingdotseq\\boldsymbol{0.093} \\]\n（実際の火星の離心率 0.093 と一致する．逆に，離心率が 0 なら2つの時間は等しくなる．）\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "焦点を通り長軸に垂直な直線で軌道を2分すると，遠日点側と近日点側の面積の差は 4aeb になり，面積速度一定から時間差が 4eP/π となる．観測された時間差から逆に離心率を求める．"
+ },
+ "concepts": [
+  "planet-motion",
+  "kepler"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "ケプラーの第2法則",
+  "面積速度",
+  "離心率",
+  "楕円軌道",
+  "火星"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

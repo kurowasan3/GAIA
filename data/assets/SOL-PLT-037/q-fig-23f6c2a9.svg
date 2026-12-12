@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 330" width="600" height="330" role="img"><line x1="40.00" y1="260.00" x2="560.00" y2="260.00" stroke="currentColor" stroke-width="1.6"/>
+<path d="M76,260 L90,244 L104,260 Z" fill="currentColor" stroke="currentColor" stroke-width="1.5" fill-opacity="0.15"/>
+<path d="M68,230 Q90,252 112,230" fill="none" stroke="currentColor" stroke-width="2" />
+<text x="90.00" y="284.00" font-size="16" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" >A</text>
+<path d="M376,260 L390,244 L404,260 Z" fill="currentColor" stroke="currentColor" stroke-width="1.5" fill-opacity="0.15"/>
+<path d="M368,230 Q390,252 412,230" fill="none" stroke="currentColor" stroke-width="2" />
+<text x="390.00" y="284.00" font-size="16" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" >B</text>
+<line x1="436.41" y1="30.00" x2="94.00" y2="226.00" stroke="#1f5fbf" stroke-width="1.6"/>
+<polygon points="94.00,226.00 98.85,219.64 101.94,225.04" fill="#1f5fbf"/>
+<line x1="519.90" y1="155.00" x2="394.00" y2="226.00" stroke="#1f5fbf" stroke-width="1.6"/>
+<polygon points="394.00,226.00 398.89,219.67 401.95,225.09" fill="#1f5fbf"/>
+<line x1="398.30" y1="144.38" x2="453.30" y2="239.64" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.5"/>
+<line x1="458.92" y1="109.38" x2="513.92" y2="204.64" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.5"/>
+<text x="30.00" y="40.00" font-size="14" text-anchor="start" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" >遠方のクェーサーからの電波（平行に届く）</text>
+<text x="560.00" y="120.00" font-size="13" text-anchor="end" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" >破線：波面</text>
+<path d="M150,230 A60,60 0 0 0 141.96152422706632,200.0" fill="none" stroke="currentColor" stroke-width="1.2" />
+<line x1="90.00" y1="230.00" x2="180.00" y2="230.00" stroke="currentColor" stroke-width="1.0" stroke-dasharray="5 4" opacity="0.5"/>
+<text x="165.00" y="218.00" font-size="14" text-anchor="start" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" >30°</text>
+<text x="240.00" y="284.00" font-size="14" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" >基線の長さ L</text></svg>

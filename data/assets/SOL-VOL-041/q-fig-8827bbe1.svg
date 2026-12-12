@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 382" width="760" height="382" font-family="Noto Sans CJK JP, sans-serif">
+<line x1="80.0" y1="312.0" x2="720.0" y2="312.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35" stroke-width="1.4"/>
+<text x="74.0" y="316.0" font-size="13" text-anchor="end" fill="currentColor">-100</text>
+<line x1="80.0" y1="296.0" x2="720.0" y2="296.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35" stroke-width="1"/>
+<text x="74.0" y="300.0" font-size="13" text-anchor="end" fill="currentColor">-90</text>
+<line x1="80.0" y1="280.0" x2="720.0" y2="280.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35" stroke-width="1"/>
+<text x="74.0" y="284.0" font-size="13" text-anchor="end" fill="currentColor">-80</text>
+<line x1="80.0" y1="264.0" x2="720.0" y2="264.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35" stroke-width="1"/>
+<text x="74.0" y="268.0" font-size="13" text-anchor="end" fill="currentColor">-70</text>
+<line x1="80.0" y1="248.0" x2="720.0" y2="248.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35" stroke-width="1"/>
+<text x="74.0" y="252.0" font-size="13" text-anchor="end" fill="currentColor">-60</text>
+<line x1="80.0" y1="232.0" x2="720.0" y2="232.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35" stroke-width="1.4"/>
+<text x="74.0" y="236.0" font-size="13" text-anchor="end" fill="currentColor">-50</text>
+<line x1="80.0" y1="216.0" x2="720.0" y2="216.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35" stroke-width="1"/>
+<text x="74.0" y="220.0" font-size="13" text-anchor="end" fill="currentColor">-40</text>
+<line x1="80.0" y1="200.0" x2="720.0" y2="200.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35" stroke-width="1"/>
+<text x="74.0" y="204.0" font-size="13" text-anchor="end" fill="currentColor">-30</text>
+<line x1="80.0" y1="184.0" x2="720.0" y2="184.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35" stroke-width="1"/>
+<text x="74.0" y="188.0" font-size="13" text-anchor="end" fill="currentColor">-20</text>
+<line x1="80.0" y1="168.0" x2="720.0" y2="168.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35" stroke-width="1"/>
+<text x="74.0" y="172.0" font-size="13" text-anchor="end" fill="currentColor">-10</text>
+<line x1="80.0" y1="152.0" x2="720.0" y2="152.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35" stroke-width="1.4"/>
+<text x="74.0" y="156.0" font-size="13" text-anchor="end" fill="currentColor">0</text>
+<line x1="80.0" y1="136.0" x2="720.0" y2="136.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35" stroke-width="1"/>
+<text x="74.0" y="140.0" font-size="13" text-anchor="end" fill="currentColor">10</text>
+<line x1="80.0" y1="120.0" x2="720.0" y2="120.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35" stroke-width="1"/>
+<text x="74.0" y="124.0" font-size="13" text-anchor="end" fill="currentColor">20</text>
+<line x1="80.0" y1="104.0" x2="720.0" y2="104.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35" stroke-width="1"/>
+<text x="74.0" y="108.0" font-size="13" text-anchor="end" fill="currentColor">30</text>
+<line x1="80.0" y1="88.0" x2="720.0" y2="88.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35" stroke-width="1"/>
+<text x="74.0" y="92.0" font-size="13" text-anchor="end" fill="currentColor">40</text>
+<line x1="80.0" y1="72.0" x2="720.0" y2="72.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35" stroke-width="1.4"/>
+<text x="74.0" y="76.0" font-size="13" text-anchor="end" fill="currentColor">50</text>
+<line x1="80.0" y1="56.0" x2="720.0" y2="56.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35" stroke-width="1"/>
+<text x="74.0" y="60.0" font-size="13" text-anchor="end" fill="currentColor">60</text>
+<line x1="80.0" y1="40.0" x2="720.0" y2="40.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35" stroke-width="1"/>
+<text x="74.0" y="44.0" font-size="13" text-anchor="end" fill="currentColor">70</text>
+<text x="20" y="26" font-size="14" fill="currentColor">高さ〔m〕（火口縁を 0 とする）</text>
+<polygon points="80.0,296.0 608.0,152.0 632.0,152.0 643.2,180.8 684.8,180.8 696.0,152.0 720.0,152.0 720.0,312.0 80.0,312.0" fill="currentColor" fill-opacity="0.12" stroke="none"/>
+<polyline fill="none" stroke="currentColor" stroke-width="2"  points="80.0,296.0 608.0,152.0 632.0,152.0 643.2,180.8 684.8,180.8 696.0,152.0 720.0,152.0"/>
+<polyline fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="2 4" points="480.0,186.9 528.0,160.0 568.0,136.0 608.0,120.0 648.0,121.6 688.0,136.0 720.0,145.6"/>
+<polyline fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="10 5" points="400.0,208.7 448.0,171.2 504.0,128.0 560.0,91.2 600.0,72.0 640.0,73.6 684.8,94.4 720.0,108.8"/>
+<polyline fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="12 4 3 4" points="288.0,239.3 344.0,206.4 400.0,182.4 464.0,156.8 528.0,128.0 584.0,104.0 624.0,96.0 672.0,99.2 720.0,112.0"/>
+<line x1="547.2" y1="147.2" x2="560.0" y2="228.8" stroke="currentColor" stroke-width="1"/>
+<text x="560.0" y="243.8" font-size="14" fill="currentColor" text-anchor="middle">10日目</text>
+<line x1="560.0" y1="91.2" x2="544.0" y2="52.8" stroke="currentColor" stroke-width="1"/>
+<text x="544.0" y="48.8" font-size="14" fill="currentColor" text-anchor="middle">20日目</text>
+<line x1="400.0" y1="182.4" x2="352.0" y2="144.0" stroke="currentColor" stroke-width="1"/>
+<text x="352.0" y="140.0" font-size="14" fill="currentColor" text-anchor="middle">30日目</text>
+<line x1="320.0" y1="230.4" x2="232.0" y2="264.0" stroke="currentColor" stroke-width="1"/>
+<text x="232.0" y="279.0" font-size="14" fill="currentColor" text-anchor="middle">元の地面</text>
+<line x1="664.0" y1="180.8" x2="712.0" y2="224.0" stroke="currentColor" stroke-width="1"/>
+<text x="712.0" y="239.0" font-size="14" fill="currentColor" text-anchor="middle">火口</text>
+<line x1="480.0" y1="292.8" x2="640.0" y2="292.8" stroke="currentColor" stroke-width="2"/>
+<line x1="480.0" y1="287.8" x2="480.0" y2="297.8" stroke="currentColor" stroke-width="2"/>
+<line x1="640.0" y1="287.8" x2="640.0" y2="297.8" stroke="currentColor" stroke-width="2"/>
+<text x="560.0" y="312.8" font-size="13" text-anchor="middle" fill="currentColor">100 m（水平・鉛直とも同じ縮尺）</text>
+<text x="80" y="352" font-size="13" fill="currentColor">← 山腹（下方）</text>
+<text x="720" y="352" font-size="13" fill="currentColor" text-anchor="end">山頂火口 →</text>
+</svg>

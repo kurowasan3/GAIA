@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 400" width="620" height="400" role="img"><line x1="40.00" y1="70.00" x2="580.00" y2="70.00" stroke="currentColor" stroke-width="1.8"/>
+<text x="48.00" y="60.00" font-size="13" text-anchor="start" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" >地表</text>
+<line x1="60.00" y1="350.00" x2="101.67" y2="70.00" stroke="currentColor" stroke-width="1.1" opacity="0.75"/>
+<line x1="560.00" y1="350.00" x2="101.67" y2="70.00" stroke="currentColor" stroke-width="1.1" opacity="0.75"/>
+<line x1="60.00" y1="350.00" x2="226.67" y2="70.00" stroke="currentColor" stroke-width="1.1" opacity="0.75"/>
+<line x1="560.00" y1="350.00" x2="226.67" y2="70.00" stroke="currentColor" stroke-width="1.1" opacity="0.75"/>
+<line x1="60.00" y1="350.00" x2="351.67" y2="70.00" stroke="currentColor" stroke-width="1.1" opacity="0.75"/>
+<line x1="560.00" y1="350.00" x2="351.67" y2="70.00" stroke="currentColor" stroke-width="1.1" opacity="0.75"/>
+<line x1="60.00" y1="350.00" x2="476.67" y2="70.00" stroke="currentColor" stroke-width="1.1" opacity="0.75"/>
+<line x1="560.00" y1="350.00" x2="476.67" y2="70.00" stroke="currentColor" stroke-width="1.1" opacity="0.75"/>
+<path d="M93.66669999999999,70 L101.66669999999999,56 L109.66669999999999,70 Z" fill="currentColor" stroke="currentColor" stroke-width="1.5" />
+<text x="101.67" y="50.00" font-size="14" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" >S1</text>
+<path d="M218.6668,70 L226.6668,56 L234.6668,70 Z" fill="currentColor" stroke="currentColor" stroke-width="1.5" />
+<text x="226.67" y="50.00" font-size="14" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" >S2</text>
+<path d="M343.6669,70 L351.6669,56 L359.6669,70 Z" fill="currentColor" stroke="currentColor" stroke-width="1.5" />
+<text x="351.67" y="50.00" font-size="14" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" >S3</text>
+<path d="M468.667,70 L476.667,56 L484.667,70 Z" fill="currentColor" stroke="currentColor" stroke-width="1.5" />
+<text x="476.67" y="50.00" font-size="14" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" >S4</text>
+<path d="M60.0,341 L63.0,347 L69.0,350 L63.0,353 L60.0,359 L57.0,353 L51.0,350 L57.0,347 Z" fill="#c0392b" stroke="none" stroke-width="1.5" />
+<text x="82.00" y="355.00" font-size="15" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" >E1</text>
+<path d="M560.0004,341 L563.0004,347 L569.0004,350 L563.0004,353 L560.0004,359 L557.0004,353 L551.0004,350 L557.0004,347 Z" fill="#c0392b" stroke="none" stroke-width="1.5" />
+<text x="538.00" y="355.00" font-size="15" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" >E2</text>
+<circle cx="193.33" cy="126.00" r="3.5" fill="currentColor" stroke="none" stroke-width="1.2" />
+<text x="200.3" y="120.0" font-size="15" text-anchor="start" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" font-weight="bold">a</text>
+<circle cx="254.45" cy="163.33" r="3.5" fill="currentColor" stroke="none" stroke-width="1.2" />
+<text x="261.4" y="157.3" font-size="15" text-anchor="start" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" font-weight="bold">b</text>
+<circle cx="293.33" cy="126.00" r="3.5" fill="currentColor" stroke="none" stroke-width="1.2" />
+<text x="300.3" y="120.0" font-size="15" text-anchor="start" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" font-weight="bold">c</text>
+<circle cx="298.10" cy="190.00" r="3.5" fill="currentColor" stroke="none" stroke-width="1.2" />
+<text x="305.1" y="184.0" font-size="15" text-anchor="start" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" font-weight="bold">d</text>
+<circle cx="337.78" cy="163.33" r="3.5" fill="currentColor" stroke="none" stroke-width="1.2" />
+<text x="344.8" y="157.3" font-size="15" text-anchor="start" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" font-weight="bold">e</text>
+<circle cx="393.33" cy="126.00" r="3.5" fill="currentColor" stroke="none" stroke-width="1.2" />
+<text x="400.3" y="120.0" font-size="15" text-anchor="start" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" font-weight="bold">f</text>
+<text x="310.00" y="388.00" font-size="13" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" >E1，E2：震源　S1〜S4：観測点　a〜f：震源と観測点を結ぶ線の交点</text></svg>

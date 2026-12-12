@@ -1,0 +1,124 @@
+{
+ "id": "SOL-PLT-016",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-03",
+ "topic": "震源の断面図と震央での地震波の振動方向",
+ "course": "地学",
+ "level": 1,
+ "minutes": 10,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，東北日本を東西に切った断面での地震の震源の分布を模式的に示したものである（横軸は海溝からの水平距離，縦軸は深さで，縦横の縮尺は同じ）．震源 A は海溝から水平距離 $100\\,\\mathrm{km}$・深さ $50\\,\\mathrm{km}$，震源 B は水平距離 $260\\,\\mathrm{km}$・深さ $170\\,\\mathrm{km}$ にある．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "図のように，海溝から陸側（西）に向かってしだいに深くなる帯状の震源の分布を何というか．"
+     },
+     {
+      "id": "2",
+      "tex": "A と B を結ぶ直線を，沈み込む海洋プレートの上面とみなす．この区間で，プレートの上面は水平に $1\\,\\mathrm{km}$ 進むごとに何 km 深くなるか．"
+     },
+     {
+      "id": "3",
+      "tex": "深さ $24\\,\\mathrm{km}$ で起こった地震を，震央（震源の真上）に置いた地震計で記録した．P 波の到着によるゆれと S 波の到着によるゆれは，それぞれ上下方向・水平方向のどちらに大きく記録されるか．"
+     },
+     {
+      "id": "4",
+      "tex": "(3) の地震の初期微動継続時間を求めよ．P 波の速さを $6.0\\,\\mathrm{km/s}$，S 波の速さを $3.5\\,\\mathrm{km/s}$ とし，有効数字2桁で答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：震源の断面図と震央での地震波の振動方向",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "和達-ベニオフ帯（深発地震面）"
+   },
+   {
+    "id": "2",
+    "tex": "$0.75\\,\\mathrm{km}$"
+   },
+   {
+    "id": "3",
+    "tex": "P 波：上下方向，S 波：水平方向"
+   },
+   {
+    "id": "4",
+    "tex": "$2.9$ 秒"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)}　沈み込む海洋プレートに沿って，海溝から大陸側へしだいに深くなる震源の帯を\\textbf{和達-ベニオフ帯（深発地震面）}という．浅い所に散らばる震源は，陸側のプレート内の地震である．\n\n\\textbf{(2)}　A から B まで，水平に $260-100=160\\,\\mathrm{km}$ 進む間に $170-50=120\\,\\mathrm{km}$ 深くなるので\n\\[ \\frac{120}{160}=\\mathbf{0.75\\,km} \\]\n（傾斜角は約 $37^\\circ$．A より浅い部分は傾きがゆるく，深くなるほど急になっている．）\n\n\\textbf{(3)}　震央では，震源からの波は真下からやってくる．P 波は\\textbf{進行方向に振動する縦波}なので，地面を\\textbf{上下方向}にゆらす．S 波は\\textbf{進行方向に垂直に振動する横波}なので，地面を\\textbf{水平方向}にゆらす．\n\n\\textbf{(4)}　震源距離は深さと同じ $24\\,\\mathrm{km}$ なので\n\\[ T=\\frac{24}{3.5}-\\frac{24}{6.0}=6.86-4.00=2.86\\fallingdotseq\\mathbf{2.9}\\ \\text{秒} \\]\n震源が浅いと，震央でも初期微動継続時間は数秒しかない．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "震源の断面図で海溝から陸側へ深くなる震源の帯（和達-ベニオフ帯）の傾きを2点の座標から求める．震央では波が真下から来るので，縦波のP波は上下動，横波のS波は水平動として大きく記録されることを振動方向から判断し，深さから初期微動継続時間を出す．"
+ },
+ "concepts": [
+  "plate-boundaries",
+  "hypocenter-location",
+  "earthquake-types"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "和達-ベニオフ帯",
+  "沈み込み帯",
+  "P波",
+  "S波",
+  "振動方向",
+  "初期微動継続時間"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

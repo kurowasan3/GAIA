@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380">
+<rect x="110" y="90" width="180" height="180" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="2"/>
+<text x="200.0" y="174.0" text-anchor="middle" font-size="22" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" font-weight="bold">A</text>
+<text x="200.0" y="198.0" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">（南緯10°付近）</text>
+<line x1="145" y1="180.0" x2="75" y2="180.0" stroke="currentColor" stroke-width="2.5"/><polygon points="75,180.0 84.2,176.1 84.2,183.9" fill="currentColor"/>
+<text x="102" y="168.0" text-anchor="end" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">300</text>
+<line x1="325" y1="180.0" x2="255" y2="180.0" stroke="currentColor" stroke-width="2.5"/><polygon points="255,180.0 264.2,176.1 264.2,183.9" fill="currentColor"/>
+<text x="298" y="168.0" text-anchor="start" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">？</text>
+<line x1="200.0" y1="55" x2="200.0" y2="125" stroke="currentColor" stroke-width="2.5"/><polygon points="200.0,125 196.1,115.8 203.9,115.8" fill="currentColor"/>
+<text x="212.0" y="76" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">200</text>
+<line x1="200.0" y1="235" x2="200.0" y2="305" stroke="currentColor" stroke-width="2.5"/><polygon points="200.0,305 196.1,295.8 203.9,295.8" fill="currentColor"/>
+<text x="212.0" y="298" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">150</text>
+<rect x="470" y="90" width="180" height="180" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="2"/>
+<text x="560.0" y="174.0" text-anchor="middle" font-size="22" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" font-weight="bold">B</text>
+<text x="560.0" y="198.0" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">（北緯35°付近）</text>
+<line x1="435" y1="180.0" x2="505" y2="180.0" stroke="currentColor" stroke-width="2.5"/><polygon points="505,180.0 495.8,183.9 495.8,176.1" fill="currentColor"/>
+<text x="462" y="168.0" text-anchor="end" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">250</text>
+<line x1="615" y1="180.0" x2="685" y2="180.0" stroke="currentColor" stroke-width="2.5"/><polygon points="685,180.0 675.8,183.9 675.8,176.1" fill="currentColor"/>
+<text x="658" y="168.0" text-anchor="start" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">330</text>
+<line x1="560.0" y1="125" x2="560.0" y2="55" stroke="currentColor" stroke-width="2.5"/><polygon points="560.0,55 563.9,64.2 556.1,64.2" fill="currentColor"/>
+<text x="572.0" y="76" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">100</text>
+<line x1="560.0" y1="305" x2="560.0" y2="235" stroke="currentColor" stroke-width="2.5"/><polygon points="560.0,235 563.9,244.2 556.1,244.2" fill="currentColor"/>
+<text x="572.0" y="298" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">100</text>
+<text x="380" y="30" text-anchor="middle" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">数値：各辺に垂直な鉛直積算水蒸気流の大きさ（単位 kg/(m·s)）</text>
+<text x="380" y="365" text-anchor="middle" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">どちらの領域も1辺 1000 km の正方形（上が北）</text>
+</svg>

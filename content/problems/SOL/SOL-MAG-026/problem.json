@@ -1,0 +1,114 @@
+{
+ "id": "SOL-MAG-026",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-07",
+ "topic": "水平分力と伏角の緯度変化から全磁力・鉛直分力と磁針の傾きを読む",
+ "course": "地学",
+ "level": 1,
+ "minutes": 10,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，日本付近の観測所で測った地磁気の水平分力と伏角を，観測所の緯度に対して示したものである（●は観測所，直線はその傾向を表す）。北緯 $32^\\circ$ の地点 A と北緯 $43^\\circ$ の地点 B の値は，それぞれ直線上の値とする。必要なら $\\cos45^\\circ=0.707$，$\\tan45^\\circ=1.00$，$\\cos58^\\circ=0.530$，$\\tan58^\\circ=1.60$ を用いよ。"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "図から A，B の水平分力と伏角を読み取り，A，B の全磁力と鉛直分力をそれぞれ有効数字2桁で求めよ。"
+     },
+     {
+      "id": "2",
+      "tex": "次の文のうち，図と (1) の結果から正しいといえるものを1つ選べ。\nア　水平分力が北ほど小さいので，全磁力も北ほど小さい．イ　水平分力は北ほど小さいが，伏角が大きくなるため全磁力は北ほど大きい．ウ　全磁力は緯度によらず一定で，伏角だけが変わる．エ　鉛直分力は北ほど小さい．"
+     },
+     {
+      "id": "3",
+      "tex": "糸でつるした磁針（N 極と S 極の重さを調節できる）を，A で N 極側が水平になるように調節してから B に運んで静止させた。磁針の N 極は水平面より上下どちらに傾くか。理由とともに答えよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：水平分力と伏角の緯度変化から全磁力・鉛直分力と磁針の傾きを読む",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "A：水平分力 $32000\\,\\mathrm{nT}$，伏角 $45^\\circ$，全磁力 $\\boldsymbol{4.5\\times10^4\\,\\mathrm{nT}}$，鉛直分力 $\\boldsymbol{3.2\\times10^4\\,\\mathrm{nT}}$．B：水平分力 $26000\\,\\mathrm{nT}$，伏角 $58^\\circ$，全磁力 $\\boldsymbol{4.9\\times10^4\\,\\mathrm{nT}}$，鉛直分力 $\\boldsymbol{4.2\\times10^4\\,\\mathrm{nT}}$"
+   },
+   {
+    "id": "2",
+    "tex": "\\textbf{イ}"
+   },
+   {
+    "id": "3",
+    "tex": "\\textbf{下}に傾く．磁針を下向きに傾ける鉛直分力が A より B で大きく，A で合わせた重さのつり合いでは打ち消しきれないから"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 図から A（$32^\\circ$）は水平分力 $H=32000\\,\\mathrm{nT}$，伏角 $I=45^\\circ$，B（$43^\\circ$）は $H=26000\\,\\mathrm{nT}$，$I=58^\\circ$。全磁力 $F=H/\\cos I$，鉛直分力 $Z=H\\tan I$ より\n\\[ F_\\mathrm{A}=\\frac{32000}{0.707}\\approx45300\\,\\mathrm{nT}=\\boldsymbol{4.5\\times10^4\\,\\mathrm{nT}},\\quad Z_\\mathrm{A}=32000\\times1.00=\\boldsymbol{3.2\\times10^4\\,\\mathrm{nT}} \\]\n\\[ F_\\mathrm{B}=\\frac{26000}{0.530}\\approx49100\\,\\mathrm{nT}=\\boldsymbol{4.9\\times10^4\\,\\mathrm{nT}},\\quad Z_\\mathrm{B}=26000\\times1.60=41600\\,\\mathrm{nT}=\\boldsymbol{4.2\\times10^4\\,\\mathrm{nT}} \\]\n\n\\textbf{(2)} 北へ行くと水平分力は減るが，伏角が大きくなって磁場が立ってくるので，鉛直分力が大きく増え，全磁力も大きくなる（磁極に近いほど地磁気は強い）。正しいのは\\textbf{イ}。ア・ウ・エは (1) の結果と合わない。\n\n\\textbf{(3)} 磁針を傾けようとするのは鉛直分力である。A で鉛直分力 $3.2\\times10^4\\,\\mathrm{nT}$ による下向きの回転と重さの調節がつり合うようにしてあるが，B では鉛直分力が $4.2\\times10^4\\,\\mathrm{nT}$ と大きいので，N 極を下に引く作用が上回り，N 極は\\textbf{下}に傾く。水平分力が B で小さいことは，磁針の傾きには直接関係しない点に注意する。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "全磁力・鉛直分力は水平分力と伏角から F=H/cos I，Z=H tan I で求まる。北へ行くと水平分力は減るが伏角が増えるため，鉛直分力と全磁力はかえって大きくなり，水平に調節した磁針を北へ運ぶと N 極が下に傾く。"
+ },
+ "concepts": [
+  "geomagnetism"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "地磁気の三要素",
+  "水平分力",
+  "伏角",
+  "全磁力",
+  "鉛直分力",
+  "磁針"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

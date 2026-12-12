@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300">
+<defs><marker id="q-ah" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L7,3.5 L0,7 z" fill="currentColor"/></marker></defs>
+<circle cx="150" cy="150" r="80" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="5 4" opacity="0.5"/>
+<circle cx="150" cy="150" r="40" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="5 4" opacity="0.5"/>
+<text x="150.0" y="156.0" font-family="Noto Sans CJK JP, sans-serif" font-size="18" text-anchor="middle" fill="currentColor" font-weight="bold">L</text>
+<line x1="236.8" y1="168.8" x2="223.2" y2="131.2" stroke="currentColor" stroke-width="2.2" marker-end="url(#q-ah)"/>
+<line x1="209.7" y1="84.2" x2="170.3" y2="77.2" stroke="currentColor" stroke-width="2.2" marker-end="url(#q-ah)"/>
+<line x1="122.9" y1="65.4" x2="97.1" y2="96.0" stroke="currentColor" stroke-width="2.2" marker-end="url(#q-ah)"/>
+<line x1="63.2" y1="131.2" x2="76.8" y2="168.8" stroke="currentColor" stroke-width="2.2" marker-end="url(#q-ah)"/>
+<line x1="90.3" y1="215.8" x2="129.7" y2="222.8" stroke="currentColor" stroke-width="2.2" marker-end="url(#q-ah)"/>
+<line x1="177.1" y1="234.6" x2="202.9" y2="204.0" stroke="currentColor" stroke-width="2.2" marker-end="url(#q-ah)"/>
+<text x="150.0" y="30.0" font-family="Noto Sans CJK JP, sans-serif" font-size="15" text-anchor="middle" fill="currentColor" >(1) 北半球の低気圧</text>
+<circle cx="450" cy="150" r="80" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="5 4" opacity="0.5"/>
+<circle cx="450" cy="150" r="40" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="5 4" opacity="0.5"/>
+<text x="450.0" y="156.0" font-family="Noto Sans CJK JP, sans-serif" font-size="18" text-anchor="middle" fill="currentColor" font-weight="bold">L</text>
+<line x1="536.8" y1="131.2" x2="523.2" y2="168.8" stroke="currentColor" stroke-width="2.2" marker-end="url(#q-ah)"/>
+<line x1="477.1" y1="65.4" x2="502.9" y2="96.0" stroke="currentColor" stroke-width="2.2" marker-end="url(#q-ah)"/>
+<line x1="390.3" y1="84.2" x2="429.7" y2="77.2" stroke="currentColor" stroke-width="2.2" marker-end="url(#q-ah)"/>
+<line x1="363.2" y1="168.8" x2="376.8" y2="131.2" stroke="currentColor" stroke-width="2.2" marker-end="url(#q-ah)"/>
+<line x1="422.9" y1="234.6" x2="397.1" y2="204.0" stroke="currentColor" stroke-width="2.2" marker-end="url(#q-ah)"/>
+<line x1="509.7" y1="215.8" x2="470.3" y2="222.8" stroke="currentColor" stroke-width="2.2" marker-end="url(#q-ah)"/>
+<text x="450.0" y="30.0" font-family="Noto Sans CJK JP, sans-serif" font-size="15" text-anchor="middle" fill="currentColor" >(2) 南半球の低気圧</text>
+<text x="300.0" y="290.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="middle" fill="currentColor" >矢印：海上の風（中心 L は低気圧の中心）</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 400" width="620" height="400" role="img" aria-label="沈み込み帯の断面と深発地震の震源" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="none" stroke="none">
+<line x1="30.0" y1="70.0" x2="590.0" y2="70.0" stroke="currentColor" stroke-width="1.5" />
+<path d="M 525 70 L 540 82 L 555 70" stroke="currentColor" stroke-width="1.5" fill="none"/>
+<text x="540.0" y="62.0" font-size="13" text-anchor="middle" fill="currentColor" >海溝</text>
+<polygon points="540,72.0 90,319.1 90,394.1 585,122.3" fill="currentColor" fill-opacity="0.22" stroke="currentColor" stroke-width="1.5"/>
+<text x="330.0" y="249.3" font-size="13" text-anchor="middle" fill="currentColor" transform="rotate(-28.8 330 249.3)">沈み込む海洋プレート（低温でかたい）</text>
+<text x="270.0" y="145.0" font-size="14" text-anchor="middle" fill="currentColor" >マントル</text>
+<text x="270.0" y="165.0" font-size="13" text-anchor="middle" fill="currentColor" >（高温でやわらかい）</text>
+<circle cx="150" cy="310.0" r="7" fill="#c0392b"/>
+<text x="136.0" y="315.0" font-size="14" text-anchor="end" fill="currentColor" >震源 H</text>
+<path d="M 150 68 L 142 54 L 158 54 Z" fill="currentColor"/>
+<text x="150.0" y="48.0" font-size="16" text-anchor="middle" fill="currentColor" font-weight="700">X</text>
+<path d="M 450.0 68 L 442.0 54 L 458.0 54 Z" fill="currentColor"/>
+<text x="450.0" y="48.0" font-size="16" text-anchor="middle" fill="currentColor" font-weight="700">Y</text>
+<text x="24.0" y="75.0" font-size="12" text-anchor="end" fill="currentColor" >0</text>
+<line x1="28.0" y1="70.0" x2="34.0" y2="70.0" stroke="currentColor" stroke-width="1" />
+<text x="24.0" y="135.0" font-size="12" text-anchor="end" fill="currentColor" >100</text>
+<line x1="28.0" y1="130.0" x2="34.0" y2="130.0" stroke="currentColor" stroke-width="1" />
+<text x="24.0" y="195.0" font-size="12" text-anchor="end" fill="currentColor" >200</text>
+<line x1="28.0" y1="190.0" x2="34.0" y2="190.0" stroke="currentColor" stroke-width="1" />
+<text x="24.0" y="255.0" font-size="12" text-anchor="end" fill="currentColor" >300</text>
+<line x1="28.0" y1="250.0" x2="34.0" y2="250.0" stroke="currentColor" stroke-width="1" />
+<text x="24.0" y="315.0" font-size="12" text-anchor="end" fill="currentColor" >400</text>
+<line x1="28.0" y1="310.0" x2="34.0" y2="310.0" stroke="currentColor" stroke-width="1" />
+<text x="24.0" y="375.0" font-size="12" text-anchor="end" fill="currentColor" >500</text>
+<line x1="28.0" y1="370.0" x2="34.0" y2="370.0" stroke="currentColor" stroke-width="1" />
+<text x="30.0" y="392.0" font-size="12" text-anchor="start" fill="currentColor" >深さ (km)</text>
+<line x1="150.0" y1="70.0" x2="150.0" y2="302.0" stroke="currentColor" stroke-width="1" stroke-dasharray="5 4" opacity="0.5"/>
+<line x1="150.0" y1="82.0" x2="450.0" y2="82.0" stroke="currentColor" stroke-width="1" />
+<line x1="150.0" y1="77.0" x2="150.0" y2="87.0" stroke="currentColor" stroke-width="1" />
+<line x1="450.0" y1="77.0" x2="450.0" y2="87.0" stroke="currentColor" stroke-width="1" />
+<text x="300.0" y="100.0" font-size="13" text-anchor="middle" fill="currentColor" >500 km</text>
+<text x="144.0" y="220.0" font-size="13" text-anchor="end" fill="currentColor" >400 km</text>
+<text x="40.0" y="25.0" font-size="13" text-anchor="start" fill="currentColor" >日本海側（西）</text>
+<text x="590.0" y="25.0" font-size="13" text-anchor="end" fill="currentColor" >太平洋側（東）</text>
+</svg>

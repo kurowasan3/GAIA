@@ -1,0 +1,121 @@
+{
+ "id": "ATM-RAD-027",
+ "schema": "gaia.problem/1",
+ "field": "ATM",
+ "unit": "ATM-03",
+ "topic": "海洋の熱輸送曲線から海面での熱の出入りを読む",
+ "course": "地学",
+ "level": 1,
+ "minutes": 10,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，ある時期の海洋全体が運ぶ北向きの熱輸送量（ある緯度を横切って運ばれる熱の量．南向きは負）と緯度の関係を模式的に示したものである．$70^\\circ\\mathrm{S}$ より南と $80^\\circ\\mathrm{N}$ より北では熱輸送量は 0 であり，海底からの熱の出入りはないものとする．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "海面で，海洋が大気に熱を\\textbf{放出}している（放出が吸収を上回る）緯度の範囲をすべて答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "海洋が大気から熱を\\textbf{吸収}している緯度帯全体で，海洋が1秒あたりに正味で吸収している熱は何 W か．"
+     },
+     {
+      "id": "3",
+      "tex": "$15^\\circ\\mathrm{N}$〜$80^\\circ\\mathrm{N}$ の海洋の面積を $6.0\\times10^{13}\\,\\mathrm{m^2}$ とすると，この緯度帯の海面から大気へ放出される熱は，平均して $1\\,\\mathrm{m^2}$ あたり何 W か．有効数字2桁で答えよ．"
+     },
+     {
+      "id": "4",
+      "tex": "海洋が熱を吸収する量と放出する量は，地球全体で見るとどのような関係にあるか．図から確かめて答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：海洋の熱輸送曲線から海面での熱の出入りを読む",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$70^\\circ\\mathrm{S}$〜$20^\\circ\\mathrm{S}$ と $15^\\circ\\mathrm{N}$〜$80^\\circ\\mathrm{N}$"
+   },
+   {
+    "id": "2",
+    "tex": "$2.5\\times10^{15}\\,\\mathrm{W}$"
+   },
+   {
+    "id": "3",
+    "tex": "$25\\,\\mathrm{W/m^2}$"
+   },
+   {
+    "id": "4",
+    "tex": "等しい（吸収 $2.5\\times10^{15}\\,\\mathrm{W}$ ＝ 北での放出 $1.5\\times10^{15}\\,\\mathrm{W}$ ＋ 南での放出 $1.0\\times10^{15}\\,\\mathrm{W}$）．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{考え方}　緯度 $\\varphi_1$ と $\\varphi_2$（$\\varphi_1<\\varphi_2$）の間の海は，南の境界から $F(\\varphi_1)$ の熱が入り，北の境界から $F(\\varphi_2)$ が出ていく．たまらない（定常）とすると，海面で吸収している正味の熱は $F(\\varphi_2)-F(\\varphi_1)$ である．\n\\textbf{(1)}　北へ行くほど $F$ が\\textbf{減る}範囲で，海洋は熱を放出している．図では $70^\\circ\\mathrm{S}$〜$20^\\circ\\mathrm{S}$（$0\\to-1.0$）と $15^\\circ\\mathrm{N}$〜$80^\\circ\\mathrm{N}$（$1.5\\to0$）．\n\\textbf{(2)}　$F$ が増える $20^\\circ\\mathrm{S}$〜$15^\\circ\\mathrm{N}$ の熱帯で吸収している．その量は\n\\[ F(15^\\circ\\mathrm{N})-F(20^\\circ\\mathrm{S})=1.5-(-1.0)=\\boldsymbol{2.5\\times10^{15}\\,\\mathrm{W}} \\]\n\\textbf{(3)}　$15^\\circ\\mathrm{N}$ から入った $1.5\\times10^{15}\\,\\mathrm{W}$ が $80^\\circ\\mathrm{N}$ までにすべて放出されるので\n\\[ \\frac{1.5\\times10^{15}}{6.0\\times10^{13}}=\\boldsymbol{25\\,\\mathrm{W/m^2}} \\]\n\\textbf{(4)}　南半球での放出は $0-(-1.0)=1.0\\times10^{15}\\,\\mathrm{W}$．北での放出 $1.5\\times10^{15}$ と合わせて $2.5\\times10^{15}\\,\\mathrm{W}$ となり，熱帯での吸収と\\textbf{等しい}．海洋は熱帯で吸収した熱を両極側へ運び，中・高緯度で大気に渡している．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "熱輸送量の曲線では，ある緯度帯の海面での正味の吸収は北の境界と南の境界の輸送量の差に等しい。北へ行くほど輸送量が減る緯度帯で海洋は大気へ熱を放出し，その減少量が放出量になる。"
+ },
+ "concepts": [
+  "radiation-balance"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "熱輸送",
+  "海洋",
+  "熱収支",
+  "グラフの読み取り",
+  "緯度"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

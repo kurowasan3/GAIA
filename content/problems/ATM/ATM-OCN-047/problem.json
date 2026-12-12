@@ -1,0 +1,121 @@
+{
+ "id": "ATM-OCN-047",
+ "schema": "gaia.problem/1",
+ "field": "ATM",
+ "unit": "ATM-06",
+ "topic": "流量の保存から求める環流の戻りの流れと一周の時間",
+ "course": "地学",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc",
+  "figure"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，北半球のある大洋の亜熱帯環流を模式的に示したものである。西岸境界流は，幅 $100\\,\\mathrm{km}$，厚さ $500\\,\\mathrm{m}$，平均の流速 $1.0\\,\\mathrm{m/s}$ で A から B まで $4000\\,\\mathrm{km}$ を流れる。B から東側を回って A に戻る経路（長さ $15000\\,\\mathrm{km}$）では，同じ厚さ $500\\,\\mathrm{m}$ の層が幅 $5000\\,\\mathrm{km}$ にわたってゆっくり流れている。海水は環流の中で増えも減りもしないものとし，$1$ 年 $=3.2\\times10^{7}\\,\\mathrm{s}$ とする。"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "西岸境界流が 1 秒あたりに運ぶ海水の体積は何 $\\mathrm{m^3/s}$ か。有効数字 2 桁で求めよ。"
+     },
+     {
+      "id": "2",
+      "tex": "戻りの流れの平均の流速は何 m/s か。有効数字 2 桁で求めよ。"
+     },
+     {
+      "id": "3",
+      "tex": "海水が環流を一周するのにかかる時間は何年か。有効数字 2 桁で求めよ。"
+     },
+     {
+      "id": "4",
+      "tex": "西岸境界流の幅が半分になり，運ぶ海水の量は変わらずに流速が 2 倍になったとすると，一周にかかる時間はどうなるか。最も適当なものを次から選べ。ア　ほぼ半分になる，イ　ほぼ変わらない，ウ　ほぼ 2 倍になる"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：流量の保存から求める環流の戻りの流れと一周の時間",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$5.0\\times10^{7}\\,\\mathrm{m^3/s}$"
+   },
+   {
+    "id": "2",
+    "tex": "$0.020\\,\\mathrm{m/s}$"
+   },
+   {
+    "id": "3",
+    "tex": "$24$ 年"
+   },
+   {
+    "id": "4",
+    "tex": "イ"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 流量＝幅×厚さ×流速 $=1.0\\times10^{5}\\,\\mathrm{m}\\times500\\,\\mathrm{m}\\times1.0\\,\\mathrm{m/s}=\\boldsymbol{5.0\\times10^{7}\\,\\mathrm{m^3/s}}$\n\n\\textbf{(2)} 海水は増えも減りもしないので，戻りの流れも同じ流量を運ぶ。\n\\[ v=\\frac{5.0\\times10^{7}\\,\\mathrm{m^3/s}}{5.0\\times10^{6}\\,\\mathrm{m}\\times500\\,\\mathrm{m}}=\\boldsymbol{0.020\\,\\mathrm{m/s}} \\]\n断面積が 50 倍なので，流速は $\\dfrac{1}{50}$ になる。\n\n\\textbf{(3)} 西岸境界流の区間：$\\dfrac{4.0\\times10^{6}\\,\\mathrm{m}}{1.0\\,\\mathrm{m/s}}=4.0\\times10^{6}\\,\\mathrm{s}$（約 46 日）。戻りの区間：$\\dfrac{1.5\\times10^{7}\\,\\mathrm{m}}{0.020\\,\\mathrm{m/s}}=7.5\\times10^{8}\\,\\mathrm{s}$。合計 $7.54\\times10^{8}\\,\\mathrm{s}\\div3.2\\times10^{7}\\,\\mathrm{s}=23.6$ より \\textbf{24 年}。\n\n\\textbf{(4)} 流量が変わらなければ戻りの流れの流速も変わらない。西岸境界流の区間は約 46 日から約 23 日に縮むだけで，一周の 24 年のほとんどは東側のゆっくりした流れにかかっているので，\\textbf{イ　ほぼ変わらない}。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "環流の中で海水が保存されるとき，流量（幅×厚さ×流速）はどの断面でも等しいので，幅の広い戻りの流れは西岸境界流よりはるかに遅い。一周の時間はほとんどがこの遅い区間で決まり，速い西岸境界流の流速を変えても一周の時間はほとんど変わらない。"
+ },
+ "concepts": [
+  "ocean-currents"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "亜熱帯環流",
+  "西岸強化",
+  "流量",
+  "黒潮",
+  "海流の速さ"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

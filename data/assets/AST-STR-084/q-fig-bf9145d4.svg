@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="none" stroke="currentColor">
+  <!-- wavelength mapping: 499.90 nm -> x=80, 500.10 nm -> x=480 ; 2000 px per nm -->
+  <text x="20" y="62" fill="currentColor" stroke="none">(a)</text>
+  <rect x="60" y="40" width="440" height="36" stroke-width="1.5"/>
+  <line x1="280" y1="40" x2="280" y2="76" stroke-width="4"/>
+  <line x1="380" y1="40" x2="380" y2="76" stroke-width="4"/>
+  <text x="20" y="152" fill="currentColor" stroke="none">(b)</text>
+  <rect x="60" y="130" width="440" height="36" stroke-width="1.5"/>
+  <line x1="240" y1="130" x2="240" y2="166" stroke-width="4"/>
+  <line x1="280" y1="130" x2="280" y2="166" stroke-width="4"/>
+  <line x1="380" y1="130" x2="380" y2="166" stroke-width="4"/>
+  <!-- axis -->
+  <line x1="60" y1="210" x2="500" y2="210" stroke-width="1.2"/>
+  <g stroke-width="1.2">
+    <line x1="80" y1="210" x2="80" y2="217"/><line x1="180" y1="210" x2="180" y2="217"/>
+    <line x1="280" y1="210" x2="280" y2="217"/><line x1="380" y1="210" x2="380" y2="217"/>
+    <line x1="480" y1="210" x2="480" y2="217"/>
+  </g>
+  <g stroke="none" fill="currentColor" font-size="13" text-anchor="middle">
+    <text x="80" y="234">499.90</text><text x="180" y="234">499.95</text>
+    <text x="280" y="234">500.00</text><text x="380" y="234">500.05</text>
+    <text x="480" y="234">500.10</text>
+    <text x="280" y="262" font-size="14">波長（nm）</text>
+  </g>
+  <g stroke-dasharray="4 3" opacity="0.5" stroke-width="1">
+    <line x1="240" y1="166" x2="240" y2="210"/><line x1="280" y1="76" x2="280" y2="210"/>
+    <line x1="380" y1="76" x2="380" y2="210"/>
+  </g>
+  <g stroke="none" fill="currentColor" font-size="13">
+    <text x="60" y="290">(a) 通過の直前　(b) 恒星面通過中（惑星の大気を通った光）</text>
+  </g>
+</svg>

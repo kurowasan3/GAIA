@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="none" stroke="currentColor">
+<circle cx="170" cy="200" r="50"/>
+<text x="170" y="266" text-anchor="middle" fill="currentColor" stroke="none" font-size="13">1000</text>
+<circle cx="170" cy="200" r="90"/>
+<text x="170" y="306" text-anchor="middle" fill="currentColor" stroke="none" font-size="13">1004</text>
+<circle cx="170" cy="200" r="130"/>
+<text x="170" y="346" text-anchor="middle" fill="currentColor" stroke="none" font-size="13">1008</text>
+<text x="170" y="206" text-anchor="middle" fill="currentColor" stroke="none" font-size="16">低</text>
+<circle cx="530" cy="200" r="50"/>
+<text x="530" y="266" text-anchor="middle" fill="currentColor" stroke="none" font-size="13">1020</text>
+<circle cx="530" cy="200" r="90"/>
+<text x="530" y="306" text-anchor="middle" fill="currentColor" stroke="none" font-size="13">1016</text>
+<circle cx="530" cy="200" r="130"/>
+<text x="530" y="346" text-anchor="middle" fill="currentColor" stroke="none" font-size="13">1012</text>
+<text x="530" y="206" text-anchor="middle" fill="currentColor" stroke="none" font-size="16">高</text>
+<circle cx="280" cy="200" r="4" fill="currentColor" stroke="none"/><text x="288" y="192" fill="currentColor" stroke="none" font-size="15">P</text>
+<circle cx="530" cy="90" r="4" fill="currentColor" stroke="none"/><text x="538" y="84" fill="currentColor" stroke="none" font-size="15">Q</text>
+<text x="170" y="40" text-anchor="middle" fill="currentColor" stroke="none" font-size="15">低気圧</text>
+<text x="530" y="40" text-anchor="middle" fill="currentColor" stroke="none" font-size="15">高気圧</text>
+<line x1="680" y1="110" x2="680" y2="60"/><path d="M673 72 L680 58 L687 72" fill="currentColor"/>
+<text x="680" y="52" text-anchor="middle" fill="currentColor" stroke="none" font-size="14">北</text>
+<text x="20" y="375" fill="currentColor" stroke="none" font-size="13">数値は気圧（hPa）．等圧線は同心円．</text>
+</svg>

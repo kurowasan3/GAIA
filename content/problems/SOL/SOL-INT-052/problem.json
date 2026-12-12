@@ -1,0 +1,127 @@
+{
+ "id": "SOL-INT-052",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-02",
+ "topic": "速さの遅い層と屈折法の走時曲線（隠れた低速層）",
+ "course": "地学",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "水平な層からなる地下構造を，地表の爆破と初動の到着時間（走時曲線）から調べる．地震波は境界面で屈折し，境界面に立てた垂線からの角度 $\\alpha_1$，$\\alpha_2$ と速さ $V_1$，$V_2$ の間には $\\dfrac{\\sin\\alpha_1}{V_1}=\\dfrac{\\sin\\alpha_2}{V_2}$ が成り立つ．下の層の上面に沿って進む屈折波は，$\\sin\\alpha=V(\\text{上の層})/V(\\text{その下の層})$ となる角度で入射した波だけがつくる．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "厚さ $2\\,\\mathrm{km}$，速さ $5.0\\,\\mathrm{km/s}$ の層の下に，速さ $3.0\\,\\mathrm{km/s}$ の層がある場合，震源から $15\\,\\mathrm{km}$ までの初動の走時曲線は図のア～ウのどれになるか．理由も述べよ．"
+     },
+     {
+      "id": "2",
+      "tex": "ある地域の走時曲線は2本の直線からなり，近い側の傾きは速さ $4.0\\,\\mathrm{km/s}$，遠い側の傾きは $5.0\\,\\mathrm{km/s}$ を表し，遠い側の直線を距離 $0$ まで延長した切片は $1.1\\,\\mathrm{s}$ であった．2層構造と考えると，切片は $t_0=\\dfrac{2d\\cos\\alpha}{V_1}$（$d$ は上の層の厚さ，$\\sin\\alpha=V_1/V_2$）で表される．速さ $5.0\\,\\mathrm{km/s}$ の層の上面の深さ $d$ を有効数字2桁で求めよ．"
+     },
+     {
+      "id": "3",
+      "tex": "実はこの地域では，速さ $4.0\\,\\mathrm{km/s}$・厚さ $1.0\\,\\mathrm{km}$ の第1層の下に，速さ $3.0\\,\\mathrm{km/s}$・厚さ $1.5\\,\\mathrm{km}$ の第2層があり，その下が $5.0\\,\\mathrm{km/s}$ の第3層であった．第3層の上面を伝わる屈折波の切片は，各層を往復する分の和 $t_0=\\dfrac{2h_1\\cos\\alpha_1}{V_1}+\\dfrac{2h_2\\cos\\alpha_2}{V_2}$（$\\sin\\alpha_k=V_k/5.0$）で表される．$t_0$ を計算して観測と一致することを確かめ，(2) の深さが真の値に比べて大きいか小さいか，何 $\\mathrm{km}$ ずれているかを答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：速さの遅い層と屈折法の走時曲線（隠れた低速層）",
+   "caption": ""
+  },
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "解答図：速さの遅い層と屈折法の走時曲線（隠れた低速層）",
+   "caption": "解答図"
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "ア（下の層へ入る波は垂線に近づく向きに曲がり，境界に沿って進む屈折波ができないので，初動はずっと直接波になる）"
+   },
+   {
+    "id": "2",
+    "tex": "$3.7\\,\\mathrm{km}$"
+   },
+   {
+    "id": "3",
+    "tex": "$t_0=0.30+0.80=1.1\\,\\mathrm{s}$ で一致．(2) の深さは真の値 $2.5\\,\\mathrm{km}$ より約 $1.2\\,\\mathrm{km}$ 大きい"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig"
+    },
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 遅い層へ入る波は $\\sin\\alpha_2=\\dfrac{3.0}{5.0}\\sin\\alpha_1<\\sin\\alpha_1$ となって垂線に近づく向きに曲がり，$\\alpha_2=90^\\circ$ になる入射角（臨界角）が存在しない．したがって境界に沿って速く進む屈折波はできず，下の層を通る波は遅いので直接波より先に届くことはない．初動は全区間で直接波で，原点を通る傾き $1/5.0$ の1本の直線：\\textbf{ア}．（イは下の層が速いとき．ウのように遅い傾きに折れ曲がる初動はできない．）\n\n\\textbf{(2)} $\\sin\\alpha=4.0/5.0=0.80$，$\\cos\\alpha=0.60$．\n\\[ d=\\frac{V_1t_0}{2\\cos\\alpha}=\\frac{4.0\\times1.1}{2\\times0.60}=3.66\\cdots\\approx\\boldsymbol{3.7\\,\\mathrm{km}} \\]\n\n\\textbf{(3)} $\\sin\\alpha_1=0.80$（$\\cos\\alpha_1=0.60$），$\\sin\\alpha_2=3.0/5.0=0.60$（$\\cos\\alpha_2=0.80$）．\n\\[ t_0=\\frac{2\\times1.0\\times0.60}{4.0}+\\frac{2\\times1.5\\times0.80}{3.0}=0.30+0.80=1.1\\,\\mathrm{s} \\]\nで観測と一致する．真の深さは $1.0+1.5=2.5\\,\\mathrm{km}$ なので，(2) は約 $\\boldsymbol{1.2\\,\\mathrm{km}}$ \\textbf{大きく}見積もっている．低速層は (1) のとおり自分の屈折波をつくらないので走時曲線に現れず（隠れた層），しかも遅い層を通る時間が余分にかかって切片が大きくなるため，速さ $4.0\\,\\mathrm{km/s}$ の層だけと考えると深さを過大評価する．\n\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "下の層のほうが遅いと臨界角が存在せず境界に沿う屈折波ができないので，低速層は走時曲線に現れない．低速層があると屈折波の切片が大きくなり，2層構造と解釈すると深い層の上面の深さを過大評価する．"
+ },
+ "concepts": [
+  "earth-interior",
+  "seismic-structure"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "屈折法",
+  "低速層",
+  "臨界角",
+  "走時曲線",
+  "隠れた層"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

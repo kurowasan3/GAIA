@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 460" width="700" height="460">
+<line x1="90.0" y1="60" x2="90.0" y2="440" stroke="currentColor" stroke-width="0.8" opacity="0.4"/>
+<text x="90.0" y="50" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="middle" fill="currentColor">0</text>
+<line x1="120.6" y1="60" x2="120.6" y2="440" stroke="currentColor" stroke-width="0.5" opacity="0.2"/>
+<line x1="151.1" y1="60" x2="151.1" y2="440" stroke="currentColor" stroke-width="0.8" opacity="0.4"/>
+<text x="151.1" y="50" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="middle" fill="currentColor">10</text>
+<line x1="181.7" y1="60" x2="181.7" y2="440" stroke="currentColor" stroke-width="0.5" opacity="0.2"/>
+<line x1="212.2" y1="60" x2="212.2" y2="440" stroke="currentColor" stroke-width="0.8" opacity="0.4"/>
+<text x="212.2" y="50" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="middle" fill="currentColor">20</text>
+<line x1="242.8" y1="60" x2="242.8" y2="440" stroke="currentColor" stroke-width="0.5" opacity="0.2"/>
+<line x1="273.3" y1="60" x2="273.3" y2="440" stroke="currentColor" stroke-width="0.8" opacity="0.4"/>
+<text x="273.3" y="50" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="middle" fill="currentColor">30</text>
+<line x1="303.9" y1="60" x2="303.9" y2="440" stroke="currentColor" stroke-width="0.5" opacity="0.2"/>
+<line x1="334.4" y1="60" x2="334.4" y2="440" stroke="currentColor" stroke-width="0.8" opacity="0.4"/>
+<text x="334.4" y="50" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="middle" fill="currentColor">40</text>
+<line x1="365.0" y1="60" x2="365.0" y2="440" stroke="currentColor" stroke-width="0.5" opacity="0.2"/>
+<line x1="395.6" y1="60" x2="395.6" y2="440" stroke="currentColor" stroke-width="0.8" opacity="0.4"/>
+<text x="395.6" y="50" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="middle" fill="currentColor">50</text>
+<line x1="426.1" y1="60" x2="426.1" y2="440" stroke="currentColor" stroke-width="0.5" opacity="0.2"/>
+<line x1="456.7" y1="60" x2="456.7" y2="440" stroke="currentColor" stroke-width="0.8" opacity="0.4"/>
+<text x="456.7" y="50" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="middle" fill="currentColor">60</text>
+<line x1="487.2" y1="60" x2="487.2" y2="440" stroke="currentColor" stroke-width="0.5" opacity="0.2"/>
+<line x1="517.8" y1="60" x2="517.8" y2="440" stroke="currentColor" stroke-width="0.8" opacity="0.4"/>
+<text x="517.8" y="50" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="middle" fill="currentColor">70</text>
+<line x1="548.3" y1="60" x2="548.3" y2="440" stroke="currentColor" stroke-width="0.5" opacity="0.2"/>
+<line x1="578.9" y1="60" x2="578.9" y2="440" stroke="currentColor" stroke-width="0.8" opacity="0.4"/>
+<text x="578.9" y="50" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="middle" fill="currentColor">80</text>
+<line x1="609.4" y1="60" x2="609.4" y2="440" stroke="currentColor" stroke-width="0.5" opacity="0.2"/>
+<line x1="640.0" y1="60" x2="640.0" y2="440" stroke="currentColor" stroke-width="0.8" opacity="0.4"/>
+<text x="640.0" y="50" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="middle" fill="currentColor">90</text>
+<line x1="90" y1="60.0" x2="640" y2="60.0" stroke="currentColor" stroke-width="0.8" opacity="0.4"/>
+<text x="82" y="65.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="end" fill="currentColor">0</text>
+<line x1="90" y1="79.0" x2="640" y2="79.0" stroke="currentColor" stroke-width="0.5" opacity="0.2"/>
+<line x1="90" y1="98.0" x2="640" y2="98.0" stroke="currentColor" stroke-width="0.8" opacity="0.4"/>
+<text x="82" y="103.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="end" fill="currentColor">100</text>
+<line x1="90" y1="117.0" x2="640" y2="117.0" stroke="currentColor" stroke-width="0.5" opacity="0.2"/>
+<line x1="90" y1="136.0" x2="640" y2="136.0" stroke="currentColor" stroke-width="0.8" opacity="0.4"/>
+<text x="82" y="141.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="end" fill="currentColor">200</text>
+<line x1="90" y1="155.0" x2="640" y2="155.0" stroke="currentColor" stroke-width="0.5" opacity="0.2"/>
+<line x1="90" y1="174.0" x2="640" y2="174.0" stroke="currentColor" stroke-width="0.8" opacity="0.4"/>
+<text x="82" y="179.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="end" fill="currentColor">300</text>
+<line x1="90" y1="193.0" x2="640" y2="193.0" stroke="currentColor" stroke-width="0.5" opacity="0.2"/>
+<line x1="90" y1="212.0" x2="640" y2="212.0" stroke="currentColor" stroke-width="0.8" opacity="0.4"/>
+<text x="82" y="217.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="end" fill="currentColor">400</text>
+<line x1="90" y1="231.0" x2="640" y2="231.0" stroke="currentColor" stroke-width="0.5" opacity="0.2"/>
+<line x1="90" y1="250.0" x2="640" y2="250.0" stroke="currentColor" stroke-width="0.8" opacity="0.4"/>
+<text x="82" y="255.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="end" fill="currentColor">500</text>
+<line x1="90" y1="269.0" x2="640" y2="269.0" stroke="currentColor" stroke-width="0.5" opacity="0.2"/>
+<line x1="90" y1="288.0" x2="640" y2="288.0" stroke="currentColor" stroke-width="0.8" opacity="0.4"/>
+<text x="82" y="293.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="end" fill="currentColor">600</text>
+<line x1="90" y1="307.0" x2="640" y2="307.0" stroke="currentColor" stroke-width="0.5" opacity="0.2"/>
+<line x1="90" y1="326.0" x2="640" y2="326.0" stroke="currentColor" stroke-width="0.8" opacity="0.4"/>
+<text x="82" y="331.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="end" fill="currentColor">700</text>
+<line x1="90" y1="345.0" x2="640" y2="345.0" stroke="currentColor" stroke-width="0.5" opacity="0.2"/>
+<line x1="90" y1="364.0" x2="640" y2="364.0" stroke="currentColor" stroke-width="0.8" opacity="0.4"/>
+<text x="82" y="369.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="end" fill="currentColor">800</text>
+<line x1="90" y1="383.0" x2="640" y2="383.0" stroke="currentColor" stroke-width="0.5" opacity="0.2"/>
+<line x1="90" y1="402.0" x2="640" y2="402.0" stroke="currentColor" stroke-width="0.8" opacity="0.4"/>
+<text x="82" y="407.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="end" fill="currentColor">900</text>
+<line x1="90" y1="421.0" x2="640" y2="421.0" stroke="currentColor" stroke-width="0.5" opacity="0.2"/>
+<line x1="90" y1="440.0" x2="640" y2="440.0" stroke="currentColor" stroke-width="0.8" opacity="0.4"/>
+<text x="82" y="445.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="end" fill="currentColor">1000</text>
+<rect x="90" y="60" width="550" height="380" fill="none" stroke="currentColor"/>
+<text x="365.0" y="28" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle" fill="currentColor">地層の年代（百万年前）</text>
+<text x="24" y="250.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle" fill="currentColor" transform="rotate(-90 24 250.0)">海底面からの深さ（m）</text>
+<polyline points="90.0,60.0 242.8,117.0 334.4,117.0 517.8,162.6 578.9,390.6" fill="none" stroke="#1f5fbf" stroke-width="2.5"/>
+<circle cx="90.0" cy="60.0" r="4" fill="#1f5fbf"/>
+<circle cx="242.8" cy="117.0" r="4" fill="#1f5fbf"/>
+<circle cx="334.4" cy="117.0" r="4" fill="#1f5fbf"/>
+<circle cx="517.8" cy="162.6" r="4" fill="#1f5fbf"/>
+<circle cx="578.9" cy="390.6" r="4" fill="#1f5fbf"/>
+<text x="603.3333333333334" y="413.4" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="middle" fill="currentColor">これより下は</text>
+<text x="603.3333333333334" y="430.5" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="middle" fill="currentColor">礫岩・玄武岩</text>
+<line x1="90" y1="390.6" x2="640" y2="390.6" stroke="currentColor" stroke-dasharray="5 4" opacity="0.5"/>
+</svg>

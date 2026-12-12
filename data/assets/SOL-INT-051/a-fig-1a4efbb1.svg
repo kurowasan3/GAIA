@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 390" width="600" height="390" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="none" stroke="none">
+<rect x="80" y="30" width="480" height="300" stroke="currentColor" stroke-width="1.5"/>
+<line x1="112.0" y1="30.0" x2="112.0" y2="330.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.25"/>
+<line x1="144.0" y1="30.0" x2="144.0" y2="330.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.25"/>
+<line x1="176.0" y1="30.0" x2="176.0" y2="330.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.25"/>
+<line x1="208.0" y1="30.0" x2="208.0" y2="330.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.25"/>
+<line x1="240.0" y1="30.0" x2="240.0" y2="330.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="272.0" y1="30.0" x2="272.0" y2="330.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.25"/>
+<line x1="304.0" y1="30.0" x2="304.0" y2="330.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.25"/>
+<line x1="336.0" y1="30.0" x2="336.0" y2="330.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.25"/>
+<line x1="368.0" y1="30.0" x2="368.0" y2="330.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.25"/>
+<line x1="400.0" y1="30.0" x2="400.0" y2="330.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="432.0" y1="30.0" x2="432.0" y2="330.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.25"/>
+<line x1="464.0" y1="30.0" x2="464.0" y2="330.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.25"/>
+<line x1="496.0" y1="30.0" x2="496.0" y2="330.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.25"/>
+<line x1="528.0" y1="30.0" x2="528.0" y2="330.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.25"/>
+<line x1="80.0" y1="292.5" x2="560.0" y2="292.5" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.25"/>
+<line x1="80.0" y1="255.0" x2="560.0" y2="255.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="80.0" y1="217.5" x2="560.0" y2="217.5" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.25"/>
+<line x1="80.0" y1="180.0" x2="560.0" y2="180.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="80.0" y1="142.5" x2="560.0" y2="142.5" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.25"/>
+<line x1="80.0" y1="105.0" x2="560.0" y2="105.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="80.0" y1="67.5" x2="560.0" y2="67.5" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.25"/>
+<text x="80.0" y="350.0" font-size="14" text-anchor="middle" fill="currentColor" >0</text>
+<text x="240.0" y="350.0" font-size="14" text-anchor="middle" fill="currentColor" >5</text>
+<text x="400.0" y="350.0" font-size="14" text-anchor="middle" fill="currentColor" >10</text>
+<text x="560.0" y="350.0" font-size="14" text-anchor="middle" fill="currentColor" >15</text>
+<text x="72.0" y="335.0" font-size="14" text-anchor="end" fill="currentColor" >0</text>
+<text x="72.0" y="260.0" font-size="14" text-anchor="end" fill="currentColor" >1</text>
+<text x="72.0" y="185.0" font-size="14" text-anchor="end" fill="currentColor" >2</text>
+<text x="72.0" y="110.0" font-size="14" text-anchor="end" fill="currentColor" >3</text>
+<text x="72.0" y="35.0" font-size="14" text-anchor="end" fill="currentColor" >4</text>
+<text x="320.0" y="374.0" font-size="14" text-anchor="middle" fill="currentColor" >震源（爆破点）からの距離（km）</text>
+<text x="26.0" y="180.0" font-size="14" text-anchor="middle" fill="currentColor" transform="rotate(-90 26 180.0)">初動の到着時間（s）</text>
+<line x1="80.0" y1="330.0" x2="368.0" y2="105.0" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="80.0" y1="270.0" x2="560.0" y2="45.0" stroke="#c0392b" stroke-width="2"/>
+<line x1="80.0" y1="270.0" x2="560.0" y2="45.0" stroke="#c0392b" stroke-width="2"/>
+<circle cx="80.0" cy="330.0" r="4.5" fill="currentColor"/>
+<circle cx="112.0" cy="305.0" r="4.5" fill="currentColor"/>
+<circle cx="144.0" cy="280.0" r="4.5" fill="currentColor"/>
+<circle cx="176.0" cy="255.0" r="4.5" fill="currentColor"/>
+<circle cx="208.0" cy="230.0" r="4.5" fill="currentColor"/>
+<circle cx="240.0" cy="205.0" r="4.5" fill="currentColor"/>
+<circle cx="272.0" cy="180.0" r="4.5" fill="currentColor"/>
+<circle cx="304.0" cy="165.0" r="4.5" fill="currentColor"/>
+<circle cx="336.0" cy="150.0" r="4.5" fill="currentColor"/>
+<circle cx="368.0" cy="135.0" r="4.5" fill="currentColor"/>
+<circle cx="400.0" cy="120.0" r="4.5" fill="currentColor"/>
+<circle cx="432.0" cy="105.0" r="4.5" fill="currentColor"/>
+<circle cx="464.0" cy="90.0" r="4.5" fill="currentColor"/>
+<circle cx="496.0" cy="75.0" r="4.5" fill="currentColor"/>
+<circle cx="528.0" cy="60.0" r="4.5" fill="currentColor"/>
+<circle cx="560.0" cy="45.0" r="4.5" fill="currentColor"/>
+<circle cx="80.0" cy="270.0" r="5" fill="#c0392b"/>
+<line x1="85.0" y1="274.0" x2="153.6" y2="303.8" stroke="#c0392b" stroke-width="1"/>
+<text x="156.8" y="307.5" font-size="14" text-anchor="start" fill="#c0392b" >切片 0.80 s</text>
+<text x="355.2" y="97.0" font-size="14" text-anchor="end" fill="#1f5fbf" >直接波（傾き 1/3.0）</text>
+<text x="432.0" y="129.0" font-size="14" text-anchor="start" fill="#c0392b" >屈折波（傾き 1/5.0）</text>
+<line x1="272.0" y1="180.0" x2="272.0" y2="330.0" stroke="currentColor" stroke-width="1.2" stroke-dasharray="5 4" opacity="0.5"/>
+<text x="276.0" y="322.0" font-size="14" text-anchor="start" fill="currentColor" >6 km</text>
+</svg>

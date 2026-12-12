@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 460" width="600" height="460">
+<rect x="90" y="40" width="430" height="360" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="90.0" y1="400.0" x2="90.0" y2="405.0" stroke="currentColor" stroke-width="1.5" />
+<text x="90.0" y="420.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle" fill="currentColor" >0.1</text>
+<line x1="233.3" y1="400.0" x2="233.3" y2="405.0" stroke="currentColor" stroke-width="1.5" />
+<text x="233.3" y="420.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle" fill="currentColor" >1</text>
+<line x1="233.3" y1="400.0" x2="233.3" y2="40.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.4"/>
+<line x1="376.7" y1="400.0" x2="376.7" y2="405.0" stroke="currentColor" stroke-width="1.5" />
+<text x="376.7" y="420.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle" fill="currentColor" >10</text>
+<line x1="376.7" y1="400.0" x2="376.7" y2="40.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.4"/>
+<line x1="520.0" y1="400.0" x2="520.0" y2="405.0" stroke="currentColor" stroke-width="1.5" />
+<text x="520.0" y="420.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle" fill="currentColor" >100</text>
+<line x1="520.0" y1="400.0" x2="520.0" y2="40.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.4"/>
+<line x1="85.0" y1="400.0" x2="90.0" y2="400.0" stroke="currentColor" stroke-width="1.5" />
+<text x="81.0" y="405.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="end" fill="currentColor" >0.0001</text>
+<line x1="85.0" y1="348.6" x2="90.0" y2="348.6" stroke="currentColor" stroke-width="1.5" />
+<text x="81.0" y="353.6" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="end" fill="currentColor" >0.001</text>
+<line x1="90.0" y1="348.6" x2="520.0" y2="348.6" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.4"/>
+<line x1="85.0" y1="297.1" x2="90.0" y2="297.1" stroke="currentColor" stroke-width="1.5" />
+<text x="81.0" y="302.1" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="end" fill="currentColor" >0.01</text>
+<line x1="90.0" y1="297.1" x2="520.0" y2="297.1" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.4"/>
+<line x1="85.0" y1="245.7" x2="90.0" y2="245.7" stroke="currentColor" stroke-width="1.5" />
+<text x="81.0" y="250.7" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="end" fill="currentColor" >0.1</text>
+<line x1="90.0" y1="245.7" x2="520.0" y2="245.7" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.4"/>
+<line x1="85.0" y1="194.3" x2="90.0" y2="194.3" stroke="currentColor" stroke-width="1.5" />
+<text x="81.0" y="199.3" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="end" fill="currentColor" >1</text>
+<line x1="90.0" y1="194.3" x2="520.0" y2="194.3" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.4"/>
+<line x1="85.0" y1="142.9" x2="90.0" y2="142.9" stroke="currentColor" stroke-width="1.5" />
+<text x="81.0" y="147.9" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="end" fill="currentColor" >10</text>
+<line x1="90.0" y1="142.9" x2="520.0" y2="142.9" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.4"/>
+<line x1="85.0" y1="91.4" x2="90.0" y2="91.4" stroke="currentColor" stroke-width="1.5" />
+<text x="81.0" y="96.4" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="end" fill="currentColor" >100</text>
+<line x1="90.0" y1="91.4" x2="520.0" y2="91.4" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.4"/>
+<line x1="85.0" y1="40.0" x2="90.0" y2="40.0" stroke="currentColor" stroke-width="1.5" />
+<text x="81.0" y="45.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="end" fill="currentColor" >1000</text>
+<text x="305.0" y="445.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle" fill="currentColor" >太陽からの平均距離 a [天文単位]</text>
+<text x="28.0" y="220.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle" fill="currentColor" transform="rotate(-90 28 220.0)">地球の値を 1 とした相対値</text>
+<polyline fill="none" stroke="#c0392b" stroke-width="2"  points="174.2,226.1 213.1,205.2 233.3,194.3 259.6,180.2 336.0,139.0 373.7,118.7 417.2,95.3 445.2,80.3"/>
+<polygon points="174.2,220.1 169.2,230.1 179.2,230.1" fill="#c0392b"/>
+<polygon points="213.1,199.2 208.1,209.2 218.1,209.2" fill="#c0392b"/>
+<polygon points="233.3,188.3 228.3,198.3 238.3,198.3" fill="#c0392b"/>
+<polygon points="259.6,174.2 254.6,184.2 264.6,184.2" fill="#c0392b"/>
+<polygon points="336.0,133.0 331.0,143.0 341.0,143.0" fill="#c0392b"/>
+<polygon points="373.7,112.7 368.7,122.7 378.7,122.7" fill="#c0392b"/>
+<polygon points="417.2,89.3 412.2,99.3 422.2,99.3" fill="#c0392b"/>
+<polygon points="445.2,74.3 440.2,84.3 450.2,84.3" fill="#c0392b"/>
+<polyline fill="none" stroke="#1f5fbf" stroke-width="2" stroke-dasharray="8 5" points="174.2,183.7 213.1,190.7 233.3,194.3 259.6,199.0 336.0,212.7 373.7,219.5 417.2,227.3 445.2,232.3"/>
+<circle cx="174.2" cy="183.7" r="4" fill="#1f5fbf"/>
+<circle cx="213.1" cy="190.7" r="4" fill="#1f5fbf"/>
+<circle cx="233.3" cy="194.3" r="4" fill="#1f5fbf"/>
+<circle cx="259.6" cy="199.0" r="4" fill="#1f5fbf"/>
+<circle cx="336.0" cy="212.7" r="4" fill="#1f5fbf"/>
+<circle cx="373.7" cy="219.5" r="4" fill="#1f5fbf"/>
+<circle cx="417.2" cy="227.3" r="4" fill="#1f5fbf"/>
+<circle cx="445.2" cy="232.3" r="4" fill="#1f5fbf"/>
+<polyline fill="none" stroke="#2e8b57" stroke-width="2" stroke-dasharray="2 4" points="174.2,151.9 213.1,179.8 233.3,194.3 259.6,213.1 336.0,268.0 373.7,295.0 417.2,326.3 445.2,346.3"/>
+<rect x="170.2" y="147.9" width="8" height="8" fill="#2e8b57"/>
+<rect x="209.1" y="175.8" width="8" height="8" fill="#2e8b57"/>
+<rect x="229.3" y="190.3" width="8" height="8" fill="#2e8b57"/>
+<rect x="255.6" y="209.1" width="8" height="8" fill="#2e8b57"/>
+<rect x="332.0" y="264.0" width="8" height="8" fill="#2e8b57"/>
+<rect x="369.7" y="291.0" width="8" height="8" fill="#2e8b57"/>
+<rect x="413.2" y="322.3" width="8" height="8" fill="#2e8b57"/>
+<rect x="441.2" y="342.3" width="8" height="8" fill="#2e8b57"/>
+<rect x="105" y="55" width="90" height="80" fill="none" stroke="currentColor" stroke-width="1"/>
+<line x1="115" y1="75" x2="150" y2="75" stroke="#c0392b" stroke-width="2" />
+<text x="165.0" y="80.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="start" fill="currentColor" >X</text>
+<line x1="115" y1="97" x2="150" y2="97" stroke="#1f5fbf" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="165.0" y="102.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="start" fill="currentColor" >Y</text>
+<line x1="115" y1="119" x2="150" y2="119" stroke="#2e8b57" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="165.0" y="124.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="start" fill="currentColor" >Z</text>
+</svg>

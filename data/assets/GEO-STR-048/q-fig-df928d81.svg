@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 400" width="440" height="400" role="img" aria-label="クリノメーターの文字盤と磁針">
+<rect x="70" y="30" width="260" height="350" rx="8" fill="none" stroke="currentColor" stroke-width="2.5"/>
+<circle cx="200" cy="170" r="110" fill="none" stroke="currentColor" stroke-width="1.8"/>
+<line x1="200.0" y1="60.0" x2="200.0" y2="72.0" stroke="currentColor" stroke-width="1.6"/>
+<line x1="219.1" y1="61.7" x2="217.9" y2="68.6" stroke="currentColor" stroke-width="1"/>
+<line x1="237.6" y1="66.6" x2="235.2" y2="73.2" stroke="currentColor" stroke-width="1"/>
+<line x1="255.0" y1="74.7" x2="249.0" y2="85.1" stroke="currentColor" stroke-width="1.6"/>
+<line x1="270.7" y1="85.7" x2="266.2" y2="91.1" stroke="currentColor" stroke-width="1"/>
+<line x1="284.3" y1="99.3" x2="278.9" y2="103.8" stroke="currentColor" stroke-width="1"/>
+<line x1="295.3" y1="115.0" x2="284.9" y2="121.0" stroke="currentColor" stroke-width="1.6"/>
+<line x1="303.4" y1="132.4" x2="296.8" y2="134.8" stroke="currentColor" stroke-width="1"/>
+<line x1="308.3" y1="150.9" x2="301.4" y2="152.1" stroke="currentColor" stroke-width="1"/>
+<line x1="310.0" y1="170.0" x2="298.0" y2="170.0" stroke="currentColor" stroke-width="1.6"/>
+<line x1="308.3" y1="189.1" x2="301.4" y2="187.9" stroke="currentColor" stroke-width="1"/>
+<line x1="303.4" y1="207.6" x2="296.8" y2="205.2" stroke="currentColor" stroke-width="1"/>
+<line x1="295.3" y1="225.0" x2="284.9" y2="219.0" stroke="currentColor" stroke-width="1.6"/>
+<line x1="284.3" y1="240.7" x2="278.9" y2="236.2" stroke="currentColor" stroke-width="1"/>
+<line x1="270.7" y1="254.3" x2="266.2" y2="248.9" stroke="currentColor" stroke-width="1"/>
+<line x1="255.0" y1="265.3" x2="249.0" y2="254.9" stroke="currentColor" stroke-width="1.6"/>
+<line x1="237.6" y1="273.4" x2="235.2" y2="266.8" stroke="currentColor" stroke-width="1"/>
+<line x1="219.1" y1="278.3" x2="217.9" y2="271.4" stroke="currentColor" stroke-width="1"/>
+<line x1="200.0" y1="280.0" x2="200.0" y2="268.0" stroke="currentColor" stroke-width="1.6"/>
+<line x1="180.9" y1="278.3" x2="182.1" y2="271.4" stroke="currentColor" stroke-width="1"/>
+<line x1="162.4" y1="273.4" x2="164.8" y2="266.8" stroke="currentColor" stroke-width="1"/>
+<line x1="145.0" y1="265.3" x2="151.0" y2="254.9" stroke="currentColor" stroke-width="1.6"/>
+<line x1="129.3" y1="254.3" x2="133.8" y2="248.9" stroke="currentColor" stroke-width="1"/>
+<line x1="115.7" y1="240.7" x2="121.1" y2="236.2" stroke="currentColor" stroke-width="1"/>
+<line x1="104.7" y1="225.0" x2="115.1" y2="219.0" stroke="currentColor" stroke-width="1.6"/>
+<line x1="96.6" y1="207.6" x2="103.2" y2="205.2" stroke="currentColor" stroke-width="1"/>
+<line x1="91.7" y1="189.1" x2="98.6" y2="187.9" stroke="currentColor" stroke-width="1"/>
+<line x1="90.0" y1="170.0" x2="102.0" y2="170.0" stroke="currentColor" stroke-width="1.6"/>
+<line x1="91.7" y1="150.9" x2="98.6" y2="152.1" stroke="currentColor" stroke-width="1"/>
+<line x1="96.6" y1="132.4" x2="103.2" y2="134.8" stroke="currentColor" stroke-width="1"/>
+<line x1="104.7" y1="115.0" x2="115.1" y2="121.0" stroke="currentColor" stroke-width="1.6"/>
+<line x1="115.7" y1="99.3" x2="121.1" y2="103.8" stroke="currentColor" stroke-width="1"/>
+<line x1="129.3" y1="85.7" x2="133.8" y2="91.1" stroke="currentColor" stroke-width="1"/>
+<line x1="145.0" y1="74.7" x2="151.0" y2="85.1" stroke="currentColor" stroke-width="1.6"/>
+<line x1="162.4" y1="66.6" x2="164.8" y2="73.2" stroke="currentColor" stroke-width="1"/>
+<line x1="180.9" y1="61.7" x2="182.1" y2="68.6" stroke="currentColor" stroke-width="1"/>
+<text x="242.0" y="102.3" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">30</text>
+<text x="272.7" y="133.0" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">60</text>
+<text x="272.7" y="217.0" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">60</text>
+<text x="242.0" y="247.7" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">30</text>
+<text x="158.0" y="247.7" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">30</text>
+<text x="127.3" y="217.0" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">60</text>
+<text x="127.3" y="133.0" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">60</text>
+<text x="158.0" y="102.3" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">30</text>
+<text x="200.0" y="94.0" text-anchor="middle" font-size="16" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" font-weight="bold">N</text>
+<text x="282.0" y="176.0" text-anchor="middle" font-size="16" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" font-weight="bold">W</text>
+<text x="200.0" y="258.0" text-anchor="middle" font-size="16" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" font-weight="bold">S</text>
+<text x="118.0" y="176.0" text-anchor="middle" font-size="16" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" font-weight="bold">E</text>
+<path d="M261.7 96.5 L205.4 174.5 L194.6 165.5 Z" fill="currentColor"/>
+<path d="M138.3 243.5 L205.4 174.5 L194.6 165.5 Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="200" cy="170" r="4" fill="currentColor"/>
+<line x1="330" y1="38" x2="330" y2="372" stroke="#1f5fbf" stroke-width="3"/>
+<text x="338" y="200" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="#1f5fbf">長辺</text>
+<text x="200" y="320" text-anchor="middle" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">黒くぬった側が磁針の N 極</text>
+</svg>

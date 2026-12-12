@@ -1,0 +1,124 @@
+{
+ "id": "GEO-MET-017",
+ "schema": "gaia.problem/1",
+ "field": "GEO",
+ "unit": "GEO-03",
+ "topic": "沈み込み帯の深さと温度から Al₂SiO₅ 鉱物と地温勾配を読む",
+ "course": "地学",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，$\\ce{Al2SiO5}$ の化学組成をもつ3種類の鉱物（らん晶石・紅柱石・珪線石）が安定に存在できる温度と圧力の範囲を，単純化して示したものである．3本の境界線は温度 $500\\,^\\circ\\mathrm{C}$，圧力 $0.40\\,\\mathrm{GPa}$ の点で交わり，紅柱石と珪線石の境界線は，この点から温度が $100\\,^\\circ\\mathrm{C}$ 上がるごとに圧力が $0.16\\,\\mathrm{GPa}$ 下がる直線である．また，地下では深さ $10\\,\\mathrm{km}$ ごとに圧力が $0.30\\,\\mathrm{GPa}$ 増すとする．\nある沈み込み帯の地下の3地点 X〜Z の深さと温度は次のとおりである．\n・X：海溝に近い側の，沈み込む海洋プレートの上面．深さ $30\\,\\mathrm{km}$，温度 $350\\,^\\circ\\mathrm{C}$\n・Y：火山弧の地殻の下部．深さ $15\\,\\mathrm{km}$，温度 $700\\,^\\circ\\mathrm{C}$\n・Z：火山弧の地殻の浅い部分．深さ $6\\,\\mathrm{km}$，温度 $450\\,^\\circ\\mathrm{C}$"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "X〜Z で変成作用を受けた泥質の岩石に $\\ce{Al2SiO5}$ 鉱物ができるとすると，それぞれどの鉱物か．"
+     },
+     {
+      "id": "2",
+      "tex": "X は Y より深いのに，温度は Y より低い．その理由を簡潔に述べよ．"
+     },
+     {
+      "id": "3",
+      "tex": "地表の温度を $0\\,^\\circ\\mathrm{C}$ とし，地表から各地点まで温度が深さに比例して上がるとみなして，X と Y の平均の地温勾配（$^\\circ\\mathrm{C/km}$）をそれぞれ有効数字2桁で求めよ．また，らん晶石ができやすいのは地温勾配が大きい場所と小さい場所のどちらか．"
+     },
+     {
+      "id": "4",
+      "tex": "ある変成岩には紅柱石と珪線石がともに安定に含まれており，その温度は $600\\,^\\circ\\mathrm{C}$ と推定された．この変成岩ができた深さは約何 km か．有効数字2桁で答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：沈み込み帯の深さと温度から Al₂SiO₅ 鉱物と地温勾配を読む",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "X らん晶石，Y 珪線石，Z 紅柱石"
+   },
+   {
+    "id": "2",
+    "tex": "冷たい海洋プレートが沈み込んで周囲を冷やし，等温線が深いほうへ引きずりこまれているから．"
+   },
+   {
+    "id": "3",
+    "tex": "X 約 $12\\,^\\circ\\mathrm{C/km}$，Y 約 $47\\,^\\circ\\mathrm{C/km}$．らん晶石は地温勾配が小さい場所でできやすい．"
+   },
+   {
+    "id": "4",
+    "tex": "約 $8.0\\,\\mathrm{km}$"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} まず深さを圧力に直す（$10\\,\\mathrm{km}$ で $0.30\\,\\mathrm{GPa}$）．\n・X：$30\\,\\mathrm{km}\\to0.90\\,\\mathrm{GPa}$，$350\\,^\\circ\\mathrm{C}$．図の左上の領域 → \\textbf{らん晶石}．\n・Y：$15\\,\\mathrm{km}\\to0.45\\,\\mathrm{GPa}$，$700\\,^\\circ\\mathrm{C}$．$700\\,^\\circ\\mathrm{C}$ でのらん晶石と珪線石の境界は約 $0.84\\,\\mathrm{GPa}$ で，それより低圧 → \\textbf{珪線石}．\n・Z：$6\\,\\mathrm{km}\\to0.18\\,\\mathrm{GPa}$，$450\\,^\\circ\\mathrm{C}$．$450\\,^\\circ\\mathrm{C}$ でのらん晶石と紅柱石の境界は約 $0.34\\,\\mathrm{GPa}$ で，それより低圧，しかも $500\\,^\\circ\\mathrm{C}$ より低温 → \\textbf{紅柱石}．\n\n\\textbf{(2)} 海洋プレートは海嶺でできてから長い時間をかけて冷えており，冷たい岩盤が地下深くへ沈み込むと，まわりの温度を下げる．そのため海溝側では等温線がプレートに沿って深いほうへ大きく引きずりこまれ，深いのに低温になる．一方，火山弧の下ではマグマが上昇して熱を運ぶので，浅くても高温になる．\n\\textbf{採点の要点}：「冷たいプレートの沈み込み」と「まわりを冷やす（等温線が下がる）」の2点．\n\n\\textbf{(3)} X：$350\\div30=11.7\\fallingdotseq\\boldsymbol{12\\ ^\\circ\\mathrm{C/km}}$，Y：$700\\div15=46.7\\fallingdotseq\\boldsymbol{47\\ ^\\circ\\mathrm{C/km}}$．\n地温勾配が一定なら，地下の温度と圧力はどちらも深さに比例するので，図の上では（温度 $0\\,^\\circ\\mathrm{C}$，圧力 0）からのびる直線上にのり，地温勾配が小さいほど傾きの急な（同じ温度で圧力の高い）直線になる．らん晶石の領域は図の左上（低温・高圧）にあるので，\\textbf{地温勾配が小さい場所}ほどできやすい．X のような海溝側の沈み込み帯深部でできる変成岩を\\textbf{低温高圧型}，Y・Z のような火山弧側の変成岩を\\textbf{高温低圧型}という．\n\n\\textbf{(4)} 紅柱石と珪線石がともに安定なのは，両者の境界線の上である．$600\\,^\\circ\\mathrm{C}$ は交点より $100\\,^\\circ\\mathrm{C}$ 高いので，圧力は $0.40-0.16=0.24\\,\\mathrm{GPa}$．深さは $0.24\\div0.30\\times10=\\boldsymbol{8.0\\ \\mathrm{km}}$．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "深さを圧力に換算して Al₂SiO₅ の相図にあてはめると，変成時の温度・圧力の条件が読める．沈み込み帯では冷たいプレートが等温線を引きずりこむため，海溝側の深部は地温勾配が小さく（らん晶石），火山弧側は地温勾配が大きい（紅柱石・珪線石）．2鉱物が共存すれば境界線上の条件として深さまで決まる．"
+ },
+ "concepts": [
+  "metamorphism",
+  "plate-boundaries",
+  "volcano-forms"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "同質異像",
+  "らん晶石",
+  "紅柱石",
+  "珪線石",
+  "地温勾配",
+  "沈み込み帯"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

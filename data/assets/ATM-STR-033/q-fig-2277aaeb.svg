@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 350" width="600" height="350">
+<line x1="70" y1="30" x2="70" y2="290" stroke="currentColor" stroke-width="1.5"/>
+<line x1="70" y1="290" x2="560" y2="290" stroke="currentColor" stroke-width="1.5"/>
+<text x="64" y="295.0" text-anchor="end" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">5400</text>
+<line x1="70" y1="242.0" x2="560" y2="242.0" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="64" y="247.0" text-anchor="end" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">5500</text>
+<line x1="70" y1="194.0" x2="560" y2="194.0" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="64" y="199.0" text-anchor="end" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">5600</text>
+<line x1="70" y1="146.0" x2="560" y2="146.0" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="64" y="151.0" text-anchor="end" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">5700</text>
+<line x1="70" y1="98.0" x2="560" y2="98.0" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="64" y="103.0" text-anchor="end" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">5800</text>
+<line x1="70" y1="50.0" x2="560" y2="50.0" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="64" y="55.0" text-anchor="end" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">5900</text>
+<text x="22" y="160" font-size="14" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="middle" transform="rotate(-90 22 160)">高度〔m〕</text>
+<path d="M70,59.6 C80.0,64.4 100.0,69.2 130,88.4 C160.0,107.6 210.0,146.0 250,174.8 C290.0,203.6 330.0,266.0 370,261.2 C410.0,256.4 458.3,170.0 490,146.0 C521.7,122.0 548.3,122.0 560,117.2" fill="none" stroke="#1f5fbf" stroke-width="2.5"/>
+<text x="520" y="79" font-size="14" fill="#1f5fbf" font-family="Noto Sans CJK JP, sans-serif" text-anchor="middle">500 hPa 面</text>
+<circle cx="130" cy="88.4" r="4" fill="currentColor"/>
+<line x1="130" y1="88.4" x2="130" y2="290" stroke="currentColor" stroke-dasharray="2 3" opacity="0.5"/>
+<text x="130" y="312" font-size="15" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="middle">P</text>
+<circle cx="250" cy="174.8" r="4" fill="currentColor"/>
+<line x1="250" y1="174.8" x2="250" y2="290" stroke="currentColor" stroke-dasharray="2 3" opacity="0.5"/>
+<text x="250" y="312" font-size="15" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="middle">Q</text>
+<circle cx="370" cy="261.2" r="4" fill="currentColor"/>
+<line x1="370" y1="261.2" x2="370" y2="290" stroke="currentColor" stroke-dasharray="2 3" opacity="0.5"/>
+<text x="370" y="312" font-size="15" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="middle">R</text>
+<circle cx="490" cy="146.0" r="4" fill="currentColor"/>
+<line x1="490" y1="146.0" x2="490" y2="290" stroke="currentColor" stroke-dasharray="2 3" opacity="0.5"/>
+<text x="490" y="312" font-size="15" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="middle">S</text>
+<text x="315" y="338" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="middle">西　←　　（東西方向の断面）　　→　東</text>
+</svg>

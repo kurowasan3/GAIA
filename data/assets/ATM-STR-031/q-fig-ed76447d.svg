@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 330" width="660" height="330">
+<text x="115.0" y="30" font-size="16" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="middle">①</text>
+<rect x="60" y="50" width="110" height="220" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<line x1="60" y1="233.3" x2="170" y2="233.3" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="60" y1="196.7" x2="170" y2="196.7" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="60" y1="160.0" x2="170" y2="160.0" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="60" y1="123.3" x2="170" y2="123.3" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="60" y1="86.7" x2="170" y2="86.7" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<text x="55" y="274.0" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="end">0</text>
+<text x="55" y="200.7" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="end">10</text>
+<text x="55" y="127.3" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="end">20</text>
+<text x="55" y="54.0" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="end">30</text>
+<line x1="60.0" y1="270" x2="60.0" y2="275" stroke="currentColor"/>
+<text x="60.0" y="289" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="middle">0</text>
+<line x1="115.0" y1="270" x2="115.0" y2="275" stroke="currentColor"/>
+<text x="115.0" y="289" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="middle">0.5</text>
+<line x1="115.0" y1="50" x2="115.0" y2="270" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="170.0" y1="270" x2="170.0" y2="275" stroke="currentColor"/>
+<text x="170.0" y="289" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="middle">1</text>
+<polyline points="170.0,270.0 158.2,268.2 147.6,266.3 138.2,264.5 129.8,262.7 122.3,260.8 115.6,259.0 109.7,257.2 104.3,255.3 99.6,253.5 95.3,251.7 91.5,249.8 88.1,248.0 85.1,246.2 82.4,244.3 80.0,242.5 77.9,240.7 75.9,238.8 74.2,237.0 72.7,235.2 71.3,233.3 70.1,231.5 69.0,229.7 68.1,227.8 67.2,226.0 66.4,224.2 65.7,222.3 65.1,220.5 64.6,218.7 64.1,216.8 63.6,215.0 63.2,213.2 62.9,211.3 62.6,209.5 62.3,207.7 62.1,205.8 61.8,204.0 61.6,202.2 61.5,200.3 61.3,198.5 61.2,196.7 61.0,194.8 60.9,193.0 60.8,191.2 60.7,189.3 60.7,187.5 60.6,185.7 60.5,183.8 60.5,182.0 60.4,180.2 60.4,178.3 60.3,176.5 60.3,174.7 60.3,172.8 60.2,171.0 60.2,169.2 60.2,167.3 60.2,165.5 60.2,163.7 60.1,161.8 60.1,160.0 60.1,158.2 60.1,156.3 60.1,154.5 60.1,152.7 60.1,150.8 60.1,149.0 60.1,147.2 60.0,145.3 60.0,143.5 60.0,141.7 60.0,139.8 60.0,138.0 60.0,136.2 60.0,134.3 60.0,132.5 60.0,130.7 60.0,128.8 60.0,127.0 60.0,125.2 60.0,123.3 60.0,121.5 60.0,119.7 60.0,117.8 60.0,116.0 60.0,114.2 60.0,112.3 60.0,110.5 60.0,108.7 60.0,106.8 60.0,105.0 60.0,103.2 60.0,101.3 60.0,99.5 60.0,97.7 60.0,95.8 60.0,94.0 60.0,92.2 60.0,90.3 60.0,88.5 60.0,86.7 60.0,84.8 60.0,83.0 60.0,81.2 60.0,79.3 60.0,77.5 60.0,75.7 60.0,73.8 60.0,72.0 60.0,70.2 60.0,68.3 60.0,66.5 60.0,64.7 60.0,62.8 60.0,61.0 60.0,59.2 60.0,57.3 60.0,55.5 60.0,53.7 60.0,51.8 60.0,50.0" fill="none" stroke="#1f5fbf" stroke-width="2.2"/>
+<text x="265.0" y="30" font-size="16" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="middle">②</text>
+<rect x="210" y="50" width="110" height="220" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<line x1="210" y1="233.3" x2="320" y2="233.3" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="210" y1="196.7" x2="320" y2="196.7" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="210" y1="160.0" x2="320" y2="160.0" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="210" y1="123.3" x2="320" y2="123.3" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="210" y1="86.7" x2="320" y2="86.7" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<text x="205" y="274.0" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="end">0</text>
+<text x="205" y="200.7" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="end">10</text>
+<text x="205" y="127.3" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="end">20</text>
+<text x="205" y="54.0" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="end">30</text>
+<text x="265.0" y="289" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="middle">大きい →</text>
+<polyline points="220.0,270.0 220.0,268.2 220.0,266.3 220.0,264.5 220.0,262.7 220.1,260.8 220.1,259.0 220.1,257.2 220.2,255.3 220.2,253.5 220.3,251.7 220.4,249.8 220.6,248.0 220.8,246.2 221.0,244.3 221.3,242.5 221.6,240.7 222.1,238.8 222.7,237.0 223.4,235.2 224.2,233.3 225.2,231.5 226.4,229.7 227.8,227.8 229.5,226.0 231.4,224.2 233.6,222.3 236.1,220.5 238.9,218.7 242.0,216.8 245.4,215.0 249.1,213.2 253.1,211.3 257.4,209.5 261.9,207.7 266.5,205.8 271.3,204.0 276.1,202.2 280.9,200.3 285.6,198.5 290.1,196.7 294.3,194.8 298.2,193.0 301.6,191.2 304.5,189.3 306.9,187.5 308.6,185.7 309.6,183.8 310.0,182.0 309.6,180.2 308.6,178.3 306.9,176.5 304.5,174.7 301.6,172.8 298.2,171.0 294.3,169.2 290.1,167.3 285.6,165.5 280.9,163.7 276.1,161.8 271.3,160.0 266.5,158.2 261.9,156.3 257.4,154.5 253.1,152.7 249.1,150.8 245.4,149.0 242.0,147.2 238.9,145.3 236.1,143.5 233.6,141.7 231.4,139.8 229.5,138.0 227.8,136.2 226.4,134.3 225.2,132.5 224.2,130.7 223.4,128.8 222.7,127.0 222.1,125.2 221.6,123.3 221.3,121.5 221.0,119.7 220.8,117.8 220.6,116.0 220.4,114.2 220.3,112.3 220.2,110.5 220.2,108.7 220.1,106.8 220.1,105.0 220.1,103.2 220.0,101.3 220.0,99.5 220.0,97.7 220.0,95.8 220.0,94.0 220.0,92.2 220.0,90.3 220.0,88.5 220.0,86.7 220.0,84.8 220.0,83.0 220.0,81.2 220.0,79.3 220.0,77.5 220.0,75.7 220.0,73.8 220.0,72.0 220.0,70.2 220.0,68.3 220.0,66.5 220.0,64.7 220.0,62.8 220.0,61.0 220.0,59.2 220.0,57.3 220.0,55.5 220.0,53.7 220.0,51.8 220.0,50.0" fill="none" stroke="#1f5fbf" stroke-width="2.2"/>
+<text x="415.0" y="30" font-size="16" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="middle">③</text>
+<rect x="360" y="50" width="110" height="220" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<line x1="360" y1="233.3" x2="470" y2="233.3" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="360" y1="196.7" x2="470" y2="196.7" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="360" y1="160.0" x2="470" y2="160.0" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="360" y1="123.3" x2="470" y2="123.3" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="360" y1="86.7" x2="470" y2="86.7" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<text x="355" y="274.0" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="end">0</text>
+<text x="355" y="200.7" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="end">10</text>
+<text x="355" y="127.3" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="end">20</text>
+<text x="355" y="54.0" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="end">30</text>
+<line x1="360.0" y1="270" x2="360.0" y2="275" stroke="currentColor"/>
+<text x="360.0" y="289" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="middle">0</text>
+<line x1="415.0" y1="270" x2="415.0" y2="275" stroke="currentColor"/>
+<text x="415.0" y="289" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="middle">0.5</text>
+<line x1="415.0" y1="50" x2="415.0" y2="270" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="470.0" y1="270" x2="470.0" y2="275" stroke="currentColor"/>
+<text x="470.0" y="289" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="middle">1</text>
+<polyline points="470.0,270.0 466.6,268.2 463.3,266.3 460.1,264.5 457.0,262.7 454.0,260.8 451.1,259.0 448.2,257.2 445.5,255.3 442.8,253.5 440.3,251.7 437.8,249.8 435.4,248.0 433.0,246.2 430.8,244.3 428.6,242.5 426.4,240.7 424.4,238.8 422.4,237.0 420.5,235.2 418.6,233.3 416.8,231.5 415.0,229.7 413.3,227.8 411.6,226.0 410.0,224.2 408.5,222.3 407.0,220.5 405.5,218.7 404.1,216.8 402.7,215.0 401.4,213.2 400.1,211.3 398.9,209.5 397.7,207.7 396.5,205.8 395.4,204.0 394.3,202.2 393.2,200.3 392.2,198.5 391.2,196.7 390.2,194.8 389.3,193.0 388.4,191.2 387.5,189.3 386.6,187.5 385.8,185.7 385.0,183.8 384.2,182.0 383.5,180.2 382.8,178.3 382.1,176.5 381.4,174.7 380.7,172.8 380.1,171.0 379.4,169.2 378.8,167.3 378.3,165.5 377.7,163.7 377.1,161.8 376.6,160.0 376.1,158.2 375.6,156.3 375.1,154.5 374.6,152.7 374.2,150.8 373.8,149.0 373.3,147.2 372.9,145.3 372.5,143.5 372.1,141.7 371.7,139.8 371.4,138.0 371.0,136.2 370.7,134.3 370.4,132.5 370.0,130.7 369.7,128.8 369.4,127.0 369.1,125.2 368.8,123.3 368.6,121.5 368.3,119.7 368.0,117.8 367.8,116.0 367.6,114.2 367.3,112.3 367.1,110.5 366.9,108.7 366.7,106.8 366.5,105.0 366.3,103.2 366.1,101.3 365.9,99.5 365.7,97.7 365.5,95.8 365.3,94.0 365.2,92.2 365.0,90.3 364.9,88.5 364.7,86.7 364.6,84.8 364.4,83.0 364.3,81.2 364.2,79.3 364.0,77.5 363.9,75.7 363.8,73.8 363.7,72.0 363.5,70.2 363.4,68.3 363.3,66.5 363.2,64.7 363.1,62.8 363.0,61.0 362.9,59.2 362.8,57.3 362.8,55.5 362.7,53.7 362.6,51.8 362.5,50.0" fill="none" stroke="#1f5fbf" stroke-width="2.2"/>
+<text x="565.0" y="30" font-size="16" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="middle">④</text>
+<rect x="510" y="50" width="110" height="220" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<line x1="510" y1="233.3" x2="620" y2="233.3" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="510" y1="196.7" x2="620" y2="196.7" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="510" y1="160.0" x2="620" y2="160.0" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="510" y1="123.3" x2="620" y2="123.3" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="510" y1="86.7" x2="620" y2="86.7" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<text x="505" y="274.0" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="end">0</text>
+<text x="505" y="200.7" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="end">10</text>
+<text x="505" y="127.3" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="end">20</text>
+<text x="505" y="54.0" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="end">30</text>
+<text x="565.0" y="289" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="middle">大きい →</text>
+<polyline points="608.4,270.0 606.5,268.2 604.7,266.3 602.8,264.5 600.9,262.7 599.0,260.8 597.1,259.0 595.2,257.2 593.4,255.3 591.5,253.5 589.6,251.7 587.7,249.8 585.8,248.0 584.0,246.2 582.1,244.3 580.2,242.5 578.3,240.7 576.4,238.8 574.6,237.0 572.7,235.2 570.8,233.3 568.9,231.5 567.0,229.7 565.1,227.8 563.3,226.0 561.4,224.2 559.5,222.3 557.6,220.5 555.7,218.7 553.9,216.8 552.0,215.0 550.1,213.2 548.2,211.3 546.3,209.5 544.4,207.7 542.6,205.8 540.7,204.0 538.8,202.2 536.9,200.3 535.0,198.5 533.2,196.7 531.3,194.8 529.4,193.0 527.5,191.2 525.6,189.3 525.6,187.5 525.6,185.7 525.6,183.8 525.6,182.0 525.6,180.2 525.6,178.3 525.6,176.5 525.6,174.7 525.6,172.8 525.6,171.0 525.6,169.2 525.6,167.3 525.6,165.5 525.6,163.7 525.6,161.8 525.6,160.0 525.6,158.2 525.6,156.3 525.6,154.5 525.6,152.7 525.6,150.8 525.6,149.0 525.6,147.2 525.6,145.3 525.6,143.5 525.6,141.7 525.6,139.8 525.6,138.0 525.6,136.2 525.6,134.3 525.6,132.5 525.6,130.7 525.6,128.8 525.6,127.0 525.6,125.2 525.6,123.3 525.9,121.5 526.2,119.7 526.5,117.8 526.8,116.0 527.1,114.2 527.4,112.3 527.7,110.5 527.9,108.7 528.2,106.8 528.5,105.0 528.8,103.2 529.1,101.3 529.4,99.5 529.7,97.7 530.0,95.8 530.3,94.0 530.6,92.2 530.8,90.3 531.1,88.5 531.4,86.7 531.7,84.8 532.0,83.0 532.3,81.2 532.6,79.3 532.9,77.5 533.2,75.7 533.4,73.8 533.7,72.0 534.0,70.2 534.3,68.3 534.6,66.5 534.9,64.7 535.2,62.8 535.5,61.0 535.8,59.2 536.1,57.3 536.3,55.5 536.6,53.7 536.9,51.8 537.2,50.0" fill="none" stroke="#1f5fbf" stroke-width="2.2"/>
+<text x="22" y="160" font-size="14" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="middle" transform="rotate(-90 22 160)">高度〔km〕</text>
+<text x="330" y="318" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" text-anchor="middle">①・③の横軸は地表の値を 1 とした比，②・④の横軸は右ほど値が大きい</text>
+</svg>

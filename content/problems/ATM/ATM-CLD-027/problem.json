@@ -1,0 +1,123 @@
+{
+ "id": "ATM-CLD-027",
+ "schema": "gaia.problem/1",
+ "field": "ATM",
+ "unit": "ATM-02",
+ "topic": "飽和水蒸気圧曲線から凝結高度を読む",
+ "course": "地学",
+ "level": 3,
+ "minutes": 10,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図の実線は飽和水蒸気圧と温度の関係である．地表（高度 0 m）にある空気塊 A は，温度 $28\\,^\\circ\\mathrm{C}$，水蒸気圧 $15\\,\\mathrm{hPa}$ である．A が山の斜面に沿って上昇するとき，飽和するまでは乾燥断熱減率 $1.0\\,^\\circ\\mathrm{C}/100\\,\\mathrm{m}$ で温度が下がる．また，上昇にともなって周囲の気圧が下がるので，空気塊の水蒸気圧も少しずつ下がる．破線は，上昇中の A の温度と水蒸気圧の変化を表している．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "地表での A の相対湿度を有効数字2桁で求めよ．$28\\,^\\circ\\mathrm{C}$ の飽和水蒸気圧を $37.8\\,\\mathrm{hPa}$ とする．"
+     },
+     {
+      "id": "2",
+      "tex": "地表での A の露点を図から読み取り，整数で答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "A が飽和して雲ができ始めるときの温度を図から読み取り，その高度を有効数字2桁で求めよ．"
+     },
+     {
+      "id": "4",
+      "tex": "水蒸気圧が上昇中に変わらない（露点が一定）と考えると，雲ができ始める高度は何 m と計算されるか．また，(3) との違いが生じる理由を簡潔に述べよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：飽和水蒸気圧曲線から凝結高度を読む",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$40\\,\\%$"
+   },
+   {
+    "id": "2",
+    "tex": "$13\\,^\\circ\\mathrm{C}$"
+   },
+   {
+    "id": "3",
+    "tex": "$10\\,^\\circ\\mathrm{C}$，$1.8\\times10^{3}\\,\\mathrm{m}$"
+   },
+   {
+    "id": "4",
+    "tex": "$1.5\\times10^{3}\\,\\mathrm{m}$．実際には上昇で気圧が下がって水蒸気圧も下がり，露点も下がるので，飽和に達するまでにより高く上昇する必要がある．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "(1) $15\\div37.8\\times100=39.7\\cdots$ より $\\boldsymbol{40\\,\\%}$．\n(2) 水蒸気圧 $15\\,\\mathrm{hPa}$ が飽和水蒸気圧になる温度を曲線から読むと $\\boldsymbol{13\\,^\\circ\\mathrm{C}}$．\n(3) 破線（空気塊の状態）が実線（飽和）に達した点で飽和する．交点は $\\boldsymbol{10\\,^\\circ\\mathrm{C}}$（水蒸気圧 約 $12.3\\,\\mathrm{hPa}$）．温度が $28-10=18\\,^\\circ\\mathrm{C}$ 下がるので，高度は $18\\div1.0\\times100=1800$ より $\\boldsymbol{1.8\\times10^{3}\\,\\mathrm{m}}$．\n(4) 露点 $13\\,^\\circ\\mathrm{C}$ が一定なら，温度が $28-13=15\\,^\\circ\\mathrm{C}$ 下がった $\\boldsymbol{1.5\\times10^{3}\\,\\mathrm{m}}$ で飽和すると計算される．実際は，水蒸気圧が気圧とともに下がる（このとき約 18 % 減少）ので，露点も上昇とともに下がる（およそ $0.2\\,^\\circ\\mathrm{C}/100\\,\\mathrm{m}$）．そのため飽和までに温度をより大きく下げる必要があり，凝結高度は高くなる．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "飽和水蒸気圧曲線と上昇中の空気塊の状態（温度・水蒸気圧）の線の交点から凝結温度と凝結高度を読み取り，水蒸気圧が気圧とともに下がるため露点一定の見積もりより凝結高度が高くなることを理解する。"
+ },
+ "concepts": [
+  "adiabatic",
+  "humidity",
+  "atm-pressure"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "飽和水蒸気圧",
+  "相対湿度",
+  "露点",
+  "凝結高度",
+  "図の読み取り"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

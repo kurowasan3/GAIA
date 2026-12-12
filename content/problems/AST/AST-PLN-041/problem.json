@@ -1,0 +1,114 @@
+{
+ "id": "AST-PLN-041",
+ "schema": "gaia.problem/1",
+ "field": "AST",
+ "unit": "AST-02",
+ "topic": "衝と合の視直径から火星と地球の軌道半径を決める",
+ "course": "地学",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc",
+  "figure"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "火星と地球は，太陽を中心として同じ平面内で円運動しているものとする（図）。$1$ 秒角 $= \\dfrac{1}{2.1\\times10^{5}}$ ラジアンとし，角度が小さいときは「距離 $\\times$ 角度［ラジアン］$=$ 弧の長さ」と近似してよい。答えはいずれも有効数字2桁で求めよ。\n\n火星が衝の位置にあるとき，火星の方向に対して垂直な方向に $1.0\\times10^{4}\\,\\mathrm{km}$ 離れた地球上の2地点で同時に火星の位置を測ったところ，背景の恒星に対する火星の位置が $27$ 秒角ずれていた。また，衝のときの火星の視直径は $18$ 秒角，合のとき（太陽の向こう側にあるとき）の視直径は $3.7$ 秒角であった。"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "衝のときの地球と火星の距離 $d_1$［$\\mathrm{km}$］を求めよ。"
+     },
+     {
+      "id": "2",
+      "tex": "合のときの地球と火星の距離 $d_2$ を，視直径の比を用いて $d_1$ で表し，地球の軌道半径 $a_{\\mathrm{E}}$ と火星の軌道半径 $a_{\\mathrm{M}}$［$\\mathrm{km}$］をそれぞれ求めよ。"
+     },
+     {
+      "id": "3",
+      "tex": "火星の直径［$\\mathrm{km}$］を求めよ。また，この方法では，天文単位を $\\mathrm{km}$ で知らなくても地球の軌道半径まで決まる理由を，「衝」「合」の語を用いて1文で説明せよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：衝と合の視直径から火星と地球の軌道半径を決める",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$d_1 = 7.8\\times10^{7}\\,\\mathrm{km}$"
+   },
+   {
+    "id": "2",
+    "tex": "$d_2 = \\dfrac{18}{3.7}d_1$，$a_{\\mathrm{E}} = 1.5\\times10^{8}\\,\\mathrm{km}$，$a_{\\mathrm{M}} = 2.3\\times10^{8}\\,\\mathrm{km}$"
+   },
+   {
+    "id": "3",
+    "tex": "$6.7\\times10^{3}\\,\\mathrm{km}$．衝での距離は $a_{\\mathrm{M}}-a_{\\mathrm{E}}$，合での距離は $a_{\\mathrm{M}}+a_{\\mathrm{E}}$ なので，$\\mathrm{km}$ で測った衝の距離と2つの距離の比から2つの軌道半径が連立して決まるから．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1) 2地点からの視差}　2地点を結ぶ線分（基線）$b$ を距離 $d_1$ の火星から見こむ角が，背景の恒星に対する位置のずれ $p$ である．\n\\[ d_1 = \\frac{b}{p} = \\frac{1.0\\times10^{4}\\,\\mathrm{km}}{27/(2.1\\times10^{5})} = 7.77\\times10^{7}\\,\\mathrm{km} \\]\nよって $\\boldsymbol{d_1 = 7.8\\times10^{7}\\,\\mathrm{km}}$．\n\n\\textbf{(2) 視直径の比}　火星の実際の直径は変わらないので，視直径は距離に反比例する．\n\\[ d_2 = d_1\\times\\frac{18}{3.7} = 3.78\\times10^{8}\\,\\mathrm{km} \\]\n図より，衝では $d_1 = a_{\\mathrm{M}}-a_{\\mathrm{E}}$，合では $d_2 = a_{\\mathrm{M}}+a_{\\mathrm{E}}$ である．\n\\[ a_{\\mathrm{E}} = \\frac{d_2-d_1}{2} = 1.50\\times10^{8}\\,\\mathrm{km},\\qquad a_{\\mathrm{M}} = \\frac{d_2+d_1}{2} = 2.28\\times10^{8}\\,\\mathrm{km} \\]\nよって $\\boldsymbol{a_{\\mathrm{E}} = 1.5\\times10^{8}\\,\\mathrm{km}}$，$\\boldsymbol{a_{\\mathrm{M}} = 2.3\\times10^{8}\\,\\mathrm{km}}$（$a_{\\mathrm{M}}/a_{\\mathrm{E}}\\approx1.52$ で，実際の火星の軌道長半径 $1.52$ 天文単位と合う）．\n\n\\textbf{(3) 実際の直径}　直径 $=$ 距離 $\\times$ 視直径［ラジアン］より\n\\[ 7.77\\times10^{7}\\times\\frac{18}{2.1\\times10^{5}} = 6.67\\times10^{3}\\,\\mathrm{km} \\]\nよって $\\boldsymbol{6.7\\times10^{3}\\,\\mathrm{km}}$．ケプラーの第3法則だけでは軌道半径の比しかわからないが，衝と合では2つの軌道半径の差と和が距離になるので，一方を $\\mathrm{km}$ で測り，比を視直径から得れば2つの未知数が決まる．\n\n\\textbf{注意}　金星のような内惑星なら，最接近（内合）で $a_{\\mathrm{E}}-a_{\\mathrm{V}}$，最も遠いとき（外合）で $a_{\\mathrm{E}}+a_{\\mathrm{V}}$ となり，差と和の役割が入れかわる．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "2地点からの視差で最接近時の惑星までの距離を km で求め，惑星の実直径が一定なので視直径の比が距離の逆比になることを使う。最接近と最遠の距離が2つの軌道半径の差と和になることから，両方の軌道半径と惑星の直径が決まる。"
+ },
+ "concepts": [
+  "planet-motion"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "視差",
+  "視直径",
+  "衝",
+  "合",
+  "軌道半径",
+  "天文単位"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

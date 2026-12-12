@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 360" width="620" height="360" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="none" stroke="none">
+<rect x="80.0" y="40" width="250.0" height="260" fill="currentColor" fill-opacity="0.06"/>
+<rect x="80" y="40" width="500" height="260" stroke="currentColor" stroke-width="1.5"/>
+<line x1="142.5" y1="40.0" x2="142.5" y2="300.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="205.0" y1="40.0" x2="205.0" y2="300.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="267.5" y1="40.0" x2="267.5" y2="300.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="330.0" y1="40.0" x2="330.0" y2="300.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.9"/>
+<line x1="392.5" y1="40.0" x2="392.5" y2="300.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="455.0" y1="40.0" x2="455.0" y2="300.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="517.5" y1="40.0" x2="517.5" y2="300.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="80.0" y1="248.0" x2="580.0" y2="248.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.35"/>
+<line x1="80.0" y1="196.0" x2="580.0" y2="196.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.35"/>
+<line x1="80.0" y1="144.0" x2="580.0" y2="144.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.35"/>
+<line x1="80.0" y1="92.0" x2="580.0" y2="92.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="80.0" y="320.0" font-size="14" text-anchor="middle" fill="currentColor" >-40</text>
+<text x="205.0" y="320.0" font-size="14" text-anchor="middle" fill="currentColor" >-20</text>
+<text x="330.0" y="320.0" font-size="14" text-anchor="middle" fill="currentColor" >0</text>
+<text x="455.0" y="320.0" font-size="14" text-anchor="middle" fill="currentColor" >20</text>
+<text x="580.0" y="320.0" font-size="14" text-anchor="middle" fill="currentColor" >40</text>
+<text x="72.0" y="305.0" font-size="14" text-anchor="end" fill="currentColor" >0</text>
+<text x="72.0" y="253.0" font-size="14" text-anchor="end" fill="currentColor" >1</text>
+<text x="72.0" y="201.0" font-size="14" text-anchor="end" fill="currentColor" >2</text>
+<text x="72.0" y="149.0" font-size="14" text-anchor="end" fill="currentColor" >3</text>
+<text x="72.0" y="97.0" font-size="14" text-anchor="end" fill="currentColor" >4</text>
+<text x="72.0" y="45.0" font-size="14" text-anchor="end" fill="currentColor" >5</text>
+<circle cx="92.5" cy="144.0" r="4.5" fill="currentColor"/>
+<circle cx="123.8" cy="144.0" r="4.5" fill="currentColor"/>
+<circle cx="161.2" cy="144.0" r="4.5" fill="currentColor"/>
+<circle cx="192.5" cy="144.0" r="4.5" fill="currentColor"/>
+<circle cx="230.0" cy="144.0" r="4.5" fill="currentColor"/>
+<circle cx="261.2" cy="144.0" r="4.5" fill="currentColor"/>
+<circle cx="292.5" cy="144.0" r="4.5" fill="currentColor"/>
+<circle cx="317.5" cy="144.0" r="4.5" fill="currentColor"/>
+<circle cx="336.2" cy="259.3" r="4.5" fill="currentColor"/>
+<circle cx="348.8" cy="211.9" r="4.5" fill="currentColor"/>
+<circle cx="361.2" cy="177.9" r="4.5" fill="currentColor"/>
+<circle cx="380.0" cy="144.1" r="4.5" fill="currentColor"/>
+<circle cx="398.8" cy="123.6" r="4.5" fill="currentColor"/>
+<circle cx="417.5" cy="111.2" r="4.5" fill="currentColor"/>
+<circle cx="442.5" cy="101.8" r="4.5" fill="currentColor"/>
+<circle cx="473.8" cy="96.3" r="4.5" fill="currentColor"/>
+<circle cx="511.2" cy="93.6" r="4.5" fill="currentColor"/>
+<circle cx="548.8" cy="92.6" r="4.5" fill="currentColor"/>
+<circle cx="573.8" cy="92.3" r="4.5" fill="currentColor"/>
+<text x="205.0" y="64.0" font-size="14" text-anchor="middle" fill="currentColor" >岩体 Q（斑れい岩）</text>
+<text x="455.0" y="64.0" font-size="14" text-anchor="middle" fill="currentColor" >岩体 P（花こう岩）</text>
+<text x="330.0" y="30.0" font-size="14" text-anchor="middle" fill="currentColor" >接触面</text>
+<text x="330.0" y="344.0" font-size="14" text-anchor="middle" fill="currentColor" >接触面からの距離（m）</text>
+<text x="28.0" y="170.0" font-size="14" text-anchor="middle" fill="currentColor" transform="rotate(-90 28 170.0)">鉱物の平均粒径（mm）</text>
+</svg>

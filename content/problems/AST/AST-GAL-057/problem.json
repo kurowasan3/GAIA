@@ -1,0 +1,123 @@
+{
+ "id": "AST-GAL-057",
+ "schema": "gaia.problem/1",
+ "field": "AST",
+ "unit": "AST-06",
+ "topic": "仮定した光度で変わる距離と速さ—脱出速度で星の種類を判別",
+ "course": "地学",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "calc",
+  "written"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "銀河系の質量はすべて銀河中心 C に集中しているとみなし，恒星は C のまわりを万有引力だけを受けて運動するものとする．太陽は C から $d_\\odot=8.0\\,\\mathrm{kpc}$ の距離を速さ $v_\\odot=220\\,\\mathrm{km/s}$ で円運動している．\n\n太陽から見て銀河中心の方向（銀河面内）に，見かけの等級 $13.0$ 等の G 型星 X が見える（図）．スペクトルからは，X が主系列星（絶対等級 $+5.0$ 等）か巨星（絶対等級 $0.0$ 等）かが決められなかった．X の運動を太陽に対して測ると，\n・視線速度：太陽から遠ざかる向き（銀河中心へ向かう向き）に $40\\,\\mathrm{km/s}$\n・固有運動：$0.020''/\\text{年}$，向きは銀河回転の向き（太陽の公転の向きと同じ）\nであった．太陽は視線方向には運動していない．距離 $1\\,\\mathrm{pc}$ にある天体が $1''/\\text{年}$ の固有運動を示すとき，視線に垂直な速さは $4.74\\,\\mathrm{km/s}$ である．星間吸収は無視し，必要なら $10^{0.6}=4.0$，$\\sqrt{2.1}=1.45$ を用いよ．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "銀河中心の質量 $M$ を万有引力定数 $G$，$d_\\odot$，$v_\\odot$ で表せ．また，C から距離 $r$ の点での円運動の速さ $V(r)$ と，その点から無限遠まで脱出するのに必要な速さ（脱出速度）$v_\\mathrm{e}(r)$ を，$v_\\odot$，$d_\\odot$，$r$ で表せ．"
+     },
+     {
+      "id": "2",
+      "tex": "X が主系列星である場合と巨星である場合のそれぞれについて，太陽から X までの距離 $d$ と，C から X までの距離 $r$ を有効数字2桁で求めよ．"
+     },
+     {
+      "id": "3",
+      "tex": "(2) の2つの場合のそれぞれについて，X の銀河中心に対する速さ $v$ と，X の位置での脱出速度 $v_\\mathrm{e}$ を有効数字2桁で求めよ．"
+     },
+     {
+      "id": "4",
+      "tex": "X は主系列星と巨星のどちらと考えるのが妥当か．(3) の結果をもとに理由とともに答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：仮定した光度で変わる距離と速さ—脱出速度で星の種類を判別",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$M=\\dfrac{v_\\odot^{\\,2}d_\\odot}{G}$，$V(r)=v_\\odot\\sqrt{\\dfrac{d_\\odot}{r}}$，$v_\\mathrm{e}(r)=v_\\odot\\sqrt{\\dfrac{2d_\\odot}{r}}$"
+   },
+   {
+    "id": "2",
+    "tex": "主系列星：$d=4.0\\times10^{2}\\,\\mathrm{pc}$，$r=7.6\\,\\mathrm{kpc}$；巨星：$d=4.0\\,\\mathrm{kpc}$，$r=4.0\\,\\mathrm{kpc}$"
+   },
+   {
+    "id": "3",
+    "tex": "主系列星：$v=2.6\\times10^{2}\\,\\mathrm{km/s}$，$v_\\mathrm{e}=3.2\\times10^{2}\\,\\mathrm{km/s}$；巨星：$v=6.0\\times10^{2}\\,\\mathrm{km/s}$，$v_\\mathrm{e}=4.4\\times10^{2}\\,\\mathrm{km/s}$"
+   },
+   {
+    "id": "4",
+    "tex": "主系列星．巨星だとすると速さが脱出速度を上回り，X は銀河系に束縛されずに飛び去る天体になってしまう．主系列星なら速さは脱出速度より小さく，その位置の円運動の速さ（約 $2.3\\times10^{2}\\,\\mathrm{km/s}$）に近いので，銀河円盤をほぼ円軌道で回るふつうの星として自然である．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 太陽の円運動では万有引力が向心力になるので\n\\[ \\frac{GMm}{d_\\odot^{\\,2}}=\\frac{mv_\\odot^{\\,2}}{d_\\odot}\\quad\\Longrightarrow\\quad M=\\frac{v_\\odot^{\\,2}d_\\odot}{G}. \\]\n距離 $r$ でも同様に $V(r)^2=GM/r=v_\\odot^{\\,2}d_\\odot/r$ より $V(r)=v_\\odot\\sqrt{d_\\odot/r}$（ケプラー回転）．脱出の条件は力学的エネルギー $\\frac12 mv^2-\\frac{GMm}{r}\\ge 0$ なので\n\\[ v_\\mathrm{e}(r)=\\sqrt{\\frac{2GM}{r}}=v_\\odot\\sqrt{\\frac{2d_\\odot}{r}}=\\sqrt2\\,V(r). \\]\n\n\\textbf{(2)} 距離指数の式 $m-M_V=5\\log_{10}d-5$（$d$ は pc）より $d=10^{(m-M_V+5)/5}$．\n・主系列星：$m-M_V=8.0$ より $d=10^{2.6}=4.0\\times10^{2}\\,\\mathrm{pc}$．X は太陽と中心の間にあるので $r=8000-400=\\textbf{7.6 kpc}$．\n・巨星：$m-M_V=13.0$ より $d=10^{3.6}=4.0\\times10^{3}\\,\\mathrm{pc}$，$r=8000-4000=\\textbf{4.0 kpc}$．\n仮定する絶対等級が5等違うと，距離は10倍違う．\n\n\\textbf{(3)} 固有運動による（太陽に対する）速さは $4.74\\times\\mu\\times d$（$\\mu$ は $''/\\text{年}$，$d$ は pc）．X は C と太陽を結ぶ線上にあるので，この方向は太陽の公転の向きと平行であり，銀河中心に対する回転方向の速さは $v_\\odot$ を足したものになる．視線方向の $40\\,\\mathrm{km/s}$ は C へ向かう（動径方向の）速さである．\n・主系列星：$4.74\\times0.020\\times400=37.9\\,\\mathrm{km/s}$，回転方向 $220+37.9=258\\,\\mathrm{km/s}$，\n\\[ v=\\sqrt{258^2+40^2}\\approx\\boldsymbol{2.6\\times10^{2}\\,\\mathrm{km/s}},\\qquad v_\\mathrm{e}=220\\sqrt{\\frac{2\\times8.0}{7.6}}=220\\sqrt{2.1}\\approx\\boldsymbol{3.2\\times10^{2}\\,\\mathrm{km/s}}. \\]\n・巨星：$4.74\\times0.020\\times4000=379\\,\\mathrm{km/s}$，回転方向 $220+379=599\\,\\mathrm{km/s}$，\n\\[ v=\\sqrt{599^2+40^2}\\approx\\boldsymbol{6.0\\times10^{2}\\,\\mathrm{km/s}},\\qquad v_\\mathrm{e}=220\\sqrt{\\frac{2\\times8.0}{4.0}}=\\boldsymbol{4.4\\times10^{2}\\,\\mathrm{km/s}}. \\]\n距離が10倍になると，固有運動から求める速さも10倍になることに注意する．\n\n\\textbf{(4)} 巨星と仮定すると $v>v_\\mathrm{e}$ で全エネルギーが正になり，X は銀河系から飛び去る軌道にあることになる．そのような星が銀河円盤の中にたまたま見つかるとは考えにくい．主系列星と仮定すると $v<v_\\mathrm{e}$ で束縛されており，しかも $V(7.6\\,\\mathrm{kpc})=220\\sqrt{8.0/7.6}\\approx2.3\\times10^{2}\\,\\mathrm{km/s}$ に近い速さで回っているので，円盤の星として自然である．よって X は\\textbf{主系列星}と考えられる．光度の仮定 → 距離 → 速さ → 束縛されているか，という連鎖で，見かけの明るさだけでは決まらない星の種類を力学から判別できる．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "星の絶対等級の仮定を変えると距離指数から求める距離が変わり，固有運動から求める視線に垂直な速さも距離に比例して変わる。銀河中心に質量が集中したモデルの脱出速度（円運動の速さの√2倍）と比べ，束縛されない速さになる仮定を退けることで，星が主系列星か巨星かを力学的に判別できる。"
+ },
+ "concepts": [
+  "cosmology",
+  "stellar-evolution",
+  "stellar-properties"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "距離指数",
+  "固有運動",
+  "脱出速度",
+  "銀河回転",
+  "主系列星と巨星"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

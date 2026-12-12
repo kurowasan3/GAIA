@@ -1,0 +1,127 @@
+{
+ "id": "ATM-JWX-025",
+ "schema": "gaia.problem/1",
+ "field": "ATM",
+ "unit": "ATM-05",
+ "topic": "台風の回転の風と移動速度の合成",
+ "course": "地学",
+ "level": 1,
+ "minutes": 8,
+ "format": [
+  "calc",
+  "figure"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "北半球で，台風が北へ $15\\,\\mathrm{m/s}$ の速さで進んでいる．台風の中心から同じ距離にある図の4地点 N・E・S・W（それぞれ中心の北・東・南・西）では，台風が止まっていれば，中心のまわりを反時計回りに円に沿って $35\\,\\mathrm{m/s}$ の風が吹くとする．実際の地上の風は，この回転の風に台風の移動の速度を（向きを考えて）足し合わせたものとみなす．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "地点 E と地点 W の風速をそれぞれ求めよ．"
+     },
+     {
+      "id": "2",
+      "tex": "地点 N の風速を有効数字2桁で求めよ．また，地点 N の風向を16方位で答えよ（風向は風が吹いてくる方位）．"
+     },
+     {
+      "id": "3",
+      "tex": "この台風が北へ進む速さが $25\\,\\mathrm{m/s}$ になった（回転の風速は変わらない）とき，地点 E の風速は地点 W の風速の何倍か．有効数字2桁で答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：台風の回転の風と移動速度の合成",
+   "caption": ""
+  },
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "解答図：台風の回転の風と移動速度の合成",
+   "caption": "解答図"
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "E：$50\\,\\mathrm{m/s}$，W：$20\\,\\mathrm{m/s}$"
+   },
+   {
+    "id": "2",
+    "tex": "$38\\,\\mathrm{m/s}$，東南東"
+   },
+   {
+    "id": "3",
+    "tex": "$6.0$ 倍"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig"
+    },
+    {
+     "type": "text",
+     "tex": "\\textbf{考え方}　反時計回りの風の向きを各地点で決め，移動速度（北向き $15\\,\\mathrm{m/s}$）をベクトルとして足す．\n\n(1) 反時計回りなので，中心の東の E では風は北向き，西の W では南向きに吹く．移動の向き（北）と同じ向きの E では足し算，逆向きの W では引き算になり，E：$35+15=\\boldsymbol{50}\\,\\mathrm{m/s}$，W：$35-15=\\boldsymbol{20}\\,\\mathrm{m/s}$．進行方向の右側（東側）で風が強くなる．\n\n(2) 中心の北の N では回転の風は西向き $35\\,\\mathrm{m/s}$．これに北向き $15\\,\\mathrm{m/s}$ が直角に加わるので\n\\[ \\sqrt{35^2+15^2}=\\sqrt{1450}\\fallingdotseq\\boldsymbol{38}\\,\\mathrm{m/s} \\]\n風は西から北へ $\\tan^{-1}(15/35)\\fallingdotseq23^\\circ$ かたむいた向き（西北西）へ吹くので，吹いてくる方位は反対の\\textbf{東南東}．\n\n(3) E：$35+25=60\\,\\mathrm{m/s}$，W：$35-25=10\\,\\mathrm{m/s}$ で $60\\div10=\\boldsymbol{6.0}$ 倍．速く進む台風ほど右側と左側の風速の差が大きくなる．偏西風に乗って北東へ速く進む台風で，進路の右側が特に危険になるのはこのためである（実際の地上の風は摩擦で中心へ向かってややふきこむ）．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "台風の地上の風は，中心のまわりの反時計回りの風と台風の移動速度のベクトル和で表せる。進行方向の右側では同じ向きで足し合わさって強く，左側では打ち消されて弱く，前後では直角に合成されるので風速と風向が変わり，移動が速いほど左右の差が大きい。"
+ },
+ "concepts": [
+  "japan-weather",
+  "weather-systems"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "台風",
+  "危険半円",
+  "ベクトルの合成",
+  "風向",
+  "風速"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

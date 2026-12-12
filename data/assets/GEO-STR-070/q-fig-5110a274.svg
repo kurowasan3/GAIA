@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430">
+<defs>
+<pattern id="q-sand" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="currentColor"/><circle cx="8" cy="8" r="1" fill="currentColor"/></pattern>
+<pattern id="q-mud" width="16" height="8" patternUnits="userSpaceOnUse"><line x1="2" y1="4" x2="10" y2="4" stroke="currentColor" stroke-width="1"/></pattern>
+<pattern id="q-lime" width="24" height="12" patternUnits="userSpaceOnUse"><path d="M0 0H24M0 12H24M6 0V6M18 6V12" stroke="currentColor" stroke-width="0.8" fill="none"/><line x1="0" y1="6" x2="24" y2="6" stroke="currentColor" stroke-width="0.8"/></pattern>
+</defs>
+<polygon points="60,40 420.0,40 392.4,200 60,200" fill="url(#q-sand)"/>
+<polygon points="420.0,40 620,40 620,280 378.6,280" fill="url(#q-mud)"/>
+<polygon points="60,200 200,200 200,330 60,330" fill="url(#q-sand)"/>
+<polygon points="200,200 310,200 310,330 200,330" fill="url(#q-mud)"/>
+<polygon points="310,200 392.4,200 370.0,330 310,330" fill="url(#q-lime)" opacity="0.7"/>
+<polygon points="378.6,280 620,280 620,330 370.0,330" fill="url(#q-lime)" opacity="0.7"/>
+<line x1="200" y1="204" x2="200" y2="330" stroke="currentColor" stroke-dasharray="2 5" stroke-width="1.5"/>
+<line x1="310" y1="204" x2="310" y2="330" stroke="currentColor" stroke-dasharray="2 5" stroke-width="1.5"/>
+<path d="M60.0,200.0 L64.0,202.6 L67.9,202.6 L71.9,200.1 L75.8,197.5 L79.8,197.3 L83.7,199.8 L87.7,202.5 L91.7,202.7 L95.6,200.3 L99.6,197.6 L103.5,197.2 L107.5,199.6 L111.4,202.4 L115.4,202.8 L119.4,200.5 L123.3,197.7 L127.3,197.2 L131.2,199.4 L135.2,202.2 L139.1,202.9 L143.1,200.7 L147.1,197.8 L151.0,197.1 L155.0,199.2 L158.9,202.1 L162.9,202.9 L166.8,200.9 L170.8,198.0 L174.8,197.1 L178.7,199.0 L182.7,201.9 L186.6,203.0 L190.6,201.1 L194.5,198.1 L198.5,197.0 L202.5,198.8 L206.4,201.8 L210.4,203.0 L214.3,201.3 L218.3,198.3 L222.2,197.0 L226.2,198.6 L230.2,201.6 L234.1,203.0 L238.1,201.4 L242.0,198.5 L246.0,197.0 L250.0,198.5 L253.9,201.4 L257.9,203.0 L261.8,201.6 L265.8,198.7 L269.7,197.0 L273.7,198.3 L277.7,201.3 L281.6,203.0 L285.6,201.8 L289.5,198.8 L293.5,197.0 L297.4,198.1 L301.4,201.1 L305.4,203.0 L309.3,201.9 L313.3,199.0 L317.2,197.1 L321.2,198.0 L325.1,200.9 L329.1,202.9 L333.1,202.1 L337.0,199.2 L341.0,197.1 L344.9,197.8 L348.9,200.7 L352.8,202.9 L356.8,202.2 L360.8,199.4 L364.7,197.2 L368.7,197.7 L372.6,200.5 L376.6,202.8 L380.5,202.4 L384.5,199.6 L388.5,197.2 L392.4,197.6" fill="none" stroke="currentColor" stroke-width="2.5"/>
+<ellipse cx="68.0" cy="191" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="81.0" cy="191" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="94.0" cy="191" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="107.0" cy="191" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="120.0" cy="191" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="133.0" cy="191" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="146.0" cy="191" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="159.0" cy="191" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="172.0" cy="191" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="185.0" cy="191" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="198.0" cy="191" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="211.0" cy="191" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="224.0" cy="191" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="237.0" cy="191" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="250.0" cy="191" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="263.0" cy="191" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="276.0" cy="191" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="289.0" cy="191" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="302.0" cy="191" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="315.0" cy="191" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="328.0" cy="191" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="341.0" cy="191" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="354.0" cy="191" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="367.0" cy="191" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="380.0" cy="191" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<path d="M378.6,280.0 L382.6,282.6 L386.5,282.6 L390.5,280.1 L394.4,277.5 L398.4,277.3 L402.4,279.8 L406.3,282.5 L410.3,282.7 L414.2,280.3 L418.2,277.6 L422.1,277.2 L426.1,279.6 L430.1,282.4 L434.0,282.8 L438.0,280.5 L441.9,277.7 L445.9,277.2 L449.8,279.4 L453.8,282.2 L457.8,282.9 L461.7,280.7 L465.7,277.8 L469.6,277.1 L473.6,279.2 L477.5,282.1 L481.5,282.9 L485.5,280.9 L489.4,278.0 L493.4,277.1 L497.3,279.0 L501.3,281.9 L505.2,283.0 L509.2,281.1 L513.2,278.1 L517.1,277.0 L521.1,278.8 L525.0,281.8 L529.0,283.0 L532.9,281.3 L536.9,278.3 L540.9,277.0 L544.8,278.6 L548.8,281.6 L552.7,283.0 L556.7,281.5 L560.6,278.5 L564.6,277.0 L568.6,278.5 L572.5,281.4 L576.5,283.0 L580.4,281.6 L584.4,278.7 L588.3,277.0 L592.3,278.3 L596.3,281.2 L600.2,283.0 L604.2,281.8 L608.1,278.8 L612.1,277.0 L616.0,278.1 L620.0,281.1" fill="none" stroke="currentColor" stroke-width="2.5"/>
+<ellipse cx="386.6" cy="271" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="399.6" cy="271" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="412.6" cy="271" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="425.6" cy="271" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="438.6" cy="271" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="451.6" cy="271" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="464.6" cy="271" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="477.6" cy="271" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="490.6" cy="271" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="503.6" cy="271" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="516.6" cy="271" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="529.6" cy="271" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="542.6" cy="271" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="555.6" cy="271" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="568.6" cy="271" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="581.6" cy="271" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="594.6" cy="271" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="607.6" cy="271" rx="4" ry="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="60.0" y="157" width="339.3" height="6" fill="currentColor" fill-opacity="0.35" stroke="currentColor" stroke-width="1"/>
+<text x="52" y="165" text-anchor="end" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">t1</text>
+<rect x="60.0" y="97" width="349.7" height="6" fill="currentColor" fill-opacity="0.35" stroke="currentColor" stroke-width="1"/>
+<text x="52" y="105" text-anchor="end" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">t2</text>
+<rect x="385.5" y="237" width="234.5" height="6" fill="currentColor" fill-opacity="0.35" stroke="currentColor" stroke-width="1"/>
+<text x="628" y="245" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">t1</text>
+<rect x="395.9" y="177" width="224.1" height="6" fill="currentColor" fill-opacity="0.35" stroke="currentColor" stroke-width="1"/>
+<text x="628" y="185" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">t2</text>
+<line x1="420.0" y1="40" x2="370.0" y2="330" stroke="#c0392b" stroke-width="3"/>
+<text x="426.0" y="32" font-size="16" font-weight="bold" font-family="Noto Sans CJK JP, sans-serif" fill="#c0392b">F</text>
+<rect x="60" y="40" width="560" height="290" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="52" y="205" text-anchor="end" font-size="15" font-weight="bold" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">U</text>
+<text x="628" y="285" font-size="15" font-weight="bold" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">U</text>
+<rect x="206" y="120" width="28" height="22" rx="3" fill="white" stroke="currentColor" stroke-width="1"/>
+<text x="220" y="136" text-anchor="middle" font-size="16" font-weight="bold" font-family="Noto Sans CJK JP, sans-serif" fill="black">A</text>
+<rect x="506" y="120" width="28" height="22" rx="3" fill="white" stroke="currentColor" stroke-width="1"/>
+<text x="520" y="136" text-anchor="middle" font-size="16" font-weight="bold" font-family="Noto Sans CJK JP, sans-serif" fill="black">B</text>
+<rect x="116" y="260" width="28" height="22" rx="3" fill="white" stroke="currentColor" stroke-width="1"/>
+<text x="130" y="276" text-anchor="middle" font-size="16" font-weight="bold" font-family="Noto Sans CJK JP, sans-serif" fill="black">C</text>
+<rect x="241" y="260" width="28" height="22" rx="3" fill="white" stroke="currentColor" stroke-width="1"/>
+<text x="255" y="276" text-anchor="middle" font-size="16" font-weight="bold" font-family="Noto Sans CJK JP, sans-serif" fill="black">D</text>
+<rect x="326" y="260" width="28" height="22" rx="3" fill="white" stroke="currentColor" stroke-width="1"/>
+<text x="340" y="276" text-anchor="middle" font-size="16" font-weight="bold" font-family="Noto Sans CJK JP, sans-serif" fill="black">E</text>
+<rect x="506" y="300" width="28" height="22" rx="3" fill="white" stroke="currentColor" stroke-width="1"/>
+<text x="520" y="316" text-anchor="middle" font-size="16" font-weight="bold" font-family="Noto Sans CJK JP, sans-serif" fill="black">E</text>
+<line x1="660" y1="330" x2="660" y2="280" stroke="currentColor" stroke-width="2"/>
+<text x="666" y="310.0" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">5 m</text>
+<text x="60" y="354" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">西</text>
+<text x="620" y="354" text-anchor="end" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">東</text>
+<rect x="100" y="380" width="30" height="18" fill="url(#q-sand)" stroke="currentColor"/>
+<text x="138" y="394" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">砂岩</text>
+<rect x="230" y="380" width="30" height="18" fill="url(#q-mud)" stroke="currentColor"/>
+<text x="268" y="394" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">泥岩</text>
+<rect x="360" y="380" width="30" height="18" fill="url(#q-lime)" stroke="currentColor"/>
+<text x="398" y="394" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">石灰岩</text>
+<rect x="490" y="386" width="30" height="6" fill="currentColor" fill-opacity="0.35" stroke="currentColor"/>
+<text x="528" y="394" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">凝灰岩</text>
+</svg>

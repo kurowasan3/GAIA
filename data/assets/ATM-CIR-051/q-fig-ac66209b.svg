@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<path d="M90 40V330" stroke="currentColor" stroke-width="1.5"/>
+<path d="M85 330.0H90" stroke="currentColor"/>
+<text x="81" y="335.0" text-anchor="end" fill="currentColor" font-size="13">-1000</text>
+<path d="M90 330.0H590" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<path d="M85 297.8H90" stroke="currentColor"/>
+<text x="81" y="302.8" text-anchor="end" fill="currentColor" font-size="13">-800</text>
+<path d="M90 297.8H590" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<path d="M85 265.6H90" stroke="currentColor"/>
+<text x="81" y="270.6" text-anchor="end" fill="currentColor" font-size="13">-600</text>
+<path d="M90 265.6H590" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<path d="M85 233.3H90" stroke="currentColor"/>
+<text x="81" y="238.3" text-anchor="end" fill="currentColor" font-size="13">-400</text>
+<path d="M90 233.3H590" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<path d="M85 201.1H90" stroke="currentColor"/>
+<text x="81" y="206.1" text-anchor="end" fill="currentColor" font-size="13">-200</text>
+<path d="M90 201.1H590" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<path d="M85 168.9H90" stroke="currentColor"/>
+<text x="81" y="173.9" text-anchor="end" fill="currentColor" font-size="13">0</text>
+<path d="M85 136.7H90" stroke="currentColor"/>
+<text x="81" y="141.7" text-anchor="end" fill="currentColor" font-size="13">200</text>
+<path d="M90 136.7H590" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<path d="M85 104.4H90" stroke="currentColor"/>
+<text x="81" y="109.4" text-anchor="end" fill="currentColor" font-size="13">400</text>
+<path d="M90 104.4H590" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<path d="M85 72.2H90" stroke="currentColor"/>
+<text x="81" y="77.2" text-anchor="end" fill="currentColor" font-size="13">600</text>
+<path d="M90 72.2H590" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<path d="M85 40.0H90" stroke="currentColor"/>
+<text x="81" y="45.0" text-anchor="end" fill="currentColor" font-size="13">800</text>
+<path d="M90 40.0H590" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<path d="M90 168.9H590" stroke="currentColor" stroke-width="1.5"/>
+<rect x="95.0" y="168.9" width="45.6" height="141.8" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="1.2"/>
+<text x="117.8" y="327.7" text-anchor="middle" fill="#1f5fbf" font-size="13">-880</text>
+<rect x="150.6" y="88.3" width="45.6" height="80.6" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="1.2"/>
+<text x="173.3" y="82.3" text-anchor="middle" fill="#1f5fbf" font-size="13">500</text>
+<rect x="206.1" y="56.1" width="45.6" height="112.8" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="1.2"/>
+<text x="228.9" y="50.1" text-anchor="middle" fill="#1f5fbf" font-size="13">700</text>
+<rect x="261.7" y="120.6" width="45.6" height="48.3" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="1.2"/>
+<text x="284.4" y="114.6" text-anchor="middle" fill="#1f5fbf" font-size="13">300</text>
+<rect x="317.2" y="168.9" width="45.6" height="40.3" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="1.2"/>
+<text x="340.0" y="226.2" text-anchor="middle" fill="#1f5fbf" font-size="13">-250</text>
+<rect x="372.8" y="168.9" width="45.6" height="56.4" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="1.2"/>
+<text x="395.6" y="242.3" text-anchor="middle" fill="#1f5fbf" font-size="13">-350</text>
+<rect x="428.3" y="168.9" width="45.6" height="32.2" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="1.2"/>
+<text x="451.1" y="218.1" text-anchor="middle" fill="#1f5fbf" font-size="13">-200</text>
+<rect x="483.9" y="168.9" width="45.6" height="12.9" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="1.2"/>
+<text x="506.7" y="198.8" text-anchor="middle" fill="#1f5fbf" font-size="13">-80</text>
+<rect x="539.4" y="168.9" width="45.6" height="4.8" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="1.2"/>
+<text x="562.2" y="190.7" text-anchor="middle" fill="#1f5fbf" font-size="13">-30</text>
+<path d="M90.0 168.9v5" stroke="currentColor"/>
+<text x="90.0" y="352" text-anchor="middle" fill="currentColor" font-size="13">0°</text>
+<path d="M145.6 168.9v5" stroke="currentColor"/>
+<text x="145.6" y="352" text-anchor="middle" fill="currentColor" font-size="13">10°</text>
+<path d="M201.1 168.9v5" stroke="currentColor"/>
+<text x="201.1" y="352" text-anchor="middle" fill="currentColor" font-size="13">20°</text>
+<path d="M256.7 168.9v5" stroke="currentColor"/>
+<text x="256.7" y="352" text-anchor="middle" fill="currentColor" font-size="13">30°</text>
+<path d="M312.2 168.9v5" stroke="currentColor"/>
+<text x="312.2" y="352" text-anchor="middle" fill="currentColor" font-size="13">40°</text>
+<path d="M367.8 168.9v5" stroke="currentColor"/>
+<text x="367.8" y="352" text-anchor="middle" fill="currentColor" font-size="13">50°</text>
+<path d="M423.3 168.9v5" stroke="currentColor"/>
+<text x="423.3" y="352" text-anchor="middle" fill="currentColor" font-size="13">60°</text>
+<path d="M478.9 168.9v5" stroke="currentColor"/>
+<text x="478.9" y="352" text-anchor="middle" fill="currentColor" font-size="13">70°</text>
+<path d="M534.4 168.9v5" stroke="currentColor"/>
+<text x="534.4" y="352" text-anchor="middle" fill="currentColor" font-size="13">80°</text>
+<path d="M590.0 168.9v5" stroke="currentColor"/>
+<text x="590.0" y="352" text-anchor="middle" fill="currentColor" font-size="13">90°</text>
+<text x="590" y="374" text-anchor="end" fill="currentColor">緯度（北緯）</text>
+<text x="96" y="24" fill="currentColor">蒸発量 − 降水量（E − P）〔mm/年〕</text>
+</svg>

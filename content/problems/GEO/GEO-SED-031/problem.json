@@ -41,7 +41,17 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "解答図：粒径による沈降のしかたの違い",
+   "caption": "解答図"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -67,6 +77,10 @@
    "id": "main",
    "kind": "main",
    "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig"
+    },
     {
      "type": "text",
      "tex": "\\textbf{(1)} $1.0\\times10^{4}d^{2}=70d^{1/2}$ より $d^{3/2}=7.0\\times10^{-3}$，$d=(7.0\\times10^{-3})^{2/3}=3.66\\times10^{-2}\\ \\mathrm{cm}$，すなわち $\\boldsymbol{0.37\\ \\mathrm{mm}}$（砂の大きさ）。\n\\textbf{(2)} 泥（$d=0.0040$）：ストークスでは $v=1.0\\times10^{4}\\times(0.0040)^{2}=0.16\\ \\mathrm{cm/s}$，100 cm に $625\\ \\mathrm{s}=10.4$ 分。ニュートンでは $v=70\\times0.063=4.4\\ \\mathrm{cm/s}$，約 23 秒。実測 10.5 分は\\textbf{ストークス}に近い。\n礫（$d=0.60$）：ニュートンでは $v=70\\times0.775=54\\ \\mathrm{cm/s}$，100 cm に 1.85 秒。ストークスでは $3600\\ \\mathrm{cm/s}$ となり 0.03 秒。実測 1.9 秒は\\textbf{ニュートン}に近い。\n\\textbf{(3)} ストークスは $v\\propto d^{2}$ なので $10^{2}=\\boldsymbol{100}$ \\textbf{倍}，ニュートンは $v\\propto\\sqrt{d}$ なので $\\sqrt{10}=\\boldsymbol{3.2}$ \\textbf{倍}。細かい粒子ほど粒径の差が沈降速度に大きく効く。\n\\textbf{(4)} 粗い粒子ほど速く沈むので，先に礫・砂が，あとから泥がたまる。1枚の地層の中で\\textbf{下ほど粗く上ほど細かい}構造を\\textbf{級化層理}という。混濁流による地層（タービダイト）に典型的で，地層の上下（逆転の有無）の判定にも使える。\n解答図は両対数グラフに2つの式と実測値を描いたもの。2本の線が交わる砂の大きさ付近では，実測値はどちらの式からもずれる。\\hfill$\\square$"

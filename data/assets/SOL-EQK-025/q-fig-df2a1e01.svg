@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 358" width="720" height="358" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<line x1="7.5" y1="60" x2="670.0" y2="60" stroke="currentColor" stroke-width="2.5"/>
+<text x="668.0" y="50.0" font-size="14" text-anchor="end" fill="currentColor" >地表</text>
+<text x="7.5" y="26.0" font-size="14" text-anchor="start" fill="currentColor" >西</text>
+<text x="670.0" y="26.0" font-size="14" text-anchor="end" fill="currentColor" >東</text>
+<line x1="160.2" y1="60.0" x2="607.5" y2="318.3" stroke="currentColor" stroke-width="3"/>
+<text x="603.5" y="338.3" font-size="14" text-anchor="end" fill="currentColor" >断層面</text>
+<line x1="545.1" y1="268.3" x2="506.9" y2="246.3" stroke="#c0392b" stroke-width="2"/><path d="M506.9,246.3 L516.9,247.1 L512.6,254.6 Z" fill="#c0392b"/>
+<line x1="494.9" y1="267.1" x2="533.1" y2="289.1" stroke="#c0392b" stroke-width="2"/><path d="M533.1,289.1 L523.1,288.4 L527.4,280.9 Z" fill="#c0392b"/>
+<text x="537.0" y="242.3" font-size="13" text-anchor="middle" fill="#c0392b">上盤</text>
+<text x="503.0" y="305.2" font-size="13" text-anchor="middle" fill="#c0392b">下盤</text>
+<path d="M420.0,199.0 L422.6,206.4 L430.5,206.6 L424.3,211.4 L426.5,218.9 L420.0,214.5 L413.5,218.9 L415.7,211.4 L409.5,206.6 L417.4,206.4 Z" fill="currentColor"/><text x="406.0" y="215.0" font-size="14" text-anchor="end" fill="currentColor" >震源</text>
+<line x1="420.0" y1="60" x2="420.0" y2="210.0" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="426.0" y="140.0" font-size="13" text-anchor="start" fill="currentColor" >120 km</text>
+<path d="M45.0,58.0 L37.0,44.0 L53.0,44.0 Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="45.0" y="39.0" font-size="15" text-anchor="middle" fill="currentColor" font-weight="bold">A</text>
+<path d="M420.0,58.0 L412.0,44.0 L428.0,44.0 Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="420.0" y="39.0" font-size="15" text-anchor="middle" fill="currentColor" font-weight="bold">B</text>
+<path d="M607.5,58.0 L599.5,44.0 L615.5,44.0 Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="607.5" y="39.0" font-size="15" text-anchor="middle" fill="currentColor" font-weight="bold">C</text>
+<line x1="45.0" y1="78" x2="420.0" y2="78" stroke="currentColor" opacity="0.5"/>
+<line x1="45.0" y1="74" x2="45.0" y2="82" stroke="currentColor" opacity="0.5"/><line x1="420.0" y1="74" x2="420.0" y2="82" stroke="currentColor" opacity="0.5"/>
+<text x="107.5" y="94.0" font-size="13" text-anchor="middle" fill="currentColor" >300 km</text>
+<line x1="420.0" y1="78" x2="607.5" y2="78" stroke="currentColor" opacity="0.5"/>
+<line x1="420.0" y1="74" x2="420.0" y2="82" stroke="currentColor" opacity="0.5"/><line x1="607.5" y1="74" x2="607.5" y2="82" stroke="currentColor" opacity="0.5"/>
+<text x="513.8" y="94.0" font-size="13" text-anchor="middle" fill="currentColor" >150 km</text>
+<line x1="420.0" y1="210.0" x2="490.0" y2="210.0" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<path d="M466.0,210.0 A46,46 0 0 1 459.8,233.0" fill="none" stroke="currentColor"/>
+<text x="472.0" y="226.0" font-size="13" text-anchor="start" fill="currentColor" >30°</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 450" width="760" height="450" font-family="Noto Sans CJK JP, sans-serif">
+<line x1="100" y1="380.0" x2="700" y2="380.0" stroke="currentColor" stroke-width="0.6" opacity="0.25"/>
+<text x="92" y="385.0" font-size="14" text-anchor="end" fill="currentColor">8600</text>
+<line x1="100" y1="326.7" x2="700" y2="326.7" stroke="currentColor" stroke-width="0.6" opacity="0.25"/>
+<text x="92" y="331.7" font-size="14" text-anchor="end" fill="currentColor">8800</text>
+<line x1="100" y1="273.3" x2="700" y2="273.3" stroke="currentColor" stroke-width="0.6" opacity="0.25"/>
+<text x="92" y="278.3" font-size="14" text-anchor="end" fill="currentColor">9000</text>
+<line x1="100" y1="220.0" x2="700" y2="220.0" stroke="currentColor" stroke-width="0.6" opacity="0.25"/>
+<text x="92" y="225.0" font-size="14" text-anchor="end" fill="currentColor">9200</text>
+<line x1="100" y1="166.7" x2="700" y2="166.7" stroke="currentColor" stroke-width="0.6" opacity="0.25"/>
+<text x="92" y="171.7" font-size="14" text-anchor="end" fill="currentColor">9400</text>
+<line x1="100" y1="113.3" x2="700" y2="113.3" stroke="currentColor" stroke-width="0.6" opacity="0.25"/>
+<text x="92" y="118.3" font-size="14" text-anchor="end" fill="currentColor">9600</text>
+<line x1="100" y1="60.0" x2="700" y2="60.0" stroke="currentColor" stroke-width="0.6" opacity="0.25"/>
+<text x="92" y="65.0" font-size="14" text-anchor="end" fill="currentColor">9800</text>
+<line x1="100.0" y1="60" x2="100.0" y2="380" stroke="currentColor" stroke-width="0.6" opacity="0.25"/>
+<text x="100.0" y="402" font-size="14" text-anchor="middle" fill="currentColor">0</text>
+<line x1="166.7" y1="60" x2="166.7" y2="380" stroke="currentColor" stroke-width="0.6" opacity="0.25"/>
+<text x="166.7" y="402" font-size="14" text-anchor="middle" fill="currentColor">10</text>
+<line x1="233.3" y1="60" x2="233.3" y2="380" stroke="currentColor" stroke-width="0.6" opacity="0.25"/>
+<text x="233.3" y="402" font-size="14" text-anchor="middle" fill="currentColor">20</text>
+<line x1="300.0" y1="60" x2="300.0" y2="380" stroke="currentColor" stroke-width="0.6" opacity="0.25"/>
+<text x="300.0" y="402" font-size="14" text-anchor="middle" fill="currentColor">30</text>
+<line x1="366.7" y1="60" x2="366.7" y2="380" stroke="currentColor" stroke-width="0.6" opacity="0.25"/>
+<text x="366.7" y="402" font-size="14" text-anchor="middle" fill="currentColor">40</text>
+<line x1="433.3" y1="60" x2="433.3" y2="380" stroke="currentColor" stroke-width="0.6" opacity="0.25"/>
+<text x="433.3" y="402" font-size="14" text-anchor="middle" fill="currentColor">50</text>
+<line x1="500.0" y1="60" x2="500.0" y2="380" stroke="currentColor" stroke-width="0.6" opacity="0.25"/>
+<text x="500.0" y="402" font-size="14" text-anchor="middle" fill="currentColor">60</text>
+<line x1="566.7" y1="60" x2="566.7" y2="380" stroke="currentColor" stroke-width="0.6" opacity="0.25"/>
+<text x="566.7" y="402" font-size="14" text-anchor="middle" fill="currentColor">70</text>
+<line x1="633.3" y1="60" x2="633.3" y2="380" stroke="currentColor" stroke-width="0.6" opacity="0.25"/>
+<text x="633.3" y="402" font-size="14" text-anchor="middle" fill="currentColor">80</text>
+<line x1="700.0" y1="60" x2="700.0" y2="380" stroke="currentColor" stroke-width="0.6" opacity="0.25"/>
+<text x="700.0" y="402" font-size="14" text-anchor="middle" fill="currentColor">90</text>
+<rect x="100" y="60" width="600" height="320" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<polyline points="100.0,87.0 103.3,87.0 106.7,87.1 110.0,87.1 113.3,87.1 116.7,87.2 120.0,87.2 123.3,87.3 126.7,87.3 130.0,87.4 133.3,87.4 136.7,87.5 140.0,87.6 143.3,87.7 146.7,87.8 150.0,87.8 153.3,87.9 156.7,88.1 160.0,88.2 163.3,88.3 166.7,88.5 170.0,88.6 173.3,88.8 176.7,89.0 180.0,89.2 183.3,89.4 186.7,89.6 190.0,89.8 193.3,90.1 196.7,90.4 200.0,90.7 203.3,91.1 206.7,91.5 210.0,91.9 213.3,92.3 216.7,92.8 220.0,93.3 223.3,93.9 226.7,94.5 230.0,95.1 233.3,95.9 236.7,96.6 240.0,97.5 243.3,98.3 246.7,99.3 250.0,100.4 253.3,101.5 256.7,102.7 260.0,104.0 263.3,105.4 266.7,106.9 270.0,108.5 273.3,110.2 276.7,112.1 280.0,114.1 283.3,116.2 286.7,118.5 290.0,120.9 293.3,123.4 296.7,126.1 300.0,129.0 303.3,132.1 306.7,135.3 310.0,138.7 313.3,142.3 316.7,146.1 320.0,150.0 323.3,154.1 326.7,158.4 330.0,162.8 333.3,167.5 336.7,172.2 340.0,177.1 343.3,182.2 346.7,187.3 350.0,192.6 353.3,198.0 356.7,203.4 360.0,208.9 363.3,214.4 366.7,220.0 370.0,225.6 373.3,231.1 376.7,236.6 380.0,242.0 383.3,247.4 386.7,252.7 390.0,257.8 393.3,262.9 396.7,267.8 400.0,272.5 403.3,277.2 406.7,281.6 410.0,285.9 413.3,290.0 416.7,293.9 420.0,297.7 423.3,301.3 426.7,304.7 430.0,307.9 433.3,311.0 436.7,313.9 440.0,316.6 443.3,319.1 446.7,321.5 450.0,323.8 453.3,325.9 456.7,327.9 460.0,329.8 463.3,331.5 466.7,333.1 470.0,334.6 473.3,336.0 476.7,337.3 480.0,338.5 483.3,339.6 486.7,340.7 490.0,341.7 493.3,342.5 496.7,343.4 500.0,344.1 503.3,344.9 506.7,345.5 510.0,346.1 513.3,346.7 516.7,347.2 520.0,347.7 523.3,348.1 526.7,348.5 530.0,348.9 533.3,349.3 536.7,349.6 540.0,349.9 543.3,350.2 546.7,350.4 550.0,350.6 553.3,350.8 556.7,351.0 560.0,351.2 563.3,351.4 566.7,351.5 570.0,351.7 573.3,351.8 576.7,351.9 580.0,352.1 583.3,352.2 586.7,352.2 590.0,352.3 593.3,352.4 596.7,352.5 600.0,352.6 603.3,352.6 606.7,352.7 610.0,352.7 613.3,352.8 616.7,352.8 620.0,352.9 623.3,352.9 626.7,352.9 630.0,353.0 633.3,353.0 636.7,353.0 640.0,353.0 643.3,353.1 646.7,353.1 650.0,353.1 653.3,353.1 656.7,353.1 660.0,353.2 663.3,353.2 666.7,353.2 670.0,353.2 673.3,353.2 676.7,353.2 680.0,353.2 683.3,353.2 686.7,353.2 690.0,353.3 693.3,353.3 696.7,353.3 700.0,353.3" fill="none" stroke="#1f5fbf" stroke-width="2.5"/>
+<text x="400" y="432" font-size="15" text-anchor="middle" fill="currentColor">緯度（°N）　赤道 → 北極</text>
+<text x="30" y="220" font-size="15" text-anchor="middle" fill="currentColor" transform="rotate(-90 30 220)">300 hPa 面の高さ（m）</text>
+<text x="400" y="40" font-size="15" text-anchor="middle" fill="currentColor">ある経線に沿った 300 hPa 面の高さ（月平均）</text>
+</svg>

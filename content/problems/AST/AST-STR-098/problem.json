@@ -1,0 +1,136 @@
+{
+ "id": "AST-STR-098",
+ "schema": "gaia.problem/1",
+ "field": "AST",
+ "unit": "AST-05",
+ "topic": "HR図上の位置から恒星の半径を比べる",
+ "course": "地学",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，横軸に表面温度（対数目盛り），縦軸に絶対等級をとった HR 図に，太陽と5つの恒星 A〜E の位置を示したものである。恒星の光度 $L$ は半径 $R$ と表面温度 $T$ を用いて $L\\propto R^2T^4$ と表され，絶対等級が5等小さいと光度は100倍になる。この問題では，太陽の表面温度を $6000\\,\\mathrm{K}$，絶対等級を $+5$ 等とする。"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "A〜E を，主系列星，巨星（超巨星を含む），白色矮星に分類せよ。"
+     },
+     {
+      "id": "2",
+      "tex": "B と D は絶対等級が等しい。どちらの半径が大きいか。また，その半径はもう一方の何倍か。"
+     },
+     {
+      "id": "3",
+      "tex": "A と C の半径は，それぞれ太陽の半径の何倍か。有効数字2桁で答えよ。"
+     },
+     {
+      "id": "4",
+      "tex": "A〜E を半径の大きいものから順に並べよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：HR図上の位置から恒星の半径を比べる",
+   "caption": ""
+  },
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "解答図：HR図上の位置から恒星の半径を比べる",
+   "caption": "解答図"
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "主系列星：D，E　巨星：B，C　白色矮星：A"
+   },
+   {
+    "id": "2",
+    "tex": "B，$64$ 倍"
+   },
+   {
+    "id": "3",
+    "tex": "A：$0.025$ 倍，C：$10$ 倍"
+   },
+   {
+    "id": "4",
+    "tex": "B→C→D→E→A"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig"
+    },
+    {
+     "type": "text",
+     "tex": "\\textbf{考え方} $L\\propto R^2T^4$ より $R\\propto \\dfrac{\\sqrt{L}}{T^2}$．太陽を基準にして，絶対等級の差から光度比，温度比から $T^2$ の比を出す．\n\\textbf{(1)} 左上から右下へ並ぶ帯（太陽を含む）にあるのが主系列星で D（高温で明るい）と E（低温で暗い）．低温なのに明るい右上の B，C は巨星（B は超巨星），高温なのに暗い左下の A は白色矮星．\n\\textbf{(2)} 光度が等しいので $R\\propto T^{-2}$．$T_\\mathrm{D}/T_\\mathrm{B}=24000/3000=8$ だから，半径は低温の \\textbf{B} のほうが $8^2=\\boldsymbol{64}$ \\textbf{倍}大きい．\n\\textbf{(3)} A：絶対等級は太陽より 5 等大きいので $L=\\dfrac{1}{100}L_\\odot$，温度は太陽の 2 倍．\n\\[\\frac{R_\\mathrm{A}}{R_\\odot}=\\frac{\\sqrt{1/100}}{2^2}=\\frac{0.1}{4}=\\boldsymbol{0.025}\\]\nC：太陽より 5 等小さいので $L=100L_\\odot$，温度は太陽と同じ．$R_\\mathrm{C}/R_\\odot=\\sqrt{100}=\\boldsymbol{10}$．\n\\textbf{(4)} 同様に B：$L=10^4L_\\odot$，$T=\\tfrac12T_\\odot$ より $R=100\\times4=400R_\\odot$．D：$L=10^4L_\\odot$，$T=4T_\\odot$ より $R=100/16\\fallingdotseq6.3R_\\odot$．E：$L=10^{-2}L_\\odot$，$T=\\tfrac12T_\\odot$ より $R=0.1\\times4=0.4R_\\odot$．\nよって $\\boldsymbol{\\mathrm{B}(400)>\\mathrm{C}(10)>\\mathrm{D}(6.3)>\\mathrm{E}(0.4)>\\mathrm{A}(0.025)}$．D は C より 100 倍明るいのに半径は小さい．HR 図の上で半径の等しい星は右上がりの直線（解答図の赤破線）にのり，右上ほど半径が大きい．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "HR図の縦軸（光度）と横軸（温度）の両方を使い，L∝R²T⁴ から半径を太陽比で求める。明るい星ほど大きいとは限らず，同じ明るさなら低温ほど，同じ温度なら明るいほど半径が大きい。"
+ },
+ "concepts": [
+  "stellar-properties",
+  "sun",
+  "hr-diagram"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "HR図",
+  "シュテファン・ボルツマンの法則",
+  "恒星の半径",
+  "白色矮星",
+  "巨星"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 598" width="560" height="598">
+<defs><pattern id="q-dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.1" fill="currentColor"/></pattern><pattern id="q-vv" width="10" height="8" patternUnits="userSpaceOnUse"><path d="M1,1 L5,7 L9,1" fill="none" stroke="currentColor" stroke-width="1"/></pattern></defs>
+<rect x="170" y="542.0" width="70" height="16.0" fill="currentColor" fill-opacity="0.28" stroke="currentColor" stroke-width="0.8"/>
+<rect x="170" y="534.0" width="70" height="8.0" fill="url(#q-vv)" stroke="currentColor" stroke-width="0.8"/>
+<line x1="164" y1="538.0" x2="130" y2="538.0" stroke="currentColor"/>
+<text x="126" y="543.0" font-size="14" text-anchor="end" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">T1（120万年前）</text>
+<rect x="170" y="526.0" width="70" height="8.0" fill="currentColor" fill-opacity="0.28" stroke="currentColor" stroke-width="0.8"/>
+<text x="248" y="534.0" font-size="12" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">0.5 m</text>
+<rect x="170" y="478.0" width="70" height="48.0" fill="url(#q-dots)" stroke="currentColor" stroke-width="0.8"/>
+<text x="248" y="506.0" font-size="12" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">3.0 m</text>
+<rect x="170" y="470.0" width="70" height="8.0" fill="currentColor" fill-opacity="0.28" stroke="currentColor" stroke-width="0.8"/>
+<text x="248" y="478.0" font-size="12" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">0.5 m</text>
+<rect x="170" y="406.0" width="70" height="64.0" fill="url(#q-dots)" stroke="currentColor" stroke-width="0.8"/>
+<text x="248" y="442.0" font-size="12" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">4.0 m</text>
+<rect x="170" y="398.0" width="70" height="8.0" fill="currentColor" fill-opacity="0.28" stroke="currentColor" stroke-width="0.8"/>
+<text x="248" y="406.0" font-size="12" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">0.5 m</text>
+<rect x="170" y="350.0" width="70" height="48.0" fill="url(#q-dots)" stroke="currentColor" stroke-width="0.8"/>
+<text x="248" y="378.0" font-size="12" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">3.0 m</text>
+<rect x="170" y="342.0" width="70" height="8.0" fill="currentColor" fill-opacity="0.28" stroke="currentColor" stroke-width="0.8"/>
+<text x="248" y="350.0" font-size="12" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">0.5 m</text>
+<rect x="170" y="262.0" width="70" height="80.0" fill="url(#q-dots)" stroke="currentColor" stroke-width="0.8"/>
+<text x="248" y="306.0" font-size="12" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">5.0 m</text>
+<rect x="170" y="230.0" width="70" height="32.0" fill="currentColor" fill-opacity="0.28" stroke="currentColor" stroke-width="0.8"/>
+<text x="248" y="250.0" font-size="12" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">2.0 m</text>
+<rect x="170" y="150.0" width="70" height="80.0" fill="url(#q-dots)" stroke="currentColor" stroke-width="0.8"/>
+<text x="248" y="194.0" font-size="12" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">5.0 m</text>
+<rect x="170" y="118.0" width="70" height="32.0" fill="currentColor" fill-opacity="0.28" stroke="currentColor" stroke-width="0.8"/>
+<text x="248" y="138.0" font-size="12" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">2.0 m</text>
+<rect x="170" y="86.0" width="70" height="32.0" fill="url(#q-dots)" stroke="currentColor" stroke-width="0.8"/>
+<text x="248" y="106.0" font-size="12" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">2.0 m</text>
+<rect x="170" y="54.0" width="70" height="32.0" fill="currentColor" fill-opacity="0.28" stroke="currentColor" stroke-width="0.8"/>
+<text x="248" y="74.0" font-size="12" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">2.0 m</text>
+<rect x="170" y="46.0" width="70" height="8.0" fill="url(#q-vv)" stroke="currentColor" stroke-width="0.8"/>
+<line x1="164" y1="50.0" x2="130" y2="50.0" stroke="currentColor"/>
+<text x="126" y="55.0" font-size="14" text-anchor="end" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">T2（80万年前）</text>
+<rect x="170" y="30.0" width="70" height="16.0" fill="currentColor" fill-opacity="0.28" stroke="currentColor" stroke-width="0.8"/>
+<line x1="130" y1="342.0" x2="244" y2="342.0" stroke="#c0392b" stroke-width="1.6" stroke-dasharray="6 3"/>
+<text x="126" y="347.0" font-size="14" text-anchor="end" fill="#c0392b" font-family="Noto Sans CJK JP, sans-serif">層準 X</text>
+<rect x="350" y="60" width="30" height="18" fill="currentColor" fill-opacity="0.28" stroke="currentColor" stroke-width="0.8"/>
+<text x="388" y="74" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">泥岩</text>
+<rect x="350" y="90" width="30" height="18" fill="url(#q-dots)" stroke="currentColor" stroke-width="0.8"/>
+<text x="388" y="104" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">砂岩（級化層理あり）</text>
+<rect x="350" y="120" width="30" height="18" fill="url(#q-vv)" stroke="currentColor" stroke-width="0.8"/>
+<text x="388" y="134" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">凝灰岩</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 410" width="580" height="410" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="none" stroke="none">
+<rect x="80" y="30" width="460" height="320" stroke="currentColor" stroke-width="1.5"/>
+<text x="80.0" y="370.0" font-size="13" text-anchor="middle" fill="currentColor" >200</text>
+<line x1="145.7" y1="30.0" x2="145.7" y2="350.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" opacity="0.5"/>
+<text x="145.7" y="370.0" font-size="13" text-anchor="middle" fill="currentColor" >300</text>
+<line x1="211.4" y1="30.0" x2="211.4" y2="350.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" opacity="0.5"/>
+<text x="211.4" y="370.0" font-size="13" text-anchor="middle" fill="currentColor" >400</text>
+<line x1="277.1" y1="30.0" x2="277.1" y2="350.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" opacity="0.5"/>
+<text x="277.1" y="370.0" font-size="13" text-anchor="middle" fill="currentColor" >500</text>
+<line x1="342.9" y1="30.0" x2="342.9" y2="350.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" opacity="0.5"/>
+<text x="342.9" y="370.0" font-size="13" text-anchor="middle" fill="currentColor" >600</text>
+<line x1="408.6" y1="30.0" x2="408.6" y2="350.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" opacity="0.5"/>
+<text x="408.6" y="370.0" font-size="13" text-anchor="middle" fill="currentColor" >700</text>
+<line x1="474.3" y1="30.0" x2="474.3" y2="350.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" opacity="0.5"/>
+<text x="474.3" y="370.0" font-size="13" text-anchor="middle" fill="currentColor" >800</text>
+<text x="540.0" y="370.0" font-size="13" text-anchor="middle" fill="currentColor" >900</text>
+<text x="72.0" y="355.0" font-size="13" text-anchor="end" fill="currentColor" >0.0</text>
+<line x1="80.0" y1="296.7" x2="540.0" y2="296.7" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" opacity="0.5"/>
+<text x="72.0" y="301.7" font-size="13" text-anchor="end" fill="currentColor" >0.2</text>
+<line x1="80.0" y1="243.3" x2="540.0" y2="243.3" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" opacity="0.5"/>
+<text x="72.0" y="248.3" font-size="13" text-anchor="end" fill="currentColor" >0.4</text>
+<line x1="80.0" y1="190.0" x2="540.0" y2="190.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" opacity="0.5"/>
+<text x="72.0" y="195.0" font-size="13" text-anchor="end" fill="currentColor" >0.6</text>
+<line x1="80.0" y1="136.7" x2="540.0" y2="136.7" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" opacity="0.5"/>
+<text x="72.0" y="141.7" font-size="13" text-anchor="end" fill="currentColor" >0.8</text>
+<line x1="80.0" y1="83.3" x2="540.0" y2="83.3" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" opacity="0.5"/>
+<text x="72.0" y="88.3" font-size="13" text-anchor="end" fill="currentColor" >1.0</text>
+<text x="72.0" y="35.0" font-size="13" text-anchor="end" fill="currentColor" >1.2</text>
+<line x1="80.0" y1="343.3" x2="277.1" y2="243.3" stroke="currentColor" stroke-width="2.2" />
+<line x1="277.1" y1="243.3" x2="516.1" y2="30.0" stroke="currentColor" stroke-width="2.2" />
+<line x1="277.1" y1="243.3" x2="441.4" y2="350.0" stroke="currentColor" stroke-width="2.2" />
+<text x="165.4" y="150.0" font-size="15" text-anchor="middle" fill="currentColor" >らん晶石</text>
+<text x="448.0" y="230.0" font-size="15" text-anchor="middle" fill="currentColor" >珪線石</text>
+<text x="198.3" y="318.0" font-size="15" text-anchor="middle" fill="currentColor" >紅柱石</text>
+<text x="310.0" y="395.0" font-size="14" text-anchor="middle" fill="currentColor" >温度（℃）</text>
+<text x="26" y="190.0" font-size="14" text-anchor="middle" fill="currentColor" transform="rotate(-90 26 190.0)">圧力（GPa）</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" width="520" height="420">
+<circle cx="260" cy="215" r="79.2" fill="none" stroke="currentColor" stroke-dasharray="4 3" opacity="0.5"/>
+<circle cx="260" cy="215" r="110.0" fill="none" stroke="currentColor" stroke-dasharray="4 3" opacity="0.5"/>
+<circle cx="260" cy="215" r="167.2" fill="none" stroke="currentColor" stroke-dasharray="4 3" opacity="0.5"/>
+<circle cx="260" cy="215" r="9" fill="#c0392b" fill-opacity="0.8"/>
+<line x1="260.0" y1="325.0" x2="260.0" y2="155.0" stroke="currentColor" stroke-width="1.5"/>
+<line x1="260.0" y1="325.0" x2="358.2" y2="230.4" stroke="#1f5fbf" stroke-width="1.5"/>
+<line x1="260.0" y1="325.0" x2="260.0" y2="382.2" stroke="#c0392b" stroke-width="1.5"/>
+<circle cx="260.0" cy="325.0" r="6" fill="currentColor"/>
+<text x="212.0" y="343.0" font-size="14" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">地球</text>
+<circle cx="260.0" cy="382.2" r="6" fill="currentColor"/>
+<text x="272.0" y="398.2" font-size="14" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">火星</text>
+<circle cx="315.0" cy="272.0" r="6" fill="currentColor"/>
+<text x="325.0" y="266.0" font-size="14" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">金星</text>
+<text x="248.0" y="199.0" font-size="14" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">太陽</text>
+<path d="M260.0,291.0 A34,34 0 0 1 284.5,301.4" fill="none" stroke="#1f5fbf" stroke-width="1.3"/>
+<path d="M275.8,309.7 A22,22 0 0 1 260.0,347.0" fill="none" stroke="currentColor" stroke-width="1.3"/>
+<text x="280.0" y="285.0" font-size="13" fill="#1f5fbf" font-family="Noto Sans CJK JP, sans-serif">46°</text>
+<text x="288.0" y="345.0" font-size="13" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">134°</text>
+<path d="M417.1,157.8 A167.2,167.2 0 0 0 388.1,107.5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<polygon points="386.1,99.5 382.1,113.5 396.1,109.5" fill="currentColor"/>
+<text x="500" y="30" font-size="13" text-anchor="end" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif">北極側から見た図</text>
+</svg>

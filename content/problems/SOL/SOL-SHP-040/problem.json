@@ -1,0 +1,127 @@
+{
+ "id": "SOL-SHP-040",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-01",
+ "topic": "同じ太陽高度の観測を2つの仮説で解釈する（球形の地球と平らな地表）",
+ "course": "地学",
+ "level": 1,
+ "minutes": 10,
+ "format": [
+  "calc",
+  "figure"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "同じ経線上に，南から順に地点 B，A，C が並んでいる（図）．B と A の距離は $900\\,\\mathrm{km}$，B と C の距離は $2700\\,\\mathrm{km}$ である．ある日の正午（南中時）に太陽を観測すると，B では太陽が天頂にあり，A では太陽の南中高度が $81.9^\\circ$ であった．この観測を，次の2つの仮説で解釈する．\n・仮説Ⅰ：地球は半径 $R$ の球で，太陽はきわめて遠いので太陽光は平行に届く．\n・仮説Ⅱ：地表は平面で，太陽は B の真上の高さ $D$ のところにある．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "仮説Ⅰにもとづいて地球の半径 $R$ を求めよ．角度 $1^\\circ$ は $\\frac{\\pi}{180}\\,\\mathrm{rad}$，$\\pi=3.14$ とし，有効数字2桁で答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "仮説Ⅱにもとづいて太陽の高さ $D$ を求めよ．角度が小さいので $\\tan\\theta\\fallingdotseq\\theta$（$\\theta$ はラジアン）と近似してよい．有効数字2桁で答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "同じ日の正午に C で太陽の南中高度を測れば，2つの仮説のどちらが正しいかを判定できる．(1)，(2) の結果を使い，仮説Ⅰ，仮説Ⅱのそれぞれが予想する C での南中高度を小数第1位まで求めよ（仮説Ⅱでは近似を使わず，$\\tan\\theta=0.424$ となる角 $\\theta$ は $23.0^\\circ$ としてよい）．また，C で実際に測った南中高度は $65.7^\\circ$ であった．どちらの仮説が支持されるか答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：同じ太陽高度の観測を2つの仮説で解釈する（球形の地球と平らな地表）",
+   "caption": ""
+  },
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "解答図：同じ太陽高度の観測を2つの仮説で解釈する（球形の地球と平らな地表）",
+   "caption": "解答図"
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$R\\fallingdotseq 6.4\\times10^{3}\\,\\mathrm{km}$"
+   },
+   {
+    "id": "2",
+    "tex": "$D\\fallingdotseq 6.4\\times10^{3}\\,\\mathrm{km}$"
+   },
+   {
+    "id": "3",
+    "tex": "仮説Ⅰ：$65.7^\\circ$，仮説Ⅱ：$67.0^\\circ$．仮説Ⅰ（球形の地球）が支持される"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig"
+    },
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} B と A の南中高度の差は $\\theta=90^\\circ-81.9^\\circ=8.1^\\circ$．仮説Ⅰでは，平行光線と2地点の鉛直線（中心へ向かう線）の関係から，この角は2地点が地球の中心に対してなす中心角に等しい．\n\\[ R=\\frac{900}{8.1\\times\\frac{3.14}{180}}=\\frac{900}{0.1413}\\fallingdotseq 6.37\\times10^{3}\\,\\mathrm{km} \\]\nよって $\\boldsymbol{R\\fallingdotseq 6.4\\times10^{3}\\,\\mathrm{km}}$．\n\n\\textbf{(2)} 仮説Ⅱでは，A から見た太陽の天頂距離 $\\theta$ は，高さ $D$ の太陽と水平距離 $900\\,\\mathrm{km}$ がつくる直角三角形の角で，$\\tan\\theta=900/D$．$\\tan\\theta\\fallingdotseq\\theta$ とすると $D=900/\\theta$ となり，(1) とまったく同じ式になる．よって $\\boldsymbol{D\\fallingdotseq 6.4\\times10^{3}\\,\\mathrm{km}}$．2地点だけの観測では「球の半径」と「太陽までの高さ」を区別できない．\n\n\\textbf{(3)} 仮説Ⅰ：中心角は弧の長さに比例するので，C の天頂距離は $8.1^\\circ\\times\\frac{2700}{900}=24.3^\\circ$，南中高度は $90^\\circ-24.3^\\circ=\\boldsymbol{65.7^\\circ}$．\n仮説Ⅱ：$\\tan\\theta=\\frac{2700}{6.37\\times10^{3}}=0.424$ より $\\theta=23.0^\\circ$，南中高度は $\\boldsymbol{67.0^\\circ}$．距離が3倍になっても $\\tan$ が3倍になるだけで，角は3倍より小さくしか増えない．\n実測の $65.7^\\circ$ は仮説Ⅰの予想と一致するので，\\textbf{仮説Ⅰ（球形の地球）が支持される}．エラトステネスの結果が正しいと言えるためには，このように地球が球形であることを別の観測で確かめておく必要がある．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "2地点の太陽高度の差は，球形の地球・平行光線と考えれば中心角（地球半径）を，平らな地表・近い太陽と考えれば太陽までの高さを与え，小角近似では両者は同じ式になる．距離の異なる3地点目では角が距離に比例するか（球）$\\tan$ が比例するか（平面）で予想が分かれ，仮説を判定できる．"
+ },
+ "concepts": [
+  "earth-shape",
+  "sun"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "エラトステネス",
+  "地球の大きさ",
+  "中心角",
+  "仮説の比較",
+  "太陽高度"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

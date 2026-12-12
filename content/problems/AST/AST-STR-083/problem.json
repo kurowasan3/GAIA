@@ -1,0 +1,123 @@
+{
+ "id": "AST-STR-083",
+ "schema": "gaia.problem/1",
+ "field": "AST",
+ "unit": "AST-05",
+ "topic": "超新星のまわりのリングの光の遅れから距離を求める",
+ "course": "地学",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "calc",
+  "figure"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ある近くの銀河で超新星が出現した。超新星のまわりには爆発の前から，超新星を中心とする半径 $r$ の円形のリング状にガスが分布しており，爆発の光で照らされたリングのガスが光ると，その光（幅の狭い輝線）は少し遅れて地球に届く。図は，リングの中心を通り視線を含む平面での断面で，N はリングを含む面に垂直な方向，B・A・C は地球へ向かう互いに平行な視線である。視線は N から角 $\\theta$ だけ傾いており，P はリング上で地球に最も近い点，Q は最も遠い点である。超新星から直接届く光（A）の到着を爆発の時刻とし，ガスが照らされてから光るまでの時間は無視する。光速を $c$，$1$ 光年 $=$（光速）$\\times 365$ 日，$1\\,\\mathrm{pc} = 3.3$ 光年，$1$ 秒角 $= \\dfrac{1}{2.1\\times10^{5}}$ ラジアンとする。\n\n観測では，リングの光は爆発の $60$ 日後に見え始め（P からの光），$340$ 日後に最後の部分（Q からの光）が見えた。"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "P からの光，Q からの光が爆発から遅れて届く時間 $t_{\\mathrm{P}}$，$t_{\\mathrm{Q}}$ を，$r$，$c$，$\\theta$ で表せ。"
+     },
+     {
+      "id": "2",
+      "tex": "リングの半径 $r$［$\\mathrm{pc}$］を有効数字2桁で求めよ。"
+     },
+     {
+      "id": "3",
+      "tex": "$\\sin\\theta$ の値を求めよ。また，このリングは楕円に見え，長軸方向の見かけの直径は $1.2$ 秒角であった。短軸方向の見かけの直径［秒角］を有効数字2桁で予想せよ。"
+     },
+     {
+      "id": "4",
+      "tex": "この超新星までの距離［$\\mathrm{pc}$］を有効数字2桁で求めよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：超新星のまわりのリングの光の遅れから距離を求める",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$t_{\\mathrm{P}} = \\dfrac{r(1-\\sin\\theta)}{c}$，$t_{\\mathrm{Q}} = \\dfrac{r(1+\\sin\\theta)}{c}$"
+   },
+   {
+    "id": "2",
+    "tex": "$0.17\\,\\mathrm{pc}$"
+   },
+   {
+    "id": "3",
+    "tex": "$\\sin\\theta = 0.70$，短軸方向の直径 $0.86$ 秒角"
+   },
+   {
+    "id": "4",
+    "tex": "$5.8\\times10^{4}\\,\\mathrm{pc}$"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1) 道のりの差}　P 経由の光は，S→P の $r$ を進んだあと視線 B に沿って進む．P は S より視線方向に $r\\sin\\theta$ だけ地球に近いので，直接の光 A と比べた道のりの差は $r - r\\sin\\theta$ である．Q は逆に $r\\sin\\theta$ だけ遠いので差は $r + r\\sin\\theta$ である．\n\\[ t_{\\mathrm{P}} = \\frac{r(1-\\sin\\theta)}{c},\\qquad t_{\\mathrm{Q}} = \\frac{r(1+\\sin\\theta)}{c} \\]\n\n\\textbf{(2) 半径}　2式を足すと $t_{\\mathrm{P}}+t_{\\mathrm{Q}} = \\dfrac{2r}{c}$ で，$\\theta$ が消える．\n\\[ r = \\frac{c(60+340)\\,\\text{日}}{2} = c\\times200\\,\\text{日} = \\frac{200}{365}\\,\\text{光年} = 0.548\\,\\text{光年} = \\frac{0.548}{3.3}\\,\\mathrm{pc} = 0.166\\,\\mathrm{pc} \\]\nよって $\\boldsymbol{r = 0.17\\,\\mathrm{pc}}$．\n\n\\textbf{(3) 傾き}　2式の差と和の比から\n\\[ \\sin\\theta = \\frac{t_{\\mathrm{Q}}-t_{\\mathrm{P}}}{t_{\\mathrm{Q}}+t_{\\mathrm{P}}} = \\frac{280}{400} = \\boldsymbol{0.70} \\]\n円を角 $\\theta$ 傾けて見ると，傾きの軸に沿った直径は縮まず（長軸），それと垂直な直径は $\\cos\\theta$ 倍に縮んで見える（短軸）．$\\cos\\theta = \\sqrt{1-0.70^{2}} = 0.714$ なので，短軸方向の直径は $1.2\\times0.714 = 0.857$，すなわち $\\boldsymbol{0.86}$ \\textbf{秒角}と予想される（光の到着時刻と見かけの形という別々の観測で，同じ傾きを確かめられる）．\n\n\\textbf{(4) 距離}　長軸の見かけの半径 $0.60$ 秒角が実際の半径 $r$ に対応するので\n\\[ D = \\frac{r}{0.60/(2.1\\times10^{5})} = \\frac{0.166\\times2.1\\times10^{5}}{0.60}\\,\\mathrm{pc} = 5.81\\times10^{4}\\,\\mathrm{pc} \\]\nよって $\\boldsymbol{5.8\\times10^{4}\\,\\mathrm{pc}}$．光の遅れで実際の大きさを，見かけの角度で見こむ大きさを測るので，標準光源などを使わずに幾何学的に距離が決まる．なお，リングを真上から見る（$\\theta=0$）と $t_{\\mathrm{P}}=t_{\\mathrm{Q}}$ となり，リング全体が同時に光り始める．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "超新星の光で照らされた傾いた円形リングの光は，直接光より r(1∓sinθ)/c だけ遅れて届くので，最初と最後の遅れの和から実際の半径が，比から傾きが決まる。実際の半径と見かけの角半径を比べると，幾何学的に天体までの距離が求まる（短軸／長軸＝cosθ で傾きを確かめられる）。"
+ },
+ "concepts": [
+  "stellar-properties",
+  "stellar-evolution"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "超新星",
+  "光の遅れ",
+  "リング",
+  "距離の測定",
+  "視直径",
+  "パーセク"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

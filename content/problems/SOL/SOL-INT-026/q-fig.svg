@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 470" width="640" height="470" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<path d="M70,24 V170 H318" stroke="currentColor" stroke-width="1.3" fill="none" />
+<path d="M66,30 L70,22 L74,30" stroke="currentColor" stroke-width="1.3" fill="none" />
+<path d="M312,166 L320,170 L312,174" stroke="currentColor" stroke-width="1.3" fill="none" />
+<text x="84.0" y="34.0" font-size="15" text-anchor="start" fill="currentColor" font-weight="bold">①</text>
+<text x="64.0" y="175.0" font-size="12" text-anchor="end" fill="currentColor" >0</text>
+<line x1="70.0" y1="170.0" x2="70.0" y2="174.0" stroke="currentColor" stroke-width="1" />
+<text x="70.0" y="188.0" font-size="11" text-anchor="middle" fill="currentColor" >0</text>
+<line x1="107.7" y1="170.0" x2="107.7" y2="174.0" stroke="currentColor" stroke-width="1" />
+<text x="107.7" y="188.0" font-size="11" text-anchor="middle" fill="currentColor" >1000</text>
+<line x1="145.3" y1="170.0" x2="145.3" y2="174.0" stroke="currentColor" stroke-width="1" />
+<text x="145.3" y="188.0" font-size="11" text-anchor="middle" fill="currentColor" >2000</text>
+<line x1="183.0" y1="170.0" x2="183.0" y2="174.0" stroke="currentColor" stroke-width="1" />
+<text x="183.0" y="188.0" font-size="11" text-anchor="middle" fill="currentColor" >3000</text>
+<line x1="220.7" y1="170.0" x2="220.7" y2="174.0" stroke="currentColor" stroke-width="1" />
+<text x="220.7" y="188.0" font-size="11" text-anchor="middle" fill="currentColor" >4000</text>
+<line x1="258.4" y1="170.0" x2="258.4" y2="174.0" stroke="currentColor" stroke-width="1" />
+<text x="258.4" y="188.0" font-size="11" text-anchor="middle" fill="currentColor" >5000</text>
+<line x1="296.0" y1="170.0" x2="296.0" y2="174.0" stroke="currentColor" stroke-width="1" />
+<text x="296.0" y="188.0" font-size="11" text-anchor="middle" fill="currentColor" >6000</text>
+<line x1="179.2" y1="30.0" x2="179.2" y2="170.0" stroke="currentColor" stroke-width="1" stroke-dasharray="5 4" opacity="0.5"/>
+<line x1="262.1" y1="30.0" x2="262.1" y2="170.0" stroke="currentColor" stroke-width="1" stroke-dasharray="5 4" opacity="0.5"/>
+<text x="190.0" y="206.0" font-size="13" text-anchor="middle" fill="currentColor" >深さ（km）</text>
+<path d="M70.0,114.0 L71.3,107.2 L71.3,92.8 L78.3,92.8 L85.4,84.1 L85.4,82.1 L94.9,71.5 L94.9,66.2 L126.5,55.1 L178.9,37.7 L178.9,92.8 L220.7,79.2 L264.0,70.0 L264.0,63.5 L310.0,61.3" stroke-width="2.2" fill="none" stroke="#1f5fbf"/>
+<path d="M370,24 V170 H618" stroke="currentColor" stroke-width="1.3" fill="none" />
+<path d="M366,30 L370,22 L374,30" stroke="currentColor" stroke-width="1.3" fill="none" />
+<path d="M612,166 L620,170 L612,174" stroke="currentColor" stroke-width="1.3" fill="none" />
+<text x="384.0" y="34.0" font-size="15" text-anchor="start" fill="currentColor" font-weight="bold">②</text>
+<text x="364.0" y="175.0" font-size="12" text-anchor="end" fill="currentColor" >0</text>
+<line x1="370.0" y1="170.0" x2="370.0" y2="174.0" stroke="currentColor" stroke-width="1" />
+<text x="370.0" y="188.0" font-size="11" text-anchor="middle" fill="currentColor" >0</text>
+<line x1="407.7" y1="170.0" x2="407.7" y2="174.0" stroke="currentColor" stroke-width="1" />
+<text x="407.7" y="188.0" font-size="11" text-anchor="middle" fill="currentColor" >1000</text>
+<line x1="445.3" y1="170.0" x2="445.3" y2="174.0" stroke="currentColor" stroke-width="1" />
+<text x="445.3" y="188.0" font-size="11" text-anchor="middle" fill="currentColor" >2000</text>
+<line x1="483.0" y1="170.0" x2="483.0" y2="174.0" stroke="currentColor" stroke-width="1" />
+<text x="483.0" y="188.0" font-size="11" text-anchor="middle" fill="currentColor" >3000</text>
+<line x1="520.7" y1="170.0" x2="520.7" y2="174.0" stroke="currentColor" stroke-width="1" />
+<text x="520.7" y="188.0" font-size="11" text-anchor="middle" fill="currentColor" >4000</text>
+<line x1="558.4" y1="170.0" x2="558.4" y2="174.0" stroke="currentColor" stroke-width="1" />
+<text x="558.4" y="188.0" font-size="11" text-anchor="middle" fill="currentColor" >5000</text>
+<line x1="596.0" y1="170.0" x2="596.0" y2="174.0" stroke="currentColor" stroke-width="1" />
+<text x="596.0" y="188.0" font-size="11" text-anchor="middle" fill="currentColor" >6000</text>
+<line x1="479.2" y1="30.0" x2="479.2" y2="170.0" stroke="currentColor" stroke-width="1" stroke-dasharray="5 4" opacity="0.5"/>
+<line x1="562.1" y1="30.0" x2="562.1" y2="170.0" stroke="currentColor" stroke-width="1" stroke-dasharray="5 4" opacity="0.5"/>
+<text x="490.0" y="206.0" font-size="13" text-anchor="middle" fill="currentColor" >深さ（km）</text>
+<path d="M370.0,114.0 L371.3,114.0 L371.3,91.2 L378.3,92.1 L385.4,86.0 L385.4,82.5 L394.9,72.0 L394.9,63.2 L426.5,54.5 L478.9,42.2 L478.9,170.0 L564.0,170.0 L564.0,108.8 L610.0,105.8" stroke-width="2.2" fill="none" stroke="#1f5fbf"/>
+<path d="M70,239 V385 H318" stroke="currentColor" stroke-width="1.3" fill="none" />
+<path d="M66,245 L70,237 L74,245" stroke="currentColor" stroke-width="1.3" fill="none" />
+<path d="M312,381 L320,385 L312,389" stroke="currentColor" stroke-width="1.3" fill="none" />
+<text x="84.0" y="249.0" font-size="15" text-anchor="start" fill="currentColor" font-weight="bold">③</text>
+<text x="64.0" y="390.0" font-size="12" text-anchor="end" fill="currentColor" >0</text>
+<line x1="70.0" y1="385.0" x2="70.0" y2="389.0" stroke="currentColor" stroke-width="1" />
+<text x="70.0" y="403.0" font-size="11" text-anchor="middle" fill="currentColor" >0</text>
+<line x1="107.7" y1="385.0" x2="107.7" y2="389.0" stroke="currentColor" stroke-width="1" />
+<text x="107.7" y="403.0" font-size="11" text-anchor="middle" fill="currentColor" >1000</text>
+<line x1="145.3" y1="385.0" x2="145.3" y2="389.0" stroke="currentColor" stroke-width="1" />
+<text x="145.3" y="403.0" font-size="11" text-anchor="middle" fill="currentColor" >2000</text>
+<line x1="183.0" y1="385.0" x2="183.0" y2="389.0" stroke="currentColor" stroke-width="1" />
+<text x="183.0" y="403.0" font-size="11" text-anchor="middle" fill="currentColor" >3000</text>
+<line x1="220.7" y1="385.0" x2="220.7" y2="389.0" stroke="currentColor" stroke-width="1" />
+<text x="220.7" y="403.0" font-size="11" text-anchor="middle" fill="currentColor" >4000</text>
+<line x1="258.4" y1="385.0" x2="258.4" y2="389.0" stroke="currentColor" stroke-width="1" />
+<text x="258.4" y="403.0" font-size="11" text-anchor="middle" fill="currentColor" >5000</text>
+<line x1="296.0" y1="385.0" x2="296.0" y2="389.0" stroke="currentColor" stroke-width="1" />
+<text x="296.0" y="403.0" font-size="11" text-anchor="middle" fill="currentColor" >6000</text>
+<line x1="179.2" y1="245.0" x2="179.2" y2="385.0" stroke="currentColor" stroke-width="1" stroke-dasharray="5 4" opacity="0.5"/>
+<line x1="262.1" y1="245.0" x2="262.1" y2="385.0" stroke="currentColor" stroke-width="1" stroke-dasharray="5 4" opacity="0.5"/>
+<text x="190.0" y="421.0" font-size="13" text-anchor="middle" fill="currentColor" >深さ（km）</text>
+<path d="M70.0,385.0 L85.4,380.1 L94.9,376.2 L126.5,362.9 L152.9,350.0 L178.9,334.9 L201.8,313.2 L239.5,281.8 L264.0,263.8 L288.5,255.3 L310.0,250.9" stroke-width="2.2" fill="none" stroke="#1f5fbf"/>
+<path d="M370,239 V385 H618" stroke="currentColor" stroke-width="1.3" fill="none" />
+<path d="M366,245 L370,237 L374,245" stroke="currentColor" stroke-width="1.3" fill="none" />
+<path d="M612,381 L620,385 L612,389" stroke="currentColor" stroke-width="1.3" fill="none" />
+<text x="384.0" y="249.0" font-size="15" text-anchor="start" fill="currentColor" font-weight="bold">④</text>
+<text x="364.0" y="390.0" font-size="12" text-anchor="end" fill="currentColor" >0</text>
+<line x1="370.0" y1="385.0" x2="370.0" y2="389.0" stroke="currentColor" stroke-width="1" />
+<text x="370.0" y="403.0" font-size="11" text-anchor="middle" fill="currentColor" >0</text>
+<line x1="407.7" y1="385.0" x2="407.7" y2="389.0" stroke="currentColor" stroke-width="1" />
+<text x="407.7" y="403.0" font-size="11" text-anchor="middle" fill="currentColor" >1000</text>
+<line x1="445.3" y1="385.0" x2="445.3" y2="389.0" stroke="currentColor" stroke-width="1" />
+<text x="445.3" y="403.0" font-size="11" text-anchor="middle" fill="currentColor" >2000</text>
+<line x1="483.0" y1="385.0" x2="483.0" y2="389.0" stroke="currentColor" stroke-width="1" />
+<text x="483.0" y="403.0" font-size="11" text-anchor="middle" fill="currentColor" >3000</text>
+<line x1="520.7" y1="385.0" x2="520.7" y2="389.0" stroke="currentColor" stroke-width="1" />
+<text x="520.7" y="403.0" font-size="11" text-anchor="middle" fill="currentColor" >4000</text>
+<line x1="558.4" y1="385.0" x2="558.4" y2="389.0" stroke="currentColor" stroke-width="1" />
+<text x="558.4" y="403.0" font-size="11" text-anchor="middle" fill="currentColor" >5000</text>
+<line x1="596.0" y1="385.0" x2="596.0" y2="389.0" stroke="currentColor" stroke-width="1" />
+<text x="596.0" y="403.0" font-size="11" text-anchor="middle" fill="currentColor" >6000</text>
+<line x1="479.2" y1="245.0" x2="479.2" y2="385.0" stroke="currentColor" stroke-width="1" stroke-dasharray="5 4" opacity="0.5"/>
+<line x1="562.1" y1="245.0" x2="562.1" y2="385.0" stroke="currentColor" stroke-width="1" stroke-dasharray="5 4" opacity="0.5"/>
+<text x="490.0" y="421.0" font-size="13" text-anchor="middle" fill="currentColor" >深さ（km）</text>
+<path d="M370.0,358.0 L371.3,358.0 L371.3,352.0 L385.4,350.0 L385.4,348.0 L394.9,345.0 L394.9,341.0 L478.9,329.3 L478.9,286.0 L564.0,263.3 L564.0,257.4 L610.0,254.1" stroke-width="2.2" fill="none" stroke="#1f5fbf"/>
+</svg>

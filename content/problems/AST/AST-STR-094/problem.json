@@ -1,0 +1,113 @@
+{
+ "id": "AST-STR-094",
+ "schema": "gaia.problem/1",
+ "field": "AST",
+ "unit": "AST-05",
+ "topic": "黒体放射の曲線のピークの位置と高さ",
+ "course": "地学",
+ "level": 3,
+ "minutes": 10,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，表面温度の異なる3つの恒星 A，B，C について，表面 $1\\,\\mathrm{m^2}$ から放射される光の強さが波長によってどう変わるかを，同じ目盛り（相対値）で示したものである．恒星の放射は黒体放射とみなせ，放射が最も強くなる波長 $\\lambda_{\\mathrm{max}}$ と表面温度 $T$ の間には $\\lambda_{\\mathrm{max}}T=2.9\\times10^{-3}\\,\\mathrm{m\\cdot K}$（ウィーンの変位則）が成り立つ．また，表面 $1\\,\\mathrm{m^2}$ から1秒間に放射される全エネルギー（図の曲線と横軸の間の面積に比例する）は $T^{4}$ に比例する（シュテファン・ボルツマンの法則）．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "図から A，B，C の $\\lambda_{\\mathrm{max}}$ を読み取り，それぞれの表面温度を有効数字2桁で求めよ．"
+     },
+     {
+      "id": "2",
+      "tex": "表面 $1\\,\\mathrm{m^2}$ から1秒間に放射される全エネルギーは，A が C の何倍か．温度の比は $\\lambda_{\\mathrm{max}}$ の比から求め，有効数字2桁で答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "黒体放射の曲線は，温度が変わっても形は相似で，横方向の幅は $\\lambda_{\\mathrm{max}}$ に比例して伸び縮みし，曲線の下の面積は「ピークの高さ×横方向の幅」に比例する．このことと (2) を使って，A のピークの高さは C のピークの高さの何倍になるかを有効数字2桁で求めよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：黒体放射の曲線のピークの位置と高さ",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "A $5.8\\times10^{3}\\,\\mathrm{K}$，B $4.8\\times10^{3}\\,\\mathrm{K}$，C $3.6\\times10^{3}\\,\\mathrm{K}$"
+   },
+   {
+    "id": "2",
+    "tex": "$6.6$ 倍"
+   },
+   {
+    "id": "3",
+    "tex": "$10$ 倍（$1.0\\times10$ 倍）"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 図の曲線のピークは A が $0.50\\,\\mathrm{\\mu m}$，B が $0.60\\,\\mathrm{\\mu m}$，C が $0.80\\,\\mathrm{\\mu m}$ にある．$T=\\dfrac{2.9\\times10^{-3}}{\\lambda_{\\mathrm{max}}}$ より\n\\[ T_{\\mathrm{A}}=\\frac{2.9\\times10^{-3}}{5.0\\times10^{-7}}=\\boldsymbol{5.8\\times10^{3}\\,\\mathrm{K}},\\quad T_{\\mathrm{B}}=\\frac{2.9\\times10^{-3}}{6.0\\times10^{-7}}\\fallingdotseq\\boldsymbol{4.8\\times10^{3}\\,\\mathrm{K}},\\quad T_{\\mathrm{C}}=\\frac{2.9\\times10^{-3}}{8.0\\times10^{-7}}\\fallingdotseq\\boldsymbol{3.6\\times10^{3}\\,\\mathrm{K}} \\]\n\\textbf{(2)} $T\\propto 1/\\lambda_{\\mathrm{max}}$ なので $\\dfrac{T_{\\mathrm{A}}}{T_{\\mathrm{C}}}=\\dfrac{0.80}{0.50}=1.6$．全エネルギーは $T^4$ に比例するので\n\\[ \\left(1.6\\right)^{4}=6.55\\cdots\\fallingdotseq\\boldsymbol{6.6}\\ \\text{倍} \\]\n\\textbf{(3)} 面積 $\\propto$（高さ）×（幅）で，幅 $\\propto\\lambda_{\\mathrm{max}}\\propto 1/T$ だから\n\\[ \\text{高さ}\\propto\\frac{\\text{面積}}{\\text{幅}}\\propto\\frac{T^{4}}{1/T}=T^{5} \\]\nよって $\\dfrac{\\text{A の高さ}}{\\text{C の高さ}}=1.6^{5}=10.4\\cdots\\fallingdotseq\\boldsymbol{10}$ 倍．図でも A のピーク（10）は C のピーク（約1）のおよそ10倍になっており，面積の比（約6.6倍）より大きい．ピークの高さの比で全エネルギーの比を見積もると過大になる（幅が狭くなる分を見落とす）ことに注意する．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "黒体放射の曲線のピーク波長からウィーンの変位則で温度を求め，全放射（曲線の下の面積）は T⁴ に比例する．曲線は相似で幅がピーク波長（1/T）に比例するので，ピークの高さは T⁵ に比例し，高さの比は面積の比より大きくなる．"
+ },
+ "concepts": [
+  "stellar-properties"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "ウィーンの変位則",
+  "シュテファン・ボルツマンの法則",
+  "黒体放射",
+  "表面温度",
+  "グラフの読み取り"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

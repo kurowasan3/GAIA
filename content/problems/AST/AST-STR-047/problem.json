@@ -1,0 +1,121 @@
+{
+ "id": "AST-STR-047",
+ "schema": "gaia.problem/1",
+ "field": "AST",
+ "unit": "AST-05",
+ "topic": "食連星と分光連星の位置関係",
+ "course": "地学",
+ "level": 1,
+ "minutes": 10,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "主星 A と伴星 B からなる連星を，公転面の真横（図の下方の遠く）から観測する．A・B は共通重心のまわりを円軌道で公転している．図の①〜④は，ある時点での A・B の位置と運動の向き（矢印）を表している．光の速さを $3.0\\times10^{5}\\,\\mathrm{km/s}$ とする．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "一方の星が他方の星をかくす（食が起こる）のは①〜④のどれか．すべて選べ．"
+     },
+     {
+      "id": "2",
+      "tex": "主星 A のスペクトル線の波長が最も長く観測されるのは①〜④のどれか．"
+     },
+     {
+      "id": "3",
+      "tex": "④のとき，本来の波長が $500.00\\,\\mathrm{nm}$ のスペクトル線が，$499.98\\,\\mathrm{nm}$ と $500.06\\,\\mathrm{nm}$ の2本に分かれて観測された．主星 A によるのはどちらの線か．また，A と B の公転の速さはそれぞれ何 $\\mathrm{km/s}$ か．"
+     },
+     {
+      "id": "4",
+      "tex": "主星 A の質量は伴星 B の質量の何倍か．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：食連星と分光連星の位置関係",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "①，③"
+   },
+   {
+    "id": "2",
+    "tex": "②"
+   },
+   {
+    "id": "3",
+    "tex": "$499.98\\,\\mathrm{nm}$ の線．A：$12\\,\\mathrm{km/s}$，B：$36\\,\\mathrm{km/s}$"
+   },
+   {
+    "id": "4",
+    "tex": "$3$ 倍"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{考え方}　食は2星が視線方向に並ぶとき，ドップラー効果が最大になるのは運動の向きが視線方向になるとき．両者は公転の $90^\\circ$ ずれた位置で起こる．\n\n(1) A と B が観測者から見て前後に並ぶ①（B が手前）と③（A が手前）で食が起こる．このとき運動は視線と直角なので，波長のずれは 0 である．\n\n(2) 波長が長い＝観測者から遠ざかる．A の矢印が観測者と反対側（図の上向き）を向く \\textbf{②}．\n\n(3) ④では A は観測者に近づく（矢印が下向き）ので，波長が短い $\\boldsymbol{499.98\\,\\mathrm{nm}}$ の線が A．\n\\[ v_A=3.0\\times10^{5}\\times\\frac{0.02}{500}=\\boldsymbol{12\\ \\mathrm{km/s}},\\qquad v_B=3.0\\times10^{5}\\times\\frac{0.06}{500}=\\boldsymbol{36\\ \\mathrm{km/s}} \\]\n\n(4) 2星は同じ周期で回るので，速さは重心からの距離に比例し，距離は質量に反比例する．\n\\[ \\frac{m_A}{m_B}=\\frac{v_B}{v_A}=\\frac{36}{12}=\\boldsymbol{3}\\ \\text{倍} \\]\nずれの小さい（ゆっくり回る）方が重い星である．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "食は2星が視線方向に並ぶときに，波長のずれが最大になるのは運動が視線方向を向くときに起こり，両者は公転で 90° ずれている．分かれたスペクトル線を運動の向きで星に対応づけ，速さの逆比から質量比を求める．"
+ },
+ "concepts": [
+  "stellar-properties"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "食連星",
+  "分光連星",
+  "ドップラー効果",
+  "共通重心",
+  "連星の質量比"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

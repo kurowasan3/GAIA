@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 600 500" width="600" height="500" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<circle cx="300" cy="250" r="50" fill="none" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="304" y="196" font-size="13" opacity="0.8">80°N</text>
+<circle cx="300" cy="250" r="100" fill="none" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="304" y="146" font-size="13" opacity="0.8">70°N</text>
+<circle cx="300" cy="250" r="150" fill="none" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="304" y="96" font-size="13" opacity="0.8">60°N</text>
+<circle cx="300" cy="250" r="200" fill="none" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="304" y="46" font-size="13" opacity="0.8">50°N</text>
+<line x1="85" y1="250" x2="515" y2="250" stroke="currentColor"/>
+<text x="85" y="272" font-size="13">西経72°（カナダ側）</text>
+<text x="515" y="272" font-size="13" text-anchor="end">東経108°（シベリア側）</text>
+<circle cx="300" cy="250" r="3.5" fill="currentColor"/><text x="300" y="242" text-anchor="middle" font-size="13">北極点</text>
+<path d="M243,243 L257,257 M243,257 L257,243" stroke="#1f5fbf" stroke-width="2.5"/>
+<text x="250" y="290" text-anchor="middle" fill="#1f5fbf" font-size="13">地磁気北極</text>
+<line x1="250" y1="276" x2="250" y2="259" stroke="#1f5fbf"/>
+<circle cx="135" cy="250" r="5" fill="currentColor"/><text x="135" y="240" text-anchor="middle" font-weight="bold">P</text>
+<circle cx="465" cy="250" r="5" fill="currentColor"/><text x="465" y="240" text-anchor="middle" font-weight="bold">Q</text>
+<text x="20" y="490" font-size="13">北極の上空から見た図（中心からの距離は北極点からの角距離に比例）</text>
+</svg>

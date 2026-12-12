@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 420" width="660" height="420" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<path d="M80 40.0V250.0H620" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<path d="M75 250.0H80" stroke="currentColor"/>
+<text x="71" y="255.0" text-anchor="end" fill="currentColor">-4</text>
+<path d="M75 215.0H80" stroke="currentColor"/>
+<text x="71" y="220.0" text-anchor="end" fill="currentColor">-2</text>
+<path d="M80 215.0H620" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<path d="M75 180.0H80" stroke="currentColor"/>
+<text x="71" y="185.0" text-anchor="end" fill="currentColor">0</text>
+<path d="M80 180.0H620" stroke="currentColor" opacity="0.8"/>
+<path d="M75 145.0H80" stroke="currentColor"/>
+<text x="71" y="150.0" text-anchor="end" fill="currentColor">2</text>
+<path d="M80 145.0H620" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<path d="M75 110.0H80" stroke="currentColor"/>
+<text x="71" y="115.0" text-anchor="end" fill="currentColor">4</text>
+<path d="M80 110.0H620" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<path d="M75 75.0H80" stroke="currentColor"/>
+<text x="71" y="80.0" text-anchor="end" fill="currentColor">6</text>
+<path d="M80 75.0H620" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<path d="M75 40.0H80" stroke="currentColor"/>
+<text x="71" y="45.0" text-anchor="end" fill="currentColor">8</text>
+<path d="M80 40.0H620" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<path d="M80.0 250.0v5" stroke="currentColor"/>
+<text x="80.0" y="271.0" text-anchor="middle" fill="currentColor">0</text>
+<path d="M147.5 250.0v5" stroke="currentColor"/>
+<text x="147.5" y="271.0" text-anchor="middle" fill="currentColor">3</text>
+<path d="M215.0 250.0v5" stroke="currentColor"/>
+<text x="215.0" y="271.0" text-anchor="middle" fill="currentColor">6</text>
+<path d="M282.5 250.0v5" stroke="currentColor"/>
+<text x="282.5" y="271.0" text-anchor="middle" fill="currentColor">9</text>
+<path d="M350.0 250.0v5" stroke="currentColor"/>
+<text x="350.0" y="271.0" text-anchor="middle" fill="currentColor">12</text>
+<path d="M417.5 250.0v5" stroke="currentColor"/>
+<text x="417.5" y="271.0" text-anchor="middle" fill="currentColor">15</text>
+<path d="M485.0 250.0v5" stroke="currentColor"/>
+<text x="485.0" y="271.0" text-anchor="middle" fill="currentColor">18</text>
+<path d="M552.5 250.0v5" stroke="currentColor"/>
+<text x="552.5" y="271.0" text-anchor="middle" fill="currentColor">21</text>
+<path d="M620.0 250.0v5" stroke="currentColor"/>
+<text x="620.0" y="271.0" text-anchor="middle" fill="currentColor">24</text>
+<text x="620" y="290.0" text-anchor="end" fill="currentColor">時刻（時）</text>
+<text x="86" y="28.0" fill="currentColor">陸と海の気温差（陸 − 海）〔℃〕</text>
+<polyline points="80.0,223.8 102.5,229.0 125.0,232.5 147.5,236.0 170.0,237.8 192.5,236.0 215.0,225.5 237.5,204.5 260.0,180.0 282.5,148.5 305.0,117.0 327.5,92.5 350.0,75.0 372.5,64.5 395.0,61.0 417.5,68.0 440.0,85.5 462.5,111.8 485.0,145.0 507.5,180.0 530.0,197.5 552.5,208.0 575.0,215.0 597.5,220.2 620.0,223.8" fill="none" stroke="#1f5fbf" stroke-width="2.5"/>
+<circle cx="80.0" cy="223.8" r="2.5" fill="#1f5fbf"/>
+<circle cx="102.5" cy="229.0" r="2.5" fill="#1f5fbf"/>
+<circle cx="125.0" cy="232.5" r="2.5" fill="#1f5fbf"/>
+<circle cx="147.5" cy="236.0" r="2.5" fill="#1f5fbf"/>
+<circle cx="170.0" cy="237.8" r="2.5" fill="#1f5fbf"/>
+<circle cx="192.5" cy="236.0" r="2.5" fill="#1f5fbf"/>
+<circle cx="215.0" cy="225.5" r="2.5" fill="#1f5fbf"/>
+<circle cx="237.5" cy="204.5" r="2.5" fill="#1f5fbf"/>
+<circle cx="260.0" cy="180.0" r="2.5" fill="#1f5fbf"/>
+<circle cx="282.5" cy="148.5" r="2.5" fill="#1f5fbf"/>
+<circle cx="305.0" cy="117.0" r="2.5" fill="#1f5fbf"/>
+<circle cx="327.5" cy="92.5" r="2.5" fill="#1f5fbf"/>
+<circle cx="350.0" cy="75.0" r="2.5" fill="#1f5fbf"/>
+<circle cx="372.5" cy="64.5" r="2.5" fill="#1f5fbf"/>
+<circle cx="395.0" cy="61.0" r="2.5" fill="#1f5fbf"/>
+<circle cx="417.5" cy="68.0" r="2.5" fill="#1f5fbf"/>
+<circle cx="440.0" cy="85.5" r="2.5" fill="#1f5fbf"/>
+<circle cx="462.5" cy="111.8" r="2.5" fill="#1f5fbf"/>
+<circle cx="485.0" cy="145.0" r="2.5" fill="#1f5fbf"/>
+<circle cx="507.5" cy="180.0" r="2.5" fill="#1f5fbf"/>
+<circle cx="530.0" cy="197.5" r="2.5" fill="#1f5fbf"/>
+<circle cx="552.5" cy="208.0" r="2.5" fill="#1f5fbf"/>
+<circle cx="575.0" cy="215.0" r="2.5" fill="#1f5fbf"/>
+<circle cx="597.5" cy="220.2" r="2.5" fill="#1f5fbf"/>
+<circle cx="620.0" cy="223.8" r="2.5" fill="#1f5fbf"/>
+<text x="58" y="355" text-anchor="end" fill="currentColor">風</text>
+<path d="M80 328H620M80 372H620" stroke="currentColor" opacity="0.5" stroke-dasharray="3 4"/>
+<path d="M86.0 350H74.0" stroke="currentColor" stroke-width="2"/>
+<path d="M74.0 350l6 -4v8z" fill="currentColor"/>
+<path d="M108.5 350H96.5" stroke="currentColor" stroke-width="2"/>
+<path d="M96.5 350l6 -4v8z" fill="currentColor"/>
+<path d="M131.0 350H119.0" stroke="currentColor" stroke-width="2"/>
+<path d="M119.0 350l6 -4v8z" fill="currentColor"/>
+<path d="M153.5 350H141.5" stroke="currentColor" stroke-width="2"/>
+<path d="M141.5 350l6 -4v8z" fill="currentColor"/>
+<path d="M176.0 350H164.0" stroke="currentColor" stroke-width="2"/>
+<path d="M164.0 350l6 -4v8z" fill="currentColor"/>
+<path d="M198.5 350H186.5" stroke="currentColor" stroke-width="2"/>
+<path d="M186.5 350l6 -4v8z" fill="currentColor"/>
+<path d="M221.0 350H209.0" stroke="currentColor" stroke-width="2"/>
+<path d="M209.0 350l6 -4v8z" fill="currentColor"/>
+<path d="M243.5 350H231.5" stroke="currentColor" stroke-width="2"/>
+<path d="M231.5 350l6 -4v8z" fill="currentColor"/>
+<circle cx="260.0" cy="350" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<path d="M273.5 350H291.5" stroke="currentColor" stroke-width="2"/>
+<path d="M291.5 350l-6 -4v8z" fill="currentColor"/>
+<path d="M296.0 350H314.0" stroke="currentColor" stroke-width="2"/>
+<path d="M314.0 350l-6 -4v8z" fill="currentColor"/>
+<path d="M318.5 350H336.5" stroke="currentColor" stroke-width="2"/>
+<path d="M336.5 350l-6 -4v8z" fill="currentColor"/>
+<path d="M341.0 350H359.0" stroke="currentColor" stroke-width="2"/>
+<path d="M359.0 350l-6 -4v8z" fill="currentColor"/>
+<path d="M363.5 350H381.5" stroke="currentColor" stroke-width="2"/>
+<path d="M381.5 350l-6 -4v8z" fill="currentColor"/>
+<path d="M386.0 350H404.0" stroke="currentColor" stroke-width="2"/>
+<path d="M404.0 350l-6 -4v8z" fill="currentColor"/>
+<path d="M408.5 350H426.5" stroke="currentColor" stroke-width="2"/>
+<path d="M426.5 350l-6 -4v8z" fill="currentColor"/>
+<path d="M431.0 350H449.0" stroke="currentColor" stroke-width="2"/>
+<path d="M449.0 350l-6 -4v8z" fill="currentColor"/>
+<path d="M453.5 350H471.5" stroke="currentColor" stroke-width="2"/>
+<path d="M471.5 350l-6 -4v8z" fill="currentColor"/>
+<path d="M476.0 350H494.0" stroke="currentColor" stroke-width="2"/>
+<path d="M494.0 350l-6 -4v8z" fill="currentColor"/>
+<circle cx="507.5" cy="350" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<path d="M536.0 350H524.0" stroke="currentColor" stroke-width="2"/>
+<path d="M524.0 350l6 -4v8z" fill="currentColor"/>
+<path d="M558.5 350H546.5" stroke="currentColor" stroke-width="2"/>
+<path d="M546.5 350l6 -4v8z" fill="currentColor"/>
+<path d="M581.0 350H569.0" stroke="currentColor" stroke-width="2"/>
+<path d="M569.0 350l6 -4v8z" fill="currentColor"/>
+<path d="M603.5 350H591.5" stroke="currentColor" stroke-width="2"/>
+<path d="M591.5 350l6 -4v8z" fill="currentColor"/>
+<path d="M626.0 350H614.0" stroke="currentColor" stroke-width="2"/>
+<path d="M614.0 350l6 -4v8z" fill="currentColor"/>
+<text x="80" y="395" fill="currentColor" font-size="13">矢印は風が吹いていく向き（図の右が東，長い矢印ほど強い風），○は無風</text>
+</svg>

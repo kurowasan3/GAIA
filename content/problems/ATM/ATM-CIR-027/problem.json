@@ -1,0 +1,114 @@
+{
+ "id": "ATM-CIR-027",
+ "schema": "gaia.problem/1",
+ "field": "ATM",
+ "unit": "ATM-04",
+ "topic": "海陸風の循環と気圧の大小",
+ "course": "地学",
+ "level": 1,
+ "minutes": 6,
+ "format": [
+  "figure",
+  "order"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，晴れて風の弱い日に海岸付近で生じた，ある時刻の大気の循環を模式的に示したものである．矢印は空気の流れの向きを表す．P，Q は上空の点，R，S は地表付近の点で，P と S，Q と R はそれぞれ同じ鉛直線上にある．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "この図は日中と夜間のどちらの状態か．"
+     },
+     {
+      "id": "2",
+      "tex": "点 P，Q，R，S の気圧を大きい順に並べよ．"
+     },
+     {
+      "id": "3",
+      "tex": "このとき地表付近の気温が高いのは陸上と海上のどちらか．また，この循環によって熱はどちらからどちらへ運ばれるか．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：海陸風の循環と気圧の大小",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "夜間"
+   },
+   {
+    "id": "2",
+    "tex": "R，S，P，Q"
+   },
+   {
+    "id": "3",
+    "tex": "海上．海上から陸上へ運ばれる．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "(1) 地表付近で陸（R）から海（S）へ風が吹いているので\\textbf{陸風}，つまり\\textbf{夜間}．夜は陸が放射冷却で冷えやすく，熱容量の大きい海はあまり冷えない．\n(2) 空気は気圧の高い方から低い方へ流れる．\n・地表付近：R → S なので $p_\\mathrm{R}>p_\\mathrm{S}$\n・海上の鉛直方向：S（下）→ P（上）．同じ鉛直線上では下ほど気圧が高く $p_\\mathrm{S}>p_\\mathrm{P}$\n・上空：P → Q なので $p_\\mathrm{P}>p_\\mathrm{Q}$\nよって $\\boldsymbol{p_\\mathrm{R}>p_\\mathrm{S}>p_\\mathrm{P}>p_\\mathrm{Q}}$．\n(3) 夜間は\\textbf{海上}の方が暖かく，海上で暖められた空気が上昇して上空を陸側へ流れ，陸上で下降する．つまり熱は\\textbf{海上から陸上}へ運ばれる（循環は暖かい側から冷たい側へ熱を運ぶ）．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "海陸風の循環図では「空気は高圧から低圧へ流れる」「同じ鉛直線上では下ほど高圧」を組み合わせると4点の気圧の順が決まり，流れの向きから昼夜と熱の運ばれる向きもわかる。"
+ },
+ "concepts": [
+  "general-circulation",
+  "atm-pressure"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "海陸風",
+  "陸風",
+  "気圧",
+  "熱輸送",
+  "循環"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 730 470" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<defs><pattern id="q-mud" width="16" height="8" patternUnits="userSpaceOnUse"><line x1="2" y1="4" x2="10" y2="4" stroke="currentColor" stroke-width="1" opacity="0.6"/></pattern>
+<pattern id="q-sand" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.9" fill="currentColor" opacity="0.7"/><circle cx="6" cy="6" r="0.9" fill="currentColor" opacity="0.7"/></pattern></defs>
+<rect x="80" y="400" width="70" height="40" fill="url(#q-mud)" stroke="currentColor"/>
+<rect x="80" y="350" width="70" height="50" fill="url(#q-sand)" stroke="currentColor"/>
+<rect x="80" y="300" width="70" height="50" fill="url(#q-mud)" stroke="currentColor"/>
+<rect x="80" y="230" width="70" height="70" fill="url(#q-sand)" stroke="currentColor"/>
+<rect x="80" y="190" width="70" height="40" fill="url(#q-mud)" stroke="currentColor"/>
+<rect x="80" y="150" width="70" height="40" fill="url(#q-sand)" stroke="currentColor"/>
+<rect x="80" y="100" width="70" height="50" fill="url(#q-mud)" stroke="currentColor"/>
+<rect x="80" y="60" width="70" height="40" fill="url(#q-sand)" stroke="currentColor"/>
+<rect x="80" y="40" width="70" height="20" fill="url(#q-mud)" stroke="currentColor"/>
+<text x="115.0" y="30" text-anchor="middle" fill="currentColor">柱状図</text>
+<text x="72" y="44" text-anchor="end" fill="currentColor" font-size="13">上</text><text x="72" y="440" text-anchor="end" fill="currentColor" font-size="13">下</text>
+<line x1="50" y1="420" x2="50" y2="370" stroke="currentColor"/><text x="46" y="400" text-anchor="end" fill="currentColor" font-size="12">1 m</text>
+<line x1="46" y1="420" x2="54" y2="420" stroke="currentColor"/><line x1="46" y1="370" x2="54" y2="370" stroke="currentColor"/>
+<path d="M150,170 L300,60 M150,305 L300,430" stroke="currentColor" stroke-dasharray="4 3" opacity="0.5"/>
+<rect x="300" y="330" width="170" height="90" fill="url(#q-sand)" stroke="none"/>
+<rect x="300" y="270" width="170" height="60" fill="url(#q-sand)" stroke="none"/>
+<rect x="300" y="210" width="170" height="60" fill="url(#q-sand)" stroke="none"/>
+<rect x="300" y="170" width="170" height="40" fill="url(#q-sand)" stroke="none"/>
+<circle cx="365.0" cy="353.5" r="2.3" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="318.1" cy="383.5" r="3.7" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="347.9" cy="335.1" r="1.5" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="380.4" cy="353.2" r="2.5" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="406.4" cy="402.6" r="4.4" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="441.7" cy="346.4" r="2.0" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="411.4" cy="376.9" r="3.5" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="399.0" cy="339.3" r="1.7" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="441.3" cy="358.7" r="2.2" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="443.3" cy="372.8" r="3.3" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="368.8" cy="392.6" r="4.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="452.1" cy="399.7" r="4.2" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="328.9" cy="406.1" r="3.9" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="375.2" cy="351.8" r="2.4" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="386.1" cy="385.4" r="3.4" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="398.1" cy="365.6" r="2.7" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="413.0" cy="381.9" r="4.0" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="460.6" cy="410.2" r="5.4" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="440.5" cy="389.0" r="3.4" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="395.6" cy="413.1" r="5.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="436.1" cy="392.5" r="3.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="317.8" cy="381.0" r="3.2" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="321.6" cy="404.0" r="5.3" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="331.2" cy="399.6" r="4.2" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="442.4" cy="358.1" r="2.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="314.9" cy="337.6" r="1.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="443.7" cy="392.9" r="3.8" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="461.8" cy="414.4" r="5.0" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="400.4" cy="359.4" r="2.2" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="370.8" cy="336.6" r="1.4" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="314.5" cy="384.1" r="3.2" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="455.6" cy="405.2" r="4.2" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="378.9" cy="407.5" r="4.4" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="399.7" cy="376.6" r="3.4" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="452.9" cy="379.9" r="3.5" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="418.9" cy="375.6" r="3.2" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="458.6" cy="353.5" r="2.1" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="309.8" cy="376.7" r="3.3" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="311.1" cy="368.0" r="3.0" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="317.3" cy="384.5" r="3.8" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="412.6" cy="385.4" r="3.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="421.7" cy="362.9" r="2.8" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="412.1" cy="335.8" r="1.4" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="378.3" cy="413.0" r="4.4" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="364.0" cy="382.6" r="3.3" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="399.7" cy="359.6" r="2.4" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="426.9" cy="358.6" r="2.4" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="421.2" cy="336.2" r="1.5" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="431.8" cy="359.4" r="2.3" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="375.0" cy="353.6" r="2.1" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="357.6" cy="391.2" r="3.4" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="375.5" cy="361.4" r="2.8" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="359.9" cy="404.2" r="4.0" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="377.5" cy="387.3" r="4.2" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="389.6" cy="352.5" r="2.0" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="437.1" cy="349.6" r="2.2" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="432.3" cy="349.1" r="2.0" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="361.2" cy="386.6" r="4.1" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="430.3" cy="344.6" r="1.8" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="372.2" cy="356.2" r="2.3" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="449.8" cy="368.4" r="2.8" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="453.3" cy="346.8" r="1.8" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="374.9" cy="406.2" r="5.4" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="342.2" cy="411.9" r="5.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="410.1" cy="395.1" r="4.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="360.5" cy="376.6" r="3.1" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="398.7" cy="352.7" r="2.0" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="314.9" cy="357.5" r="2.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="450.3" cy="408.1" r="5.0" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="396.9" cy="407.5" r="5.3" fill="none" stroke="currentColor" stroke-width="1"/>
+<line x1="300" y1="278" x2="470" y2="278" stroke="currentColor" stroke-width="0.9"/>
+<line x1="300" y1="286" x2="470" y2="286" stroke="currentColor" stroke-width="0.9"/>
+<line x1="300" y1="294" x2="470" y2="294" stroke="currentColor" stroke-width="0.9"/>
+<line x1="300" y1="302" x2="470" y2="302" stroke="currentColor" stroke-width="0.9"/>
+<line x1="300" y1="310" x2="470" y2="310" stroke="currentColor" stroke-width="0.9"/>
+<line x1="300" y1="318" x2="470" y2="318" stroke="currentColor" stroke-width="0.9"/>
+<line x1="300" y1="326" x2="470" y2="326" stroke="currentColor" stroke-width="0.9"/>
+<line x1="300" y1="176" x2="470" y2="176" stroke="currentColor" stroke-width="0.9"/>
+<line x1="300" y1="184" x2="470" y2="184" stroke="currentColor" stroke-width="0.9"/>
+<line x1="300" y1="192" x2="470" y2="192" stroke="currentColor" stroke-width="0.9"/>
+<line x1="300" y1="200" x2="470" y2="200" stroke="currentColor" stroke-width="0.9"/>
+<line x1="300" y1="208" x2="470" y2="208" stroke="currentColor" stroke-width="0.9"/>
+<line x1="300" y1="240" x2="470" y2="240" stroke="currentColor" stroke-width="0.9"/>
+<line x1="306" y1="240" x2="322" y2="214" stroke="currentColor" stroke-width="0.9"/>
+<line x1="320" y1="240" x2="336" y2="214" stroke="currentColor" stroke-width="0.9"/>
+<line x1="334" y1="240" x2="350" y2="214" stroke="currentColor" stroke-width="0.9"/>
+<line x1="348" y1="240" x2="364" y2="214" stroke="currentColor" stroke-width="0.9"/>
+<line x1="362" y1="240" x2="378" y2="214" stroke="currentColor" stroke-width="0.9"/>
+<line x1="376" y1="240" x2="392" y2="214" stroke="currentColor" stroke-width="0.9"/>
+<line x1="390" y1="240" x2="406" y2="214" stroke="currentColor" stroke-width="0.9"/>
+<line x1="404" y1="240" x2="420" y2="214" stroke="currentColor" stroke-width="0.9"/>
+<line x1="418" y1="240" x2="434" y2="214" stroke="currentColor" stroke-width="0.9"/>
+<line x1="432" y1="240" x2="448" y2="214" stroke="currentColor" stroke-width="0.9"/>
+<line x1="446" y1="240" x2="462" y2="214" stroke="currentColor" stroke-width="0.9"/>
+<line x1="300" y1="268" x2="470" y2="268" stroke="currentColor" stroke-width="0.9"/>
+<line x1="306" y1="268" x2="322" y2="242" stroke="currentColor" stroke-width="0.9"/>
+<line x1="320" y1="268" x2="336" y2="242" stroke="currentColor" stroke-width="0.9"/>
+<line x1="334" y1="268" x2="350" y2="242" stroke="currentColor" stroke-width="0.9"/>
+<line x1="348" y1="268" x2="364" y2="242" stroke="currentColor" stroke-width="0.9"/>
+<line x1="362" y1="268" x2="378" y2="242" stroke="currentColor" stroke-width="0.9"/>
+<line x1="376" y1="268" x2="392" y2="242" stroke="currentColor" stroke-width="0.9"/>
+<line x1="390" y1="268" x2="406" y2="242" stroke="currentColor" stroke-width="0.9"/>
+<line x1="404" y1="268" x2="420" y2="242" stroke="currentColor" stroke-width="0.9"/>
+<line x1="418" y1="268" x2="434" y2="242" stroke="currentColor" stroke-width="0.9"/>
+<line x1="432" y1="268" x2="448" y2="242" stroke="currentColor" stroke-width="0.9"/>
+<line x1="446" y1="268" x2="462" y2="242" stroke="currentColor" stroke-width="0.9"/>
+<line x1="300" y1="212" x2="470" y2="212" stroke="currentColor" stroke-width="0.9"/>
+<rect x="300" y="100" width="170" height="70" fill="url(#q-mud)" stroke="none"/>
+<rect x="300" y="60" width="170" height="40" fill="url(#q-sand)" stroke="none"/>
+<rect x="300" y="60" width="170" height="370" fill="none" stroke="currentColor"/>
+<polyline points="300,420 330,420 340,428 355,420 400,420 410,429 425,420 470,420" fill="none" stroke="currentColor" stroke-width="2"/>
+<polyline points="300,100 350,100 360,106 375,100 430,100 440,107 450,100 470,100" fill="none" stroke="currentColor" stroke-width="2"/>
+<rect x="300" y="420" width="170" height="10" fill="url(#q-mud)" stroke="none"/>
+<text x="482" y="380.0" fill="currentColor" font-weight="bold">A</text>
+<text x="482" y="305.0" fill="currentColor" font-weight="bold">B</text>
+<text x="482" y="245.0" fill="currentColor" font-weight="bold">C</text>
+<text x="482" y="195.0" fill="currentColor" font-weight="bold">D</text>
+<text x="482" y="140.0" fill="currentColor" font-weight="bold">E</text>
+<text x="502" y="380.0" fill="currentColor" font-size="13">下ほど粗い（礫まじり）砂</text>
+<text x="502" y="305.0" fill="currentColor" font-size="13">平行な葉理</text>
+<text x="502" y="245.0" fill="currentColor" font-size="13">斜交葉理</text>
+<text x="502" y="195.0" fill="currentColor" font-size="13">平行な葉理</text>
+<text x="502" y="140.0" fill="currentColor" font-size="13">泥岩</text>
+<text x="502" y="399.0" fill="currentColor" font-size="12">浅い海の貝殻の破片・植物片</text>
+<text x="502" y="159.0" fill="currentColor" font-size="12">浮遊性有孔虫・深海の底生有孔虫</text>
+<text x="385.0" y="50" text-anchor="middle" fill="currentColor">砂岩層 1 枚の拡大図</text>
+<text x="385.0" y="452" text-anchor="middle" fill="currentColor" font-size="12">底面は下の泥岩を削っている</text>
+</svg>

@@ -1,0 +1,128 @@
+{
+ "id": "ATM-CIR-024",
+ "schema": "gaia.problem/1",
+ "field": "ATM",
+ "unit": "ATM-04",
+ "topic": "地上風の3力のつり合いと風速",
+ "course": "地学",
+ "level": 1,
+ "minutes": 8,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "北半球の中緯度で，図のように東西にのびるまっすぐな等圧線があり，北側ほど気圧が低い．等圧線の間隔はどの高さでも同じで，空気にはたらく気圧傾度力の大きさは地表付近と上空で等しいとする．上空の自由大気では地衡風が $20\\,\\mathrm{m/s}$ で吹いている．\n地表付近の風は，図のように等圧線と角 $\\alpha$ をなして低圧側へ横切って吹いており，気圧傾度力，コリオリ力（転向力），摩擦力（風と逆向き）の3力がつり合っている．コリオリ力の大きさは風速に比例し，その比例定数は上空と地表付近で等しいとする．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "地表付近の風にはたらくコリオリ力と摩擦力の合力として正しいものを選べ．ア　北向きで，大きさは気圧傾度力と等しい，イ　南向きで，大きさは気圧傾度力と等しい，ウ　風と逆向きで，大きさは気圧傾度力より小さい，エ　風と直角右向きで，大きさは気圧傾度力より大きい"
+     },
+     {
+      "id": "2",
+      "tex": "陸上で $\\alpha=35^\\circ$ のとき，地表付近の風速を有効数字2桁で求めよ．$\\cos35^\\circ=0.82$ とする．"
+     },
+     {
+      "id": "3",
+      "tex": "同じ気圧配置の海上では $\\alpha=15^\\circ$ であった．海上の地表付近の風速を有効数字2桁で求めよ（$\\cos15^\\circ=0.97$）．また，海上で $\\alpha$ が小さく風速が大きくなる理由を簡潔に述べよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：地上風の3力のつり合いと風速",
+   "caption": ""
+  },
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "解答図：地上風の3力のつり合いと風速",
+   "caption": "解答図"
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "イ"
+   },
+   {
+    "id": "2",
+    "tex": "$16\\,\\mathrm{m/s}$"
+   },
+   {
+    "id": "3",
+    "tex": "$19\\,\\mathrm{m/s}$．海面は陸面より凹凸が少なく摩擦力が小さいので，風は地衡風に近づく（等圧線を横切る角が小さく，速くなる）．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig"
+    },
+    {
+     "type": "text",
+     "tex": "\\textbf{3力のつり合い}　摩擦力は風と逆向き，コリオリ力は風と直角右向きなので，この2力はたがいに直角である．3力がつり合うので，この2力の合力は気圧傾度力 $P$（北向き）と大きさが等しく逆向き，つまり\\textbf{南向き}で大きさ $P$（イ）．\n\\textbf{風速}　気圧傾度力を風に垂直な成分と平行な成分に分けると，垂直成分 $P\\cos\\alpha$ をコリオリ力が，平行成分 $P\\sin\\alpha$ を摩擦力が打ち消す．コリオリ力を $kV$（$V$ は風速）とすると，\n\\[ \\text{上空：}kV_{\\mathrm{g}}=P,\\qquad \\text{地表付近：}kV=P\\cos\\alpha \\quad\\Longrightarrow\\quad V=V_{\\mathrm{g}}\\cos\\alpha \\]\n(2) $V=20\\times0.82=16.4$ より $\\boldsymbol{16\\,\\mathrm{m/s}}$．\n(3) $V=20\\times0.97=19.4$ より $\\boldsymbol{19\\,\\mathrm{m/s}}$．海上は摩擦が小さいので，気圧傾度力のうち風に平行な成分（$P\\sin\\alpha$）が小さくてすみ，$\\alpha$ が小さくなる．その分コリオリ力（風速）が大きくなる．\\textbf{摩擦が大きいほど，風は遅く，等圧線を大きな角で横切る}．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "地上風では気圧傾度力の風に垂直な成分をコリオリ力が，平行な成分を摩擦力が受けもつので，風速は地衡風の cos α 倍になり，摩擦が大きいほど横切る角が大きく遅くなる。"
+ },
+ "concepts": [
+  "general-circulation",
+  "atm-pressure",
+  "winds"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "地衡風",
+  "地上風",
+  "摩擦力",
+  "コリオリ力",
+  "力のつり合い"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

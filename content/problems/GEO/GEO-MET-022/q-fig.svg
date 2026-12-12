@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="Noto Sans CJK JP, sans-serif">
+<defs><pattern id="q-pB" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M7 3 V11 M3 7 H11" stroke="currentColor" stroke-width="1.2"/></pattern><pattern id="q-pA" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(20)"><path d="M0 5 H10" stroke="currentColor" stroke-width="1.2"/></pattern><pattern id="q-pC" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1.3" fill="currentColor"/></pattern></defs>
+<polygon points="70.0,380.0 55.0,300.0 75.0,200.0 60.0,120.0 95.0,40.0 255.0,40.0 170.0,380.0" fill="url(#q-pB)" fill-opacity="0.7" stroke="none"/>
+<polygon points="170.0,380.0 255.0,40.0 375.0,40.0 290.0,380.0" fill="url(#q-pA)" fill-opacity="0.7" stroke="none"/>
+<polygon points="290.0,380.0 375.0,40.0 505.0,40.0 520.0,120.0 500.0,220.0 515.0,300.0 480.0,380.0" fill="url(#q-pC)" fill-opacity="0.7" stroke="none"/>
+<polygon points="95.0,40.0 505.0,40.0 520.0,120.0 500.0,220.0 515.0,300.0 480.0,380.0 70.0,380.0 55.0,300.0 75.0,200.0 60.0,120.0" fill="none" stroke="currentColor" stroke-width="2"/>
+<line x1="255.0" y1="40" x2="170.0" y2="380" stroke="currentColor" stroke-width="2.5"/>
+<line x1="375.0" y1="40" x2="290.0" y2="380" stroke="currentColor" stroke-width="2.5"/>
+<rect x="114" y="195" width="32" height="28" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1"/><text x="130" y="215" font-size="18" text-anchor="middle" fill="currentColor" font-weight="bold">B</text>
+<rect x="254.5" y="195" width="32" height="28" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1"/><text x="270.5" y="215" font-size="18" text-anchor="middle" fill="currentColor" font-weight="bold">A</text>
+<rect x="401.5" y="195" width="32" height="28" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1"/><text x="417.5" y="215" font-size="18" text-anchor="middle" fill="currentColor" font-weight="bold">C</text>
+<line x1="590" y1="110" x2="590" y2="50" stroke="currentColor" stroke-width="2"/>
+<polygon points="590,40 583,58 597,58" fill="currentColor"/>
+<text x="590" y="128" font-size="15" text-anchor="middle" fill="currentColor" >N</text>
+<line x1="540" y1="395" x2="620" y2="395" stroke="currentColor" stroke-width="2"/>
+<line x1="540" y1="389" x2="540" y2="401" stroke="currentColor" stroke-width="2"/>
+<line x1="620" y1="389" x2="620" y2="401" stroke="currentColor" stroke-width="2"/>
+<text x="580" y="385" font-size="13" text-anchor="middle" fill="currentColor" >50 km</text>
+<text x="300" y="405" font-size="13" text-anchor="middle" fill="currentColor" >太線：帯の境界の断層</text>
+</svg>

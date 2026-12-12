@@ -1,0 +1,122 @@
+{
+ "id": "SOL-INT-023",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-02",
+ "topic": "温度勾配と熱伝導率から地殻熱流量を比べる",
+ "course": "地学",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，2つの地点 P，Q で掘った井戸の中で測った地下の温度と深さの関係である。地点 P の岩石は花こう岩で熱伝導率は $3.2\\,\\mathrm{W/(m\\cdot K)}$，地点 Q の岩石は泥岩で熱伝導率は $1.6\\,\\mathrm{W/(m\\cdot K)}$ である。地殻熱流量（単位面積を単位時間に流れる熱量）は（熱伝導率）×（地下増温率）で求められる。"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "地表から深さ約 20 m までの温度は，地下増温率を求めるのに使わない。その理由を簡潔に述べよ。"
+     },
+     {
+      "id": "2",
+      "tex": "深さ 100 m と 500 m のデータを使って，P と Q の地下増温率〔$\\mathrm{K/m}$〕をそれぞれ有効数字2桁で求めよ。"
+     },
+     {
+      "id": "3",
+      "tex": "P と Q の地殻熱流量〔$\\mathrm{W/m^2}$〕をそれぞれ有効数字2桁で求めよ。"
+     },
+     {
+      "id": "4",
+      "tex": "「地下増温率が大きい地点ほど，地下から流れ出す熱の量が多い」という考えは正しいか。(2)，(3) の結果を使って説明せよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：温度勾配と熱伝導率から地殻熱流量を比べる",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "地表近くの温度は気温の季節変化（年変化）の影響を受けて変動し，地下からの熱の流れだけで決まっていないから。"
+   },
+   {
+    "id": "2",
+    "tex": "P：$2.5\\times10^{-2}\\,\\mathrm{K/m}$，Q：$4.0\\times10^{-2}\\,\\mathrm{K/m}$"
+   },
+   {
+    "id": "3",
+    "tex": "P：$8.0\\times10^{-2}\\,\\mathrm{W/m^2}$，Q：$6.4\\times10^{-2}\\,\\mathrm{W/m^2}$"
+   },
+   {
+    "id": "4",
+    "tex": "正しくない。Q は地下増温率が P より大きいが，熱伝導率が小さいため地殻熱流量は P より小さい。熱流量は増温率と熱伝導率の積で決まる。"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 地表の温度の年変化は地下へ伝わるにつれて弱まり，十数 m〜20 m より深くではほぼ一定になる．浅い部分の温度は季節によって変わるので使えない．\n\n\\textbf{(2)} P：100 m で $15.0\\,{}^\\circ\\mathrm{C}$，500 m で $25.0\\,{}^\\circ\\mathrm{C}$ より $\\dfrac{10.0}{400}=\\mathbf{2.5\\times10^{-2}\\,K/m}$．\nQ：100 m で $14.0\\,{}^\\circ\\mathrm{C}$，500 m で $30.0\\,{}^\\circ\\mathrm{C}$ より $\\dfrac{16.0}{400}=\\mathbf{4.0\\times10^{-2}\\,K/m}$．\n\n\\textbf{(3)} P：$3.2\\times2.5\\times10^{-2}=\\mathbf{8.0\\times10^{-2}\\,W/m^2}$．Q：$1.6\\times4.0\\times10^{-2}=\\mathbf{6.4\\times10^{-2}\\,W/m^2}$．\n\n\\textbf{(4)} 熱を通しにくい岩石（熱伝導率が小さい）では，同じ熱を流すのに大きな温度差が必要になる．そのため増温率が大きくても熱流量が大きいとは限らない．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "地殻熱流量は地下増温率と熱伝導率の積で決まる。井戸の温度の深さ分布から増温率を読み取るとき，季節変化の及ぶ浅部を除き，熱伝導率の違いを考えないと熱流量の大小を取りちがえる。"
+ },
+ "concepts": [
+  "earth-interior",
+  "diurnal-annual"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "地殻熱流量",
+  "地下増温率",
+  "熱伝導率",
+  "グラフの読み取り",
+  "地温"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

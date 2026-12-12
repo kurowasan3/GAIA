@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 420" font-family="Noto Sans CJK JP, sans-serif" font-size="15">
+<circle cx="230" cy="215" r="150" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="2"/>
+<line x1="230" y1="215" x2="230.0" y2="65.0" stroke="currentColor" stroke-dasharray="5 4" opacity="0.5" stroke-width="1.5"/>
+<line x1="230" y1="215" x2="377.7" y2="241.0" stroke="currentColor" stroke-dasharray="5 4" opacity="0.5" stroke-width="1.5"/>
+<line x1="230.0" y1="65.0" x2="377.7" y2="241.0" stroke="#c0392b" stroke-width="2.5"/>
+<circle cx="230.0" cy="65.0" r="5" fill="currentColor"/>
+<polygon points="370.7,247.0 384.7,247.0 377.7,234.0" fill="currentColor"/>
+<text x="222.0" y="53.0" text-anchor="end">震源 S（地表付近）</text>
+<text x="389.7" y="259.0">観測点 P</text>
+<circle cx="230" cy="215" r="4" fill="currentColor"/>
+<text x="218" y="237">O</text>
+<path d="M230.0,181.0 A34,34 0 0 1 263.5,220.9" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="268.3" y="187.9">Δ</text>
+<text x="230" y="395" text-anchor="middle" font-size="14">半径 R，内部の地震波の速さ v（一様）</text>
+</svg>

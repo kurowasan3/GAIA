@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 370" width="600" height="370" role="img" aria-label="沈み込み帯の温度と融解曲線" font-family="Noto Sans CJK JP, sans-serif" fill="none" stroke="none">
+<line x1="90.0" y1="300.0" x2="560.0" y2="300.0" stroke="currentColor" stroke-width="1.5"/>
+<line x1="90.0" y1="30.0" x2="90.0" y2="300.0" stroke="currentColor" stroke-width="1.5"/>
+<line x1="85.0" y1="300.0" x2="90.0" y2="300.0" stroke="currentColor" stroke-width="1.5"/>
+<text x="81.0" y="305.0" font-size="13" text-anchor="end" fill="currentColor" >0</text>
+<line x1="85.0" y1="255.0" x2="90.0" y2="255.0" stroke="currentColor" stroke-width="1.5"/>
+<text x="81.0" y="260.0" font-size="13" text-anchor="end" fill="currentColor" >300</text>
+<line x1="90.0" y1="255.0" x2="560.0" y2="255.0" stroke="currentColor" stroke-width="0.8" stroke-dasharray="5 4" opacity="0.3"/>
+<line x1="85.0" y1="210.0" x2="90.0" y2="210.0" stroke="currentColor" stroke-width="1.5"/>
+<text x="81.0" y="215.0" font-size="13" text-anchor="end" fill="currentColor" >600</text>
+<line x1="90.0" y1="210.0" x2="560.0" y2="210.0" stroke="currentColor" stroke-width="0.8" stroke-dasharray="5 4" opacity="0.3"/>
+<line x1="85.0" y1="165.0" x2="90.0" y2="165.0" stroke="currentColor" stroke-width="1.5"/>
+<text x="81.0" y="170.0" font-size="13" text-anchor="end" fill="currentColor" >900</text>
+<line x1="90.0" y1="165.0" x2="560.0" y2="165.0" stroke="currentColor" stroke-width="0.8" stroke-dasharray="5 4" opacity="0.3"/>
+<line x1="85.0" y1="120.0" x2="90.0" y2="120.0" stroke="currentColor" stroke-width="1.5"/>
+<text x="81.0" y="125.0" font-size="13" text-anchor="end" fill="currentColor" >1200</text>
+<line x1="90.0" y1="120.0" x2="560.0" y2="120.0" stroke="currentColor" stroke-width="0.8" stroke-dasharray="5 4" opacity="0.3"/>
+<line x1="85.0" y1="75.0" x2="90.0" y2="75.0" stroke="currentColor" stroke-width="1.5"/>
+<text x="81.0" y="80.0" font-size="13" text-anchor="end" fill="currentColor" >1500</text>
+<line x1="90.0" y1="75.0" x2="560.0" y2="75.0" stroke="currentColor" stroke-width="0.8" stroke-dasharray="5 4" opacity="0.3"/>
+<line x1="85.0" y1="30.0" x2="90.0" y2="30.0" stroke="currentColor" stroke-width="1.5"/>
+<text x="81.0" y="35.0" font-size="13" text-anchor="end" fill="currentColor" >1800</text>
+<line x1="90.0" y1="30.0" x2="560.0" y2="30.0" stroke="currentColor" stroke-width="0.8" stroke-dasharray="5 4" opacity="0.3"/>
+<line x1="90.0" y1="300.0" x2="90.0" y2="305.0" stroke="currentColor" stroke-width="1.5"/>
+<text x="90.0" y="322.0" font-size="13" text-anchor="middle" fill="currentColor" >0</text>
+<line x1="148.8" y1="300.0" x2="148.8" y2="305.0" stroke="currentColor" stroke-width="1.5"/>
+<text x="148.8" y="322.0" font-size="13" text-anchor="middle" fill="currentColor" >20</text>
+<line x1="148.8" y1="30.0" x2="148.8" y2="300.0" stroke="currentColor" stroke-width="0.8" stroke-dasharray="5 4" opacity="0.3"/>
+<line x1="207.5" y1="300.0" x2="207.5" y2="305.0" stroke="currentColor" stroke-width="1.5"/>
+<text x="207.5" y="322.0" font-size="13" text-anchor="middle" fill="currentColor" >40</text>
+<line x1="207.5" y1="30.0" x2="207.5" y2="300.0" stroke="currentColor" stroke-width="0.8" stroke-dasharray="5 4" opacity="0.3"/>
+<line x1="266.2" y1="300.0" x2="266.2" y2="305.0" stroke="currentColor" stroke-width="1.5"/>
+<text x="266.2" y="322.0" font-size="13" text-anchor="middle" fill="currentColor" >60</text>
+<line x1="266.2" y1="30.0" x2="266.2" y2="300.0" stroke="currentColor" stroke-width="0.8" stroke-dasharray="5 4" opacity="0.3"/>
+<line x1="325.0" y1="300.0" x2="325.0" y2="305.0" stroke="currentColor" stroke-width="1.5"/>
+<text x="325.0" y="322.0" font-size="13" text-anchor="middle" fill="currentColor" >80</text>
+<line x1="325.0" y1="30.0" x2="325.0" y2="300.0" stroke="currentColor" stroke-width="0.8" stroke-dasharray="5 4" opacity="0.3"/>
+<line x1="383.8" y1="300.0" x2="383.8" y2="305.0" stroke="currentColor" stroke-width="1.5"/>
+<text x="383.8" y="322.0" font-size="13" text-anchor="middle" fill="currentColor" >100</text>
+<line x1="383.8" y1="30.0" x2="383.8" y2="300.0" stroke="currentColor" stroke-width="0.8" stroke-dasharray="5 4" opacity="0.3"/>
+<line x1="442.5" y1="300.0" x2="442.5" y2="305.0" stroke="currentColor" stroke-width="1.5"/>
+<text x="442.5" y="322.0" font-size="13" text-anchor="middle" fill="currentColor" >120</text>
+<line x1="442.5" y1="30.0" x2="442.5" y2="300.0" stroke="currentColor" stroke-width="0.8" stroke-dasharray="5 4" opacity="0.3"/>
+<line x1="501.2" y1="300.0" x2="501.2" y2="305.0" stroke="currentColor" stroke-width="1.5"/>
+<text x="501.2" y="322.0" font-size="13" text-anchor="middle" fill="currentColor" >140</text>
+<line x1="501.2" y1="30.0" x2="501.2" y2="300.0" stroke="currentColor" stroke-width="0.8" stroke-dasharray="5 4" opacity="0.3"/>
+<line x1="560.0" y1="300.0" x2="560.0" y2="305.0" stroke="currentColor" stroke-width="1.5"/>
+<text x="560.0" y="322.0" font-size="13" text-anchor="middle" fill="currentColor" >160</text>
+<line x1="560.0" y1="30.0" x2="560.0" y2="300.0" stroke="currentColor" stroke-width="0.8" stroke-dasharray="5 4" opacity="0.3"/>
+<text x="325.0" y="346.0" font-size="14" text-anchor="middle" fill="currentColor" >深さ（km）</text>
+<text x="30.0" y="165.0" font-size="14" text-anchor="middle" fill="currentColor" transform="rotate(-90 30 165.0)">温度（℃）</text>
+<polyline points="90.0,127.5 560.0,37.5" stroke="currentColor" stroke-width="2" fill="none" stroke-dasharray="6 4"/>
+<text x="501.2" y="38.8" font-size="15" text-anchor="middle" fill="currentColor" font-weight="700">A</text>
+<polyline points="90.0,127.5 92.4,128.4 94.7,129.3 97.1,130.1 99.4,131.0 101.8,131.8 104.2,132.6 106.5,133.4 108.9,134.2 111.3,134.9 113.6,135.6 116.0,136.3 118.3,137.0 120.7,137.7 123.1,138.4 125.4,139.0 127.8,139.6 130.2,140.2 132.5,140.8 134.9,141.4 137.2,142.0 139.6,142.5 142.0,143.0 144.3,143.5 146.7,144.0 149.0,144.4 151.4,144.9 153.8,145.3 156.1,145.7 158.5,146.1 160.9,146.5 163.2,146.8 165.6,147.1 167.9,147.4 170.3,147.7 172.7,148.0 175.0,148.3 177.4,148.5 179.7,148.7 182.1,148.9 184.5,149.1 186.8,149.3 189.2,149.5 191.6,149.6 193.9,149.7 196.3,149.8 198.6,149.9 201.0,149.9 203.4,150.0 205.7,150.0 208.1,150.0 210.5,150.0 212.8,150.0 215.2,150.0 217.5,150.0 219.9,150.0 222.3,150.0 224.6,150.0 227.0,150.0 229.3,150.0 231.7,150.0 234.1,150.0 236.4,150.0 238.8,150.0 241.2,150.0 243.5,150.0 245.9,150.0 248.2,150.0 250.6,150.0 253.0,150.0 255.3,150.0 257.7,150.0 260.1,150.0 262.4,150.0 264.8,150.0 267.1,150.0 269.5,150.0 271.9,150.0 274.2,150.0 276.6,150.0 278.9,150.0 281.3,150.0 283.7,150.0 286.0,150.0 288.4,150.0 290.8,150.0 293.1,150.0 295.5,150.0 297.8,150.0 300.2,150.0 302.6,150.0 304.9,150.0 307.3,150.0 309.6,150.0 312.0,150.0 314.4,150.0 316.7,150.0 319.1,150.0 321.5,150.0 323.8,150.0 326.2,150.0 328.5,150.0 330.9,150.0 333.3,150.0 335.6,150.0 338.0,150.0 340.4,150.0 342.7,150.0 345.1,150.0 347.4,150.0 349.8,150.0 352.2,150.0 354.5,150.0 356.9,150.0 359.2,150.0 361.6,150.0 364.0,150.0 366.3,150.0 368.7,150.0 371.1,150.0 373.4,150.0 375.8,150.0 378.1,150.0 380.5,150.0 382.9,150.0 385.2,150.0 387.6,150.0 389.9,150.0 392.3,150.0 394.7,150.0 397.0,150.0 399.4,150.0 401.8,150.0 404.1,150.0 406.5,150.0 408.8,150.0 411.2,150.0 413.6,150.0 415.9,150.0 418.3,150.0 420.7,150.0 423.0,150.0 425.4,150.0 427.7,150.0 430.1,150.0 432.5,150.0 434.8,150.0 437.2,150.0 439.5,150.0 441.9,150.0 444.3,150.0 446.6,150.0 449.0,150.0 451.4,150.0 453.7,150.0 456.1,150.0 458.4,150.0 460.8,150.0 463.2,150.0 465.5,150.0 467.9,150.0 470.3,150.0 472.6,150.0 475.0,150.0 477.3,150.0 479.7,150.0 482.1,150.0 484.4,150.0 486.8,150.0 489.1,150.0 491.5,150.0 493.9,150.0 496.2,150.0 498.6,150.0 501.0,150.0 503.3,150.0 505.7,150.0 508.0,150.0 510.4,150.0 512.8,150.0 515.1,150.0 517.5,150.0 519.8,150.0 522.2,150.0 524.6,150.0 526.9,150.0 529.3,150.0 531.7,150.0 534.0,150.0 536.4,150.0 538.7,150.0 541.1,150.0 543.5,150.0 545.8,150.0 548.2,150.0 550.6,150.0 552.9,150.0 555.3,150.0 557.6,150.0 560.0,150.0" stroke="#2e8b57" stroke-width="2" fill="none" stroke-dasharray="6 4"/>
+<text x="501.2" y="140.0" font-size="15" text-anchor="middle" font-weight="700" fill="#2e8b57">B</text>
+<polyline points="178.1,195.0 325.0,120.0 413.1,210.0" stroke="#c0392b" stroke-width="2.6" fill="none"/>
+<text x="429.0" y="215.0" font-size="15" text-anchor="start" font-weight="700" fill="#c0392b">X</text>
+</svg>

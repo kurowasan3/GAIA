@@ -41,7 +41,17 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "解答図：遠心力による鉛直線のずれ",
+   "caption": "解答図"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -67,6 +77,10 @@
    "id": "main",
    "kind": "main",
    "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig"
+    },
     {
      "type": "text",
      "tex": "\\textbf{(1)}\n\\[ \\omega^2R=(7.3\\times10^{-5})^2\\times6.4\\times10^{6}\\fallingdotseq\\mathbf{3.4\\times10^{-2}\\,m/s^2} \\]\n引力 $9.8\\,\\mathrm{m/s^2}$ の約 $1/290$ である。\n\n\\textbf{(2)}　遠心力は $3.41\\times10^{-2}\\times0.819\\fallingdotseq\\mathbf{2.8\\times10^{-2}\\,m/s^2}$。遠心力は自転軸に垂直（赤道面に平行）な向きなので，中心の向きとのなす角は $90^\\circ-\\varphi$ であり，中心の向きに垂直な成分は\n\\[ \\omega^2R\\cos\\varphi\\sin\\varphi=3.41\\times10^{-2}\\times0.819\\times0.574\\fallingdotseq1.60\\times10^{-2}\\,\\mathrm{m/s^2} \\]\nずれの角は\n\\[ \\frac{1.60\\times10^{-2}}{9.8}\\fallingdotseq1.64\\times10^{-3}\\,\\mathrm{rad}\\fallingdotseq\\mathbf{0.094^\\circ} \\]\n\n\\textbf{(3)}　ずれは $\\sin\\varphi\\cos\\varphi=\\tfrac12\\sin2\\varphi$ に比例するので，\\textbf{緯度 45°} で最大：\n\\[ \\frac{3.41\\times10^{-2}\\times0.5}{9.8}\\fallingdotseq1.74\\times10^{-3}\\,\\mathrm{rad}\\fallingdotseq\\mathbf{0.10^\\circ} \\]\n赤道では遠心力が中心と正反対の向き，極では遠心力が $0$ なので，\\textbf{赤道と両極}ではずれは $0$ になる（大きさは変わっても向きはずれない）。\n\n\\textbf{(4)}　遠心力の，中心の向きに垂直な成分は赤道側（南）を向く。そのため重力（鉛直下向き）は中心の向きより少し南に傾き，延長すると\\textbf{中心より南側で自転軸と交わる}（解答図）。答えは\\textbf{ウ}。\n\n\\textbf{発展}　実際の地球は，この重力の向きに垂直な面（水平面）がつながるように赤道方向へふくらんだ回転楕円体になっており，鉛直線で決める緯度（天文緯度）は中心から見た緯度より最大で約 $0.2^\\circ$ 大きい。\\hfill$\\square$"

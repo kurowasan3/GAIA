@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<defs><clipPath id="q-c"><rect x="80" y="40" width="320" height="300"/></clipPath>
+<pattern id="q-dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="currentColor" opacity="0.6"/><circle cx="6" cy="6" r="1" fill="currentColor" opacity="0.6"/></pattern></defs>
+<text x="240.0" y="22" text-anchor="middle" font-size="15">図1</text>
+<rect x="80" y="40" width="320" height="300" fill="none" stroke="currentColor"/>
+<line x1="80.0" y1="340" x2="80.0" y2="345" stroke="currentColor"/>
+<text x="80.0" y="360" text-anchor="middle" font-size="13">200</text>
+<line x1="133.33333333333331" y1="340" x2="133.33333333333331" y2="345" stroke="currentColor"/>
+<line x1="186.66666666666666" y1="340" x2="186.66666666666666" y2="345" stroke="currentColor"/>
+<text x="186.66666666666666" y="360" text-anchor="middle" font-size="13">400</text>
+<line x1="240.0" y1="340" x2="240.0" y2="345" stroke="currentColor"/>
+<line x1="293.3333333333333" y1="340" x2="293.3333333333333" y2="345" stroke="currentColor"/>
+<text x="293.3333333333333" y="360" text-anchor="middle" font-size="13">600</text>
+<line x1="346.6666666666667" y1="340" x2="346.6666666666667" y2="345" stroke="currentColor"/>
+<line x1="400.0" y1="340" x2="400.0" y2="345" stroke="currentColor"/>
+<text x="400.0" y="360" text-anchor="middle" font-size="13">800</text>
+<line x1="75" y1="340.0" x2="80" y2="340.0" stroke="currentColor"/>
+<text x="72" y="344.0" text-anchor="end" font-size="13">0.0</text>
+<line x1="75" y1="280.0" x2="80" y2="280.0" stroke="currentColor"/>
+<text x="72" y="284.0" text-anchor="end" font-size="13">0.2</text>
+<line x1="75" y1="220.0" x2="80" y2="220.0" stroke="currentColor"/>
+<text x="72" y="224.0" text-anchor="end" font-size="13">0.4</text>
+<line x1="75" y1="159.99999999999997" x2="80" y2="159.99999999999997" stroke="currentColor"/>
+<text x="72" y="163.99999999999997" text-anchor="end" font-size="13">0.6</text>
+<line x1="75" y1="100.0" x2="80" y2="100.0" stroke="currentColor"/>
+<text x="72" y="104.0" text-anchor="end" font-size="13">0.8</text>
+<line x1="75" y1="40.0" x2="80" y2="40.0" stroke="currentColor"/>
+<text x="72" y="44.0" text-anchor="end" font-size="13">1.0</text>
+<text x="240.0" y="380" text-anchor="middle">温度（℃）</text>
+<text x="22" y="190.0" text-anchor="middle" transform="rotate(-90 22 190.0)">圧力（GPa）</text>
+<g clip-path="url(#q-c)"><line x1="80.0" y1="340.0" x2="240.0" y2="220.0" stroke="currentColor" stroke-width="2"/><line x1="240.0" y1="220.0" x2="346.7" y2="340.0" stroke="currentColor" stroke-width="2"/><line x1="240.0" y1="220.0" x2="400.0" y2="40.0" stroke="currentColor" stroke-width="2"/><line x1="266.7" y1="340.0" x2="400.0" y2="40.0" stroke="currentColor" stroke-width="2" stroke-dasharray="7 5"/></g>
+<text x="133.33333333333331" y="154.0" text-anchor="middle">らん晶石</text>
+<text x="202.66666666666669" y="304.0" text-anchor="middle">紅柱石</text>
+<text x="370.6666666666667" y="190.0" text-anchor="middle">珪線石</text>
+<line x1="90" y1="402" x2="125" y2="402" stroke="currentColor" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="133" y="407" font-size="13">白雲母＋石英 → カリ長石＋Al₂SiO₅ 鉱物</text>
+<text x="585.0" y="22" text-anchor="middle" font-size="15">図2</text>
+<rect x="470" y="60" width="230" height="60" fill="currentColor" fill-opacity="0.05"/>
+<text x="585.0" y="95.0" text-anchor="middle" font-size="15">N1</text>
+<rect x="470" y="120" width="230" height="50" fill="currentColor" fill-opacity="0.15"/>
+<text x="585.0" y="150.0" text-anchor="middle" font-size="15">N2</text>
+<rect x="470" y="170" width="230" height="40" fill="url(#q-dots)" stroke="none"/>
+<text x="585.0" y="195.0" text-anchor="middle" font-size="13">新しい堆積物</text>
+<rect x="470" y="210" width="230" height="50" fill="currentColor" fill-opacity="0.15"/>
+<text x="585.0" y="240.0" text-anchor="middle" font-size="15">S2</text>
+<rect x="470" y="260" width="230" height="60" fill="currentColor" fill-opacity="0.05"/>
+<text x="585.0" y="295.0" text-anchor="middle" font-size="15">S1</text>
+<rect x="470" y="60" width="230" height="260" fill="none" stroke="currentColor"/>
+<line x1="470" y1="120" x2="700" y2="120" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 4"/>
+<line x1="470" y1="260" x2="700" y2="260" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 4"/>
+<line x1="470" y1="170" x2="700" y2="170" stroke="currentColor" stroke-width="1"/>
+<line x1="470" y1="210" x2="700" y2="210" stroke="currentColor" stroke-width="1"/>
+<line x1="722" y1="120" x2="722" y2="260" stroke="currentColor"/>
+<line x1="716" y1="120" x2="728" y2="120" stroke="currentColor"/>
+<line x1="716" y1="260" x2="728" y2="260" stroke="currentColor"/>
+<text x="732" y="195.0" font-size="14">2 km</text>
+<line x1="445" y1="110" x2="445" y2="70" stroke="currentColor" stroke-width="1.5"/><path d="M439 78 L445 66 L451 78 Z" fill="currentColor"/><text x="445" y="128" text-anchor="middle" font-size="14">N</text>
+<line x1="470" y1="345" x2="500" y2="345" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 4"/><text x="508" y="350" font-size="13">漸移的な境界</text>
+</svg>

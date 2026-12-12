@@ -1,0 +1,123 @@
+{
+ "id": "SOL-EQK-049",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-04",
+ "topic": "2観測点の P 波の到着時刻の差から上昇するマグマの深さを追う",
+ "course": "地学",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "calc",
+  "figure"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "火山の地下でマグマの移動にともなう地震が起こっている。図のように，観測点 Q の真下で起こる地震の P 波を，Q と，Q から水平に $6.0\\,\\mathrm{km}$ 離れた観測点 R で記録した。地表は水平で，地下の P 波の速さは $5.0\\,\\mathrm{km/s}$ で一定とし，震源の深さを $z$（km）とする。R と Q への P 波の到着時刻の差（R の到着時刻 − Q の到着時刻）を $\\Delta t$ とする。"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "$\\Delta t$ を $z$ を用いた式で表せ。"
+     },
+     {
+      "id": "2",
+      "tex": "震源が浅い所から深い所へ移ると，$\\Delta t$ はどのように変わるか。次から選べ。\\\\\nア　深さに比例して大きくなる，イ　深さによらず一定である，ウ　$1.2\\,\\mathrm{s}$ から次第に小さくなり $0$ に近づく，エ　$0$ から次第に大きくなり $1.2\\,\\mathrm{s}$ に近づく"
+     },
+     {
+      "id": "3",
+      "tex": "ある期間に3回の地震が起こり，$\\Delta t$ は1日目 $0.40\\,\\mathrm{s}$，5日目 $0.60\\,\\mathrm{s}$，9日目 $0.80\\,\\mathrm{s}$ であった。それぞれの震源の深さを求めよ。また，震源が一定の速さで移動したとして，その向きと速さ（km/日）を有効数字2桁で答えよ。"
+     },
+     {
+      "id": "4",
+      "tex": "到着時刻の差の読み取りには $\\pm0.02\\,\\mathrm{s}$ 程度の誤差がある。深さ $8.0\\,\\mathrm{km}$ と $2.5\\,\\mathrm{km}$ の震源のうち，この方法で深さをより正確に決められるのはどちらか。震源が深いときの波の伝わり方にふれて理由を説明せよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：2観測点の P 波の到着時刻の差から上昇するマグマの深さを追う",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$\\Delta t=\\dfrac{\\sqrt{6.0^2+z^2}-z}{5.0}$（s）"
+   },
+   {
+    "id": "2",
+    "tex": "ウ"
+   },
+   {
+    "id": "3",
+    "tex": "1日目 $8.0\\,\\mathrm{km}$，5日目 $4.5\\,\\mathrm{km}$，9日目 $2.5\\,\\mathrm{km}$。浅い方へ（上昇）$0.69\\,\\mathrm{km/日}$"
+   },
+   {
+    "id": "4",
+    "tex": "深さ $2.5\\,\\mathrm{km}$ の震源。深い震源では Q と R への経路の長さの差が小さく，波面がほぼ平面となって2点にほぼ同時に届くため，深さが変わっても $\\Delta t$ がほとんど変わらず，同じ読み取り誤差でも深さの誤差が大きくなる"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 震源から Q までの距離は $z$，R までの距離は $\\sqrt{6.0^2+z^2}$ なので\n\\[ \\Delta t=\\frac{\\sqrt{6.0^2+z^2}-z}{5.0} \\]\n\\textbf{(2)} $z=0$ では $\\Delta t=6.0/5.0=1.2\\,\\mathrm{s}$。$\\sqrt{36+z^2}-z=\\dfrac{36}{\\sqrt{36+z^2}+z}$ は $z$ が大きいほど小さく，$z\\to\\infty$ で $0$ に近づく。よって\\textbf{ウ}。\\\\\n\\textbf{(3)} (1) を $z$ について解くと，$\\sqrt{36+z^2}=z+5.0\\Delta t$ を2乗して\n\\[ z=\\frac{36-(5.0\\Delta t)^2}{2\\times5.0\\Delta t} \\]\n$\\Delta t=0.40$：$z=\\dfrac{36-4}{4}=\\boldsymbol{8.0\\,\\mathrm{km}}$，$\\Delta t=0.60$：$z=\\dfrac{36-9}{6}=\\boldsymbol{4.5\\,\\mathrm{km}}$，$\\Delta t=0.80$：$z=\\dfrac{36-16}{8}=\\boldsymbol{2.5\\,\\mathrm{km}}$。\\\\\n震源は8日間で $8.0-2.5=5.5\\,\\mathrm{km}$ 浅くなったので，\\textbf{上向きに約 $0.69\\,\\mathrm{km/日}$} 移動した（マグマの上昇を示唆する）。\\\\\n\\textbf{(4)} 深さが $1\\,\\mathrm{km}$ 変わったときの $\\Delta t$ の変化は，$z=8.0\\,\\mathrm{km}$ 付近で約 $0.04\\,\\mathrm{s}$，$z=2.5\\,\\mathrm{km}$ 付近で約 $0.12\\,\\mathrm{s}$。$\\pm0.02\\,\\mathrm{s}$ の誤差は，それぞれ深さ約 $\\pm0.5\\,\\mathrm{km}$ と約 $\\pm0.16\\,\\mathrm{km}$ に相当する。震源が深いと Q と R への波の経路がほぼ平行になり，経路の長さの差（＝$\\Delta t$）が小さく，深さによってほとんど変わらない。したがって\\textbf{浅い $2.5\\,\\mathrm{km}$ の震源}のほうが正確に決まる。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "観測点の真下の震源から2観測点への P 波の到着時刻の差は，震源が深いほど経路の長さの差が小さくなって0に近づく。逆に到着時刻の差から震源の深さを解けば，震源（マグマ）の移動を追えるが，深い震源ほど時刻差が深さに鈍感になり精度が落ちる。"
+ },
+ "concepts": [
+  "seismic-waves",
+  "seismic-structure",
+  "hypocenter-location"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "震源の深さ",
+  "P波",
+  "走時",
+  "火山性地震",
+  "マグマの上昇"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

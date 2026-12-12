@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" width="560" height="300" font-family="Noto Sans CJK JP, sans-serif" fill="none" stroke="none">
+<defs><marker id="q-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker><marker id="q-arb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f5fbf"/></marker><marker id="q-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs>
+<circle cx="170" cy="150" r="80" stroke="currentColor" stroke-width="1.6" fill="currentColor" fill-opacity="0.08"/>
+<circle cx="170" cy="150" r="3" fill="currentColor"/>
+<text x="158.0" y="168.0" font-size="13" text-anchor="middle" fill="currentColor" >O</text>
+<circle cx="250" cy="150" r="4" fill="currentColor"/>
+<text x="266.0" y="140.0" font-size="15" text-anchor="middle" fill="currentColor" font-weight="700">A</text>
+<circle cx="90" cy="150" r="4" fill="currentColor"/>
+<text x="74.0" y="140.0" font-size="15" text-anchor="middle" fill="currentColor" font-weight="700">B</text>
+<circle cx="170" cy="70" r="4" fill="currentColor"/>
+<text x="186.0" y="60.0" font-size="15" text-anchor="middle" fill="currentColor" font-weight="700">C</text>
+<circle cx="170" cy="230" r="4" fill="currentColor"/>
+<text x="186.0" y="252.0" font-size="15" text-anchor="middle" fill="currentColor" font-weight="700">D</text>
+<circle cx="500" cy="150" r="22" stroke="currentColor" stroke-width="1.6" fill="currentColor" fill-opacity="0.15"/>
+<text x="500.0" y="196.0" font-size="14" text-anchor="middle" fill="currentColor" >月</text>
+<line x1="280.0" y1="150.0" x2="470.0" y2="150.0" stroke="currentColor" stroke-width="1" stroke-dasharray="5 4" opacity="0.5"/>
+<text x="170.0" y="270.0" font-size="13" text-anchor="middle" fill="currentColor" >地球（北極の上から見た図）</text>
+</svg>

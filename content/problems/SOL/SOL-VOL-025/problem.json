@@ -1,0 +1,123 @@
+{
+ "id": "SOL-VOL-025",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-05",
+ "topic": "月の海の溶岩はどんな盆地にだけ噴出できるか",
+ "course": "地学",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "calc",
+  "written"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "月の高地では，厚さ $H$ の地殻（密度 $\\rho_c$）の下にマントル（密度 $\\rho_m$）がある．巨大な衝突でできた盆地（深さ $d$）の下では，アイソスタシーによって地殻とマントルの境界が浅くなっている．図のように，深さ $L$ でできたマグマ（密度 $\\rho_l$）が，盆地の底から深さ $L$ まで続く鉛直な割れ目の中を上昇する．マグマは，割れ目の底 A と，高地の真下の同じ深さの点 B の圧力が等しくなる深さ $x$（高地の地表から測る）で止まり，$d>x$ の盆地でだけ地表に噴出するとする．深さはすべて高地の地表から測り，重力加速度 $g$ は一定とする．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "$x$ を $L$，$H$，$\\rho_l$，$\\rho_c$，$\\rho_m$ で表せ．"
+     },
+     {
+      "id": "2",
+      "tex": "$H=50\\ \\mathrm{km}$，$\\rho_c=2900\\ \\mathrm{kg/m^3}$，$\\rho_m=3300\\ \\mathrm{kg/m^3}$，$\\rho_l=3150\\ \\mathrm{kg/m^3}$，$L=100\\ \\mathrm{km}$ とする．$x$ を求めよ（有効数字2桁）．また，深さ $1.0\\ \\mathrm{km}$，$2.5\\ \\mathrm{km}$，$4.0\\ \\mathrm{km}$ の3つの盆地のうち，溶岩が噴出するものをすべて答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "(2) の条件で，マグマのできる深さだけが $L=120\\ \\mathrm{km}$ に変わると，$x$ はいくらになるか（有効数字2桁）．深いところでできたマグマほど高くまで上がる理由も述べよ．"
+     },
+     {
+      "id": "4",
+      "tex": "月の表側は裏側より地殻が薄く，月の海は表側に集中している．(2) の条件で高地の地殻の厚さだけを $H=40\\ \\mathrm{km}$ にしたときの $x$ を求め（有効数字2桁），この事実との関係を説明せよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：月の海の溶岩はどんな盆地にだけ噴出できるか",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$x=L-\\dfrac{\\rho_cH+\\rho_m(L-H)}{\\rho_l}$"
+   },
+   {
+    "id": "2",
+    "tex": "$x\\approx1.6\\ \\mathrm{km}$．深さ $2.5\\ \\mathrm{km}$ と $4.0\\ \\mathrm{km}$ の盆地"
+   },
+   {
+    "id": "3",
+    "tex": "$x\\approx0.63\\ \\mathrm{km}$．マグマはまわりのマントルより軽く，マグマの柱が長いほど同じ深さでの圧力差（浮力）が大きくなるから"
+   },
+   {
+    "id": "4",
+    "tex": "$x\\approx0.32\\ \\mathrm{km}$．地殻が薄いと $x$ が小さくなり，浅い盆地でも溶岩が噴出しやすいので，地殻の薄い表側に月の海が多い．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} A の圧力は $\\rho_l(L-x)g$，B の圧力は $\\{\\rho_cH+\\rho_m(L-H)\\}g$．等しいとおくと\n\\[ x=L-\\frac{\\rho_cH+\\rho_m(L-H)}{\\rho_l} \\]\n\n\\textbf{(2)} $\\rho_cH+\\rho_m(L-H)=2900\\times50+3300\\times50=310000$（$\\mathrm{kg/m^3\\cdot km}$）．$\\dfrac{310000}{3150}\\approx98.4\\ \\mathrm{km}$ なので $x\\approx100-98.4=\\boldsymbol{1.6\\ \\mathrm{km}}$．$d>x$ の盆地で噴出するので，\\textbf{深さ 2.5 km と 4.0 km の盆地}．\n\n\\textbf{(3)} $2900\\times50+3300\\times70=376000$，$\\dfrac{376000}{3150}\\approx119.4$．$x\\approx120-119.4=\\boldsymbol{0.63\\ \\mathrm{km}}$（深さ 1.0 km の盆地でも噴出できる）．(1) を整理すると $x=L\\left(1-\\dfrac{\\rho_m}{\\rho_l}\\right)+\\dfrac{H(\\rho_m-\\rho_c)}{\\rho_l}$ で，$\\rho_l<\\rho_m$ なので $L$ が大きいほど $x$ は小さい．マグマはまわりのマントルより軽く，深い所から続く長いマグマの柱ほど浮力が大きいからである．\n\n\\textbf{(4)} $2900\\times40+3300\\times60=314000$，$\\dfrac{314000}{3150}\\approx99.68$．$x\\approx\\boldsymbol{0.32\\ \\mathrm{km}}$．$\\rho_c<\\rho_m$ なので，軽い地殻が薄いほど B の圧力が大きく，マグマは高く押し上げられる．地殻の薄い表側では浅い盆地でも溶岩が噴出できるので，月の海が表側に多いことと合う．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "マグマだまりの深さでの圧力のつり合い（割れ目の中のマグマの柱と高地の地殻＋マントルの柱）から，マグマが上がれる高さが決まり，それより深い盆地でだけ溶岩が噴出する．マグマの発生深度が深いほど，地殻が薄いほどマグマは高く上がる．"
+ },
+ "concepts": [
+  "volcano-forms",
+  "isostasy",
+  "magma-generation"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "月の海",
+  "アイソスタシー",
+  "マグマの上昇",
+  "浮力",
+  "圧力のつり合い"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+  <!-- 山地 -->
+  <path d="M0,0 L250,0 L215,40 L190,70 L160,100 L120,95 L80,120 L40,150 L0,170 Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"/>
+  <g fill="none" stroke="currentColor" stroke-width="1.2">
+    <path d="M30,60 l12,-18 l12,18"/><path d="M70,30 l12,-18 l12,18"/><path d="M120,50 l12,-18 l12,18"/>
+    <path d="M40,110 l12,-18 l12,18"/><path d="M170,22 l12,-18 l12,18"/>
+  </g>
+  <text x="70" y="88">山地</text>
+  <!-- 扇形の地形 -->
+  <path d="M160,100 L295.9,163.4 A150 150 0 0 1 85.0,229.9 Z" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-width="1.4"/>
+  <g fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="5 4" opacity="0.5">
+    <path d="M214.4,125.4 A60 60 0 0 1 130.0,152.0"/>
+    <path d="M255.2,144.4 A105 105 0 0 1 107.5,190.9"/>
+  </g>
+  <!-- 川沿いの帯 -->
+  <path d="M262,210 C300,250 340,190 390,225 C440,262 380,310 430,335 C470,355 515,322 548,338" fill="none" stroke="currentColor" stroke-opacity="0.18" stroke-width="22" stroke-linecap="round"/>
+  <!-- 海 -->
+  <path d="M640,285 C605,292 585,312 580,330 C600,338 602,352 590,362 C585,380 570,400 560,430 L640,430 Z" fill="#1f5fbf" fill-opacity="0.12" stroke="currentColor" stroke-width="1.4"/>
+  <text x="600" y="405">海</text>
+  <!-- 三角州 -->
+  <path d="M548,338 L578,322 M548,338 L588,350 M548,338 L572,378" fill="none" stroke="#1f5fbf" stroke-width="2"/>
+  <!-- 川 -->
+  <path d="M150,30 C155,60 150,85 160,100 Q205,160 262,210 C300,250 340,190 390,225 C440,262 380,310 430,335 C470,355 515,322 548,338" fill="none" stroke="#1f5fbf" stroke-width="3"/>
+  <!-- 湖 -->
+  <path d="M330,262 C292,280 290,335 335,345 C312,328 308,290 330,262 Z" fill="#1f5fbf" fill-opacity="0.35" stroke="#1f5fbf" stroke-width="1.5"/>
+  <!-- 地点 -->
+  <g fill="currentColor">
+    <circle cx="205" cy="165" r="4"/><text x="212" y="162">P</text>
+    <circle cx="150" cy="232" r="4"/><text x="134" y="230">Q</text>
+    <circle cx="408" cy="226" r="4"/><text x="414" y="219">R</text>
+    <circle cx="470" cy="215" r="4"/><text x="477" y="212">S</text>
+    <circle cx="310" cy="310" r="4"/><text x="282" y="315">T</text>
+  </g>
+  <!-- 方位・縮尺 -->
+  <g stroke="currentColor" fill="none" stroke-width="1.4">
+    <path d="M600,90 L600,40"/><path d="M594,52 L600,40 L606,52"/>
+  </g>
+  <text x="595" y="34" fill="currentColor">N</text>
+  <path d="M30,400 L130,400 M30,394 L30,406 M130,394 L130,406" stroke="currentColor" stroke-width="1.4"/>
+  <text x="62" y="420" fill="currentColor">1 km</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 370" width="440" height="370" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="none" stroke="currentColor">
+<circle cx="220" cy="190" r="130" stroke-width="1.5"/>
+<ellipse cx="220" cy="94.9" rx="88.6" ry="16" stroke-dasharray="5 4" opacity="0.5"/>
+<line x1="220" y1="190" x2="220" y2="60" stroke-width="1.2"/>
+<line x1="220" y1="190" x2="308.6" y2="94.9" stroke-width="1.2"/>
+<line x1="220" y1="94.9" x2="308.6" y2="94.9" stroke="#c0392b" stroke-width="1.5"/>
+<polyline points="220.0,60.0 223.2,60.0 226.5,60.2 229.7,60.4 233.0,60.6 236.2,61.0 239.4,61.5 242.6,62.0 245.8,62.6 249.0,63.3 252.2,64.0 255.3,64.9 258.4,65.8 261.5,66.8 264.6,67.9 267.6,69.0 270.6,70.3 273.6,71.6 276.5,72.9 279.5,74.4 282.3,75.9 285.2,77.5 287.9,79.2 290.7,80.9 293.4,82.7 296.1,84.6 298.7,86.5 301.2,88.5 303.7,90.6 306.2,92.7 308.6,94.9" stroke="#1f5fbf" stroke-width="3.5"/>
+<polyline points="220.0,162.0 221.0,162.0 222.1,162.1 223.1,162.2 224.2,162.3 225.2,162.5 226.2,162.7 227.3,163.0 228.3,163.3 229.3,163.6 230.3,163.9 231.2,164.3 232.2,164.8 233.1,165.3 234.0,165.8 234.9,166.3 235.8,166.9 236.7,167.5 237.5,168.1 238.3,168.8 239.1,169.5" stroke-width="1"/>
+<circle cx="220.0" cy="190.0" r="3.5" fill="currentColor" stroke="none"/>
+<circle cx="220.0" cy="60.0" r="3.5" fill="currentColor" stroke="none"/>
+<circle cx="308.6" cy="94.9" r="3.5" fill="currentColor" stroke="none"/>
+<circle cx="220.0" cy="94.9" r="3.5" fill="currentColor" stroke="none"/>
+<text x="206.0" y="196.0" text-anchor="middle" font-size="14" fill="currentColor" stroke="none" >O</text>
+<text x="220.0" y="50.0" text-anchor="middle" font-size="14" fill="currentColor" stroke="none" >P</text>
+<text x="322.6" y="90.9" text-anchor="start" font-size="14" fill="currentColor" stroke="none" >Q</text>
+<text x="208.0" y="114.9" text-anchor="middle" font-size="14" fill="currentColor" stroke="none" >C</text>
+<text x="230.0" y="154.0" text-anchor="start" font-size="14" fill="currentColor" stroke="none" >θ</text>
+<text x="278.3" y="156.4" text-anchor="start" font-size="14" fill="currentColor" stroke="none" >R</text>
+<text x="248.0" y="91.9" text-anchor="middle" font-size="15" fill="#c0392b" stroke="none" fill-opacity="1">r</text>
+<text x="283.6" y="63.0" text-anchor="start" font-size="16" fill="#1f5fbf" stroke="none" >d</text>
+<text x="220.0" y="346.0" text-anchor="middle" font-size="13" fill="currentColor" stroke="none" >P から球面にそって距離 d の点の集まり（破線の円，中心 C）</text>
+</svg>

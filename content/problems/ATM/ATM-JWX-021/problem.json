@@ -1,0 +1,123 @@
+{
+ "id": "ATM-JWX-021",
+ "schema": "gaia.problem/1",
+ "field": "ATM",
+ "unit": "ATM-05",
+ "topic": "東西の気圧差がつくる梅雨期の南風",
+ "course": "地学",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，梅雨の最盛期（7月）の北緯 $25^\\circ$ に沿った月平均の海面気圧の分布を模式的に示したものである．下層の風は，海面気圧の分布に対応する地衡風で近似できるとする．地衡風の速さ $v$ は，気圧傾度（単位距離あたりの気圧差）$\\dfrac{\\Delta p}{\\Delta x}$，空気の密度 $\\rho$，地球の自転の角速度 $\\Omega$，緯度 $\\varphi$ を用いて\\[ v=\\frac{1}{2\\rho\\,\\Omega\\sin\\varphi}\\cdot\\frac{\\Delta p}{\\Delta x} \\]と表される．$\\rho=1.2\\,\\mathrm{kg/m^3}$，$\\Omega=7.3\\times10^{-5}\\,\\mathrm{/s}$，地球の半径を $6400\\,\\mathrm{km}$，円周率を $3.14$ とし，$\\sin25^\\circ=0.423$，$\\cos25^\\circ=0.906$，$\\sin45^\\circ=\\cos45^\\circ=0.707$ とする．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "東経 $120^\\circ$〜$140^\\circ$ の間で，気圧傾度力は東西どちら向きにはたらくか．また，この区間の地衡風は何風（どの方位から吹く風）か．"
+     },
+     {
+      "id": "2",
+      "tex": "北緯 $25^\\circ$ の緯線に沿った，東経 $120^\\circ$ と $140^\\circ$ の間の距離は何 $\\mathrm{km}$ か．有効数字2桁で求めよ．"
+     },
+     {
+      "id": "3",
+      "tex": "図から東経 $120^\\circ$ と $140^\\circ$ の気圧差を読み取り，この区間の地衡風の速さを有効数字2桁で求めよ．"
+     },
+     {
+      "id": "4",
+      "tex": "かりに北緯 $45^\\circ$ の緯線に沿って，東経 $120^\\circ$ と $140^\\circ$ の間に (3) と同じ気圧差があったとすると，地衡風の速さは北緯 $25^\\circ$ の場合の何倍になるか．有効数字2桁で求めよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：東西の気圧差がつくる梅雨期の南風",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "西向き，南風"
+   },
+   {
+    "id": "2",
+    "tex": "$2.0\\times10^{3}\\,\\mathrm{km}$"
+   },
+   {
+    "id": "3",
+    "tex": "$4.0\\,\\mathrm{m/s}$"
+   },
+   {
+    "id": "4",
+    "tex": "$0.77$ 倍"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{考え方}　東西の気圧差は南北の風をつくる．北半球の地衡風は「高圧側を右に見て」等圧線に平行に吹く．\n\n(1) 東ほど気圧が高いので，気圧傾度力は高圧側から低圧側へ，つまり\\textbf{西向き}．地衡風は気圧傾度力と直角に，高圧側（東）を右に見る向きに吹くので，南から北へ向かう風，すなわち\\textbf{南風}．この南風が，太平洋高気圧の西の縁を回って南西諸島〜日本付近の梅雨前線に多量の水蒸気を運ぶ．\n\n(2) 北緯 $25^\\circ$ の緯線の長さは赤道の $\\cos25^\\circ$ 倍．経度差 $20^\\circ$ では\\[ 2\\times3.14\\times6400\\times0.906\\times\\frac{20}{360}\\fallingdotseq2.02\\times10^{3}\\ \\mathrm{km}\\quad\\Rightarrow\\quad\\boldsymbol{2.0\\times10^{3}}\\ \\mathrm{km} \\]\n(3) 図より東経 $120^\\circ$ で $1008\\,\\mathrm{hPa}$，$140^\\circ$ で $1014\\,\\mathrm{hPa}$，差は $6\\,\\mathrm{hPa}=600\\,\\mathrm{Pa}$．\\[ v=\\frac{1}{2\\times1.2\\times7.3\\times10^{-5}\\times0.423}\\times\\frac{600}{2.02\\times10^{6}}\\fallingdotseq\\boldsymbol{4.0}\\ \\mathrm{m/s} \\]\n(4) 北緯 $45^\\circ$ では，同じ経度差の距離が $\\dfrac{\\cos45^\\circ}{\\cos25^\\circ}$ 倍に短くなる（気圧傾度は $\\dfrac{\\cos25^\\circ}{\\cos45^\\circ}$ 倍に大きくなる）一方，転向力の係数 $\\sin\\varphi$ は $\\dfrac{\\sin45^\\circ}{\\sin25^\\circ}$ 倍に大きくなる．よって\\[ \\frac{v_{45}}{v_{25}}=\\frac{\\cos25^\\circ\\sin25^\\circ}{\\cos45^\\circ\\sin45^\\circ}=\\frac{0.906\\times0.423}{0.707\\times0.707}\\fallingdotseq\\boldsymbol{0.77}\\ \\text{倍} \\]同じ気圧差でも，緯度が低いほど転向力が弱いぶん風は強くなる．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "緯線に沿った東西の気圧差は，北半球では高圧側を右に見る地衡風として南北の風をつくる。梅雨期には東の太平洋高気圧と西の低圧部の気圧差が南風となって梅雨前線へ水蒸気を運ぶ。経度差を緯線の長さ（cos）で距離に直し，転向力（sin）と合わせて風速を求める。"
+ },
+ "concepts": [
+  "japan-weather",
+  "atm-pressure",
+  "winds"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "地衡風",
+  "梅雨前線",
+  "太平洋高気圧",
+  "気圧傾度力",
+  "転向力"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

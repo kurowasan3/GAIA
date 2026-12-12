@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 370" width="780" height="370">
+<rect x="70" y="45" width="675" height="275" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<line x1="115" y1="45" x2="115" y2="320" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<text x="115" y="340" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">180°</text>
+<line x1="205" y1="45" x2="205" y2="320" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<text x="205" y="340" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">170°W</text>
+<line x1="295" y1="45" x2="295" y2="320" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<text x="295" y="340" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">160°W</text>
+<line x1="385" y1="45" x2="385" y2="320" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<text x="385" y="340" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">150°W</text>
+<line x1="475" y1="45" x2="475" y2="320" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<text x="475" y="340" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">140°W</text>
+<line x1="565" y1="45" x2="565" y2="320" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<text x="565" y="340" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">130°W</text>
+<line x1="655" y1="45" x2="655" y2="320" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<text x="655" y="340" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">120°W</text>
+<line x1="745" y1="45" x2="745" y2="320" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<text x="745" y="340" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">110°W</text>
+<line x1="70" y1="320" x2="745" y2="320" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<text x="64" y="325" text-anchor="end" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">赤道</text>
+<line x1="70" y1="270" x2="745" y2="270" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<text x="64" y="275" text-anchor="end" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">10°N</text>
+<line x1="70" y1="220" x2="745" y2="220" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<text x="64" y="225" text-anchor="end" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">20°N</text>
+<line x1="70" y1="170" x2="745" y2="170" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<text x="64" y="175" text-anchor="end" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">30°N</text>
+<line x1="70" y1="120" x2="745" y2="120" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<text x="64" y="125" text-anchor="end" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">40°N</text>
+<line x1="70" y1="70" x2="745" y2="70" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<text x="64" y="75" text-anchor="end" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">50°N</text>
+<circle cx="340.0" cy="220" r="3" fill="currentColor" fill-opacity="0.5"/>
+<circle cx="295.0" cy="220" r="3" fill="currentColor" fill-opacity="0.5"/>
+<circle cx="250.0" cy="220" r="3" fill="currentColor" fill-opacity="0.5"/>
+<circle cx="205.0" cy="220" r="3" fill="currentColor" fill-opacity="0.5"/>
+<circle cx="160.0" cy="220" r="3" fill="currentColor" fill-opacity="0.5"/>
+<circle cx="655" cy="199.2" r="3" fill="currentColor" fill-opacity="0.5"/>
+<circle cx="655" cy="178.3" r="3" fill="currentColor" fill-opacity="0.5"/>
+<circle cx="655" cy="157.5" r="3" fill="currentColor" fill-opacity="0.5"/>
+<circle cx="655" cy="136.7" r="3" fill="currentColor" fill-opacity="0.5"/>
+<circle cx="655" cy="115.8" r="3" fill="currentColor" fill-opacity="0.5"/>
+<polygon points="385,211 377,226 393,226" fill="#c0392b" fill-opacity="0.85"/>
+<text x="387" y="244" text-anchor="middle" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">H₁</text>
+<polygon points="655,211 647,226 663,226" fill="#c0392b" fill-opacity="0.85"/>
+<text x="657" y="244" text-anchor="middle" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">H₂</text>
+<circle cx="115" cy="220" r="6" fill="currentColor"/>
+<text x="107" y="206" text-anchor="start" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">A（4000万年前）</text>
+<circle cx="655" cy="95" r="6" fill="currentColor"/>
+<text x="667" y="100" text-anchor="start" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">B（4000万年前）</text>
+<text x="250" y="264" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">プレート P 上の火山列</text>
+<text x="643" y="155" text-anchor="end" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">プレート Q 上の火山列</text>
+</svg>

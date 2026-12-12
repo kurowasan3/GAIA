@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 20 520 320" width="520" height="320" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+  <!-- volcano at (380,185) -->
+  <path d="M368 197 L380 177 L392 197 Z" fill="currentColor"/>
+  <text x="380" y="216" text-anchor="middle" fill="currentColor">火山 V</text>
+  <g fill="currentColor">
+    <circle cx="316" cy="187" r="5"/><text x="316" y="172" text-anchor="middle">P</text>
+    <circle cx="452" cy="187" r="5"/><text x="452" y="172" text-anchor="middle">Q</text>
+    <circle cx="236" cy="299" r="5"/><text x="222" y="295" text-anchor="end">R</text>
+    <circle cx="236" cy="75" r="5"/><text x="222" y="80" text-anchor="end">S</text>
+  </g>
+  <!-- north arrow -->
+  <g stroke="currentColor" stroke-width="1.5" fill="none">
+    <path d="M70 110 V60"/><path d="M62 72 L70 58 L78 72"/>
+  </g>
+  <text x="70" y="52" text-anchor="middle" fill="currentColor">N</text>
+  <!-- scale bar 5 km = 80 px -->
+  <g stroke="currentColor" stroke-width="1.5">
+    <path d="M40 290 H120"/><path d="M40 284 V296"/><path d="M120 284 V296"/>
+  </g>
+  <text x="80" y="315" text-anchor="middle" fill="currentColor">5 km</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 460" width="560" height="460" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="none" stroke="none">
+<defs>
+<pattern id="q-ls" width="24" height="12" patternUnits="userSpaceOnUse"><path d="M0 0H24M0 12H24M12 0V12" stroke="currentColor" stroke-width="1" fill="none"/></pattern>
+<pattern id="q-md" width="10" height="8" patternUnits="userSpaceOnUse"><path d="M0 4H10" stroke="currentColor" stroke-width="1" fill="none"/></pattern>
+<pattern id="q-cg" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="3" stroke="currentColor" stroke-width="1" fill="none"/><circle cx="12" cy="12" r="2" stroke="currentColor" stroke-width="1" fill="none"/></pattern>
+</defs>
+<rect x="70" y="40" width="90" height="90" fill="url(#q-cg)" stroke="currentColor" stroke-width="1.5"/>
+<text x="56.0" y="90.0" text-anchor="middle" font-size="15" fill="currentColor" >D</text>
+<text x="180.0" y="81.0" text-anchor="start" font-size="14" fill="currentColor" >礫岩・砂岩（河川の堆積物）</text>
+<text x="180.0" y="101.0" text-anchor="start" font-size="14" fill="currentColor" >化石：新第三紀の哺乳類・植物</text>
+<rect x="70" y="130" width="90" height="90" fill="url(#q-ls)" stroke="currentColor" stroke-width="1.5"/>
+<text x="56.0" y="180.0" text-anchor="middle" font-size="15" fill="currentColor" >C</text>
+<text x="180.0" y="171.0" text-anchor="start" font-size="14" fill="currentColor" >石灰岩</text>
+<text x="180.0" y="191.0" text-anchor="start" font-size="14" fill="currentColor" >化石：ヌンムリテス（カヘイ石）</text>
+<rect x="70" y="220" width="90" height="90" fill="url(#q-md)" stroke="currentColor" stroke-width="1.5"/>
+<text x="56.0" y="270.0" text-anchor="middle" font-size="15" fill="currentColor" >B</text>
+<text x="180.0" y="261.0" text-anchor="start" font-size="14" fill="currentColor" >泥岩</text>
+<text x="180.0" y="281.0" text-anchor="start" font-size="14" fill="currentColor" >化石：アンモナイト</text>
+<rect x="70" y="310" width="90" height="90" fill="url(#q-ls)" stroke="currentColor" stroke-width="1.5"/>
+<text x="56.0" y="360.0" text-anchor="middle" font-size="15" fill="currentColor" >A</text>
+<text x="180.0" y="351.0" text-anchor="start" font-size="14" fill="currentColor" >石灰岩</text>
+<text x="180.0" y="371.0" text-anchor="start" font-size="14" fill="currentColor" >化石：フズリナ（紡錘虫）</text>
+<path d="M66 130 q 12 -6 24 0 t 24 0 t 24 0 t 24 0" stroke="currentColor" stroke-width="2" fill="none"/>
+<text x="180.0" y="448.0" text-anchor="start" font-size="13" fill="currentColor" >波線は不整合面を表す．</text>
+<line x1="30.0" y1="420.0" x2="30.0" y2="60.0" stroke="currentColor" stroke-width="1.5"/>
+<polygon points="30,50 25,62 35,62" fill="currentColor"/>
+<text x="30.0" y="42.0" text-anchor="middle" font-size="13" fill="currentColor" >上位</text>
+</svg>

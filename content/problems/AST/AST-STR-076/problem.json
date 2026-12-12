@@ -1,0 +1,129 @@
+{
+ "id": "AST-STR-076",
+ "schema": "gaia.problem/1",
+ "field": "AST",
+ "unit": "AST-05",
+ "topic": "皆既食と通過食の深さから食連星の半径比と温度比を求める",
+ "course": "地学",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "円軌道で公転する食連星 X を，公転面の真横から観測した．X は半径の小さい恒星 P と半径の大きい恒星 Q からなり，スペクトルから P の表面温度の方が Q より高いことがわかっている．図は X 全体の明るさの変化で，明るさは食の外を $1.00$ としたとき，深い食 A の底が $0.40$，浅い食 B の底が $0.90$ であり，どちらの食も底が平らである．2 星はどちらも表面の明るさ（単位面積あたりの明るさ）が一様な円板に見えるものとし，X の明るさは見えている円板の面積と表面の明るさの積の和で表されるとする．また，表面の単位面積から出る放射のエネルギーは表面温度の 4 乗に比例する（シュテファン・ボルツマンの法則）とする．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "食 A の底のとき，P と Q はどのような位置関係にあるか．食の底が平らであることにもふれて答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "P と Q の明るさ（それぞれの星全体の明るさ）の比 $\\text{P}:\\text{Q}$ を最も簡単な整数比で求めよ．"
+     },
+     {
+      "id": "3",
+      "tex": "P と Q の半径の比 $R_\\mathrm{P}/R_\\mathrm{Q}$ を有効数字 2 桁で求めよ．"
+     },
+     {
+      "id": "4",
+      "tex": "Q の表面温度が $4.0\\times10^{3}\\,\\mathrm{K}$ のとき，P の表面温度を有効数字 2 桁で求めよ．"
+     },
+     {
+      "id": "5",
+      "tex": "もし表面温度の高低を知らずに，食 A を「P が Q の手前を通る食」と取り違えて計算すると，半径の比 $R_\\mathrm{P}/R_\\mathrm{Q}$ はいくらと求まってしまうか．有効数字 2 桁で答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：皆既食と通過食の深さから食連星の半径比と温度比を求める",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "Q が手前にあり，P は Q の円板の後ろに完全にかくれている（P 全体がかくれている間はかくれる面積が変わらないので底が平らになる）"
+   },
+   {
+    "id": "2",
+    "tex": "$3:2$"
+   },
+   {
+    "id": "3",
+    "tex": "$0.50$"
+   },
+   {
+    "id": "4",
+    "tex": "$6.3\\times10^{3}\\,\\mathrm{K}$"
+   },
+   {
+    "id": "5",
+    "tex": "$0.82$"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{考え方}　P，Q の円板の面積を $S_\\mathrm{P}$，$S_\\mathrm{Q}$，表面の明るさを $L_\\mathrm{P}$，$L_\\mathrm{Q}$ とする．食の外の明るさは $B_0=L_\\mathrm{P}S_\\mathrm{P}+L_\\mathrm{Q}S_\\mathrm{Q}=1.00$．小さい P の円板が Q の円板と完全に重なっている間は，かくれる面積が $S_\\mathrm{P}$ で一定なので明るさが変わらず，食の底が平らになる．食には 2 通りある．\n・P が Q の後ろにかくれる食：明るさは $L_\\mathrm{Q}S_\\mathrm{Q}$，減る量は $L_\\mathrm{P}S_\\mathrm{P}$．\n・P が Q の手前を通る食：明るさは $L_\\mathrm{P}S_\\mathrm{P}+L_\\mathrm{Q}(S_\\mathrm{Q}-S_\\mathrm{P})$，減る量は $L_\\mathrm{Q}S_\\mathrm{P}$．\nどちらもかくされる面積は $S_\\mathrm{P}$ で等しいので，\\textbf{表面の明るい星がかくされる食の方が深い}．\n\n\\textbf{(1)}　P の方が高温で表面が明るいので，深い食 A は P がかくされる食である．すなわち \\textbf{Q が手前にあり，P は Q の後ろに完全にかくれている}．\n\n\\textbf{(2)}　食 A の底の明るさは Q だけの明るさなので $L_\\mathrm{Q}S_\\mathrm{Q}=0.40$，P の明るさは $L_\\mathrm{P}S_\\mathrm{P}=1.00-0.40=0.60$．よって $\\text{P}:\\text{Q}=0.60:0.40=\\boldsymbol{3:2}$．\n\n\\textbf{(3)}　食 B（P が Q の手前を通る食）で減る量は $L_\\mathrm{Q}S_\\mathrm{P}=1.00-0.90=0.10$．$L_\\mathrm{Q}S_\\mathrm{Q}=0.40$ と割り算して\n\\[ \\frac{S_\\mathrm{P}}{S_\\mathrm{Q}}=\\frac{0.10}{0.40}=0.25,\\qquad \\frac{R_\\mathrm{P}}{R_\\mathrm{Q}}=\\sqrt{0.25}=\\boldsymbol{0.50} \\]\n\n\\textbf{(4)}　表面の明るさの比は，同じ面積 $S_\\mathrm{P}$ がかくされる 2 つの食の深さの比に等しい：\n\\[ \\frac{L_\\mathrm{P}}{L_\\mathrm{Q}}=\\frac{L_\\mathrm{P}S_\\mathrm{P}}{L_\\mathrm{Q}S_\\mathrm{P}}=\\frac{0.60}{0.10}=6.0 \\]\n$L\\propto T^4$ より $T_\\mathrm{P}=4.0\\times10^{3}\\times6.0^{1/4}=6.26\\times10^{3}\\approx\\boldsymbol{6.3\\times10^{3}\\,\\mathrm{K}}$．\n\n\\textbf{(5)}　食 A を P が手前を通る食とみなすと $L_\\mathrm{Q}S_\\mathrm{P}=0.60$，食 B の底を Q だけの明るさとみなして $L_\\mathrm{Q}S_\\mathrm{Q}=0.90$ となり，$S_\\mathrm{P}/S_\\mathrm{Q}=0.60/0.90=0.67$，$R_\\mathrm{P}/R_\\mathrm{Q}=\\sqrt{0.667}=0.816\\ldots\\approx\\boldsymbol{0.82}$．この場合も $R_\\mathrm{P}<R_\\mathrm{Q}$ で矛盾が生じないので，光度曲線の形だけではどちらの食かは決まらず，温度（スペクトル）の情報が必要になる．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "食連星で小さい星が完全に重なる食はかくされる面積がどちらの食でも小さい星の円板と同じなので，2つの食の深さの比は表面の明るさの比（温度の4乗比）を，皆既食の底は大きい星だけの明るさを表す．2つの食の深さと皆既食の底の明るさを組み合わせると半径の比が出るが，どちらの食が皆既食かは温度の情報がないと決まらない．"
+ },
+ "concepts": [
+  "stellar-properties"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "食連星",
+  "光度曲線",
+  "シュテファン・ボルツマンの法則",
+  "半径の比",
+  "表面温度"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

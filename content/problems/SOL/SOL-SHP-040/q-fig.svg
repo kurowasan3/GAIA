@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+  <line x1="40" y1="150" x2="610" y2="150" stroke="currentColor" stroke-width="2"/>
+  <text x="40" y="180" fill="currentColor">南</text>
+  <text x="595" y="180" fill="currentColor">北</text>
+  <g fill="currentColor">
+    <circle cx="80" cy="150" r="5"/>
+    <circle cx="230" cy="150" r="5"/>
+    <circle cx="530" cy="150" r="5"/>
+  </g>
+  <text x="74" y="135" fill="currentColor" font-size="16">B</text>
+  <text x="224" y="135" fill="currentColor" font-size="16">A</text>
+  <text x="524" y="135" fill="currentColor" font-size="16">C</text>
+  <line x1="80" y1="195" x2="230" y2="195" stroke="currentColor"/>
+  <line x1="80" y1="188" x2="80" y2="202" stroke="currentColor"/>
+  <line x1="230" y1="188" x2="230" y2="202" stroke="currentColor"/>
+  <text x="125" y="215" fill="currentColor">900 km</text>
+  <line x1="80" y1="60" x2="530" y2="60" stroke="currentColor" stroke-dasharray="5 4" opacity="0.5"/>
+  <line x1="80" y1="53" x2="80" y2="67" stroke="currentColor" opacity="0.5"/>
+  <line x1="530" y1="53" x2="530" y2="67" stroke="currentColor" opacity="0.5"/>
+  <text x="265" y="50" fill="currentColor">2700 km</text>
+  <text x="250" y="110" fill="currentColor" font-size="13">（同じ経線上・南中時に観測）</text>
+</svg>

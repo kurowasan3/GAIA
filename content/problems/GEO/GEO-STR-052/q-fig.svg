@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" width="760" height="470" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="none" stroke="currentColor">
+<defs><pattern id="q-cg" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="3" stroke-width="1"/><circle cx="11" cy="10" r="2.2" stroke-width="1"/></pattern><pattern id="q-tf" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M2 3 l3 0 M6 8 l2 -2" stroke-width="1"/></pattern><pattern id="q-sd" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.9" fill="currentColor" stroke="none"/><circle cx="6" cy="6" r="0.9" fill="currentColor" stroke="none"/></pattern></defs>
+<polygon points="110,150 280.0,150 326.2,230 110,230" fill="currentColor" fill-opacity="0.08" stroke-width="1"/>
+<polygon points="110,230 326.2,230 349.3,270 110,270" fill="url(#q-sd)" stroke-width="1"/>
+<polygon points="110,270 349.3,270 366.6,300 110,300" fill="currentColor" fill-opacity="0.08" stroke-width="1"/>
+<polygon points="110,300 366.6,300 374.7,314 110,314" fill="url(#q-tf)" stroke-width="1"/>
+<polygon points="110,314 374.7,314 430.1,410 110,410" fill="currentColor" fill-opacity="0.08" stroke-width="1"/>
+<polygon points="280.0,150 560,150 560,190 303.1,190" fill="url(#q-sd)" stroke-width="1"/>
+<polygon points="303.1,190 560,190 560,220 320.4,220" fill="currentColor" fill-opacity="0.08" stroke-width="1"/>
+<polygon points="320.4,220 560,220 560,234 328.5,234" fill="url(#q-tf)" stroke-width="1"/>
+<polygon points="328.5,234 560,234 560,410 430.1,410" fill="currentColor" fill-opacity="0.08" stroke-width="1"/>
+<rect x="110" y="125" width="450" height="25" fill="url(#q-cg)" stroke-width="1"/>
+<rect x="110" y="112" width="450" height="13" fill="url(#q-tf)" stroke-width="1"/>
+<rect x="110" y="70" width="450" height="42" fill="url(#q-sd)" stroke-width="1"/>
+<path d="M110,150 Q120,145 130,150 Q140,155 150,150 Q160,145 170,150 Q180,155 190,150 Q200,145 210,150 Q220,155 230,150 Q240,145 250,150 Q260,155 270,150 Q280,145 290,150 Q300,155 310,150 Q320,145 330,150 Q340,155 350,150 Q360,145 370,150 Q380,155 390,150 Q400,145 410,150 Q420,155 430,150 Q440,145 450,150 Q460,155 470,150 Q480,145 490,150 Q500,155 510,150 Q520,145 530,150 Q540,155 550,150" stroke-width="2.2"/>
+<line x1="280.0" y1="150" x2="430.1" y2="410" stroke="#c0392b" stroke-width="3"/>
+<text x="436.1" y="402" fill="#c0392b" stroke="none" font-weight="bold">F</text>
+<rect x="470" y="70" width="16" height="340" fill="currentColor" fill-opacity="0.35" stroke-width="1.2"/>
+<text x="478" y="62" text-anchor="middle" fill="currentColor" stroke="none">岩脈 D</text>
+<rect x="110" y="70" width="450" height="340" stroke-width="1.5"/>
+<text x="102" y="95" text-anchor="end" fill="currentColor" stroke="none" font-size="13">砂岩</text>
+<text x="102" y="122" text-anchor="end" fill="currentColor" stroke="none" font-size="13">凝灰岩 M</text>
+<text x="102" y="142" text-anchor="end" fill="currentColor" stroke="none" font-size="13">礫岩</text>
+<text x="102" y="195" text-anchor="end" fill="currentColor" stroke="none" font-size="13">泥岩</text>
+<text x="102" y="255" text-anchor="end" fill="currentColor" stroke="none" font-size="13">砂岩</text>
+<text x="102" y="290" text-anchor="end" fill="currentColor" stroke="none" font-size="13">泥岩</text>
+<text x="102" y="312" text-anchor="end" fill="currentColor" stroke="none" font-size="13">凝灰岩 K</text>
+<text x="102" y="370" text-anchor="end" fill="currentColor" stroke="none" font-size="13">泥岩</text>
+<text x="568" y="175" text-anchor="start" fill="currentColor" stroke="none" font-size="13">砂岩</text>
+<text x="568" y="210" text-anchor="start" fill="currentColor" stroke="none" font-size="13">泥岩</text>
+<text x="568" y="232" text-anchor="start" fill="currentColor" stroke="none" font-size="13">凝灰岩 K</text>
+<text x="568" y="330" text-anchor="start" fill="currentColor" stroke="none" font-size="13">泥岩</text>
+<text x="110" y="40" text-anchor="start" fill="currentColor" stroke="none" font-size="13">南</text>
+<text x="560" y="40" text-anchor="end" fill="currentColor" stroke="none" font-size="13">北</text>
+<path d="M170 35 L130 35 M130 35 l8 -5 M130 35 l8 5" stroke-width="1.5"/>
+<path d="M500 35 L540 35 M540 35 l-8 -5 M540 35 l-8 5" stroke-width="1.5"/>
+<line x1="640" y1="410" x2="640" y2="70" stroke-width="1.2"/>
+<line x1="640" y1="410" x2="648" y2="410"/>
+<text x="652" y="414" text-anchor="start" fill="currentColor" stroke="none" font-size="13">0</text>
+<line x1="640" y1="390" x2="645" y2="390"/>
+<line x1="640" y1="370" x2="648" y2="370"/>
+<text x="652" y="374" text-anchor="start" fill="currentColor" stroke="none" font-size="13">20</text>
+<line x1="640" y1="350" x2="645" y2="350"/>
+<line x1="640" y1="330" x2="648" y2="330"/>
+<text x="652" y="334" text-anchor="start" fill="currentColor" stroke="none" font-size="13">40</text>
+<line x1="640" y1="310" x2="645" y2="310"/>
+<line x1="640" y1="290" x2="648" y2="290"/>
+<text x="652" y="294" text-anchor="start" fill="currentColor" stroke="none" font-size="13">60</text>
+<line x1="640" y1="270" x2="645" y2="270"/>
+<line x1="640" y1="250" x2="648" y2="250"/>
+<text x="652" y="254" text-anchor="start" fill="currentColor" stroke="none" font-size="13">80</text>
+<line x1="640" y1="230" x2="645" y2="230"/>
+<line x1="640" y1="210" x2="648" y2="210"/>
+<text x="652" y="214" text-anchor="start" fill="currentColor" stroke="none" font-size="13">100</text>
+<line x1="640" y1="190" x2="645" y2="190"/>
+<line x1="640" y1="170" x2="648" y2="170"/>
+<text x="652" y="174" text-anchor="start" fill="currentColor" stroke="none" font-size="13">120</text>
+<line x1="640" y1="150" x2="645" y2="150"/>
+<line x1="640" y1="130" x2="648" y2="130"/>
+<text x="652" y="134" text-anchor="start" fill="currentColor" stroke="none" font-size="13">140</text>
+<line x1="640" y1="110" x2="645" y2="110"/>
+<line x1="640" y1="90" x2="648" y2="90"/>
+<text x="652" y="94" text-anchor="start" fill="currentColor" stroke="none" font-size="13">160</text>
+<line x1="640" y1="70" x2="645" y2="70"/>
+<text x="640" y="58" text-anchor="middle" fill="currentColor" stroke="none" font-size="13">高さ（m）</text>
+<text x="330" y="445" text-anchor="middle" fill="currentColor" stroke="none" font-size="13">凝灰岩 K の年代：1800万年前，凝灰岩 M の年代：1000万年前</text>
+</svg>

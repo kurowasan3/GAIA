@@ -1,0 +1,123 @@
+{
+ "id": "SOL-EQK-035",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-04",
+ "topic": "3つの地震記録から震源に近い順を判断する",
+ "course": "地学",
+ "level": 1,
+ "minutes": 10,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図のア〜ウは，同じ地震を3つの観測点で記録した地震計の記録（東西方向の成分）で，それぞれ P波が届いた時刻をそろえて並べてある．縦軸（揺れの大きさ）の目盛りは共通である．大森公式の比例定数を $k=7.5\\ \\mathrm{km/s}$ とする．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "ア〜ウを，震源に近い順に並べよ．"
+     },
+     {
+      "id": "2",
+      "tex": "(1) のように判断できる根拠を，記録の特徴から2つ挙げよ．"
+     },
+     {
+      "id": "3",
+      "tex": "図から初期微動継続時間を読み取り，ア〜ウそれぞれの震源距離を求めよ．"
+     },
+     {
+      "id": "4",
+      "tex": "震源距離 $20\\ \\mathrm{km}$ の観測点の記録を同じように並べたとすると，S波が届き始めるのは P波が届いてから何秒後の位置か．また，その記録の S波の揺れの大きさは，ウと比べてどうなると考えられるか．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：3つの地震記録から震源に近い順を判断する",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "ウ → ア → イ"
+   },
+   {
+    "id": "2",
+    "tex": "初期微動継続時間（P波から S波までの時間）が短いほど近い．揺れ（特に S波）の振幅が大きいほど近い（近いほど揺れの周期も短い）"
+   },
+   {
+    "id": "3",
+    "tex": "ア $75\\ \\mathrm{km}$，イ $135\\ \\mathrm{km}$，ウ $30\\ \\mathrm{km}$"
+   },
+   {
+    "id": "4",
+    "tex": "約 2.7 秒後．ウより大きくなると考えられる"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)(2)} P波と S波は同時に震源を出るが，S波のほうが遅いので，2つの波の到着時刻の差（初期微動継続時間）は震源距離に比例する．図では S波の大きな揺れが始まるのが，ウ $4$ 秒，ア $10$ 秒，イ $18$ 秒なので，近い順に \\textbf{ウ → ア → イ}．また，地震波は遠くへ伝わるほど広がり，吸収されて弱くなるので，S波の振幅はウ＞ア＞イとなっていて，この順とも一致する（遠いほど短い周期の揺れが弱まり，ゆったりした揺れになる）．\n\n\\textbf{(3)} 大森公式 $D=kT$ より，ア：$7.5\\times10=\\boldsymbol{75\\ \\mathrm{km}}$，イ：$7.5\\times18=\\boldsymbol{135\\ \\mathrm{km}}$，ウ：$7.5\\times4=\\boldsymbol{30\\ \\mathrm{km}}$．\n\n\\textbf{(4)} $T=\\dfrac{D}{k}=\\dfrac{20}{7.5}\\approx2.7$ 秒後．ウ（$30\\ \\mathrm{km}$）より近いので，S波の振幅はウより大きくなると考えられる．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "同じ地震の複数の記録では，初期微動継続時間が短く振幅が大きい記録ほど震源に近い．初期微動継続時間を読み取り大森公式で震源距離を求め，記録の並びと整合することを確かめる．"
+ },
+ "concepts": [
+  "seismic-waves",
+  "hypocenter-location",
+  "earthquake-types"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "地震計の記録",
+  "初期微動継続時間",
+  "大森公式",
+  "振幅",
+  "図の読み取り"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

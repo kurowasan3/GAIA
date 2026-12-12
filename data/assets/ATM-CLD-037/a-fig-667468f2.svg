@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 600" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<rect x="80" y="30" width="400" height="510" fill="none" stroke="currentColor"/>
+<line x1="80" y1="540.0" x2="480" y2="540.0" stroke="currentColor" stroke-dasharray="2 4" opacity="0.45"/>
+<text x="72" y="545.0" text-anchor="end" fill="currentColor" font-size="13">0</text>
+<line x1="80" y1="524.0625" x2="480" y2="524.0625" stroke="currentColor" stroke-dasharray="2 4" opacity="0.2"/>
+<line x1="80" y1="508.125" x2="480" y2="508.125" stroke="currentColor" stroke-dasharray="2 4" opacity="0.45"/>
+<line x1="80" y1="492.1875" x2="480" y2="492.1875" stroke="currentColor" stroke-dasharray="2 4" opacity="0.2"/>
+<line x1="80" y1="476.25" x2="480" y2="476.25" stroke="currentColor" stroke-dasharray="2 4" opacity="0.45"/>
+<text x="72" y="481.25" text-anchor="end" fill="currentColor" font-size="13">2</text>
+<line x1="80" y1="460.3125" x2="480" y2="460.3125" stroke="currentColor" stroke-dasharray="2 4" opacity="0.2"/>
+<line x1="80" y1="444.375" x2="480" y2="444.375" stroke="currentColor" stroke-dasharray="2 4" opacity="0.45"/>
+<line x1="80" y1="428.4375" x2="480" y2="428.4375" stroke="currentColor" stroke-dasharray="2 4" opacity="0.2"/>
+<line x1="80" y1="412.5" x2="480" y2="412.5" stroke="currentColor" stroke-dasharray="2 4" opacity="0.45"/>
+<text x="72" y="417.5" text-anchor="end" fill="currentColor" font-size="13">4</text>
+<line x1="80" y1="396.5625" x2="480" y2="396.5625" stroke="currentColor" stroke-dasharray="2 4" opacity="0.2"/>
+<line x1="80" y1="380.625" x2="480" y2="380.625" stroke="currentColor" stroke-dasharray="2 4" opacity="0.45"/>
+<line x1="80" y1="364.6875" x2="480" y2="364.6875" stroke="currentColor" stroke-dasharray="2 4" opacity="0.2"/>
+<line x1="80" y1="348.75" x2="480" y2="348.75" stroke="currentColor" stroke-dasharray="2 4" opacity="0.45"/>
+<text x="72" y="353.75" text-anchor="end" fill="currentColor" font-size="13">6</text>
+<line x1="80" y1="332.8125" x2="480" y2="332.8125" stroke="currentColor" stroke-dasharray="2 4" opacity="0.2"/>
+<line x1="80" y1="316.875" x2="480" y2="316.875" stroke="currentColor" stroke-dasharray="2 4" opacity="0.45"/>
+<line x1="80" y1="300.9375" x2="480" y2="300.9375" stroke="currentColor" stroke-dasharray="2 4" opacity="0.2"/>
+<line x1="80" y1="285.0" x2="480" y2="285.0" stroke="currentColor" stroke-dasharray="2 4" opacity="0.45"/>
+<text x="72" y="290.0" text-anchor="end" fill="currentColor" font-size="13">8</text>
+<line x1="80" y1="269.0625" x2="480" y2="269.0625" stroke="currentColor" stroke-dasharray="2 4" opacity="0.2"/>
+<line x1="80" y1="253.125" x2="480" y2="253.125" stroke="currentColor" stroke-dasharray="2 4" opacity="0.45"/>
+<line x1="80" y1="237.1875" x2="480" y2="237.1875" stroke="currentColor" stroke-dasharray="2 4" opacity="0.2"/>
+<line x1="80" y1="221.25" x2="480" y2="221.25" stroke="currentColor" stroke-dasharray="2 4" opacity="0.45"/>
+<text x="72" y="226.25" text-anchor="end" fill="currentColor" font-size="13">10</text>
+<line x1="80" y1="205.3125" x2="480" y2="205.3125" stroke="currentColor" stroke-dasharray="2 4" opacity="0.2"/>
+<line x1="80" y1="189.375" x2="480" y2="189.375" stroke="currentColor" stroke-dasharray="2 4" opacity="0.45"/>
+<line x1="80" y1="173.4375" x2="480" y2="173.4375" stroke="currentColor" stroke-dasharray="2 4" opacity="0.2"/>
+<line x1="80" y1="157.5" x2="480" y2="157.5" stroke="currentColor" stroke-dasharray="2 4" opacity="0.45"/>
+<text x="72" y="162.5" text-anchor="end" fill="currentColor" font-size="13">12</text>
+<line x1="80" y1="141.5625" x2="480" y2="141.5625" stroke="currentColor" stroke-dasharray="2 4" opacity="0.2"/>
+<line x1="80" y1="125.625" x2="480" y2="125.625" stroke="currentColor" stroke-dasharray="2 4" opacity="0.45"/>
+<line x1="80" y1="109.6875" x2="480" y2="109.6875" stroke="currentColor" stroke-dasharray="2 4" opacity="0.2"/>
+<line x1="80" y1="93.75" x2="480" y2="93.75" stroke="currentColor" stroke-dasharray="2 4" opacity="0.45"/>
+<text x="72" y="98.75" text-anchor="end" fill="currentColor" font-size="13">14</text>
+<line x1="80" y1="77.8125" x2="480" y2="77.8125" stroke="currentColor" stroke-dasharray="2 4" opacity="0.2"/>
+<line x1="80" y1="61.875" x2="480" y2="61.875" stroke="currentColor" stroke-dasharray="2 4" opacity="0.45"/>
+<line x1="80" y1="45.9375" x2="480" y2="45.9375" stroke="currentColor" stroke-dasharray="2 4" opacity="0.2"/>
+<line x1="80" y1="30.0" x2="480" y2="30.0" stroke="currentColor" stroke-dasharray="2 4" opacity="0.45"/>
+<text x="72" y="35.0" text-anchor="end" fill="currentColor" font-size="13">16</text>
+<line x1="80.0" y1="30" x2="80.0" y2="540" stroke="currentColor" stroke-dasharray="2 4" opacity="0.45"/>
+<text x="80.0" y="560" text-anchor="middle" fill="currentColor" font-size="13">-70</text>
+<line x1="100.0" y1="30" x2="100.0" y2="540" stroke="currentColor" stroke-dasharray="2 4" opacity="0.2"/>
+<line x1="120.0" y1="30" x2="120.0" y2="540" stroke="currentColor" stroke-dasharray="2 4" opacity="0.45"/>
+<text x="120.0" y="560" text-anchor="middle" fill="currentColor" font-size="13">-60</text>
+<line x1="140.0" y1="30" x2="140.0" y2="540" stroke="currentColor" stroke-dasharray="2 4" opacity="0.2"/>
+<line x1="160.0" y1="30" x2="160.0" y2="540" stroke="currentColor" stroke-dasharray="2 4" opacity="0.45"/>
+<text x="160.0" y="560" text-anchor="middle" fill="currentColor" font-size="13">-50</text>
+<line x1="180.0" y1="30" x2="180.0" y2="540" stroke="currentColor" stroke-dasharray="2 4" opacity="0.2"/>
+<line x1="200.0" y1="30" x2="200.0" y2="540" stroke="currentColor" stroke-dasharray="2 4" opacity="0.45"/>
+<text x="200.0" y="560" text-anchor="middle" fill="currentColor" font-size="13">-40</text>
+<line x1="220.0" y1="30" x2="220.0" y2="540" stroke="currentColor" stroke-dasharray="2 4" opacity="0.2"/>
+<line x1="240.0" y1="30" x2="240.0" y2="540" stroke="currentColor" stroke-dasharray="2 4" opacity="0.45"/>
+<text x="240.0" y="560" text-anchor="middle" fill="currentColor" font-size="13">-30</text>
+<line x1="260.0" y1="30" x2="260.0" y2="540" stroke="currentColor" stroke-dasharray="2 4" opacity="0.2"/>
+<line x1="280.0" y1="30" x2="280.0" y2="540" stroke="currentColor" stroke-dasharray="2 4" opacity="0.45"/>
+<text x="280.0" y="560" text-anchor="middle" fill="currentColor" font-size="13">-20</text>
+<line x1="300.0" y1="30" x2="300.0" y2="540" stroke="currentColor" stroke-dasharray="2 4" opacity="0.2"/>
+<line x1="320.0" y1="30" x2="320.0" y2="540" stroke="currentColor" stroke-dasharray="2 4" opacity="0.45"/>
+<text x="320.0" y="560" text-anchor="middle" fill="currentColor" font-size="13">-10</text>
+<line x1="340.0" y1="30" x2="340.0" y2="540" stroke="currentColor" stroke-dasharray="2 4" opacity="0.2"/>
+<line x1="360.0" y1="30" x2="360.0" y2="540" stroke="currentColor" stroke-dasharray="2 4" opacity="0.45"/>
+<text x="360.0" y="560" text-anchor="middle" fill="currentColor" font-size="13">0</text>
+<line x1="380.0" y1="30" x2="380.0" y2="540" stroke="currentColor" stroke-dasharray="2 4" opacity="0.2"/>
+<line x1="400.0" y1="30" x2="400.0" y2="540" stroke="currentColor" stroke-dasharray="2 4" opacity="0.45"/>
+<text x="400.0" y="560" text-anchor="middle" fill="currentColor" font-size="13">10</text>
+<line x1="420.0" y1="30" x2="420.0" y2="540" stroke="currentColor" stroke-dasharray="2 4" opacity="0.2"/>
+<line x1="440.0" y1="30" x2="440.0" y2="540" stroke="currentColor" stroke-dasharray="2 4" opacity="0.45"/>
+<text x="440.0" y="560" text-anchor="middle" fill="currentColor" font-size="13">20</text>
+<line x1="460.0" y1="30" x2="460.0" y2="540" stroke="currentColor" stroke-dasharray="2 4" opacity="0.2"/>
+<line x1="480.0" y1="30" x2="480.0" y2="540" stroke="currentColor" stroke-dasharray="2 4" opacity="0.45"/>
+<text x="480.0" y="560" text-anchor="middle" fill="currentColor" font-size="13">30</text>
+<polyline points="424.0,540.0 422.8,538.4 421.6,536.8 420.4,535.2 419.2,533.6 418.0,532.0 416.8,530.4 415.6,528.8 414.4,527.2 413.2,525.7 412.0,524.1 410.8,522.5 409.6,520.9 408.4,519.3 407.2,517.7 406.0,516.1 404.8,514.5 403.6,512.9 402.4,511.3 401.2,509.7 400.0,508.1 402.0,506.5 404.0,504.9 406.0,503.3 408.0,501.8 410.0,500.2 412.0,498.6 414.0,497.0 416.0,495.4 418.0,493.8 420.0,492.2 418.7,490.6 417.4,489.0 416.1,487.4 414.8,485.8 413.5,484.2 412.2,482.6 410.9,481.0 409.6,479.4 408.3,477.8 407.0,476.2 405.7,474.7 404.4,473.1 403.1,471.5 401.8,469.9 400.5,468.3 399.2,466.7 397.9,465.1 396.6,463.5 395.3,461.9 394.0,460.3 392.7,458.7 391.4,457.1 390.1,455.5 388.8,453.9 387.5,452.3 386.2,450.8 384.9,449.2 383.6,447.6 382.3,446.0 381.0,444.4 379.7,442.8 378.4,441.2 377.1,439.6 375.8,438.0 374.5,436.4 373.2,434.8 371.9,433.2 370.6,431.6 369.3,430.0 368.0,428.4 366.7,426.8 365.4,425.2 364.1,423.7 362.8,422.1 361.5,420.5 360.2,418.9 358.9,417.3 357.6,415.7 356.3,414.1 355.0,412.5 353.7,410.9 352.4,409.3 351.1,407.7 349.8,406.1 348.5,404.5 347.2,402.9 345.9,401.3 344.6,399.8 343.3,398.2 342.0,396.6 340.7,395.0 339.4,393.4 338.1,391.8 336.8,390.2 335.5,388.6 334.2,387.0 332.9,385.4 331.6,383.8 330.3,382.2 329.0,380.6 327.7,379.0 326.4,377.4 325.1,375.8 323.8,374.2 322.5,372.7 321.2,371.1 319.9,369.5 318.6,367.9 317.3,366.3 316.0,364.7 314.7,363.1 313.4,361.5 312.1,359.9 310.8,358.3 309.5,356.7 308.2,355.1 306.9,353.5 305.6,351.9 304.3,350.3 303.0,348.8 301.7,347.2 300.4,345.6 299.1,344.0 297.8,342.4 296.5,340.8 295.2,339.2 293.9,337.6 292.6,336.0 291.3,334.4 290.0,332.8 288.7,331.2 287.4,329.6 286.1,328.0 284.8,326.4 283.5,324.8 282.2,323.2 280.9,321.7 279.6,320.1 278.3,318.5 277.0,316.9 275.7,315.3 274.4,313.7 273.1,312.1 271.8,310.5 270.5,308.9 269.2,307.3 267.9,305.7 266.6,304.1 265.3,302.5 264.0,300.9 262.7,299.3 261.4,297.8 260.1,296.2 258.8,294.6 257.5,293.0 256.2,291.4 254.9,289.8 253.6,288.2 252.3,286.6 251.0,285.0 249.7,283.4 248.4,281.8 247.1,280.2 245.8,278.6 244.5,277.0 243.2,275.4 241.9,273.8 240.6,272.2 239.3,270.7 238.0,269.1 236.7,267.5 235.4,265.9 234.1,264.3 232.8,262.7 231.5,261.1 230.2,259.5 228.9,257.9 227.6,256.3 226.3,254.7 225.0,253.1 223.7,251.5 222.4,249.9 221.1,248.3 219.8,246.7 218.5,245.2 217.2,243.6 215.9,242.0 214.6,240.4 213.3,238.8 212.0,237.2 210.7,235.6 209.4,234.0 208.1,232.4 206.8,230.8 205.5,229.2 204.2,227.6 202.9,226.0 201.6,224.4 200.3,222.8 199.0,221.2 197.7,219.7 196.4,218.1 195.1,216.5 193.8,214.9 192.5,213.3 191.2,211.7 189.9,210.1 188.6,208.5 187.3,206.9 186.0,205.3 184.7,203.7 183.4,202.1 182.1,200.5 180.8,198.9 179.5,197.3 178.2,195.8 176.9,194.2 175.6,192.6 174.3,191.0 173.0,189.4 171.7,187.8 170.4,186.2 169.1,184.6 167.8,183.0 166.5,181.4 165.2,179.8 163.9,178.2 162.6,176.6 161.3,175.0 160.0,173.4 160.0,171.8 160.0,170.2 160.0,168.7 160.0,167.1 160.0,165.5 160.0,163.9 160.0,162.3 160.0,160.7 160.0,159.1 160.0,157.5 160.0,155.9 160.0,154.3 160.0,152.7 160.0,151.1 160.0,149.5 160.0,147.9 160.0,146.3 160.0,144.8 160.0,143.2 160.0,141.6 160.0,140.0 160.0,138.4 160.0,136.8 160.0,135.2 160.0,133.6 160.0,132.0 160.0,130.4 160.0,128.8 160.0,127.2 160.0,125.6 160.0,124.0 160.0,122.4 160.0,120.8 160.0,119.2 160.0,117.7 160.0,116.1 160.0,114.5 160.0,112.9 160.0,111.3 160.0,109.7 160.0,108.1 160.0,106.5 160.0,104.9 160.0,103.3 160.0,101.7 160.0,100.1 160.0,98.5 160.0,96.9 160.0,95.3 160.0,93.8 160.0,92.2 160.0,90.6 160.0,89.0 160.0,87.4 160.0,85.8 160.0,84.2 160.0,82.6 160.0,81.0 160.0,79.4 160.0,77.8 160.0,76.2 160.0,74.6 160.0,73.0 160.0,71.4 160.0,69.8 160.0,68.2 160.0,66.7 160.0,65.1 160.0,63.5 160.0,61.9 160.0,60.3 160.0,58.7 160.0,57.1 160.0,55.5 160.0,53.9 160.0,52.3 160.0,50.7 160.0,49.1 160.0,47.5 160.0,45.9 160.0,44.3 160.0,42.7 160.0,41.2 160.0,39.6 160.0,38.0 160.0,36.4 160.0,34.8 160.0,33.2 160.0,31.6 160.0,30.0" fill="none" stroke="currentColor" stroke-width="2.2"/>
+<text x="280.0" y="586" text-anchor="middle" fill="currentColor">気温 [℃]</text><text x="70" y="18" text-anchor="middle" fill="currentColor" font-size="13">高度 [km]</text>
+<rect x="80" y="492.1875" width="400" height="15.9375" fill="#1f5fbf" fill-opacity="0.15"/>
+<polyline points="480.0,540.0 420.0,492.1875" fill="none" stroke="#c0392b" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="476.0" y="466.6875" fill="#c0392b" font-size="13" text-anchor="end">30℃ から乾燥断熱</text>
+<text x="120.0" y="505.15625" fill="#1f5fbf" font-size="13">逆転層</text>
+<line x1="80" y1="173.4375" x2="480" y2="173.4375" stroke="#1f5fbf" stroke-width="1.5"/><text x="320.0" y="167.4375" fill="#1f5fbf" font-size="13">圏界面 11.5 km</text>
+</svg>

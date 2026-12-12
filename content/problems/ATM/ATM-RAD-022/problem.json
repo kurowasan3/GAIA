@@ -41,7 +41,17 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "解答図：赤外線を宇宙へ出す高さと地上気温",
+   "caption": "解答図"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -67,6 +77,10 @@
    "id": "main",
    "kind": "main",
    "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig"
+    },
     {
      "type": "text",
      "tex": "\\textbf{考え方} 放射平衡では「宇宙へ出す赤外線＝吸収する太陽放射」なので，赤外線を出す高さの気温は放射平衡温度 $255\\,\\mathrm{K}$ に決まる。地上気温はそこから気温減率で下へたどって求める。\n\\[ T_\\mathrm{地上}=255\\,\\mathrm{K}+\\Gamma H \\]\n\n\\textbf{(1)} $255+6.0\\times5.5=255+33=\\textbf{288 K}$（約 $15^\\circ\\mathrm{C}$）。\n\n\\textbf{(2)} 吸収する太陽放射は変わらないので，放射平衡になれば宇宙へ出す赤外線も変わらず，それを出す高さ $5.7\\,\\mathrm{km}$ の気温は\\textbf{ 255 K} のままである（温室効果ガスが増えても「宇宙から見た温度」は変わらない）。地上気温は\n\\[ 255+6.0\\times5.7=289.2\\ \\to\\ \\textbf{289 K} \\]\nで，約 $1.2\\,\\mathrm{K}$ 上がる。\n\n\\textbf{(3)} $\\Delta T_\\mathrm{地上}=\\Gamma\\,\\Delta H$ より\n\\[ \\Delta H=\\frac{1.0\\,\\mathrm{K}}{6.0\\,\\mathrm{K/km}}=0.17\\,\\mathrm{km}\\ \\to\\ \\textbf{約 }\\boldsymbol{1.7\\times10^{2}}\\textbf{ m} \\]\n\n\\textbf{(4)} 直後は気温分布が(1)のままなので，高さ $5.7\\,\\mathrm{km}$ の気温は $288-6.0\\times5.7=253.8\\,\\mathrm{K}$ で $255\\,\\mathrm{K}$ より低い。宇宙へ出る赤外線は\n\\[ \\left(\\frac{253.8}{255}\\right)^{4}=0.981 \\]\n倍となり，約 \\textbf{2\\%} 減る。太陽放射の吸収は変わらないので「入る＞出る」となり，地球は暖まっていく（\\textbf{イ}）。暖まって高さ $5.7\\,\\mathrm{km}$ の気温が $255\\,\\mathrm{K}$ にもどったところで再び放射平衡になる。これが(2)の状態であり，温室効果ガスの増加が地上気温を上げるしくみである。\\hfill$\\square$"

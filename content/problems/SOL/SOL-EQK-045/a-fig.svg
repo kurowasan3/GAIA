@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="none" stroke="currentColor">
+<line x1="80" y1="330" x2="530" y2="330" stroke-width="1.2"/>
+<line x1="80" y1="330" x2="80" y2="40" stroke-width="1.2"/>
+<line x1="80.0" y1="330" x2="80.0" y2="336" stroke-width="1.2"/>
+<text x="80.0" y="352" text-anchor="middle" fill="currentColor" stroke="none" font-size="13">8000</text>
+<line x1="168.0" y1="330" x2="168.0" y2="336" stroke-width="1.2"/>
+<text x="168.0" y="352" text-anchor="middle" fill="currentColor" stroke="none" font-size="13">6000</text>
+<line x1="256.0" y1="330" x2="256.0" y2="336" stroke-width="1.2"/>
+<text x="256.0" y="352" text-anchor="middle" fill="currentColor" stroke="none" font-size="13">4000</text>
+<line x1="344.0" y1="330" x2="344.0" y2="336" stroke-width="1.2"/>
+<text x="344.0" y="352" text-anchor="middle" fill="currentColor" stroke="none" font-size="13">2000</text>
+<line x1="432.0" y1="330" x2="432.0" y2="336" stroke-width="1.2"/>
+<text x="432.0" y="352" text-anchor="middle" fill="currentColor" stroke="none" font-size="13">0</text>
+<line x1="520.0" y1="330" x2="520.0" y2="336" stroke-width="1.2"/>
+<text x="520.0" y="352" text-anchor="middle" fill="currentColor" stroke="none" font-size="13">2000年後</text>
+<line x1="74" y1="330.0" x2="80" y2="330.0" stroke-width="1.2"/>
+<text x="70" y="335.0" text-anchor="end" fill="currentColor" stroke="none" font-size="13">0</text>
+<line x1="74" y1="274.0" x2="80" y2="274.0" stroke-width="1.2"/>
+<text x="70" y="279.0" text-anchor="end" fill="currentColor" stroke="none" font-size="13">1</text>
+<line x1="74" y1="218.0" x2="80" y2="218.0" stroke-width="1.2"/>
+<text x="70" y="223.0" text-anchor="end" fill="currentColor" stroke="none" font-size="13">2</text>
+<line x1="74" y1="162.0" x2="80" y2="162.0" stroke-width="1.2"/>
+<text x="70" y="167.0" text-anchor="end" fill="currentColor" stroke="none" font-size="13">3</text>
+<line x1="74" y1="106.0" x2="80" y2="106.0" stroke-width="1.2"/>
+<text x="70" y="111.0" text-anchor="end" fill="currentColor" stroke="none" font-size="13">4</text>
+<line x1="74" y1="50.0" x2="80" y2="50.0" stroke-width="1.2"/>
+<text x="70" y="55.0" text-anchor="end" fill="currentColor" stroke="none" font-size="13">5</text>
+<text x="300.0" y="378" text-anchor="middle" fill="currentColor" stroke="none">現在からさかのぼった年代（年）</text>
+<text x="20" y="34" fill="currentColor" stroke="none" font-size="13">累積変位量(m)</text>
+<line x1="432.0" y1="330" x2="432.0" y2="50" stroke-dasharray="4 3" opacity="0.5" stroke-width="1"/>
+<text x="436.0" y="54" fill="currentColor" stroke="none" font-size="13">現在</text>
+<polyline points="80.0,330.0 124.0,330.0 124.0,262.8 229.6,262.8 229.6,162.0 388.0,162.0 388.0,83.6 432.0,83.6" stroke-width="2.5"/>
+<line x1="124.0" y1="330.0" x2="533.2" y2="69.6" stroke="#c0392b" stroke-dasharray="6 4" stroke-width="1.8"/>
+<polyline points="432.0,83.6 511.2,83.6" stroke-dasharray="4 3" stroke-width="2"/>
+<circle cx="511.2" cy="83.6" r="5" fill="#c0392b" stroke="none"/>
+<text x="515.2" y="117.6" text-anchor="end" fill="#c0392b" stroke="none" font-size="13">次の地震（1800年後）</text>
+<text x="130.0" y="256.8" fill="currentColor" stroke="none" font-size="13">I（1.2 m）</text>
+<text x="235.6" y="156.0" fill="currentColor" stroke="none" font-size="13">II（1.8 m）</text>
+<text x="394.0" y="77.6" fill="currentColor" stroke="none" font-size="13">III（1.4 m）</text>
+<text x="203.2" y="128.4" fill="#c0392b" stroke="none" font-size="13">傾き 0.50 m/1000年</text>
+</svg>

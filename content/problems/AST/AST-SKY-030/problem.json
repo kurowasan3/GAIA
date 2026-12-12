@@ -33,7 +33,17 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "解答図：赤経の表から春分の夜の惑星・恒星の見え方を判断する",
+   "caption": "解答図"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -51,6 +61,10 @@
    "id": "main",
    "kind": "main",
    "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig"
+    },
     {
      "type": "text",
      "tex": "\\textbf{考え方}　1日のあいだ天体は赤経の差を保ったまま日周運動するので，太陽より赤経が $\\Delta$ 時間大きい（東にある）天体は，太陽より $\\Delta$ 時間遅れて南中し，遅れて昇り沈む．赤道上の天体は南中の6時間前に東から昇り，6時間後に西に沈む（地平線の上にいるのは12時間）．太陽は12時に南中する．\n\n\\textbf{(1)} 太陽との赤経差 $\\Delta$（東を正）と，南中・出・入りの時刻は次のとおり．\n\\[\\begin{array}{c|cccc} \\text{天体} & \\Delta & \\text{出} & \\text{南中} & \\text{入り} \\\\ \\hline \\text{A} & -3^\\mathrm{h} & 3\\text{時} & 9\\text{時} & 15\\text{時} \\\\ \\text{B} & +6^\\mathrm{h} & 12\\text{時} & 18\\text{時} & 24\\text{時} \\\\ \\text{C} & +0^\\mathrm{h}20^\\mathrm{m} & 6\\text{時}20\\text{分} & 12\\text{時}20\\text{分} & 18\\text{時}20\\text{分} \\\\ \\text{D} & +3^\\mathrm{h} & 9\\text{時} & 15\\text{時} & 21\\text{時} \\\\ \\text{E} & +11^\\mathrm{h}40^\\mathrm{m} & 17\\text{時}40\\text{分} & 23\\text{時}40\\text{分} & 5\\text{時}40\\text{分} \\\\ \\text{F} & -6^\\mathrm{h} & 0\\text{時} & 6\\text{時} & 12\\text{時} \\\\ \\end{array}\\]\nA は3時に昇るので明け方前の東の空（\\textbf{オ}），B は夕方に南中して真夜中に沈む（\\textbf{イ}），C は太陽とほぼ同時に沈むので暗い空では見えない（\\textbf{カ}），D は日没後3時間で沈む（\\textbf{ア}），E は太陽のほぼ反対側（衝の近く）で一晩中見える（\\textbf{ウ}），F は真夜中に昇り明け方に南中する（\\textbf{エ}）．\n\n恒星は赤緯も効く．北緯 $35^\\circ$ では天の北極の高度が $35^\\circ$ なので，赤緯 $+55^\\circ$ より北の星は沈まない周極星，赤緯 $-55^\\circ$ より南の星は昇らない．G は太陽の反対側（赤経差 $12^\\mathrm{h}$）にあるが赤緯 $-70^\\circ$ なので決して昇らず \\textbf{カ}．H は太陽とほぼ同じ赤経だが赤緯 $+70^\\circ$ の周極星なので，夜のあいだ北の空にずっと見えている（\\textbf{ウ}）．赤経差だけで判断できるのは，赤緯が小さい天体に限られる．\n\n\\textbf{(2)} 離角は A，D が $45^\\circ$，C が $5^\\circ$，B，F が $90^\\circ$，E が $175^\\circ$．内惑星は最大離角（金星でも $47^\\circ$）より太陽から離れられないので，\\textbf{B，E，F} は内惑星ではありえない（外惑星）．A，D は西方・東方最大離角付近の金星であってもよい．\\hfill$\\square$"

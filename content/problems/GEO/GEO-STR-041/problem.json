@@ -1,0 +1,122 @@
+{
+ "id": "GEO-STR-041",
+ "schema": "gaia.problem/1",
+ "field": "GEO",
+ "unit": "GEO-02",
+ "topic": "地質図の境界線と等高線から走向線を引く",
+ "course": "地学",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，西に向かって流れる川がつくる谷の地形図（等高線は $10\\,\\mathrm{m}$ ごと）に，泥岩 M と砂岩 S の境界線をかき入れた地質図である。点線は $10\\,\\mathrm{m}$ ごとの方眼である。境界面は平面で，地層の逆転はない。"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "境界線が標高 $130\\,\\mathrm{m}$ の等高線と交わる2点を結んだ直線は，境界面のどのような線か。また，この線の方向を答えよ。"
+     },
+     {
+      "id": "2",
+      "tex": "境界面の走向と傾斜（角度と向き）を答えよ。"
+     },
+     {
+      "id": "3",
+      "tex": "地点 K で鉛直にボーリングすると，地表から何 m の深さで境界面に達するか。"
+     },
+     {
+      "id": "4",
+      "tex": "別の地域の地質図で，次の・のような境界線が見られた。それぞれの境界面の傾きとして最も適当なものを，あとのア〜ウから選べ。\n・境界線が，等高線と重なるように，等高線に沿って曲がっている。\n・境界線が，谷や尾根に関係なく，地図上でまっすぐな線になっている。\nア　水平，イ　鉛直，ウ　$45^\\circ$ 程度の傾斜"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：地質図の境界線と等高線から走向線を引く",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "境界面上の標高 $130\\,\\mathrm{m}$ の水平な線（走向線）で，方向は南北"
+   },
+   {
+    "id": "2",
+    "tex": "走向 NS（南北），傾斜 $45^\\circ$W"
+   },
+   {
+    "id": "3",
+    "tex": "$50\\,\\mathrm{m}$"
+   },
+   {
+    "id": "4",
+    "tex": "等高線に沿う境界：ア，まっすぐな境界：イ"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)}　境界線が等高線 $130\\,\\mathrm{m}$ と交わる点は，地図上で北と南に1つずつあり，方眼から $(\\text{東へ }90\\,\\mathrm{m},\\ \\text{北へ }15\\,\\mathrm{m})$ と $(90\\,\\mathrm{m},\\ \\text{南へ }15\\,\\mathrm{m})$ と読める。2点はどちらも境界面上の標高 $130\\,\\mathrm{m}$ の点なので，結んだ直線は境界面上の\\textbf{水平な線（走向線）}で，\\textbf{南北}方向である。\n\n\\textbf{(2)}　同じように，等高線 $140\\,\\mathrm{m}$ との交点は東へ $100\\,\\mathrm{m}$，$150\\,\\mathrm{m}$ との交点は東へ $110\\,\\mathrm{m}$ の南北線上にある。走向線は南北で，$10\\,\\mathrm{m}$ 低くなるごとに $10\\,\\mathrm{m}$ 西へずれる。\n\\[ \\tan\\delta=\\frac{10\\,\\mathrm{m}}{10\\,\\mathrm{m}}=1 \\quad\\Rightarrow\\quad \\delta=45^\\circ \\]\n低い走向線ほど西にあるので，境界面は西へ傾く。\\textbf{走向 NS}，\\textbf{傾斜} $\\boldsymbol{45^\\circ}$\\textbf{W}。\n\n\\textbf{(3)}　境界面の標高は，東へ $90\\,\\mathrm{m}$ で $130\\,\\mathrm{m}$，西へ $1\\,\\mathrm{m}$ 進むごとに $1\\,\\mathrm{m}$ 低い。K は東へ $40\\,\\mathrm{m}$ なので，K の真下の境界面の標高は $130-(90-40)=80\\,\\mathrm{m}$。K は等高線 $130\\,\\mathrm{m}$ 上にあるから，深さは $130-80=\\boldsymbol{50\\,\\mathrm{m}}$。K は境界線より西（泥岩 M 側）にあり，境界面より上にいることとも合う。\n\n\\textbf{(4)}　水平な面は地表と同じ標高で交わるので，境界線は\\textbf{等高線に沿う}（ア）。鉛直な面は地形の高低に関係なく同じ位置で地表と交わるので，\\textbf{地図上で直線}になる（イ）。傾いた面はその中間で，谷を横切るところで V 字形に曲がる（この図の境界線）。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "地質図で境界線が同じ等高線と交わる2点を結ぶと走向線になり，標高の異なる走向線の水平間隔と高度差から傾斜が求まる。境界線の曲がり方（等高線に沿う／直線）から面の傾きのちがいも読める。"
+ },
+ "concepts": [
+  "stratigraphy",
+  "geologic-structures"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "地質図",
+  "走向線",
+  "走向・傾斜",
+  "等高線",
+  "ボーリング"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

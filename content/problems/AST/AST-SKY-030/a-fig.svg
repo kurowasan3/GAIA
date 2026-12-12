@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 470" width="600" height="470">
+<path d="M300,215 L336.2,79.8 A140,140 0 0 0 263.8,79.8 Z" fill="currentColor" fill-opacity="0.15" stroke="none"/>
+<circle cx="300" cy="215" r="140" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="300" y1="215" x2="300.0" y2="75.0" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<line x1="300" y1="215" x2="201.0" y2="116.0" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<line x1="300" y1="215" x2="160.0" y2="215.0" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<line x1="300" y1="215" x2="201.0" y2="314.0" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<line x1="300" y1="215" x2="300.0" y2="355.0" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<line x1="300" y1="215" x2="399.0" y2="314.0" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<line x1="300" y1="215" x2="440.0" y2="215.0" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<line x1="300" y1="215" x2="399.0" y2="116.0" stroke="currentColor" stroke-dasharray="4 4" opacity="0.5"/>
+<circle cx="300" cy="215" r="7" fill="currentColor" fill-opacity="0.3" stroke="currentColor"/>
+<text x="312" y="233" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">地球</text>
+<circle cx="300.0" cy="53.0" r="11" fill="#c0392b" fill-opacity="0.8"/>
+<text x="318.0" y="58.0" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">太陽（赤経0h）</text>
+<circle cx="399.0" cy="116.0" r="6" fill="#1f5fbf"/>
+<text x="383.4" y="136.6" font-size="15" font-weight="bold" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" fill="#1f5fbf">A</text>
+<circle cx="160.0" cy="215.0" r="6" fill="#1f5fbf"/>
+<text x="182.0" y="220.0" font-size="15" font-weight="bold" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" fill="#1f5fbf">B</text>
+<circle cx="287.8" cy="75.5" r="6" fill="#1f5fbf"/>
+<text x="289.7" y="102.4" font-size="15" font-weight="bold" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" fill="#1f5fbf">C</text>
+<circle cx="201.0" cy="116.0" r="6" fill="#1f5fbf"/>
+<text x="216.6" y="136.6" font-size="15" font-weight="bold" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" fill="#1f5fbf">D</text>
+<circle cx="287.8" cy="354.5" r="6" fill="#1f5fbf"/>
+<text x="289.7" y="337.6" font-size="15" font-weight="bold" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" fill="#1f5fbf">E</text>
+<circle cx="440.0" cy="215.0" r="6" fill="#1f5fbf"/>
+<text x="418.0" y="220.0" font-size="15" font-weight="bold" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" fill="#1f5fbf">F</text>
+<text x="188.3" y="108.3" font-size="13" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">夕方の西の空（ア）</text>
+<text x="142.0" y="220.0" font-size="13" text-anchor="end" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">前半夜（イ）</text>
+<text x="300.0" y="390.0" font-size="13" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">一晩中（ウ）</text>
+<text x="458.0" y="220.0" font-size="13" text-anchor="start" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">後半夜（エ）</text>
+<text x="411.7" y="108.3" font-size="13" text-anchor="start" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">明け方の東の空（オ）</text>
+<text x="300.0" y="155.0" font-size="13" text-anchor="middle" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">見えない（カ）</text>
+<text x="20" y="25" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">天の北極側から見た図（反時計回りに赤経が増す＝東）</text>
+<text x="20" y="440" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">恒星 G（赤緯−70°）：北緯35°では昇らない → カ</text>
+<text x="20" y="460" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">恒星 H（赤緯＋70°）：周極星 → 赤経によらず一晩中見える（ウ）</text>
+</svg>

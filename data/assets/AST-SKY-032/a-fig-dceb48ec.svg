@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" width="600" height="440">
+<circle cx="340" cy="230" r="160" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<path d="M 180 230 A 160 160 0 0 0 500 230 Z" fill="currentColor" fill-opacity="0.08"/>
+<line x1="150" y1="230" x2="530" y2="230" stroke="currentColor" stroke-width="2"/>
+<line x1="298.6" y1="75.5" x2="381.4" y2="384.5" stroke="currentColor" stroke-dasharray="6 4" opacity="0.5"/>
+<line x1="494.5" y1="188.6" x2="185.5" y2="271.4" stroke="currentColor" stroke-dasharray="6 4" opacity="0.5"/>
+<line x1="465.4" y1="130.6" x2="181.7" y2="206.6" stroke="#c0392b" stroke-width="2.5"/>
+<circle cx="298.6" cy="75.5" r="5" fill="currentColor"/>
+<circle cx="465.4" cy="130.6" r="5" fill="#c0392b"/>
+<circle cx="181.7" cy="206.6" r="5" fill="#c0392b"/>
+<circle cx="340" cy="230" r="3" fill="currentColor"/>
+<text x="152" y="250" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor">北</text>
+<text x="514" y="250" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor">南</text>
+<text x="460" y="270" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor">地平線</text>
+<text x="290.6" y="63.5" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor">天の北極（高度 φ）</text>
+<text x="475.4" y="126.6" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="#c0392b">南中</text>
+<text x="31.7" y="198.6" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor">下方通過</text>
+<text x="31.7" y="216.6" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor">高度 φ＋δ−90°</text>
+<text x="434.5" y="216.6" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor" opacity="0.8">天の赤道</text>
+<text x="165" y="135" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="#c0392b">太陽の日周運動（赤緯 δ）</text>
+<path d="M 300 230 A 40 40 0 0 1 329.6 191.4" fill="none" stroke="currentColor"/>
+<text x="282" y="212" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor">φ</text>
+<text x="20" y="425" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="currentColor">図：北緯 φ の地点の子午線面（φ＋δ＞90° なら下方通過でも地平線より上）</text>
+</svg>

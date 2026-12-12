@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" font-family="Noto Sans CJK JP, sans-serif">
+<defs><pattern id="q-gr" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M8,4 V12 M4,8 H12" stroke="currentColor" stroke-width="1"/></pattern><pattern id="q-hp" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0,8 L8,0" stroke="currentColor" stroke-width="0.6" opacity="0.6"/></pattern></defs>
+<rect x="40" y="70" width="560" height="40" fill="currentColor" fill-opacity="0.06" stroke="currentColor"/>
+<line x1="40" y1="82" x2="600" y2="82" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<line x1="40" y1="96" x2="600" y2="96" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<mask id="q-mg"><rect x="0" y="0" width="640" height="360" fill="#fff"/><path d="M300,112 C300,180 330,260 380,265 C430,268 470,220 460,112 Z" fill="#000"/></mask>
+<path d="M40,110 L440,110 L140,320 L40,320 Z" fill="url(#q-hp)" stroke="none" mask="url(#q-mg)"/>
+<path d="M440,110 L600,110 L600,320 L140,320 Z" fill="currentColor" fill-opacity="0.12" stroke="none" mask="url(#q-mg)"/>
+<rect x="40" y="110" width="560" height="210" fill="none" stroke="currentColor"/>
+<line x1="440" y1="110" x2="140" y2="320" stroke="currentColor" stroke-width="2.5" mask="url(#q-mg)"/>
+<path d="M260.0,236.0 l-12,-4 l6,10 Z" fill="currentColor"/>
+<path d="M200.0,278.0 l-12,-4 l6,10 Z" fill="currentColor"/>
+<path d="M300,112 C300,180 330,260 380,265 C430,268 470,220 460,112 Z" fill="url(#q-gr)" stroke="currentColor" stroke-width="1.5"/>
+<polyline points="40,107.1 44,107.0 48,107.6 52,108.5 56,109.8 60,111.1 64,112.2 68,112.9 72,113.0 76,112.5 80,111.5 84,110.3 88,109.0 92,107.9 96,107.2 100,107.0 104,107.5 108,108.4 112,109.6 116,111.0 120,112.1 124,112.8 128,113.0 132,112.6 136,111.7 140,110.5 144,109.1 148,108.0 152,107.2 156,107.0 160,107.4 164,108.2 168,109.5 172,110.8 176,111.9 180,112.7 184,113.0 188,112.7 192,111.8 196,110.6 200,109.3 204,108.1 208,107.3 212,107.0 216,107.3 220,108.1 224,109.3 228,110.6 232,111.8 236,112.7 240,113.0 244,112.8 248,112.0 252,110.8 256,109.5 260,108.3 264,107.4 268,107.0 272,107.2 276,108.0 280,109.1 284,110.4 288,111.7 292,112.6 296,113.0 300,112.8 304,112.1 308,111.0 312,109.7 316,108.4 320,107.5 324,107.0 328,107.1 332,107.8 336,108.9 340,110.2 344,111.5 348,112.5 352,113.0 356,112.9 360,112.2 364,111.2 368,109.9 372,108.6 376,107.6 380,107.1 384,107.1 388,107.7 392,108.8 396,110.1 400,111.3 404,112.4 408,112.9 412,112.9 416,112.4 420,111.3 424,110.0 428,108.7 432,107.7 436,107.1 440,107.1 444,107.6 448,108.6 452,109.9 456,111.2 460,112.2 464,112.9 468,113.0 472,112.5 476,111.5 480,110.2 484,108.9 488,107.8 492,107.1 496,107.0 500,107.5 504,108.4 508,109.7 512,111.0 516,112.1 520,112.8 524,113.0 528,112.6 532,111.6 536,110.4 540,109.1 544,107.9 548,107.2 552,107.0 556,107.4 560,108.3 564,109.5 568,110.8 572,112.0 576,112.8 580,113.0 584,112.7 588,111.8 592,110.6 596,109.3 600,108.1" fill="none" stroke="currentColor" stroke-width="2"/>
+<line x1="458" y1="200" x2="520" y2="185" stroke="currentColor" stroke-width="1"/>
+<text x="150.0" y="200.0" font-size="16" text-anchor="middle" fill="currentColor" >付加体 P</text>
+<text x="530.0" y="260.0" font-size="16" text-anchor="middle" fill="currentColor" >付加体 Q</text>
+<text x="524.0" y="184.0" font-size="15" text-anchor="start" fill="currentColor" >花こう岩</text>
+<text x="320.0" y="92.0" font-size="14" text-anchor="middle" fill="currentColor" >中新世の地層</text>
+<text x="40.0" y="56.0" font-size="14" text-anchor="start" fill="currentColor" >← 陸側</text>
+<text x="600.0" y="56.0" font-size="14" text-anchor="end" fill="currentColor" >海側 →</text>
+<text x="190.0" y="300.0" font-size="14" text-anchor="start" fill="currentColor" >断層</text>
+<text x="40.0" y="348.0" font-size="13" text-anchor="start" fill="currentColor" >模式断面図（縦横の比は正確ではない）</text>
+</svg>

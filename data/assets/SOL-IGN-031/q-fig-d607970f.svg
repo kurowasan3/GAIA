@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<defs>
+<pattern id="q-g2sand" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.9" fill="currentColor"/><circle cx="6" cy="6" r="0.9" fill="currentColor"/></pattern>
+<pattern id="q-g2mud" width="12" height="8" patternUnits="userSpaceOnUse"><path d="M1 4h7" stroke="currentColor" stroke-width="0.8"/></pattern>
+<pattern id="q-g2cong" width="16" height="14" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2.6" stroke="currentColor" stroke-width="0.8" fill="none"/><circle cx="12" cy="10" r="2.2" stroke="currentColor" stroke-width="0.8" fill="none"/></pattern>
+<pattern id="q-g2gab" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M3 1v5M0.5 3.5h5M9 7v5M6.5 9.5h5" stroke="currentColor" stroke-width="0.8"/></pattern>
+<pattern id="q-g2horn" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 6L6 0" stroke="#c0392b" stroke-width="0.9"/></pattern>
+</defs>
+<rect x="90" y="40" width="70" height="50" fill="url(#q-g2cong)" stroke="currentColor"/>
+<text x="82" y="70.0" text-anchor="end">礫岩</text>
+<rect x="90" y="90" width="70" height="60" fill="url(#q-g2mud)" stroke="currentColor"/>
+<text x="82" y="125.0" text-anchor="end">泥岩</text>
+<rect x="90" y="150" width="70" height="180" fill="url(#q-g2gab)" stroke="currentColor"/>
+<text x="82" y="245.0" text-anchor="end">斑れい岩</text>
+<rect x="90" y="330" width="70" height="60" fill="url(#q-g2sand)" stroke="currentColor"/>
+<text x="82" y="365.0" text-anchor="end">砂岩</text>
+<circle cx="105" cy="62" r="5" fill="currentColor" fill-opacity="0.45" stroke="currentColor"/>
+<circle cx="140" cy="75" r="5" fill="currentColor" fill-opacity="0.45" stroke="currentColor"/>
+<circle cx="122" cy="52" r="5" fill="currentColor" fill-opacity="0.45" stroke="currentColor"/>
+<path d="M86 90 q9 -6 18 0 t18 0 t18 0 t18 0" fill="none" stroke="currentColor" stroke-width="2.2"/>
+<rect x="90" y="135" width="70" height="15" fill="url(#q-g2horn)"/>
+<rect x="90" y="330" width="70" height="15" fill="url(#q-g2horn)"/>
+<line x1="160" y1="142" x2="178" y2="120" stroke="#c0392b"/><text x="180" y="118" font-size="13" fill="#c0392b">熱変成部</text>
+<line x1="160" y1="338" x2="178" y2="360" stroke="#c0392b"/><text x="180" y="372" font-size="13" fill="#c0392b">熱変成部</text>
+<text x="180" y="84" font-size="13">不整合</text><line x1="160" y1="90" x2="178" y2="80" stroke="currentColor"/>
+<text x="180" y="50" font-size="13">斑れい岩の礫</text><line x1="145" y1="72" x2="178" y2="46" stroke="currentColor"/>
+<circle cx="125.0" cy="158" r="9" fill="white" fill-opacity="0.9" stroke="currentColor"/><text x="125.0" y="163" text-anchor="middle" font-size="13">R</text>
+<circle cx="125.0" cy="240" r="9" fill="white" fill-opacity="0.9" stroke="currentColor"/><text x="125.0" y="245" text-anchor="middle" font-size="13">Q</text>
+<circle cx="125.0" cy="322" r="9" fill="white" fill-opacity="0.9" stroke="currentColor"/><text x="125.0" y="327" text-anchor="middle" font-size="13">P</text>
+<text x="180" y="245" font-size="13">厚さ約 100 m</text>
+<line x1="330" y1="330" x2="440" y2="330" stroke="currentColor"/><line x1="330" y1="330" x2="330" y2="120" stroke="currentColor"/>
+<rect x="332" y="141.0" width="18" height="189.0" fill="currentColor" fill-opacity="0.35" stroke="currentColor"/>
+<rect x="354" y="258.0" width="18" height="72.0" fill="currentColor" fill-opacity="0.35" stroke="currentColor"/>
+<rect x="376" y="303.0" width="18" height="27.0" fill="currentColor" fill-opacity="0.35" stroke="currentColor"/>
+<rect x="398" y="321.0" width="18" height="9.0" fill="currentColor" fill-opacity="0.35" stroke="currentColor"/>
+<rect x="420" y="330.0" width="18" height="0.0" fill="currentColor" fill-opacity="0.35" stroke="currentColor"/>
+<text x="330" y="346" font-size="13" text-anchor="middle">0</text>
+<text x="352" y="346" font-size="13" text-anchor="middle">1</text>
+<text x="374" y="346" font-size="13" text-anchor="middle">2</text>
+<text x="396" y="346" font-size="13" text-anchor="middle">3</text>
+<text x="418" y="346" font-size="13" text-anchor="middle">4</text>
+<text x="440" y="346" font-size="13" text-anchor="middle">5</text>
+<line x1="326" y1="285.0" x2="330" y2="285.0" stroke="currentColor"/>
+<text x="323" y="290.0" font-size="13" text-anchor="end">10</text>
+<line x1="326" y1="240.0" x2="330" y2="240.0" stroke="currentColor"/>
+<text x="323" y="245.0" font-size="13" text-anchor="end">20</text>
+<line x1="326" y1="195.0" x2="330" y2="195.0" stroke="currentColor"/>
+<text x="323" y="200.0" font-size="13" text-anchor="end">30</text>
+<line x1="326" y1="150.0" x2="330" y2="150.0" stroke="currentColor"/>
+<text x="323" y="155.0" font-size="13" text-anchor="end">40</text>
+<text x="385.0" y="112" text-anchor="middle">地点 P</text>
+<line x1="460" y1="330" x2="570" y2="330" stroke="currentColor"/><line x1="460" y1="330" x2="460" y2="120" stroke="currentColor"/>
+<rect x="462" y="316.5" width="18" height="13.5" fill="currentColor" fill-opacity="0.35" stroke="currentColor"/>
+<rect x="484" y="294.0" width="18" height="36.0" fill="currentColor" fill-opacity="0.35" stroke="currentColor"/>
+<rect x="506" y="262.5" width="18" height="67.5" fill="currentColor" fill-opacity="0.35" stroke="currentColor"/>
+<rect x="528" y="195.0" width="18" height="135.0" fill="currentColor" fill-opacity="0.35" stroke="currentColor"/>
+<rect x="550" y="285.0" width="18" height="45.0" fill="currentColor" fill-opacity="0.35" stroke="currentColor"/>
+<text x="460" y="346" font-size="13" text-anchor="middle">0</text>
+<text x="482" y="346" font-size="13" text-anchor="middle">1</text>
+<text x="504" y="346" font-size="13" text-anchor="middle">2</text>
+<text x="526" y="346" font-size="13" text-anchor="middle">3</text>
+<text x="548" y="346" font-size="13" text-anchor="middle">4</text>
+<text x="570" y="346" font-size="13" text-anchor="middle">5</text>
+<line x1="456" y1="285.0" x2="460" y2="285.0" stroke="currentColor"/>
+<line x1="456" y1="240.0" x2="460" y2="240.0" stroke="currentColor"/>
+<line x1="456" y1="195.0" x2="460" y2="195.0" stroke="currentColor"/>
+<line x1="456" y1="150.0" x2="460" y2="150.0" stroke="currentColor"/>
+<text x="515.0" y="112" text-anchor="middle">地点 Q</text>
+<line x1="590" y1="330" x2="700" y2="330" stroke="currentColor"/><line x1="590" y1="330" x2="590" y2="120" stroke="currentColor"/>
+<rect x="592" y="159.0" width="18" height="171.0" fill="currentColor" fill-opacity="0.35" stroke="currentColor"/>
+<rect x="614" y="249.0" width="18" height="81.0" fill="currentColor" fill-opacity="0.35" stroke="currentColor"/>
+<rect x="636" y="298.5" width="18" height="31.5" fill="currentColor" fill-opacity="0.35" stroke="currentColor"/>
+<rect x="658" y="316.5" width="18" height="13.5" fill="currentColor" fill-opacity="0.35" stroke="currentColor"/>
+<rect x="680" y="330.0" width="18" height="0.0" fill="currentColor" fill-opacity="0.35" stroke="currentColor"/>
+<text x="590" y="346" font-size="13" text-anchor="middle">0</text>
+<text x="612" y="346" font-size="13" text-anchor="middle">1</text>
+<text x="634" y="346" font-size="13" text-anchor="middle">2</text>
+<text x="656" y="346" font-size="13" text-anchor="middle">3</text>
+<text x="678" y="346" font-size="13" text-anchor="middle">4</text>
+<text x="700" y="346" font-size="13" text-anchor="middle">5</text>
+<line x1="586" y1="285.0" x2="590" y2="285.0" stroke="currentColor"/>
+<line x1="586" y1="240.0" x2="590" y2="240.0" stroke="currentColor"/>
+<line x1="586" y1="195.0" x2="590" y2="195.0" stroke="currentColor"/>
+<line x1="586" y1="150.0" x2="590" y2="150.0" stroke="currentColor"/>
+<text x="645.0" y="112" text-anchor="middle">地点 R</text>
+<text x="515.0" y="370" text-anchor="middle">斜長石の結晶の長さ（mm）</text>
+<text x="300" y="225" font-size="13" text-anchor="middle" transform="rotate(-90 300 225)">結晶の個数</text>
+</svg>

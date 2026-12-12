@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" width="800" height="330">
+<defs><marker id="q-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker><marker id="q-arb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f5fbf"/></marker></defs>
+<polyline points="601.4,388.5 608.0,371.3 614.1,353.8 619.5,336.1 624.3,318.2 628.4,300.2 631.9,282.0 634.8,263.8 637.1,245.4 638.7,227.0 639.7,208.5 640.0,190.0 639.7,171.5 638.7,153.0 637.1,134.6 634.8,116.2 631.9,98.0 628.4,79.8 624.3,61.8 619.5,43.9 614.1,26.2 608.0,8.7 601.4,-8.5" fill="none" stroke="currentColor" stroke-dasharray="5 4" opacity="0.5"/>
+<line x1="110" y1="190" x2="640" y2="190" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<circle cx="110" cy="190" r="9" fill="currentColor" fill-opacity="0.35" stroke="currentColor"/>
+<text x="110" y="224" text-anchor="middle" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">銀河中心 C</text>
+<circle cx="420" cy="190" r="6" fill="currentColor"/>
+<text x="420" y="220" text-anchor="middle" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">星 X</text>
+<circle cx="640" cy="190" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="640" cy="190" r="2" fill="currentColor"/>
+<text x="644" y="222" text-anchor="middle" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">太陽</text>
+<line x1="640" y1="178" x2="640" y2="80" stroke="currentColor" stroke-width="2" marker-end="url(#q-ar)"/>
+<text x="654" y="106" text-anchor="start" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">太陽の公転</text>
+<text x="654" y="126" text-anchor="start" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">（銀河回転の向き）</text>
+<line x1="412" y1="190" x2="330" y2="190" stroke="#1f5fbf" stroke-width="2" marker-end="url(#q-arb)"/>
+<text x="370" y="178" text-anchor="middle" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">視線速度</text>
+<line x1="420" y1="182" x2="420" y2="110" stroke="#1f5fbf" stroke-width="2" marker-end="url(#q-arb)"/>
+<text x="430" y="130" text-anchor="start" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">固有運動の向き</text>
+<line x1="110" y1="250" x2="640" y2="250" stroke="currentColor" marker-start="url(#q-ar)" marker-end="url(#q-ar)"/>
+<text x="375.0" y="274" text-anchor="middle" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">d☉ ＝ 8.0 kpc</text>
+<line x1="420" y1="234" x2="640" y2="234" stroke="currentColor" opacity="0.7" marker-start="url(#q-ar)" marker-end="url(#q-ar)"/>
+<text x="530.0" y="230" text-anchor="middle" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">d</text>
+<text x="380" y="26" text-anchor="middle" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">銀河面を上から見た模式図（長さは縮尺どおりではない）</text>
+</svg>

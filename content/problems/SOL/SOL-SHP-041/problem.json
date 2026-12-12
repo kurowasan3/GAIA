@@ -1,0 +1,127 @@
+{
+ "id": "SOL-SHP-041",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-01",
+ "topic": "単振り子の $T^2$–長さのグラフから重力加速度と長さの測りまちがいを読む",
+ "course": "地学",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ある地点で重力加速度の大きさ $g$ を求めるため，単振り子の糸の長さを変えて周期 $T$ を測った．各長さで 20 往復の時間を測って $T$ を出し，$T^2$ を計算した結果が次の表と図である．ただし，長さ $l$ は支点からおもりの\\textbf{上端}までを測ったものである．単振り子の周期は，支点からおもりの中心までの長さを $L$ として $T=2\\pi\\sqrt{L/g}$ で与えられる．\n\\[\\begin{array}{c|ccccc} l\\,[\\mathrm{m}] & 0.40 & 0.60 & 0.80 & 1.00 & 1.20 \\\\ \\hline T^2\\,[\\mathrm{s^2}] & 1.692 & 2.498 & 3.303 & 4.109 & 4.915 \\\\ \\end{array}\\]"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "図の点はほぼ一直線上に並ぶ．$l=0.40\\,\\mathrm{m}$ と $l=1.20\\,\\mathrm{m}$ の2点を通る直線の傾きを求め，それを使って $g$ を求めよ．$\\pi^2=9.87$ とし，有効数字3桁で答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "(1) の直線を延長すると，$T^2=0$ となる $l$ は 0 にならない．$T^2=0$ となる $l$ の値を有効数字2桁で求め，その値から何がわかるかを答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "ある生徒は，$l=0.40\\,\\mathrm{m}$ の1回の測定だけから，$l$ をそのまま振り子の長さとして $g=4\\pi^2l/T^2$ を計算した．この生徒が得る $g$ を有効数字3桁で求めよ．また，(1) のようにグラフの傾きから求める方法がこの誤りの影響を受けない理由を簡潔に述べよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：単振り子の $T^2$–長さのグラフから重力加速度と長さの測りまちがいを読む",
+   "caption": ""
+  },
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "解答図：単振り子の $T^2$–長さのグラフから重力加速度と長さの測りまちがいを読む",
+   "caption": "解答図"
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "傾き $4.03\\,\\mathrm{s^2/m}$，$g\\fallingdotseq 9.80\\,\\mathrm{m/s^2}$"
+   },
+   {
+    "id": "2",
+    "tex": "$l\\fallingdotseq -0.020\\,\\mathrm{m}$．おもりの上端から中心までが $2.0\\,\\mathrm{cm}$（おもりの半径が $2.0\\,\\mathrm{cm}$）で，真の長さは $L=l+0.020\\,\\mathrm{m}$ である"
+   },
+   {
+    "id": "3",
+    "tex": "$g\\fallingdotseq 9.33\\,\\mathrm{m/s^2}$．長さの一定のずれはグラフの直線を横に平行移動させるだけで傾きを変えず，$g$ は傾き $4\\pi^2/g$ だけから求まるから"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig"
+    },
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} $T^2=\\frac{4\\pi^2}{g}L$ なので，$T^2$ は長さに比例し，グラフの傾きは $\\frac{4\\pi^2}{g}$ である．\n\\[ \\text{傾き}=\\frac{4.915-1.692}{1.20-0.40}=\\frac{3.223}{0.80}\\fallingdotseq 4.029\\,\\mathrm{s^2/m} \\]\n\\[ g=\\frac{4\\pi^2}{4.029}=\\frac{4\\times9.87}{4.029}\\fallingdotseq 9.80\\,\\mathrm{m/s^2} \\]\nよって $\\boldsymbol{g\\fallingdotseq 9.80\\,\\mathrm{m/s^2}}$．\n\n\\textbf{(2)} $T^2=0$ となる $l$ は $0.40-\\frac{1.692}{4.029}=0.40-0.420=\\boldsymbol{-0.020\\,\\mathrm{m}}$．$T^2$ が 0 になるのは真の長さ $L$ が 0 のときなので，$L=l+0.020\\,\\mathrm{m}$，つまり測った長さは真の長さより $2.0\\,\\mathrm{cm}$ 短い．おもりの上端から中心までの $2.0\\,\\mathrm{cm}$（おもりの半径）を測り落としていたことがわかる．\n\n\\textbf{(3)} $g=\\frac{4\\times9.87\\times0.40}{1.692}\\fallingdotseq \\boldsymbol{9.33\\,\\mathrm{m/s^2}}$．長さを $5\\,\\%$ 短く見積もったため，$g$ も約 $5\\,\\%$ 小さくなった．\nグラフで考えると，長さに一定量のずれがあっても点の列は横に平行移動するだけで，直線の傾き $\\frac{4\\pi^2}{g}$ は変わらない．傾きから $g$ を求めれば，\\textbf{長さの一定のずれ（おもりの半径など）の影響を受けない}．また，20 往復の時間を測ると，ストップウォッチの押しまちがいによる誤差が1周期あたり $1/20$ になる．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "単振り子では $T^2$ が振り子の長さに比例するので，$T^2$–長さのグラフの傾き $4\\pi^2/g$ から重力加速度が求まる．長さの測り方の一定のずれは直線を平行移動させるだけで傾きを変えず，切片からずれの量（おもりの半径）がわかる．"
+ },
+ "concepts": [
+  "earth-shape",
+  "gravity-earth"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "単振り子",
+  "重力加速度",
+  "グラフの傾き",
+  "系統誤差",
+  "測定"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

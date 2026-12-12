@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 705 265" width="705" height="265" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="none" stroke="none">
+<rect x="30" y="40" width="180" height="180" stroke="currentColor" stroke-width="1.5" fill="currentColor" fill-opacity="0.04"/>
+<text x="120.0" y="28.0" text-anchor="middle" font-size="14" fill="currentColor" >A：高地（白っぽい地域）</text>
+<circle cx="129.4" cy="196.9" r="8.2" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="121.2" cy="143.8" r="8.3" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="57.9" cy="99.9" r="10.6" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="170.4" cy="161.5" r="5.6" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="198.8" cy="205.9" r="5.3" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="137.9" cy="77.0" r="9.6" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="124.6" cy="57.9" r="5.1" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="78.4" cy="54.2" r="6.3" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="110.6" cy="183.9" r="8.2" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="142.0" cy="130.0" r="8.6" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="113.4" cy="95.7" r="9.6" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="194.4" cy="181.0" r="12.0" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="51.3" cy="172.6" r="7.0" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="174.9" cy="112.0" r="7.8" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="172.3" cy="54.8" r="11.7" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="104.6" cy="65.8" r="11.9" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="163.2" cy="94.3" r="9.4" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="92.7" cy="205.5" r="5.6" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="58.0" cy="205.8" r="9.5" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="81.1" cy="173.9" r="6.5" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="100.0" cy="122.7" r="9.2" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="71.8" cy="77.5" r="11.1" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="158.6" cy="201.1" r="6.3" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="195.6" cy="87.2" r="5.3" stroke="currentColor" stroke-width="1.6"/>
+<rect x="245" y="40" width="180" height="180" stroke="currentColor" stroke-width="1.5" fill="currentColor" fill-opacity="0.18"/>
+<text x="335.0" y="28.0" text-anchor="middle" font-size="14" fill="currentColor" >B：海 B（黒っぽい地域）</text>
+<circle cx="297.5" cy="179.9" r="9.9" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="302.8" cy="79.5" r="9.2" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="268.6" cy="88.2" r="10.0" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="390.0" cy="147.9" r="8.9" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="401.8" cy="82.6" r="7.0" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="297.2" cy="121.1" r="5.1" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="282.2" cy="108.6" r="5.4" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="348.0" cy="74.5" r="9.8" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="256.2" cy="197.1" r="5.2" stroke="currentColor" stroke-width="1.6"/>
+<rect x="460" y="40" width="180" height="180" stroke="currentColor" stroke-width="1.5" fill="currentColor" fill-opacity="0.28"/>
+<text x="550.0" y="28.0" text-anchor="middle" font-size="14" fill="currentColor" >C：海 C（黒っぽい地域）</text>
+<circle cx="621.4" cy="56.2" r="9.9" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="547.2" cy="165.7" r="9.5" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="587.1" cy="192.6" r="8.8" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="606.2" cy="117.5" r="11.3" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="531.7" cy="142.8" r="9.4" stroke="currentColor" stroke-width="1.6"/>
+<text x="352.0" y="250.0" text-anchor="middle" font-size="13" fill="currentColor" >どの正方形も1辺 100 km（同じ面積）。円は直径 10 km 以上のクレーター。</text>
+</svg>

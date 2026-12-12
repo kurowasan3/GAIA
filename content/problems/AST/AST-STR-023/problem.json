@@ -1,0 +1,124 @@
+{
+ "id": "AST-STR-023",
+ "schema": "gaia.problem/1",
+ "field": "AST",
+ "unit": "AST-05",
+ "topic": "同じスペクトル型の3つの星の正体と大きさ",
+ "course": "地学",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc",
+  "figure"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "スペクトル型がいずれも太陽と同じ G2 型（表面温度も太陽とほぼ同じ）の恒星 P，Q，R がある．見かけの等級 $m$ と距離 $d$ は次の表のとおりである．太陽の絶対等級は $4.8$ 等とし，必要なら $\\log_{10}2=0.30$，$10^{0.3}=2.0$ を用いよ．図は HR 図の上で，恒星が多く分布する3つの領域ア〜ウを模式的に示したものである．\n\\[\\begin{array}{c|c|c} \\text{恒星} & m\\ (\\text{等}) & d\\ (\\mathrm{pc}) \\\\ \\hline \\text{P} & 9.8 & 100 \\\\ \\text{Q} & 8.3 & 1000 \\\\ \\text{R} & 14.8 & 10 \\\\ \\end{array}\\]"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "P，Q，R の絶対等級をそれぞれ求めよ．"
+     },
+     {
+      "id": "2",
+      "tex": "P，Q，R は，図のア〜ウのどの領域の星か．それぞれ記号で答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "Q と R の半径は，それぞれ太陽の半径の約何倍か．有効数字1桁で答えよ．"
+     },
+     {
+      "id": "4",
+      "tex": "Q を，太陽と同じ主系列星だと思い込んで（絶対等級 $4.8$ 等として）距離を見積もると，何 pc になるか．また，それは本当の距離の何分の1か．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：同じスペクトル型の3つの星の正体と大きさ",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "P：$4.8$ 等，Q：$-1.7$ 等，R：$14.8$ 等"
+   },
+   {
+    "id": "2",
+    "tex": "P：ア，Q：イ，R：ウ"
+   },
+   {
+    "id": "3",
+    "tex": "Q：約 $20$ 倍，R：約 $0.01$ 倍"
+   },
+   {
+    "id": "4",
+    "tex": "約 $50\\,\\mathrm{pc}$，本当の距離の $\\dfrac{1}{20}$"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)}　$M=m+5-5\\log_{10}d$ を使う．\nP：$9.8+5-5\\times2=4.8$ 等．Q：$8.3+5-5\\times3=-1.7$ 等．R：$d=10\\,\\mathrm{pc}$ なので $M=m=14.8$ 等．\n\n\\textbf{(2)}　G 型で $4.8$ 等の P は太陽と同じ\\textbf{主系列星（ア）}．同じ温度で太陽より $6.5$ 等明るい Q は\\textbf{巨星（イ）}，$10$ 等暗い R は\\textbf{白色矮星（ウ）}．\n\n\\textbf{(3)}　$L=4\\pi R^2\\sigma T^4$ で $T$ が同じなら $L\\propto R^2$，すなわち $R\\propto\\sqrt{L}$．\nQ：等級差 $6.5$ 等 → 光度比 $10^{0.4\\times6.5}=10^{2.6}$，半径比 $10^{1.3}=10\\times10^{0.3}=20$ → \\textbf{約 20 倍}．\nR：等級差 $10$ 等 → 光度比 $10^{-4}$，半径比 $10^{-2}$ → \\textbf{約 0.01 倍}（地球程度の大きさ）．\n\n\\textbf{(4)}　$5\\log_{10}d=m-M+5=8.3-4.8+5=8.5$ より $\\log_{10}d=1.7$，$d=10^{1.7}=10^{2}\\div10^{0.3}=50\\,\\mathrm{pc}$．本当は $1000\\,\\mathrm{pc}$ なので \\textbf{1/20}．\nスペクトル型（温度）だけでは主系列星か巨星かが決まらず，光度を取り違えると距離は「半径の比」と同じ割合で狂う．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "スペクトル型（表面温度）が同じでも絶対等級は大きく異なりうるので，距離指数で絶対等級を出して初めて主系列星・巨星・白色矮星が区別できる。温度が同じなら半径は光度の平方根に比例し，光度を取り違えると推定距離も同じ割合で狂う。"
+ },
+ "concepts": [
+  "stellar-properties",
+  "hr-diagram",
+  "stellar-evolution"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "HR図",
+  "距離指数",
+  "絶対等級",
+  "巨星",
+  "白色矮星",
+  "シュテファン・ボルツマンの法則"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

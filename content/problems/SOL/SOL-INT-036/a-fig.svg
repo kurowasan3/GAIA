@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" width="560" height="440">
+<line x1="110.0" y1="40.0" x2="110.0" y2="380.0" stroke="currentColor" stroke-width="1.5" />
+<line x1="110.0" y1="380.0" x2="500.0" y2="380.0" stroke="currentColor" stroke-width="1.5" />
+<line x1="105.0" y1="380.0" x2="110.0" y2="380.0" stroke="currentColor" stroke-width="1.5" />
+<text x="101.0" y="385.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="end" fill="currentColor" >-7</text>
+<line x1="105.0" y1="349.1" x2="110.0" y2="349.1" stroke="currentColor" stroke-width="1.5" />
+<text x="101.0" y="354.1" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="end" fill="currentColor" >-6</text>
+<line x1="105.0" y1="318.2" x2="110.0" y2="318.2" stroke="currentColor" stroke-width="1.5" />
+<text x="101.0" y="323.2" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="end" fill="currentColor" >-5</text>
+<line x1="105.0" y1="287.3" x2="110.0" y2="287.3" stroke="currentColor" stroke-width="1.5" />
+<text x="101.0" y="292.3" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="end" fill="currentColor" >-4</text>
+<line x1="105.0" y1="256.4" x2="110.0" y2="256.4" stroke="currentColor" stroke-width="1.5" />
+<text x="101.0" y="261.4" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="end" fill="currentColor" >-3</text>
+<line x1="105.0" y1="225.5" x2="110.0" y2="225.5" stroke="currentColor" stroke-width="1.5" />
+<text x="101.0" y="230.5" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="end" fill="currentColor" >-2</text>
+<line x1="105.0" y1="194.5" x2="110.0" y2="194.5" stroke="currentColor" stroke-width="1.5" />
+<text x="101.0" y="199.5" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="end" fill="currentColor" >-1</text>
+<line x1="105.0" y1="163.6" x2="110.0" y2="163.6" stroke="currentColor" stroke-width="1.5" />
+<text x="101.0" y="168.6" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="end" fill="currentColor" >0</text>
+<line x1="105.0" y1="132.7" x2="110.0" y2="132.7" stroke="currentColor" stroke-width="1.5" />
+<text x="101.0" y="137.7" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="end" fill="currentColor" >+1</text>
+<line x1="105.0" y1="101.8" x2="110.0" y2="101.8" stroke="currentColor" stroke-width="1.5" />
+<text x="101.0" y="106.8" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="end" fill="currentColor" >+2</text>
+<line x1="105.0" y1="70.9" x2="110.0" y2="70.9" stroke="currentColor" stroke-width="1.5" />
+<text x="101.0" y="75.9" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="end" fill="currentColor" >+3</text>
+<line x1="105.0" y1="40.0" x2="110.0" y2="40.0" stroke="currentColor" stroke-width="1.5" />
+<text x="101.0" y="45.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="end" fill="currentColor" >+4</text>
+<line x1="110.0" y1="380.0" x2="110.0" y2="385.0" stroke="currentColor" stroke-width="1.5" />
+<text x="110.0" y="400.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle" fill="currentColor" >0</text>
+<line x1="188.0" y1="380.0" x2="188.0" y2="385.0" stroke="currentColor" stroke-width="1.5" />
+<text x="188.0" y="400.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle" fill="currentColor" >20</text>
+<line x1="266.0" y1="380.0" x2="266.0" y2="385.0" stroke="currentColor" stroke-width="1.5" />
+<text x="266.0" y="400.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle" fill="currentColor" >40</text>
+<line x1="344.0" y1="380.0" x2="344.0" y2="385.0" stroke="currentColor" stroke-width="1.5" />
+<text x="344.0" y="400.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle" fill="currentColor" >60</text>
+<line x1="422.0" y1="380.0" x2="422.0" y2="385.0" stroke="currentColor" stroke-width="1.5" />
+<text x="422.0" y="400.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle" fill="currentColor" >80</text>
+<line x1="500.0" y1="380.0" x2="500.0" y2="385.0" stroke="currentColor" stroke-width="1.5" />
+<text x="500.0" y="400.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle" fill="currentColor" >100</text>
+<polyline fill="none" stroke="#1f5fbf" stroke-width="2.5" points="110.0,40.0 113.9,70.9 121.7,101.8 139.2,132.7 223.1,163.6 256.2,194.5 268.0,225.5 285.5,256.4 338.1,287.3 427.8,318.2 492.2,349.1 500.0,380.0"/>
+<circle cx="110.0" cy="40.0" r="3" fill="#1f5fbf"/>
+<circle cx="113.9" cy="70.9" r="3" fill="#1f5fbf"/>
+<circle cx="121.7" cy="101.8" r="3" fill="#1f5fbf"/>
+<circle cx="139.2" cy="132.7" r="3" fill="#1f5fbf"/>
+<circle cx="223.1" cy="163.6" r="3" fill="#1f5fbf"/>
+<circle cx="256.2" cy="194.5" r="3" fill="#1f5fbf"/>
+<circle cx="268.0" cy="225.5" r="3" fill="#1f5fbf"/>
+<circle cx="285.5" cy="256.4" r="3" fill="#1f5fbf"/>
+<circle cx="338.1" cy="287.3" r="3" fill="#1f5fbf"/>
+<circle cx="427.8" cy="318.2" r="3" fill="#1f5fbf"/>
+<circle cx="492.2" cy="349.1" r="3" fill="#1f5fbf"/>
+<circle cx="500.0" cy="380.0" r="3" fill="#1f5fbf"/>
+<line x1="110.0" y1="163.6" x2="500.0" y2="163.6" stroke="currentColor" stroke-width="1.2" stroke-dasharray="6 4" opacity="0.5"/>
+<line x1="305.0" y1="40.0" x2="305.0" y2="380.0" stroke="currentColor" stroke-width="1.2" stroke-dasharray="6 4" opacity="0.5"/>
+<circle cx="305.0" cy="267.8" r="5" fill="none" stroke="#c0392b" stroke-width="2"/>
+<text x="315.0" y="257.8" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="start" fill="#c0392b">50%：約 −3.4 km</text>
+<text x="188.0" y="134.2" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="middle" fill="#2e8b57">平らな段 1（陸）</text>
+<text x="383.0" y="332.7" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="middle" fill="#2e8b57">平らな段 2（深海底）</text>
+<text x="231.1" y="157.6" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="start" fill="currentColor" >29%</text>
+<text x="305.0" y="425.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle" fill="currentColor" >その標高より高い部分の面積の割合（累積）[%]</text>
+<text x="40.0" y="210.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle" fill="currentColor" transform="rotate(-90 40 210.0)">標高 [km]</text>
+</svg>

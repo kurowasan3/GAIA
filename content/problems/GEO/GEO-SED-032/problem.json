@@ -1,0 +1,122 @@
+{
+ "id": "GEO-SED-032",
+ "schema": "gaia.problem/1",
+ "field": "GEO",
+ "unit": "GEO-01",
+ "topic": "圧密で絞り出される水の量",
+ "course": "地学",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "たまったばかりの砂は粒子のすき間に多量の水をふくむが，上に堆積物が積もると水が絞り出されて固まり（続成作用），砂岩になる。地層全体の体積に対する水の体積の割合を間隙率 $\\varphi$ という。図は，地表から深さ $3000\\ \\mathrm{m}$ まで続くある砂岩層の深さ $z$ と間隙率の関係で，$\\varphi=\\varphi_0-\\alpha z$ と直線で表される。間隙率は水が絞り出されることだけで変わり，粒子の体積は変わらないものとする。また，この砂岩層は堆積したときの間隙率が深さによらず $\\varphi_0$ であったとする。"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "図から $\\varphi_0$ と $\\alpha$ を読み取り，底面積 $1\\ \\mathrm{m^2}$ あたり，深さ $0\\sim3000\\ \\mathrm{m}$ の砂岩層にふくまれる水の体積 $V_W$ と粒子の体積 $V_S$ を求めよ。"
+     },
+     {
+      "id": "2",
+      "tex": "この砂岩層の粒子が，水を絞り出されずに堆積したときの間隙率のまま積もっていたとすると，地層の厚さは何 m になるか。有効数字2桁で答えよ。"
+     },
+     {
+      "id": "3",
+      "tex": "この砂岩層が堆積し始めてから現在までに，底面積 $1\\ \\mathrm{m^2}$ あたり何 $\\mathrm{m^3}$ の水を絞り出したか。有効数字2桁で答えよ。"
+     },
+     {
+      "id": "4",
+      "tex": "(3) の値は，(2) の厚さと現在の厚さ $3000\\ \\mathrm{m}$ の差に等しい。その理由を簡潔に述べよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：圧密で絞り出される水の量",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$\\varphi_0=0.45$，$\\alpha=1.0\\times10^{-4}\\ \\mathrm{m^{-1}}$，$V_W=900\\ \\mathrm{m^3}$，$V_S=2100\\ \\mathrm{m^3}$"
+   },
+   {
+    "id": "2",
+    "tex": "$3.8\\times10^{3}\\ \\mathrm{m}$"
+   },
+   {
+    "id": "3",
+    "tex": "$8.2\\times10^{2}\\ \\mathrm{m^3}$"
+   },
+   {
+    "id": "4",
+    "tex": "粒子の体積は変わらず，地層が縮んだ分の体積はすべて絞り出された水の体積だから。"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 図より $\\varphi_0=0.45$，深さ 3000 m で 0.15 なので $\\alpha=\\dfrac{0.45-0.15}{3000}=1.0\\times10^{-4}\\ \\mathrm{m^{-1}}$。\n深さ $z$ の薄い層（厚さ $\\Delta z$）の水は $\\varphi\\,\\Delta z$ なので，水の体積は図の直線の下の台形の面積にあたる。\n\\[ V_W=\\int_0^{3000}(0.45-1.0\\times10^{-4}z)\\,dz=0.45\\times3000-\\dfrac{1.0\\times10^{-4}\\times3000^{2}}{2}=1350-450=\\boldsymbol{900\\ \\mathrm{m^3}} \\]\n（台形の面積 $\\dfrac{0.45+0.15}{2}\\times3000=900$ と同じ。）$V_S=3000-900=\\boldsymbol{2100\\ \\mathrm{m^3}}$。\n\\textbf{(2)} 粒子 $2100\\ \\mathrm{m^3}$ が間隙率 0.45 の地層をつくると，粒子は全体の 0.55 なので\n\\[ \\dfrac{2100}{0.55}=3818\\ \\mathrm{m}\\approx\\boldsymbol{3.8\\times10^{3}\\ \\mathrm{m}} \\]\n\\textbf{(3)} そのときの水は $3818\\times0.45=1718\\ \\mathrm{m^3}$。現在は $900\\ \\mathrm{m^3}$ なので，絞り出した水は $1718-900=818\\ \\mathrm{m^3}\\approx\\boldsymbol{8.2\\times10^{2}\\ \\mathrm{m^3}}$。もとの水の約半分が失われている。\n\\textbf{(4)} 底面積 $1\\ \\mathrm{m^2}$ の柱の体積は「粒子＋水」で，粒子の体積は変わらない。地層が $3818-3000=818\\ \\mathrm{m}$ 薄くなった分の体積は，すべて出ていった水の体積に等しい。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "間隙率が深さとともに直線的に減るとき，水の体積は間隙率のグラフの面積で求まり，粒子の体積が保存されることから，堆積時の厚さと絞り出された水の量が求まる。"
+ },
+ "concepts": [
+  "weathering-erosion",
+  "sedimentary-rocks"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "続成作用",
+  "間隙率",
+  "圧密",
+  "砂岩",
+  "堆積"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

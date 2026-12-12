@@ -1,0 +1,121 @@
+{
+ "id": "AST-STR-045",
+ "schema": "gaia.problem/1",
+ "field": "AST",
+ "unit": "AST-05",
+ "topic": "片対数グラフから質量光度関係を読む",
+ "course": "地学",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，ある散開星団の4つの主系列星 A〜D の質量（横軸，対数目盛り）と絶対等級（縦軸）を表したものである．4つの点は1本の直線上にのっている．必要なら $\\log_{10}2=0.301$，$10^{0.04}=1.10$ を用いよ．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "質量が2倍になるごとに，絶対等級は何等小さくなるか．図から読みとれ．"
+     },
+     {
+      "id": "2",
+      "tex": "質量が2倍になるごとに，光度は約何倍になるか．整数で答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "主系列星の光度 $L$ が質量 $M$ の $n$ 乗に比例するとして，$n$ を有効数字2桁で求めよ．"
+     },
+     {
+      "id": "4",
+      "tex": "主系列星の寿命は（質量）÷（光度）に比例し，太陽の寿命は $100$ 億年とする．前問の結果を用いて，星 C（太陽の4倍の質量）の寿命を有効数字2桁で求めよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：片対数グラフから質量光度関係を読む",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$2.6$ 等"
+   },
+   {
+    "id": "2",
+    "tex": "約 $11$ 倍"
+   },
+   {
+    "id": "3",
+    "tex": "$3.5$"
+   },
+   {
+    "id": "4",
+    "tex": "$3.1$ 億年"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{考え方}　横軸が対数目盛りなので，「2倍ごと」は横に等間隔．縦軸の等級は光度の対数（5 等で 100 倍）なので，\\textbf{直線の傾きがべき指数を表す}．\n\n(1) A（1 倍，4.8 等）→ B（2 倍，2.2 等）→ C（4 倍，$-0.4$ 等）→ D（8 倍，$-3.0$ 等）と，2倍ごとに $\\boldsymbol{2.6}$ 等ずつ明るくなる．\n\n(2) 1 等で $10^{0.4}$ 倍なので\n\\[ 10^{0.4\\times2.6}=10^{1.04}=10\\times10^{0.04}=11.0\\quad\\Rightarrow\\quad\\text{約 }\\boldsymbol{11}\\ \\text{倍} \\]\n\n(3) $2^n=11$ より $n=\\dfrac{\\log_{10}11}{\\log_{10}2}=\\dfrac{1.04}{0.301}\\fallingdotseq\\boldsymbol{3.5}$．\n\n(4) 寿命 $t\\propto\\dfrac{M}{L}\\propto M^{1-n}=M^{-2.5}$．\n\\[ t_C=100\\times4^{-2.5}=\\frac{100}{32}\\fallingdotseq\\boldsymbol{3.1}\\ \\text{億年} \\]\n（質量が4倍でも燃料の消費は約 128 倍の速さになるので，寿命は 1/32 になる．）\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "質量を対数目盛りにとると，絶対等級（光度の対数）は直線にのり，その傾きが質量光度関係のべき指数を表す．グラフの傾きから指数を求め，寿命 ∝ M/L に使う．"
+ },
+ "concepts": [
+  "stellar-properties"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "質量光度関係",
+  "主系列星",
+  "絶対等級",
+  "対数グラフ",
+  "恒星の寿命"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

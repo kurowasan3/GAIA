@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 330" font-family="Noto Sans CJK JP, sans-serif" font-size="15">
+  <defs>
+    <marker id="q-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
+    </marker>
+    <marker id="q-ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1f5fbf"/>
+    </marker>
+  </defs>
+  <!-- axes: O at (200,190); x toward lower-left, y right, z up -->
+  <line x1="200" y1="190" x2="70" y2="275" stroke="currentColor" stroke-width="1.5" marker-end="url(#q-ah)"/>
+  <line x1="200" y1="190" x2="390" y2="190" stroke="currentColor" stroke-width="1.5" marker-end="url(#q-ah)"/>
+  <line x1="200" y1="190" x2="200" y2="25" stroke="currentColor" stroke-width="1.5" marker-end="url(#q-ah)"/>
+  <text x="55" y="290">x</text>
+  <text x="396" y="195">y</text>
+  <text x="194" y="18">z</text>
+  <!-- O -->
+  <circle cx="200" cy="190" r="5" fill="currentColor"/>
+  <text x="208" y="210">O（地球）</text>
+  <!-- A on x at (110,249) -->
+  <circle cx="110" cy="249" r="7" fill="currentColor"/>
+  <text x="122" y="268">A</text>
+  <!-- B on y at (320,190) -->
+  <circle cx="320" cy="190" r="7" fill="currentColor"/>
+  <text x="314" y="214">B</text>
+  <!-- C on z at (200,70) -->
+  <circle cx="200" cy="70" r="7" fill="currentColor"/>
+  <text x="212" y="68">C</text>
+  <!-- distance labels -->
+  <text x="140" y="212">d</text>
+  <text x="258" y="182">d</text>
+  <text x="186" y="135">d</text>
+  <!-- dashed triangle A-B-C -->
+  <line x1="110" y1="249" x2="320" y2="190" stroke="currentColor" stroke-dasharray="5,4" opacity="0.5"/>
+  <line x1="110" y1="249" x2="200" y2="70" stroke="currentColor" stroke-dasharray="5,4" opacity="0.5"/>
+  <line x1="320" y1="190" x2="200" y2="70" stroke="currentColor" stroke-dasharray="5,4" opacity="0.5"/>
+  <!-- rotation sense about z (model 2) -->
+  <path d="M 172 110 A 28 9 0 1 0 228 110" fill="none" stroke="#1f5fbf" stroke-width="1.6" marker-end="url(#q-ahb)"/>
+  <text x="240" y="118" fill="#1f5fbf" font-size="13">モデル2の回転の向き</text>
+</svg>

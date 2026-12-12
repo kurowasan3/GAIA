@@ -1,0 +1,121 @@
+{
+ "id": "SOL-VOL-023",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-05",
+ "topic": "等層厚線から降下火山灰の体積とマグマ量を見積もる",
+ "course": "地学",
+ "level": 1,
+ "minutes": 12,
+ "format": [
+  "calc",
+  "figure"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ある火山の噴火で降り積もった降下火山灰の層厚を調べ，図のような等層厚線（層厚が等しい地点を結んだ線，▲は火口）をかいた．それぞれの等層厚線が囲む面積は次の表のとおりである．\n\\[\\begin{array}{c|cccc} \\text{等層厚線の層厚} & 50\\,\\mathrm{cm} & 20\\,\\mathrm{cm} & 10\\,\\mathrm{cm} & 5\\,\\mathrm{cm} \\\\ \\hline \\text{囲む面積 [km}^2] & 2.0\\times10^{3} & 1.2\\times10^{4} & 4.0\\times10^{4} & 1.2\\times10^{5} \\\\ \\end{array}\\]\nとなり合う2本の等層厚線にはさまれた帯の部分は，2本の層厚の平均の厚さで一様に積もっているとみなし，$50\\,\\mathrm{cm}$ の線の内側の平均の層厚は $1.0\\,\\mathrm{m}$ とする．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "$5\\,\\mathrm{cm}$ の等層厚線の内側に積もった火山灰の体積は何 $\\mathrm{km^3}$ か．有効数字2桁で答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "(1) の体積のうち最も大きな割合をしめるのは，次のどの部分か．ア　$50\\,\\mathrm{cm}$ の線の内側，イ　$50\\,\\mathrm{cm}$ と $20\\,\\mathrm{cm}$ の線の間，ウ　$20\\,\\mathrm{cm}$ と $10\\,\\mathrm{cm}$ の線の間，エ　$10\\,\\mathrm{cm}$ と $5\\,\\mathrm{cm}$ の線の間"
+     },
+     {
+      "id": "3",
+      "tex": "積もった火山灰の密度を $1.0\\,\\mathrm{g/cm^3}$，すき間のないマグマの密度を $2.5\\,\\mathrm{g/cm^3}$ とする．(1) の火山灰は，マグマにして何 $\\mathrm{km^3}$ 分にあたるか．有効数字2桁で答えよ．"
+     },
+     {
+      "id": "4",
+      "tex": "この噴火と火山灰について述べた文として最も適当なものを選べ．ア　等層厚線が火口から東にのびているので，噴火のとき上空では東から西へ風が吹いていた，イ　$5\\,\\mathrm{cm}$ の線の外側にも薄く火山灰が積もっているので，(1) の値は実際に降った火山灰の体積より小さめの見積もりである，ウ　噴出したマグマの体積は，積もった火山灰の体積より大きい，エ　火口に近い厚い部分だけで，全体積の半分以上をしめる"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：等層厚線から降下火山灰の体積とマグマ量を見積もる",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$16\\,\\mathrm{km^3}$"
+   },
+   {
+    "id": "2",
+    "tex": "エ"
+   },
+   {
+    "id": "3",
+    "tex": "$6.3\\,\\mathrm{km^3}$"
+   },
+   {
+    "id": "4",
+    "tex": "イ"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{考え方}　体積＝面積×厚さ を帯ごとに足す．$1\\,\\mathrm{km^2}\\times1\\,\\mathrm{m}=10^{6}\\,\\mathrm{m^3}=10^{-3}\\,\\mathrm{km^3}$ に注意．\n\n(1) 各部分の体積は\n\\[\\begin{array}{c|ccc} \\text{部分} & \\text{面積 [km}^2] & \\text{平均の厚さ [m]} & \\text{体積 [km}^3] \\\\ \\hline 50\\,\\mathrm{cm}\\text{ の内側} & 2.0\\times10^{3} & 1.0 & 2.0 \\\\ 50\\text{〜}20\\,\\mathrm{cm} & 1.0\\times10^{4} & 0.35 & 3.5 \\\\ 20\\text{〜}10\\,\\mathrm{cm} & 2.8\\times10^{4} & 0.15 & 4.2 \\\\ 10\\text{〜}5\\,\\mathrm{cm} & 8.0\\times10^{4} & 0.075 & 6.0 \\\\ \\end{array}\\]\n合計 $15.7\\fallingdotseq\\boldsymbol{16}\\,\\mathrm{km^3}$．\n\n(2) 最も大きいのは $10$〜$5\\,\\mathrm{cm}$ の帯（$6.0\\,\\mathrm{km^3}$）で\\textbf{エ}．薄くても面積が広いので，遠くの部分の寄与が大きい．\n\n(3) 質量は変わらないので，体積は密度に反比例する．$15.7\\times\\dfrac{1.0}{2.5}\\fallingdotseq\\boldsymbol{6.3}\\,\\mathrm{km^3}$．火山灰はすき間が多いので，マグマに直すと体積は小さくなる．\n\n(4) 等層厚線は風下にのびるので，上空の風は西から東へ吹いていた（ア×）．マグマにすると体積は小さくなる（ウ×）．$50\\,\\mathrm{cm}$ の内側は $2.0\\,\\mathrm{km^3}$ で全体の約 $13\\,\\%$ にすぎない（エ×）．(2) のように薄い部分の寄与は大きいので，$5\\,\\mathrm{cm}$ より外側を無視した (1) は\\textbf{小さめの見積もり}になる．よって\\textbf{イ}．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "等層厚線にはさまれた帯ごとに面積×平均の厚さを足して降下火山灰の体積を求めると，薄くても面積の広い遠方の部分の寄与が大きい。密度の比でマグマの体積に換算し，等層厚線ののびる向きから上空の風下を読む。"
+ },
+ "concepts": [
+  "volcano-forms"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "降下火山灰",
+  "等層厚線",
+  "噴出量",
+  "マグマ",
+  "風向"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

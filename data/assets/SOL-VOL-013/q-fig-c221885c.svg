@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 360" width="660" height="360" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="none">
+<rect x="80" y="40" width="540" height="260" stroke="currentColor" stroke-width="1.3"/>
+<path d="M80.0,300 V40" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="80.0" y="320" text-anchor="middle" fill="currentColor" font-size="13">0</text>
+<path d="M134.0,300 V40" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="134.0" y="320" text-anchor="middle" fill="currentColor" font-size="13">6</text>
+<path d="M188.0,300 V40" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="188.0" y="320" text-anchor="middle" fill="currentColor" font-size="13">12</text>
+<path d="M242.0,300 V40" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="242.0" y="320" text-anchor="middle" fill="currentColor" font-size="13">18</text>
+<path d="M296.0,300 V40" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="296.0" y="320" text-anchor="middle" fill="currentColor" font-size="13">24</text>
+<path d="M350.0,300 V40" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="350.0" y="320" text-anchor="middle" fill="currentColor" font-size="13">30</text>
+<path d="M404.0,300 V40" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="404.0" y="320" text-anchor="middle" fill="currentColor" font-size="13">36</text>
+<path d="M458.0,300 V40" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="458.0" y="320" text-anchor="middle" fill="currentColor" font-size="13">42</text>
+<path d="M512.0,300 V40" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="512.0" y="320" text-anchor="middle" fill="currentColor" font-size="13">48</text>
+<path d="M566.0,300 V40" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="566.0" y="320" text-anchor="middle" fill="currentColor" font-size="13">54</text>
+<path d="M620.0,300 V40" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="620.0" y="320" text-anchor="middle" fill="currentColor" font-size="13">60</text>
+<path d="M80,300.0 H620" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="72" y="305.0" text-anchor="end" fill="currentColor" font-size="13">0</text>
+<path d="M80,248.0 H620" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="72" y="253.0" text-anchor="end" fill="currentColor" font-size="13">10</text>
+<path d="M80,196.0 H620" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="72" y="201.0" text-anchor="end" fill="currentColor" font-size="13">20</text>
+<path d="M80,144.0 H620" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="72" y="149.0" text-anchor="end" fill="currentColor" font-size="13">30</text>
+<path d="M80,92.0 H620" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="72" y="97.0" text-anchor="end" fill="currentColor" font-size="13">40</text>
+<path d="M80,40.0 H620" stroke="currentColor" stroke-dasharray="3 4" opacity="0.35"/>
+<text x="72" y="45.0" text-anchor="end" fill="currentColor" font-size="13">50</text>
+<path d="M80.0,185.6 L188.0,60.8 L188.0,248.0 L350.0,60.8 L350.0,248.0 L512.0,60.8 L512.0,248.0 L566.0,154.4" stroke="currentColor" stroke-width="2.4"/>
+<path d="M188.0,42.6 V53.0" stroke="#c0392b" stroke-width="2"/>
+<path d="M183.0,48.8 L188.0,54.0 L193.0,48.8" stroke="#c0392b" stroke-width="2"/>
+<path d="M350.0,42.6 V53.0" stroke="#c0392b" stroke-width="2"/>
+<path d="M345.0,48.8 L350.0,54.0 L355.0,48.8" stroke="#c0392b" stroke-width="2"/>
+<path d="M512.0,42.6 V53.0" stroke="#c0392b" stroke-width="2"/>
+<path d="M507.0,48.8 L512.0,54.0 L517.0,48.8" stroke="#c0392b" stroke-width="2"/>
+<text x="360.0" y="47.3" fill="#c0392b" font-size="13">噴火</text>
+<text x="350.0" y="344" text-anchor="middle" fill="currentColor">観測開始からの日数（日）</text>
+<text x="26" y="170.0" text-anchor="middle" fill="currentColor" transform="rotate(-90 26 170.0)">山頂の傾斜計の値（μrad）</text>
+<text x="86" y="30" fill="currentColor" font-size="13">↑ 山体がふくらむ向き</text>
+</svg>

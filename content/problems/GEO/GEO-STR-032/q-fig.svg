@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" width="640" height="500" font-family="Noto Sans CJK JP, sans-serif">
+<defs>
+<pattern id="q-gravel" width="14" height="12" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2.4" fill="none" stroke="currentColor" stroke-width="0.9"/><circle cx="11" cy="9" r="2" fill="none" stroke="currentColor" stroke-width="0.9"/></pattern>
+<pattern id="q-sand" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.9" fill="currentColor"/><circle cx="6" cy="6" r="0.9" fill="currentColor"/></pattern>
+<pattern id="q-mud" width="10" height="6" patternUnits="userSpaceOnUse"><line x1="0" y1="3" x2="10" y2="3" stroke="currentColor" stroke-width="0.8"/></pattern>
+<pattern id="q-ash" width="12" height="10" patternUnits="userSpaceOnUse"><path d="M2 3 L5 8 L8 3" fill="none" stroke="currentColor" stroke-width="0.9"/></pattern>
+<pattern id="q-granite" width="16" height="14" patternUnits="userSpaceOnUse"><path d="M4 4h6M7 1v6M12 10h6M15 7v6" stroke="currentColor" stroke-width="0.9"/></pattern>
+<pattern id="q-lime" width="20" height="10" patternUnits="userSpaceOnUse"><path d="M0 0.5H20M0 5.5H20M5 0.5V5.5M15 5.5V10.5" stroke="currentColor" stroke-width="0.7" fill="none"/></pattern>
+<pattern id="q-chert" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 10 L10 0" stroke="currentColor" stroke-width="0.8"/></pattern>
+</defs>
+<polygon points="60.0,50.0 350.0,50.0 210.0,410.0 60.0,410.0" fill="url(#q-sand)" stroke="none"/><polygon points="60.0,50.0 350.0,50.0 210.0,410.0 60.0,410.0" fill="currentColor" fill-opacity="0.03" stroke="none"/>
+<polygon points="310.0,152.9 310.0,152.9 310.0,410.0 210.0,410.0" fill="url(#q-mud)" stroke="none"/><polygon points="310.0,152.9 310.0,152.9 310.0,410.0 210.0,410.0" fill="currentColor" fill-opacity="0.08" stroke="none"/>
+<polygon points="350.0,50.0 410.0,50.0 410.0,410.0 310.0,410.0 310.0,152.9" fill="url(#q-chert)" stroke="none"/><polygon points="350.0,50.0 410.0,50.0 410.0,410.0 310.0,410.0 310.0,152.9" fill="currentColor" fill-opacity="0.05" stroke="none"/>
+<polygon points="410.0,50.0 560.0,50.0 560.0,410.0 410.0,410.0" fill="url(#q-lime)" stroke="none"/><polygon points="410.0,50.0 560.0,50.0 560.0,410.0 410.0,410.0" fill="currentColor" fill-opacity="0.06" stroke="none"/>
+<line x1="350.0" y1="50" x2="210.0" y2="410" stroke="currentColor" stroke-width="2"/>
+<line x1="310" y1="152.9" x2="310" y2="410" stroke="currentColor" stroke-width="1.5"/>
+<line x1="410" y1="50" x2="410" y2="410" stroke="currentColor" stroke-width="1.5"/>
+<rect x="60" y="50" width="500" height="360" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="160" y1="280" x2="160" y2="320" stroke="#1f5fbf" stroke-width="2.5"/><line x1="160" y1="300" x2="150" y2="300" stroke="#1f5fbf" stroke-width="2.5"/><text x="140.0" y="287.0" font-size="13" text-anchor="middle" fill="currentColor" >15</text>
+<line x1="275" y1="330" x2="275" y2="370" stroke="#1f5fbf" stroke-width="2.5"/><line x1="275" y1="350" x2="285" y2="350" stroke="#1f5fbf" stroke-width="2.5"/><text x="295.0" y="337.0" font-size="13" text-anchor="middle" fill="currentColor" >60</text>
+<line x1="360" y1="230" x2="360" y2="270" stroke="#1f5fbf" stroke-width="2.5"/><line x1="360" y1="250" x2="370" y2="250" stroke="#1f5fbf" stroke-width="2.5"/><text x="380.0" y="237.0" font-size="13" text-anchor="middle" fill="currentColor" >60</text>
+<line x1="490" y1="180" x2="490" y2="220" stroke="#1f5fbf" stroke-width="2.5"/><line x1="490" y1="200" x2="500" y2="200" stroke="#1f5fbf" stroke-width="2.5"/><text x="510.0" y="187.0" font-size="13" text-anchor="middle" fill="currentColor" >60</text>
+
+<text x="120.0" y="172.0" font-size="16" text-anchor="middle" fill="currentColor" font-weight="bold">A</text>
+
+<text x="285.0" y="282.0" font-size="16" text-anchor="middle" fill="currentColor" font-weight="bold">B</text>
+
+<text x="378.0" y="112.0" font-size="16" text-anchor="middle" fill="currentColor" font-weight="bold">C</text>
+
+<text x="515.0" y="352.0" font-size="16" text-anchor="middle" fill="currentColor" font-weight="bold">D</text>
+<path d="M600,90 l-8,16 h16 z" fill="currentColor"/>
+<text x="600.0" y="80.0" font-size="14" text-anchor="middle" fill="currentColor" >北</text>
+<line x1="600" y1="106" x2="600" y2="130" stroke="currentColor" stroke-width="1.5"/>
+<line x1="60" y1="432" x2="160" y2="432" stroke="currentColor" stroke-width="2"/>
+<text x="110.0" y="450.0" font-size="13" text-anchor="middle" fill="currentColor" >200 m</text>
+<rect x="60" y="468" width="24" height="15" fill="url(#q-sand)" stroke="currentColor" stroke-width="0.8"/>
+<text x="90.0" y="481.0" font-size="13" text-anchor="start" fill="currentColor" >A 砂岩</text>
+<rect x="185" y="468" width="24" height="15" fill="url(#q-mud)" stroke="currentColor" stroke-width="0.8"/>
+<text x="215.0" y="481.0" font-size="13" text-anchor="start" fill="currentColor" >B 泥岩</text>
+<rect x="310" y="468" width="24" height="15" fill="url(#q-chert)" stroke="currentColor" stroke-width="0.8"/>
+<text x="340.0" y="481.0" font-size="13" text-anchor="start" fill="currentColor" >C チャート</text>
+<rect x="435" y="468" width="24" height="15" fill="url(#q-lime)" stroke="currentColor" stroke-width="0.8"/>
+<text x="465.0" y="481.0" font-size="13" text-anchor="start" fill="currentColor" >D 石灰岩</text>
+<line x1="225" y1="428" x2="225" y2="450" stroke="#1f5fbf" stroke-width="2.5"/><line x1="225" y1="439" x2="235" y2="439" stroke="#1f5fbf" stroke-width="2.5"/>
+<text x="242.0" y="444.0" font-size="13" text-anchor="start" fill="currentColor" >走向・傾斜（短い線が傾斜の向き，数字は傾斜角）</text>
+</svg>

@@ -1,0 +1,123 @@
+{
+ "id": "AST-GAL-062",
+ "schema": "gaia.problem/1",
+ "field": "AST",
+ "unit": "AST-06",
+ "topic": "接点の視線速度から銀河系の回転曲線と回転の向きを求める",
+ "course": "地学",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "銀河系の円盤内の天体は，銀河系中心 C のまわりを同じ向きに円運動しているとする。図の左は北銀極の方向から見た模式図で，太陽 S は C から $R_0=8.0\\,\\mathrm{kpc}$ の位置を速さ $v_0=240\\,\\mathrm{km/s}$ で図の右向きに運動している。S から見て C の方向から太陽の進む側へ測った角（離角）を $\\theta$ とし，その視線上で C から距離 $R$ にあり速さ $v$ で円運動するガスの視線速度（遠ざかる向きを正）は\n\\[ v_r=\\left(\\dfrac{v}{R}-\\dfrac{v_0}{R_0}\\right)R_0\\sin\\theta \\]\nと表される。電波観測で $0^\\circ<\\theta<90^\\circ$ の各方向の中性水素ガスの視線速度を調べ，その方向で観測される視線速度の最大値を図の右のグラフに示した。ただし，ガスの円運動の角速度 $v/R$ は銀河系中心に近いほど大きいとし，$\\sin 30^\\circ=0.50$，$\\sin 60^\\circ=0.866$，$\\sqrt{2}=1.41$ とする。"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "$0^\\circ<\\theta<90^\\circ$ の1本の視線上で，視線速度が最大になるガスは視線上のどの位置にあるか。理由とともに答え，その位置の $R$ を $R_0$ と $\\theta$ で表せ。"
+     },
+     {
+      "id": "2",
+      "tex": "グラフの $\\theta=30^\\circ$ と $\\theta=60^\\circ$ の値を読み取り，それぞれの方向で視線速度が最大になるガスの銀河系中心からの距離 $R\\ [\\mathrm{kpc}]$ と回転の速さ $v\\ [\\mathrm{km/s}]$ を有効数字2桁で求めよ。"
+     },
+     {
+      "id": "3",
+      "tex": "もし銀河系の質量がほとんど中心に集中していれば，回転の速さは $R$ の $-\\dfrac{1}{2}$ 乗に比例する（$v=v_0\\sqrt{R_0/R}$）。この場合に $\\theta=30^\\circ$ の方向で観測されるはずの視線速度の最大値を有効数字2桁で求めよ。また，この値と観測値の比較から銀河系の質量の分布について言えることを，次のア〜ウから1つ選べ。\nア　質量は中心に集中している　イ　質量は中心だけでなく太陽の軌道付近まで広く分布している　ウ　質量は太陽の軌道より外側にしかない"
+     },
+     {
+      "id": "4",
+      "tex": "銀河系の回転の向きが図と逆（北銀極から見て反時計回り）で，速さの分布は同じだったとする。このとき $0^\\circ<\\theta<90^\\circ$ の方向で観測される，絶対値が最大の視線速度の符号（正・負）を答えよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：接点の視線速度から銀河系の回転曲線と回転の向きを求める",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "視線が C を中心とする円に接する点（C から視線に下ろした垂線の足，図の T）．$R=R_0\\sin\\theta$"
+   },
+   {
+    "id": "2",
+    "tex": "$\\theta=30^\\circ$：$R=4.0\\,\\mathrm{kpc}$，$v=2.3\\times10^2\\,\\mathrm{km/s}$；$\\theta=60^\\circ$：$R=6.9\\,\\mathrm{kpc}$，$v=2.4\\times10^2\\,\\mathrm{km/s}$"
+   },
+   {
+    "id": "3",
+    "tex": "$2.2\\times10^2\\,\\mathrm{km/s}$，イ"
+   },
+   {
+    "id": "4",
+    "tex": "負"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} $\\theta$ を決めると $R_0\\sin\\theta$ と $v_0/R_0$ は一定なので，$v_r$ は角速度 $v/R$ が大きいほど大きい。角速度は中心に近いほど大きいから，視線上で $R$ が最小の点，すなわち視線が円に接する点（C から視線に下ろした垂線の足 T）のガスが最大の視線速度を示す。直角三角形 SCT より $\\boldsymbol{R=R_0\\sin\\theta}$。\n\n\\textbf{(2)} 接点では $R=R_0\\sin\\theta$ を式に代入して\n\\[ v_{r,\\max}=\\left(\\dfrac{v}{R_0\\sin\\theta}-\\dfrac{v_0}{R_0}\\right)R_0\\sin\\theta=v-v_0\\sin\\theta \\quad\\Longrightarrow\\quad v=v_{r,\\max}+v_0\\sin\\theta \\]\n$\\theta=30^\\circ$：グラフから $v_{r,\\max}=110\\,\\mathrm{km/s}$．$R=8.0\\times0.50=\\boldsymbol{4.0\\,\\mathrm{kpc}}$，$v=110+240\\times0.50=230$ より $\\boldsymbol{2.3\\times10^2\\,\\mathrm{km/s}}$。\n\n$\\theta=60^\\circ$：$v_{r,\\max}=30\\,\\mathrm{km/s}$．$R=8.0\\times0.866=6.93$ より $\\boldsymbol{6.9\\,\\mathrm{kpc}}$，$v=30+240\\times0.866=237.8$ より $\\boldsymbol{2.4\\times10^2\\,\\mathrm{km/s}}$。\n\n\\textbf{(3)} 中心集中なら $R=4.0\\,\\mathrm{kpc}$ で $v=240\\times\\sqrt{8.0/4.0}=240\\times1.41=338\\,\\mathrm{km/s}$。よって $v_{r,\\max}=338-120=218$，すなわち $\\boldsymbol{2.2\\times10^2\\,\\mathrm{km/s}}$ となるはずだが，観測値は $110\\,\\mathrm{km/s}$ しかない。(2) のように $v$ は $4\\sim8\\,\\mathrm{kpc}$ でほぼ一定（平らな回転曲線）であり，内側の質量 $M(R)\\propto Rv^2$ は $R$ とともに増えている。よって \\textbf{イ}。\n\n\\textbf{(4)} 回転の向きが逆になると，すべての天体の速度ベクトルが逆向きになるので，視線速度も符号だけが反転して $v_r=-\\left(\\dfrac{v}{R}-\\dfrac{v_0}{R_0}\\right)R_0\\sin\\theta$ となる。接点のガスが最も大きく近づくことになり，符号は\\textbf{負}。逆に言えば，実際の観測で $0^\\circ<\\theta<90^\\circ$ に正の大きな視線速度が見えることが，銀河系が北銀極から見て時計回り（図の向き）に回転している証拠になる。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "銀河系内側の視線上では，視線が円に接する点（R=R₀sinθ）のガスが最大の視線速度 v−v₀sinθ を示すので，方向ごとの最大視線速度から回転の速さ v(R) が求まる。回転の速さがほぼ一定であることはケプラー回転（中心集中）の予想と大きく食い違い，また視線速度の符号から回転の向きが決まる。"
+ },
+ "concepts": [
+  "cosmology",
+  "kepler",
+  "galaxy"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "銀河系の回転",
+  "回転曲線",
+  "視線速度",
+  "中性水素",
+  "ダークマター"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

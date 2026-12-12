@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 262" width="680" height="262">
+<ellipse cx="85.0" cy="125.0" rx="52.0" ry="45.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="111.0" cy="125.0" r="8" fill="currentColor" fill-opacity="0.6" stroke="currentColor"/>
+<text x="122.0" y="116.0" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">Y1</text>
+<path d="M37.9 144.0 A52.0 45.0 0 0 0 51.6 159.5" fill="none" stroke="currentColor" stroke-width="2.2"/>
+<path d="M57.2 163.6 L47.6 161.6 L52.3 155.1 Z" fill="currentColor"/>
+<text x="10" y="40" font-size="16" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">ア</text>
+<ellipse cx="255.0" cy="125.0" rx="52.0" ry="45.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="229.0" cy="125.0" r="8" fill="currentColor" fill-opacity="0.6" stroke="currentColor"/>
+<text x="240.0" y="116.0" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">Y1</text>
+<path d="M207.9 144.0 A52.0 45.0 0 0 0 221.6 159.5" fill="none" stroke="currentColor" stroke-width="2.2"/>
+<path d="M227.2 163.6 L217.6 161.6 L222.3 155.1 Z" fill="currentColor"/>
+<text x="180" y="40" font-size="16" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">イ</text>
+<ellipse cx="425.0" cy="125.0" rx="45.0" ry="52.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="425.0" cy="151.0" r="8" fill="currentColor" fill-opacity="0.6" stroke="currentColor"/>
+<text x="436.0" y="142.0" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">Y1</text>
+<path d="M384.2 147.0 A45.0 52.0 0 0 0 396.1 164.8" fill="none" stroke="currentColor" stroke-width="2.2"/>
+<path d="M401.1 169.7 L391.8 166.3 L397.4 160.6 Z" fill="currentColor"/>
+<text x="350" y="40" font-size="16" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">ウ</text>
+<ellipse cx="595.0" cy="125.0" rx="45.0" ry="52.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="595.0" cy="99.0" r="8" fill="currentColor" fill-opacity="0.6" stroke="currentColor"/>
+<text x="606.0" y="121.0" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">Y1</text>
+<path d="M554.2 147.0 A45.0 52.0 0 0 0 566.1 164.8" fill="none" stroke="currentColor" stroke-width="2.2"/>
+<path d="M571.1 169.7 L561.8 166.3 L567.4 160.6 Z" fill="currentColor"/>
+<text x="520" y="40" font-size="16" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">エ</text>
+<path d="M340 212 V242" stroke="currentColor" stroke-width="2"/><path d="M340 250 L334 238 L346 238 Z" fill="currentColor"/><text x="352" y="240" font-size="14" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">地球の方向（すべての図で共通）</text><text x="10" y="240" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">破線：Y1 に対する Y2 の軌道</text>
+</svg>

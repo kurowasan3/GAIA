@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<text x="170" y="28" text-anchor="middle" fill="currentColor" font-weight="bold">融解前</text>
+<rect x="60" y="250" width="220" height="120" fill="currentColor" fill-opacity="0.12" stroke="currentColor"/>
+<text x="170" y="310" text-anchor="middle" fill="currentColor">大陸地殻</text>
+<rect x="80" y="30" width="180" height="220" fill="#1f5fbf" fill-opacity="0.12" stroke="#1f5fbf"/>
+<text x="170" y="145.0" text-anchor="middle" fill="#1f5fbf">氷床 2.2 km</text>
+<line x1="30" y1="200" x2="310" y2="200" stroke="#1f5fbf" stroke-dasharray="6 4"/>
+<text x="28" y="194" fill="#1f5fbf" font-size="13">海面</text>
+<text x="510" y="28" text-anchor="middle" fill="currentColor" font-weight="bold">融解・回復後</text>
+<rect x="400" y="190" width="220" height="180" fill="currentColor" fill-opacity="0.12" stroke="currentColor"/>
+<text x="510" y="250" text-anchor="middle" fill="currentColor">大陸地殻</text>
+<line x1="370" y1="194" x2="650" y2="194" stroke="#1f5fbf" stroke-dasharray="6 4"/>
+<text x="368" y="188" fill="#1f5fbf" font-size="13">海面</text>
+<line x1="390" y1="250" x2="640" y2="250" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="390" y1="200" x2="640" y2="200" stroke="#1f5fbf" stroke-dasharray="3 3" opacity="0.5"/>
+<defs><marker id="a-ar" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#c0392b"/></marker></defs>
+<line x1="600" y1="250" x2="600" y2="194" stroke="#c0392b" stroke-width="2" marker-end="url(#a-ar)"/>
+<text x="606" y="236" fill="#c0392b" font-size="13">隆起 600 m</text>
+<text x="470" y="180" fill="#1f5fbf" font-size="13">海面上昇 60 m（点線→破線）</text>
+<text x="400" y="390" fill="currentColor" font-size="13">標高の変化 ＝ 600 − 60 ＝ 540 m 上昇</text>
+<text x="60" y="390" fill="currentColor" font-size="13">（地殻の厚さは縮尺どおりではない）</text>
+</svg>

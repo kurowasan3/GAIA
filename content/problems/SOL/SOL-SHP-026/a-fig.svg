@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" role="img"><line x1="40.00" y1="70.00" x2="560.00" y2="70.00" stroke="currentColor" stroke-width="1.8"/>
+<text x="50.00" y="58.00" font-size="13" text-anchor="start" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" >地表</text>
+<circle cx="300.00" cy="195.26" r="9" fill="currentColor" stroke="currentColor" stroke-width="1.2" fill-opacity="0.35"/>
+<text x="316.00" y="200.26" font-size="13" text-anchor="start" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" >重い物体（深さ約1.6 km）</text>
+<circle cx="300.00" cy="70.00" r="4" fill="currentColor" stroke="none" stroke-width="1.2" />
+<text x="300.00" y="56.00" font-size="15" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" >P</text>
+<line x1="300.00" y1="70.00" x2="300.00" y2="195.26" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.5"/>
+<circle cx="396.00" cy="70.00" r="4" fill="currentColor" stroke="none" stroke-width="1.2" />
+<text x="396.00" y="56.00" font-size="15" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" >Q</text>
+<line x1="396.00" y1="70.00" x2="300.00" y2="195.26" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.5"/>
+<circle cx="556.00" cy="70.00" r="4" fill="currentColor" stroke="none" stroke-width="1.2" />
+<text x="556.00" y="56.00" font-size="15" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" >R</text>
+<line x1="556.00" y1="70.00" x2="300.00" y2="195.26" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.5"/>
+<text x="555.00" y="110.00" font-size="13" text-anchor="end" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" >R（x＝4.0 km）は縮めて描いた</text>
+<line x1="300.00" y1="70.00" x2="300.00" y2="140.00" stroke="#c0392b" stroke-width="1.8"/>
+<polygon points="300.00,140.00 296.88,132.63 303.12,132.63" fill="#c0392b"/>
+<line x1="396.00" y1="70.00" x2="350.38" y2="129.53" stroke="#c0392b" stroke-width="1.8"/>
+<polygon points="350.38,129.53 352.39,121.78 357.33,125.57" fill="#c0392b"/>
+<line x1="556.00" y1="70.00" x2="528.06" y2="80.94" stroke="#c0392b" stroke-width="1.8"/>
+<polygon points="528.06,80.94 533.79,75.35 536.06,81.15" fill="#c0392b"/>
+<text x="300.00" y="285.00" font-size="13" text-anchor="middle" fill="currentColor" font-family="Noto Sans CJK JP, sans-serif" >赤矢印：重い物体が加える引力の向き（Q では西向き成分が大きい）</text></svg>

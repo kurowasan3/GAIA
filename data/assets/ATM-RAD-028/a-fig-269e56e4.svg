@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<text x="100" y="78" text-anchor="end" fill="currentColor">砂漠</text>
+<rect x="110" y="50" width="261.2" height="44" fill="#c0392b" fill-opacity="0.25" stroke="#c0392b"/>
+<rect x="371.2" y="50" width="29.0" height="44" fill="#1f5fbf" fill-opacity="0.2" stroke="#1f5fbf"/>
+<text x="240.6" y="78" text-anchor="middle" fill="currentColor" font-size="13">顕熱 261</text>
+<text x="406.2" y="78" fill="currentColor" font-size="13">潜熱 29.0</text>
+<text x="476.2" y="78" fill="currentColor" font-size="13">計 290</text>
+<text x="100" y="158" text-anchor="end" fill="currentColor">畑</text>
+<rect x="110" y="130" width="132.7" height="44" fill="#c0392b" fill-opacity="0.25" stroke="#c0392b"/>
+<rect x="242.7" y="130" width="398.0" height="44" fill="#1f5fbf" fill-opacity="0.2" stroke="#1f5fbf"/>
+<text x="176.3" y="158" text-anchor="middle" fill="currentColor" font-size="13">顕熱 133</text>
+<text x="441.7" y="158" text-anchor="middle" fill="currentColor" font-size="13">潜熱 398</text>
+<text x="646.7" y="158" fill="currentColor" font-size="13">計 531</text>
+<text x="110" y="30" fill="currentColor">正味放射量の配分（単位 W/m²）</text>
+<text x="110" y="215" fill="currentColor" font-size="13">空気を直接暖めるのは顕熱（赤）。畑は正味放射量が大きいが顕熱は砂漠の約半分。</text>
+</svg>

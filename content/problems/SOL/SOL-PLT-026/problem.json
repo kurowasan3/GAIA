@@ -1,0 +1,123 @@
+{
+ "id": "SOL-PLT-026",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-03",
+ "topic": "震源分布から沈み込み角と火山フロントを読む",
+ "course": "地学",
+ "level": 1,
+ "minutes": 8,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，東北日本を東西に切った断面に，ある期間に起きた地震の震源を示したものである。横軸は海溝からの距離である。$\\tan27^\\circ=0.51$ とする。"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "● で示した深い地震の震源が並ぶ帯を何というか。また，この帯は何を表しているか。"
+     },
+     {
+      "id": "2",
+      "tex": "● の震源の並びを直線とみなして，この帯の傾斜角（水平面となす角）を整数で求めよ。"
+     },
+     {
+      "id": "3",
+      "tex": "島弧の火山は，沈み込むプレートの上面の深さが約 100 km になる所の真上から陸側に分布する。図から，火山フロントは海溝から陸側へ約何 km の所にあると考えられるか。"
+     },
+     {
+      "id": "4",
+      "tex": "別の沈み込み帯では，プレートの沈み込む角度が図の場合より大きい。このとき，海溝から火山フロントまでの距離はどうなるか。理由とともに答えよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：震源分布から沈み込み角と火山フロントを読む",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "和達-ベニオフ帯。沈み込んでいく海洋プレート（太平洋プレート）の位置を表す。"
+   },
+   {
+    "id": "2",
+    "tex": "$27^\\circ$"
+   },
+   {
+    "id": "3",
+    "tex": "約 180 km"
+   },
+   {
+    "id": "4",
+    "tex": "短くなる。急角度で沈み込むと，海溝から近い所でプレートの上面が深さ 100 km に達するから。"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 海溝から陸側へ向かって深くなる震源の帯を\\textbf{和達-ベニオフ帯}という。沈み込んでいく冷たくかたい\\textbf{海洋プレート（太平洋プレート）}の中や上面で地震が起きるので，プレートの位置を表している。\n\n\\textbf{(2)} 震源の並びは，海溝から 40 km で深さ約 30 km，280 km で深さ約 150 km を通る。傾きは\n\\[ \\tan\\theta=\\frac{150-30}{280-40}=\\frac{120}{240}=0.50 \\]\n$\\tan27^\\circ=0.51$ より $\\theta\\fallingdotseq\\boldsymbol{27^\\circ}$。\n\n\\textbf{(3)} 図で震源の帯が深さ 100 km を通るのは，海溝から\\textbf{約 180 km} の所。そこが火山フロントになる。\n\n\\textbf{(4)} 沈み込みの角度が大きいと，プレートは海溝から近い所で深さ 100 km に達する。マグマの発生する場所が海溝に近づくので，\\textbf{海溝から火山フロントまでの距離は短くなる}。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "震源の断面分布から沈み込むプレートの傾斜を読み取り，プレート上面が深さ約 100 km に達する位置として火山フロントの位置を推定し，沈み込み角との関係を考える。"
+ },
+ "concepts": [
+  "plate-boundaries",
+  "hypocenter-location",
+  "volcano-forms"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "和達-ベニオフ帯",
+  "沈み込み帯",
+  "火山フロント",
+  "震源分布",
+  "東北日本"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

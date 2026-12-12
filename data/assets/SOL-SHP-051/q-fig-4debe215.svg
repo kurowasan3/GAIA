@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 477" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<rect x="110" y="110.2" width="120" height="198.0" fill="currentColor" fill-opacity="0.08" stroke="currentColor"/>
+<rect x="110" y="308.2" width="120" height="133.8" fill="currentColor" fill-opacity="0.28" stroke="currentColor"/>
+<text x="170.0" y="100.2" text-anchor="middle">地域 P</text>
+<text x="170.0" y="209.2" text-anchor="middle">地殻</text>
+<text x="170.0" y="229.2" text-anchor="middle">2.80 g/cm³</text>
+<text x="170.0" y="380.1" text-anchor="middle">マントル</text>
+<rect x="330" y="95.2" width="120" height="297.0" fill="currentColor" fill-opacity="0.08" stroke="currentColor"/>
+<rect x="330" y="392.2" width="120" height="49.8" fill="currentColor" fill-opacity="0.28" stroke="currentColor"/>
+<text x="390.0" y="85.2" text-anchor="middle">地域 Q</text>
+<text x="390.0" y="243.7" text-anchor="middle">地殻</text>
+<text x="390.0" y="263.7" text-anchor="middle">2.80 g/cm³</text>
+<text x="390.0" y="422.1" text-anchor="middle">マントル</text>
+<line x1="60" y1="112.0" x2="500" y2="112.0" stroke="currentColor" stroke-dasharray="6 4" opacity="0.5"/>
+<text x="58" y="117.0" text-anchor="end">海面</text>
+<line x1="95" y1="110.2" x2="95" y2="308.2" stroke="currentColor"/>
+<line x1="90" y1="110.2" x2="100" y2="110.2" stroke="currentColor"/>
+<line x1="90" y1="308.2" x2="100" y2="308.2" stroke="currentColor"/>
+<text x="87" y="214.2" text-anchor="end">33.0 km</text>
+<line x1="465" y1="95.2" x2="465" y2="392.2" stroke="currentColor"/>
+<line x1="460" y1="95.2" x2="470" y2="95.2" stroke="currentColor"/>
+<line x1="460" y1="392.2" x2="470" y2="392.2" stroke="currentColor"/>
+<text x="473" y="248.7" text-anchor="start">49.5 km</text>
+<text x="235" y="82.2" text-anchor="start" font-size="13">標高 0.3 km</text>
+<text x="455" y="85.2" text-anchor="start" font-size="13">標高 2.8 km</text>
+<text x="280" y="464.0" text-anchor="middle" font-size="13">（縦方向の縮尺は一定，横方向は任意）</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 400" width="520" height="400" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="none" stroke="none">
+<line x1="80.0" y1="30.0" x2="80.0" y2="330.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<text x="80.0" y="350.0" text-anchor="middle" font-size="13" fill="currentColor" >0</text>
+<line x1="145.0" y1="30.0" x2="145.0" y2="330.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<text x="145.0" y="350.0" text-anchor="middle" font-size="13" fill="currentColor" >5</text>
+<line x1="210.0" y1="30.0" x2="210.0" y2="330.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<text x="210.0" y="350.0" text-anchor="middle" font-size="13" fill="currentColor" >10</text>
+<line x1="275.0" y1="30.0" x2="275.0" y2="330.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<text x="275.0" y="350.0" text-anchor="middle" font-size="13" fill="currentColor" >15</text>
+<line x1="340.0" y1="30.0" x2="340.0" y2="330.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<text x="340.0" y="350.0" text-anchor="middle" font-size="13" fill="currentColor" >20</text>
+<line x1="405.0" y1="30.0" x2="405.0" y2="330.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<text x="405.0" y="350.0" text-anchor="middle" font-size="13" fill="currentColor" >25</text>
+<line x1="470.0" y1="30.0" x2="470.0" y2="330.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<text x="470.0" y="350.0" text-anchor="middle" font-size="13" fill="currentColor" >30</text>
+<line x1="80.0" y1="330.0" x2="470.0" y2="330.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<text x="72.0" y="335.0" text-anchor="end" font-size="13" fill="currentColor" >0</text>
+<line x1="80.0" y1="270.0" x2="470.0" y2="270.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<text x="72.0" y="275.0" text-anchor="end" font-size="13" fill="currentColor" >500</text>
+<line x1="80.0" y1="210.0" x2="470.0" y2="210.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<text x="72.0" y="215.0" text-anchor="end" font-size="13" fill="currentColor" >1000</text>
+<line x1="80.0" y1="150.0" x2="470.0" y2="150.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<text x="72.0" y="155.0" text-anchor="end" font-size="13" fill="currentColor" >1500</text>
+<line x1="80.0" y1="90.0" x2="470.0" y2="90.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<text x="72.0" y="95.0" text-anchor="end" font-size="13" fill="currentColor" >2000</text>
+<line x1="80.0" y1="30.0" x2="470.0" y2="30.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+<text x="72.0" y="35.0" text-anchor="end" font-size="13" fill="currentColor" >2500</text>
+<rect x="80" y="30" width="390" height="300" stroke="currentColor" stroke-width="1.5"/>
+<polyline points="392.0,330.0 327.0,270.0 197.0,30.0" stroke="#1f5fbf" stroke-width="2.5" fill="none"/>
+<polyline points="418.0,330.0 223.0,150.0 158.0,30.0" stroke="#c0392b" stroke-width="2.5" fill="none" stroke-dasharray="8 5"/>
+<circle cx="301.0" cy="222.0" r="5" fill="currentColor"/>
+<text x="311.0" y="227.0" text-anchor="start" font-size="13" fill="currentColor" >900 m・17 ℃</text>
+<circle cx="327.0" cy="270.0" r="4" fill="#1f5fbf"/>
+<circle cx="223.0" cy="150.0" r="4" fill="#c0392b"/>
+<text x="335.0" y="288.0" text-anchor="start" font-size="13" fill="currentColor" >A の凝結高度</text>
+<text x="215.0" y="142.0" text-anchor="end" font-size="13" fill="currentColor" >B の凝結高度</text>
+<text x="405.0" y="54.0" text-anchor="middle" font-size="13" fill="#1f5fbf">A（実線）</text>
+<text x="405.0" y="78.0" text-anchor="middle" font-size="13" fill="#c0392b">B（破線）</text>
+<text x="275.0" y="374.0" text-anchor="middle" font-size="14" fill="currentColor" >空気塊の温度（℃）</text>
+<text x="24.0" y="180.0" text-anchor="middle" font-size="14" fill="currentColor" transform="rotate(-90 24 180.0)">高さ（m）</text>
+</svg>

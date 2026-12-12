@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" width="560" height="400">
+<line x1="80.0" y1="340.0" x2="500.0" y2="340.0" stroke="currentColor" stroke-width="1.5" />
+<line x1="80.0" y1="340.0" x2="80.0" y2="40.0" stroke="currentColor" stroke-width="1.5" />
+<line x1="92.0" y1="340.0" x2="92.0" y2="345.0" stroke="currentColor" stroke-width="1.5" />
+<text x="92.0" y="360.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle" fill="currentColor" >3000</text>
+<line x1="212.0" y1="340.0" x2="212.0" y2="345.0" stroke="currentColor" stroke-width="1.5" />
+<text x="212.0" y="360.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle" fill="currentColor" >4000</text>
+<line x1="332.0" y1="340.0" x2="332.0" y2="345.0" stroke="currentColor" stroke-width="1.5" />
+<text x="332.0" y="360.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle" fill="currentColor" >5000</text>
+<line x1="452.0" y1="340.0" x2="452.0" y2="345.0" stroke="currentColor" stroke-width="1.5" />
+<text x="452.0" y="360.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle" fill="currentColor" >6000</text>
+<line x1="75.0" y1="340.0" x2="80.0" y2="340.0" stroke="currentColor" stroke-width="1.5" />
+<text x="71.0" y="345.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="end" fill="currentColor" >3000</text>
+<line x1="80.0" y1="340.0" x2="500.0" y2="340.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/>
+<line x1="75.0" y1="254.3" x2="80.0" y2="254.3" stroke="currentColor" stroke-width="1.5" />
+<text x="71.0" y="259.3" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="end" fill="currentColor" >4000</text>
+<line x1="80.0" y1="254.3" x2="500.0" y2="254.3" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/>
+<line x1="75.0" y1="168.6" x2="80.0" y2="168.6" stroke="currentColor" stroke-width="1.5" />
+<text x="71.0" y="173.6" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="end" fill="currentColor" >5000</text>
+<line x1="80.0" y1="168.6" x2="500.0" y2="168.6" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/>
+<line x1="75.0" y1="82.9" x2="80.0" y2="82.9" stroke="currentColor" stroke-width="1.5" />
+<text x="71.0" y="87.9" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="end" fill="currentColor" >6000</text>
+<line x1="80.0" y1="82.9" x2="500.0" y2="82.9" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/>
+<text x="290.0" y="385.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle" fill="currentColor" >深さ [km]</text>
+<text x="22.0" y="190.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle" fill="currentColor" transform="rotate(-90 22 190.0)">温度 [K]</text>
+<polyline fill="none" stroke="#c0392b" stroke-width="2.5" points="80.0,271.4 344.0,134.3 500.0,117.1"/>
+<polyline fill="none" stroke="#1f5fbf" stroke-width="2.5" stroke-dasharray="8 5" points="80.0,322.9 344.0,134.3 500.0,65.7"/>
+<text x="176.0" y="207.1" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle" fill="#c0392b">実際の温度</text>
+<text x="248.0" y="262.9" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle" fill="#1f5fbf">鉄（核の物質）の融点</text>
+<text x="84.0" y="30.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="middle" fill="currentColor" ></text>
+</svg>

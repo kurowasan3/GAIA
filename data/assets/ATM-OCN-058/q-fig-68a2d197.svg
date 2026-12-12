@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420" font-family="Noto Sans CJK JP, sans-serif">
+<rect x="90" y="70" width="440" height="300" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="90.0" y1="70" x2="90.0" y2="64" stroke="currentColor" stroke-width="1.5"/>
+<text x="90.0" y="58" font-size="14" text-anchor="middle" fill="currentColor">0</text>
+<line x1="163.3" y1="70" x2="163.3" y2="64" stroke="currentColor" stroke-width="1.5"/>
+<text x="163.3" y="58" font-size="14" text-anchor="middle" fill="currentColor">5</text>
+<line x1="163.3" y1="70" x2="163.3" y2="370" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="236.7" y1="70" x2="236.7" y2="64" stroke="currentColor" stroke-width="1.5"/>
+<text x="236.7" y="58" font-size="14" text-anchor="middle" fill="currentColor">10</text>
+<line x1="236.7" y1="70" x2="236.7" y2="370" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="310.0" y1="70" x2="310.0" y2="64" stroke="currentColor" stroke-width="1.5"/>
+<text x="310.0" y="58" font-size="14" text-anchor="middle" fill="currentColor">15</text>
+<line x1="310.0" y1="70" x2="310.0" y2="370" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="383.3" y1="70" x2="383.3" y2="64" stroke="currentColor" stroke-width="1.5"/>
+<text x="383.3" y="58" font-size="14" text-anchor="middle" fill="currentColor">20</text>
+<line x1="383.3" y1="70" x2="383.3" y2="370" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="456.7" y1="70" x2="456.7" y2="64" stroke="currentColor" stroke-width="1.5"/>
+<text x="456.7" y="58" font-size="14" text-anchor="middle" fill="currentColor">25</text>
+<line x1="456.7" y1="70" x2="456.7" y2="370" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="530.0" y1="70" x2="530.0" y2="64" stroke="currentColor" stroke-width="1.5"/>
+<text x="530.0" y="58" font-size="14" text-anchor="middle" fill="currentColor">30</text>
+<text x="310" y="34" font-size="14" text-anchor="middle" fill="currentColor">水温（℃）</text>
+<line x1="84" y1="70.0" x2="90" y2="70.0" stroke="currentColor" stroke-width="1.5"/>
+<text x="80" y="75.0" font-size="14" text-anchor="end" fill="currentColor">0</text>
+<line x1="84" y1="130.0" x2="90" y2="130.0" stroke="currentColor" stroke-width="1.5"/>
+<text x="80" y="135.0" font-size="14" text-anchor="end" fill="currentColor">200</text>
+<line x1="90" y1="130.0" x2="530" y2="130.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="84" y1="190.0" x2="90" y2="190.0" stroke="currentColor" stroke-width="1.5"/>
+<text x="80" y="195.0" font-size="14" text-anchor="end" fill="currentColor">400</text>
+<line x1="90" y1="190.0" x2="530" y2="190.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="84" y1="250.0" x2="90" y2="250.0" stroke="currentColor" stroke-width="1.5"/>
+<text x="80" y="255.0" font-size="14" text-anchor="end" fill="currentColor">600</text>
+<line x1="90" y1="250.0" x2="530" y2="250.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="84" y1="310.0" x2="90" y2="310.0" stroke="currentColor" stroke-width="1.5"/>
+<text x="80" y="315.0" font-size="14" text-anchor="end" fill="currentColor">800</text>
+<line x1="90" y1="310.0" x2="530" y2="310.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="84" y1="370.0" x2="90" y2="370.0" stroke="currentColor" stroke-width="1.5"/>
+<text x="80" y="375.0" font-size="14" text-anchor="end" fill="currentColor">1000</text>
+<text x="80" y="34" font-size="14" text-anchor="end" fill="currentColor">深さ（m）</text>
+<path d="M442.0,70.0 L442.0,79.0 L354.0,91.0 L310.0,115.0 L266.0,160.0 L200.0,250.0 L163.3,370.0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="450.0" y="79.5" font-size="16" font-weight="bold" text-anchor="start" fill="currentColor">A</text>
+<path d="M119.3,70.0 L122.3,100.0 L128.1,190.0 L128.1,370.0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="136.1" y="285.0" font-size="16" font-weight="bold" text-anchor="start" fill="currentColor">B</text>
+<path d="M500.7,70.0 L500.7,88.0 L383.3,106.0 L266.0,145.0 L200.0,220.0 L163.3,370.0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="508.7" y="84.0" font-size="16" font-weight="bold" text-anchor="start" fill="currentColor">C</text>
+<path d="M310.0,70.0 L310.0,115.0 L266.0,160.0 L200.0,250.0 L163.3,370.0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="318.0" y="99.0" font-size="16" font-weight="bold" text-anchor="start" fill="currentColor">D</text>
+</svg>

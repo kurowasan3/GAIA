@@ -41,7 +41,17 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "解答図：外惑星の位相角の最大値と満ち欠けの限界",
+   "caption": "解答図"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -67,6 +77,10 @@
    "id": "main",
    "kind": "main",
    "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig"
+    },
     {
      "type": "text",
      "tex": "\\textbf{(1)} 太陽を S，地球を E，火星を M とする．矩では $\\angle\\mathrm{SEM}=90^\\circ$ なので，直角三角形 SEM で\n\\[ \\sin\\alpha=\\frac{\\mathrm{SE}}{\\mathrm{SM}}=\\frac{1.00}{1.52}=0.658 \\]\nよって $\\alpha\\fallingdotseq\\boldsymbol{41^\\circ}$．輝いて見える割合は $\\dfrac{1+0.755}{2}=0.8775\\fallingdotseq\\boldsymbol{0.88}$．（三角形の正弦定理 $\\sin\\alpha=\\dfrac{\\mathrm{SE}}{\\mathrm{SM}}\\sin\\angle\\mathrm{SEM}$ から，$\\angle\\mathrm{SEM}=90^\\circ$ のとき $\\alpha$ が最大になる．）\n\n\\textbf{(2)} $\\sin\\alpha=\\dfrac{1.00}{5.20}=0.192$ より $\\alpha\\fallingdotseq\\boldsymbol{11^\\circ}$．割合は $\\dfrac{1+0.982}{2}=0.991\\fallingdotseq\\boldsymbol{0.99}$．木星はほとんど欠けて見えない．\n\n\\textbf{(3)} 最大離角では地球から金星への視線が金星の軌道に接するので，$\\angle\\mathrm{SVE}=90^\\circ$（V は金星）．位相角 $90^\\circ$ で割合は $\\dfrac{1+0}{2}=0.5$，\\textbf{半月形}（イ）．\n\n\\textbf{(4)} 外惑星は地球より外側を回るので位相角が大きくなれず，火星でも輝く割合は 0.88 より小さくならない．半月形（割合 0.5）の火星は見られない．内惑星の金星は位相角が $0^\\circ$ から $180^\\circ$ 近くまで変わるので，三日月形にも半月形にもなる．答えは \\textbf{ウ}．\\hfill$\\square$"

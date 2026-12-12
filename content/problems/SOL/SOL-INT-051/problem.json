@@ -1,0 +1,135 @@
+{
+ "id": "SOL-INT-051",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-02",
+ "topic": "屈折波の走時の切片から表層の厚さを求める",
+ "course": "地学",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "水平な表層（厚さ $d$，P 波の速さ $V_1$）の下に，より速い下層（P 波の速さ $V_2$）がある地域で人工地震を起こし，各地点で初動の到着時間を測った（図）．下層の上面を伝わる屈折波は，臨界角 $\\theta_\\mathrm{c}$（$\\sin\\theta_\\mathrm{c}=V_1/V_2$）で入射した波がつくる．屈折波の走時は\n\\[ t=\\frac{x}{V_2}+t_0,\\qquad t_0=\\frac{2d\\cos\\theta_\\mathrm{c}}{V_1} \\]\nと表され，直接波と屈折波の到着時間が等しくなる距離（折れ曲がり点）は\n\\[ x_\\mathrm{c}=2d\\sqrt{\\frac{V_2+V_1}{V_2-V_1}} \\]\nである．必要なら $\\sqrt{3}=1.73$ を用いよ．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "図から $V_1$ と $V_2$ を求めよ．"
+     },
+     {
+      "id": "2",
+      "tex": "遠い側の点を結ぶ直線を距離 $0$ まで延長して，切片 $t_0$ を読み取れ．"
+     },
+     {
+      "id": "3",
+      "tex": "$t_0$ から表層の厚さ $d$ を有効数字2桁で求めよ．さらに，図から読んだ折れ曲がり点の距離が $x_\\mathrm{c}$ の式とも一致することを確かめよ．"
+     },
+     {
+      "id": "4",
+      "tex": "表層の厚さと $V_1$ は変えずに，下層の速さだけが $6.0\\,\\mathrm{km/s}$ であったとすると，折れ曲がり点は震源に近づくか遠ざかるか．その距離を有効数字2桁で求めよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：屈折波の走時の切片から表層の厚さを求める",
+   "caption": ""
+  },
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "解答図：屈折波の走時の切片から表層の厚さを求める",
+   "caption": "解答図"
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$V_1=3.0\\,\\mathrm{km/s}$，$V_2=5.0\\,\\mathrm{km/s}$"
+   },
+   {
+    "id": "2",
+    "tex": "$t_0=0.80\\,\\mathrm{s}$"
+   },
+   {
+    "id": "3",
+    "tex": "$d=1.5\\,\\mathrm{km}$（式から $x_\\mathrm{c}=6.0\\,\\mathrm{km}$ となり図と一致）"
+   },
+   {
+    "id": "4",
+    "tex": "近づく，$5.2\\,\\mathrm{km}$"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig"
+    },
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 近い側の点は原点を通り $6\\,\\mathrm{km}$ で $2.0\\,\\mathrm{s}$ なので $V_1=\\boldsymbol{3.0\\,\\mathrm{km/s}}$．遠い側の点は $5\\,\\mathrm{km}$ 進むごとに $1.0\\,\\mathrm{s}$ 増えるので $V_2=\\boldsymbol{5.0\\,\\mathrm{km/s}}$．\n\n\\textbf{(2)} 遠い側の直線は $x=10\\,\\mathrm{km}$ で $2.8\\,\\mathrm{s}$，傾き $1/5.0$ なので，$x=0$ では $2.8-2.0=\\boldsymbol{0.80\\,\\mathrm{s}}$．\n\n\\textbf{(3)} $\\sin\\theta_\\mathrm{c}=3.0/5.0=0.60$ より $\\cos\\theta_\\mathrm{c}=0.80$．\n\\[ d=\\frac{V_1t_0}{2\\cos\\theta_\\mathrm{c}}=\\frac{3.0\\times0.80}{2\\times0.80}=\\boldsymbol{1.5\\,\\mathrm{km}} \\]\nこのとき $x_\\mathrm{c}=2\\times1.5\\times\\sqrt{8.0/2.0}=6.0\\,\\mathrm{km}$．図でも $6\\,\\mathrm{km}$（$2.0\\,\\mathrm{s}$）で傾きが変わっており一致する．切片を使う方法は，折れ曲がり点の位置を細かく決めにくいときにも遠い側の多くの点から厚さを求められる．\n\n\\textbf{(4)} $x_\\mathrm{c}=2\\times1.5\\times\\sqrt{9.0/3.0}=3.0\\times1.73\\approx\\boldsymbol{5.2\\,\\mathrm{km}}$ で，\\textbf{近づく}．下層が速いほど屈折波が直接波に追いつくのが早くなるからである．\n\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "屈折波の走時直線を距離0まで延長した切片は，臨界角で表層を往復する時間に相当し，t0=2d cosθc/V1 から表層の厚さが求まる．折れ曲がり点の距離による方法と照合でき，下層が速いほど折れ曲がり点は近づく．"
+ },
+ "concepts": [
+  "earth-interior",
+  "seismic-structure"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "屈折法",
+  "走時曲線",
+  "臨界角",
+  "切片時間",
+  "表層の厚さ"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

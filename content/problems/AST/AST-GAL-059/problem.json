@@ -1,0 +1,130 @@
+{
+ "id": "AST-GAL-059",
+ "schema": "gaia.problem/1",
+ "field": "AST",
+ "unit": "AST-06",
+ "topic": "曲がった空間ではハッブルの法則が比例関係からずれる",
+ "course": "地学",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "calc",
+  "figure"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "空間が曲がっていると，遠方の銀河の距離の見積もりがどう変わるかを，次の簡単なモデルで考える．二次元の生き物が半径 $R$ の球面上に住んでおり，光も球面上だけを，常に最短経路（大円の弧）にそって伝わるとする．天体は光をあらゆる向きに一様に出し，光のエネルギーは伝わる途中で失われない．\n\n図のように，球の中心を O，観測者のいる点を P とし，P から球面にそって測った距離を $d$（$d<\\pi R/2$），そのときの中心角を $\\theta=d/R$ とする．P からの距離が $d$ である点の集まりは，中心 C，半径 $r$ の円（破線）になる．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "円の半径 $r$ を $R$ と $d$ で表せ．"
+     },
+     {
+      "id": "2",
+      "tex": "P から距離 $d$ の点にある光度 $L$（単位時間に出すエネルギー）の天体を P で観測したときの明るさ $F$（単位時間に，光の進む向きに垂直な単位長さあたりを通るエネルギー）を，$L,\\ R,\\ d$ で表せ．"
+     },
+     {
+      "id": "3",
+      "tex": "空間が平らだと思っている観測者は，$F=\\dfrac{L}{2\\pi d_L}$ の関係から距離 $d_L$ を見積もる．$d_L$ を $R$ と $d$ で表し，$d_L$ は真の距離 $d$ より大きいか小さいかを答えよ．"
+     },
+     {
+      "id": "4",
+      "tex": "球面全体が一様に膨張しており，後退速度 $v$ は真の距離に比例して $v=Hd$ である．$R=5.0\\times10^{3}\\,\\mathrm{Mpc}$，$H=70\\,\\mathrm{km/s/Mpc}$ とする．後退速度 $v=2.1\\times10^{5}\\,\\mathrm{km/s}$ の銀河について，観測者が見積もる距離 $d_L$ と，その観測者がこの銀河から求めるハッブル定数 $v/d_L$ を，それぞれ有効数字2桁で求めよ．必要なら $\\sin0.60=0.565$ を用いよ．"
+     },
+     {
+      "id": "5",
+      "tex": "仮に $d$ が $\\pi R/2$ をこえる範囲まで天体が見えるとする．同じ光度の天体が $\\pi R/2$ より遠くで P からさらに遠ざかると，P で観測される明るさはどうなるか．次から選び，理由も答えよ．ア　暗くなる，イ　明るくなる，ウ　変わらない"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：曲がった空間ではハッブルの法則が比例関係からずれる",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$r=R\\sin\\dfrac{d}{R}$"
+   },
+   {
+    "id": "2",
+    "tex": "$F=\\dfrac{L}{2\\pi R\\sin(d/R)}$"
+   },
+   {
+    "id": "3",
+    "tex": "$d_L=R\\sin\\dfrac{d}{R}$，真の距離より小さい"
+   },
+   {
+    "id": "4",
+    "tex": "$d_L=2.8\\times10^{3}\\,\\mathrm{Mpc}$，$v/d_L=74\\,\\mathrm{km/s/Mpc}$"
+   },
+   {
+    "id": "5",
+    "tex": "イ（P から遠ざかると距離 $d$ の円が小さくなり，光が狭い円周に集まるから）"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 図で $\\angle\\mathrm{POQ}=\\theta=d/R$ なので，$r=\\mathrm{CQ}=R\\sin\\theta=\\boldsymbol{R\\sin(d/R)}$．\n\n\\textbf{(2)} 天体の光は，距離 $d$ の円（周の長さ $2\\pi r$）全体に一様に広がるので\n\\[ F=\\dfrac{L}{2\\pi r}=\\boldsymbol{\\dfrac{L}{2\\pi R\\sin(d/R)}} \\]\n\n\\textbf{(3)} $\\dfrac{L}{2\\pi d_L}=\\dfrac{L}{2\\pi R\\sin(d/R)}$ より $\\boldsymbol{d_L=R\\sin(d/R)}$．$\\sin x<x$（$x>0$）なので $d_L<d$，つまり\\textbf{真の距離より小さく}見積もる．光が平らな空間よりも狭い円周にしか広がらないので，天体が明るく（近く）見えるためである．$d\\ll R$ なら $d_L\\fallingdotseq d$ で，近くでは曲がりは分からない．\n\n\\textbf{(4)} 真の距離は $d=v/H=2.1\\times10^{5}/70=3.0\\times10^{3}\\,\\mathrm{Mpc}$，$d/R=0.60$．\n\\[ d_L=5.0\\times10^{3}\\times\\sin0.60=5.0\\times10^{3}\\times0.565\\fallingdotseq\\boldsymbol{2.8\\times10^{3}\\,\\mathrm{Mpc}} \\]\n\\[ \\dfrac{v}{d_L}=\\dfrac{2.1\\times10^{5}}{2.82\\times10^{3}}\\fallingdotseq\\boldsymbol{74\\,\\mathrm{km/s/Mpc}} \\]\n近い銀河では $v/d_L\\fallingdotseq H=70$ なのに，遠い銀河ほど $v/d_L$ が大きくなる．つまり観測されるハッブル図（$d_L$ と $v$）は比例関係から上にずれ，ずれ方から空間の曲がり（$R$）を知ることができる．\n\n\\textbf{(5)} \\textbf{イ}．$d>\\pi R/2$ では $\\theta>90^\\circ$ となり，$d$ が大きくなるほど $r=R\\sin\\theta$ は小さくなる．光は小さな円周に集まるので，遠いほど明るく見える（P の反対側の点では光が1点に集まる）．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "空間が曲がっていると，光が広がる「球面（二次元では円周）」の大きさが平らな空間と違うため，明るさから求めた距離（光度距離）が真の距離とずれる。後退速度が真の距離に比例しても，観測されるハッブル図は遠方で比例関係からずれ，そのずれから空間の曲率がわかる。"
+ },
+ "concepts": [
+  "cosmology",
+  "stellar-properties"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "ハッブルの法則",
+  "光度距離",
+  "空間の曲がり",
+  "膨張宇宙",
+  "明るさと距離"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

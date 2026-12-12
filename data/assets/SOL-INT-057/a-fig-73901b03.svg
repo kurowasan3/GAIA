@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 420" width="580" height="420" font-family="Noto Sans CJK JP, sans-serif">
+<line x1="80.0" y1="350" x2="80.0" y2="40" stroke="currentColor" stroke-width="0.6" opacity="0.3"/>
+<text x="80.0" y="370" font-size="13" text-anchor="middle" fill="currentColor">0</text>
+<line x1="125.0" y1="350" x2="125.0" y2="40" stroke="currentColor" stroke-width="0.6" opacity="0.3"/>
+<line x1="170.0" y1="350" x2="170.0" y2="40" stroke="currentColor" stroke-width="0.6" opacity="0.3"/>
+<text x="170.0" y="370" font-size="13" text-anchor="middle" fill="currentColor">50</text>
+<line x1="215.0" y1="350" x2="215.0" y2="40" stroke="currentColor" stroke-width="0.6" opacity="0.3"/>
+<line x1="260.0" y1="350" x2="260.0" y2="40" stroke="currentColor" stroke-width="0.6" opacity="0.3"/>
+<text x="260.0" y="370" font-size="13" text-anchor="middle" fill="currentColor">100</text>
+<line x1="305.0" y1="350" x2="305.0" y2="40" stroke="currentColor" stroke-width="0.6" opacity="0.3"/>
+<line x1="350.0" y1="350" x2="350.0" y2="40" stroke="currentColor" stroke-width="0.6" opacity="0.3"/>
+<text x="350.0" y="370" font-size="13" text-anchor="middle" fill="currentColor">150</text>
+<line x1="395.0" y1="350" x2="395.0" y2="40" stroke="currentColor" stroke-width="0.6" opacity="0.3"/>
+<line x1="440.0" y1="350" x2="440.0" y2="40" stroke="currentColor" stroke-width="0.6" opacity="0.3"/>
+<text x="440.0" y="370" font-size="13" text-anchor="middle" fill="currentColor">200</text>
+<line x1="485.0" y1="350" x2="485.0" y2="40" stroke="currentColor" stroke-width="0.6" opacity="0.3"/>
+<line x1="530.0" y1="350" x2="530.0" y2="40" stroke="currentColor" stroke-width="0.6" opacity="0.3"/>
+<text x="530.0" y="370" font-size="13" text-anchor="middle" fill="currentColor">250</text>
+<line x1="80" y1="350.0" x2="530" y2="350.0" stroke="currentColor" stroke-width="0.6" opacity="0.3"/>
+<text x="72" y="354.5" font-size="13" text-anchor="end" fill="currentColor">0</text>
+<line x1="80" y1="311.2" x2="530" y2="311.2" stroke="currentColor" stroke-width="0.6" opacity="0.3"/>
+<text x="72" y="315.8" font-size="13" text-anchor="end" fill="currentColor">5</text>
+<line x1="80" y1="272.5" x2="530" y2="272.5" stroke="currentColor" stroke-width="0.6" opacity="0.3"/>
+<text x="72" y="277.0" font-size="13" text-anchor="end" fill="currentColor">10</text>
+<line x1="80" y1="233.8" x2="530" y2="233.8" stroke="currentColor" stroke-width="0.6" opacity="0.3"/>
+<text x="72" y="238.2" font-size="13" text-anchor="end" fill="currentColor">15</text>
+<line x1="80" y1="195.0" x2="530" y2="195.0" stroke="currentColor" stroke-width="0.6" opacity="0.3"/>
+<text x="72" y="199.5" font-size="13" text-anchor="end" fill="currentColor">20</text>
+<line x1="80" y1="156.2" x2="530" y2="156.2" stroke="currentColor" stroke-width="0.6" opacity="0.3"/>
+<text x="72" y="160.8" font-size="13" text-anchor="end" fill="currentColor">25</text>
+<line x1="80" y1="117.5" x2="530" y2="117.5" stroke="currentColor" stroke-width="0.6" opacity="0.3"/>
+<text x="72" y="122.0" font-size="13" text-anchor="end" fill="currentColor">30</text>
+<line x1="80" y1="78.8" x2="530" y2="78.8" stroke="currentColor" stroke-width="0.6" opacity="0.3"/>
+<text x="72" y="83.2" font-size="13" text-anchor="end" fill="currentColor">35</text>
+<line x1="80" y1="40.0" x2="530" y2="40.0" stroke="currentColor" stroke-width="0.6" opacity="0.3"/>
+<text x="72" y="44.5" font-size="13" text-anchor="end" fill="currentColor">40</text>
+<rect x="80" y="40" width="450" height="310" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<text x="305.0" y="392" font-size="14" text-anchor="middle" fill="currentColor">震央距離 [km]</text>
+<text x="24" y="195.0" font-size="14" text-anchor="middle" fill="currentColor" transform="rotate(-90 24 195.0)">P 波の到着時間 [s]</text>
+<circle cx="80.0" cy="350.0" r="4" fill="currentColor"/>
+<circle cx="125.0" cy="317.7" r="4" fill="currentColor"/>
+<circle cx="170.0" cy="285.4" r="4" fill="currentColor"/>
+<circle cx="215.0" cy="253.1" r="4" fill="currentColor"/>
+<circle cx="260.0" cy="220.8" r="4" fill="currentColor"/>
+<circle cx="305.0" cy="188.5" r="4" fill="currentColor"/>
+<circle cx="350.0" cy="156.2" r="4" fill="currentColor"/>
+<circle cx="395.0" cy="133.2" r="4" fill="currentColor"/>
+<circle cx="440.0" cy="110.1" r="4" fill="currentColor"/>
+<circle cx="485.0" cy="87.1" r="4" fill="currentColor"/>
+<circle cx="530.0" cy="64.0" r="4" fill="currentColor"/>
+<line x1="80.0" y1="350.0" x2="440.0" y2="91.7" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="188.0" y1="239.3" x2="530.0" y2="64.0" stroke="#c0392b" stroke-width="2"/>
+<line x1="350.0" y1="350" x2="350.0" y2="156.2" stroke="currentColor" stroke-dasharray="5 4" opacity="0.5" stroke-width="1.5"/>
+<text x="356.0" y="342" font-size="13" fill="currentColor">折れ曲がり点 150 km</text>
+<text x="269.0" y="133.0" font-size="13" fill="#1f5fbf">直接波 6.0 km/s</text>
+<text x="400.4" y="164.0" font-size="13" fill="#c0392b">屈折波 8.4 km/s</text>
+</svg>

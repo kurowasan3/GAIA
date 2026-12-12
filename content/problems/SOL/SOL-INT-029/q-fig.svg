@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 420" width="440" height="420" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<circle cx="220" cy="215" r="170" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-width="1.8"/>
+<circle cx="220" cy="215" r="90" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="1.5"/>
+<text x="220.0" y="255.0" font-size="15" text-anchor="middle" fill="currentColor" >核</text>
+<text x="220.0" y="105.0" font-size="14" text-anchor="middle" fill="currentColor" >マントル</text>
+<circle cx="220" cy="45" r="5" fill="currentColor"/>
+<text x="220.0" y="33.0" font-size="13" text-anchor="middle" fill="currentColor" >震源 E（震央）</text>
+<rect x="367.8" y="284.5" width="10" height="10" fill="currentColor"/>
+<text x="386.8" y="307.5" font-size="13" text-anchor="start" fill="currentColor" >観測点 S</text>
+<line x1="220.0" y1="215.0" x2="220.0" y2="45.0" stroke="currentColor" stroke-width="1" stroke-dasharray="5 4" opacity="0.5"/>
+<line x1="220.0" y1="215.0" x2="372.8" y2="289.5" stroke="currentColor" stroke-width="1" stroke-dasharray="5 4" opacity="0.5"/>
+<circle cx="220" cy="215" r="3" fill="currentColor"/>
+<text x="210.0" y="220.0" font-size="13" text-anchor="end" fill="currentColor" >O</text>
+<path d="M220.0,183.0 A32,32 0 0 1 248.8,229.0" stroke="currentColor" stroke-width="1.3" fill="none" />
+<text x="260.0" y="193.0" font-size="13" text-anchor="start" fill="currentColor" >116°</text>
+<text x="60.0" y="381.0" font-size="13" text-anchor="start" fill="currentColor" >半径 3400 km</text>
+</svg>

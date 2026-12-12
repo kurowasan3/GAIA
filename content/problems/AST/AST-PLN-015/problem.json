@@ -40,7 +40,17 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "解答図：火星へ向かう探査機の打ち上げの時期",
+   "caption": "解答図"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -66,6 +76,10 @@
    "id": "main",
    "kind": "main",
    "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig"
+    },
     {
      "type": "text",
      "tex": "\\textbf{(1)}　長半径は近日点距離と遠日点距離の平均。\n\\[ a=\\frac{1.00+1.52}{2}=\\boldsymbol{1.26}\\ \\text{天文単位} \\]\n\n\\textbf{(2)}　ケプラーの第3法則（年・天文単位で $T^2=a^3$）より，公転周期は $T=1.26^{3/2}=1.414$ 年。半周なので\n\\[ \\frac{1.414}{2}=0.707\\ \\to\\ \\boldsymbol{0.71}\\ \\text{年} \\]\n\n\\textbf{(3)}　火星の公転周期は $1.52^{3/2}=1.874$ 年。0.707 年の間に火星が進む角度は\n\\[ 360^\\circ\\times\\frac{0.707}{1.874}=135.8^\\circ \\]\n探査機は打ち上げ点から $180^\\circ$ 進んだ遠日点で火星に会うので，打ち上げのとき火星は地球より\n\\[ 180^\\circ-135.8^\\circ=44.2^\\circ\\ \\to\\ \\boldsymbol{44^\\circ} \\]\n先にいなければならない（解答図）。\n\n\\textbf{(4)}　地球と火星の位置関係は会合周期 $S$ ごとにくり返す。\n\\[ \\frac{1}{S}=\\frac{1}{1}-\\frac{1}{1.874}\\quad\\Rightarrow\\quad S=2.14\\ \\to\\ \\boldsymbol{2.1}\\ \\text{年} \\]\n火星探査機の打ち上げが約2年ごとに集中するのはこのためである。\\hfill$\\square$"

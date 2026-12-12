@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 480" width="650" height="480" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<circle cx="230" cy="245" r="190" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="230" cy="245" r="55" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="230" cy="245" r="5" fill="currentColor"/>
+<text x="220.0" y="235.0" font-size="14" text-anchor="end" fill="currentColor" >中心</text>
+<line x1="230" y1="245" x2="630" y2="245" stroke="currentColor" stroke-dasharray="6 4" opacity="0.5"/>
+<path d="M620,239 l8,6 l-8,6" fill="none" stroke="currentColor" opacity="0.5"/>
+<text x="628.0" y="235.0" font-size="14" text-anchor="end" fill="currentColor" >地球（観測者）の方向</text>
+<circle cx="230" cy="300" r="7" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-width="2"/>
+<line x1="240" y1="300" x2="280" y2="300" stroke="currentColor" stroke-width="2"/><path d="M280,300 L270.8,303.9 L270.8,296.1 Z" fill="currentColor"/>
+<text x="218.0" y="322.0" font-size="15" text-anchor="end" fill="currentColor" font-weight="bold">X</text>
+<circle cx="230" cy="55" r="7" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-width="2"/>
+<line x1="220" y1="55" x2="180" y2="55" stroke="currentColor" stroke-width="2"/><path d="M180,55 L189.2,51.1 L189.2,58.9 Z" fill="currentColor"/>
+<text x="242.0" y="43.0" font-size="15" text-anchor="start" fill="currentColor" font-weight="bold">Y</text>
+</svg>

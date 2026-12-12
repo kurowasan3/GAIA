@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" width="720" height="450">
+<line x1="100" y1="380.0" x2="680" y2="380.0" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5" stroke-width="0.8"/>
+<text x="90" y="385.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="end">0</text>
+<line x1="100" y1="332.9" x2="680" y2="332.9" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5" stroke-width="0.8"/>
+<text x="90" y="337.9" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="end">1</text>
+<line x1="100" y1="285.7" x2="680" y2="285.7" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5" stroke-width="0.8"/>
+<text x="90" y="290.7" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="end">2</text>
+<line x1="100" y1="238.6" x2="680" y2="238.6" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5" stroke-width="0.8"/>
+<text x="90" y="243.6" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="end">3</text>
+<line x1="100" y1="191.4" x2="680" y2="191.4" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5" stroke-width="0.8"/>
+<text x="90" y="196.4" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="end">4</text>
+<line x1="100" y1="144.3" x2="680" y2="144.3" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5" stroke-width="0.8"/>
+<text x="90" y="149.3" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="end">5</text>
+<line x1="100" y1="97.1" x2="680" y2="97.1" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5" stroke-width="0.8"/>
+<text x="90" y="102.1" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="end">6</text>
+<line x1="100" y1="50.0" x2="680" y2="50.0" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5" stroke-width="0.8"/>
+<text x="90" y="55.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="end">7</text>
+<rect x="103.0" y="97.1" width="52.0" height="282.9" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"/>
+<text x="129.0" y="91.1" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="middle">6.0</text>
+<rect x="161.0" y="125.4" width="52.0" height="254.6" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"/>
+<text x="187.0" y="119.4" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="middle">5.4</text>
+<rect x="219.0" y="153.7" width="52.0" height="226.3" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"/>
+<text x="245.0" y="147.7" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="middle">4.8</text>
+<rect x="277.0" y="182.0" width="52.0" height="198.0" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"/>
+<text x="303.0" y="176.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="middle">4.2</text>
+<rect x="335.0" y="210.3" width="52.0" height="169.7" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"/>
+<text x="361.0" y="204.3" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="middle">3.6</text>
+<rect x="393.0" y="238.6" width="52.0" height="141.4" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"/>
+<text x="419.0" y="232.6" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="middle">3.0</text>
+<rect x="451.0" y="266.9" width="52.0" height="113.1" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"/>
+<text x="477.0" y="260.9" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="middle">2.4</text>
+<rect x="509.0" y="295.1" width="52.0" height="84.9" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"/>
+<text x="535.0" y="289.1" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="middle">1.8</text>
+<rect x="567.0" y="323.4" width="52.0" height="56.6" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"/>
+<text x="593.0" y="317.4" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="middle">1.2</text>
+<rect x="625.0" y="351.7" width="52.0" height="28.3" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"/>
+<text x="651.0" y="345.7" font-family="Noto Sans CJK JP, sans-serif" font-size="13" text-anchor="middle">0.6</text>
+<line x1="100.0" y1="380" x2="100.0" y2="386" stroke="currentColor"/>
+<text x="100.0" y="404" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle">0</text>
+<line x1="158.0" y1="380" x2="158.0" y2="386" stroke="currentColor"/>
+<text x="158.0" y="404" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle">20</text>
+<line x1="216.0" y1="380" x2="216.0" y2="386" stroke="currentColor"/>
+<text x="216.0" y="404" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle">40</text>
+<line x1="274.0" y1="380" x2="274.0" y2="386" stroke="currentColor"/>
+<text x="274.0" y="404" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle">60</text>
+<line x1="332.0" y1="380" x2="332.0" y2="386" stroke="currentColor"/>
+<text x="332.0" y="404" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle">80</text>
+<line x1="390.0" y1="380" x2="390.0" y2="386" stroke="currentColor"/>
+<text x="390.0" y="404" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle">100</text>
+<line x1="448.0" y1="380" x2="448.0" y2="386" stroke="currentColor"/>
+<text x="448.0" y="404" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle">120</text>
+<line x1="506.0" y1="380" x2="506.0" y2="386" stroke="currentColor"/>
+<text x="506.0" y="404" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle">140</text>
+<line x1="564.0" y1="380" x2="564.0" y2="386" stroke="currentColor"/>
+<text x="564.0" y="404" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle">160</text>
+<line x1="622.0" y1="380" x2="622.0" y2="386" stroke="currentColor"/>
+<text x="622.0" y="404" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle">180</text>
+<line x1="680.0" y1="380" x2="680.0" y2="386" stroke="currentColor"/>
+<text x="680.0" y="404" font-family="Noto Sans CJK JP, sans-serif" font-size="14" text-anchor="middle">200</text>
+<line x1="100" y1="380" x2="680" y2="380" stroke="currentColor" stroke-width="1.3"/>
+<line x1="100" y1="380" x2="100" y2="50" stroke="currentColor" stroke-width="1.3"/>
+<text x="390.0" y="432" font-family="Noto Sans CJK JP, sans-serif" font-size="15" text-anchor="middle">海洋底の年齢〔百万年〕</text>
+<text x="34" y="215.0" font-family="Noto Sans CJK JP, sans-serif" font-size="15" text-anchor="middle" transform="rotate(-90 34 215.0)">面積〔10<tspan dy="-7" font-size="11">7</tspan><tspan dy="7"> km²〕</tspan></text>
+</svg>

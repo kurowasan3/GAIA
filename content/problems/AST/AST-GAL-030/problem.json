@@ -1,0 +1,115 @@
+{
+ "id": "AST-GAL-030",
+ "schema": "gaia.problem/1",
+ "field": "AST",
+ "unit": "AST-06",
+ "topic": "周期光度関係のグラフで銀河の距離",
+ "course": "地学",
+ "level": 1,
+ "minutes": 8,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，ケフェイド（種族Ⅰのセファイド型変光星）の変光周期と絶対等級の関係（周期光度関係）を示したものである．ある銀河 G の中に，変光周期 $10$ 日で，平均の見かけの等級が $21.0$ 等のケフェイドが見つかった．星間物質による減光はないものとする．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "このケフェイドの絶対等級を図から読みとれ．"
+     },
+     {
+      "id": "2",
+      "tex": "銀河 G までの距離は何パーセクか．"
+     },
+     {
+      "id": "3",
+      "tex": "銀河 G には，変光周期 $30$ 日のケフェイドもふくまれていた．このケフェイドの平均の見かけの等級は何等と予想されるか．小数第1位まで答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：周期光度関係のグラフで銀河の距離",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$-4.0$ 等"
+   },
+   {
+    "id": "2",
+    "tex": "$1.0\\times10^{6}$ パーセク"
+   },
+   {
+    "id": "3",
+    "tex": "$19.8$ 等"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{考え方}　周期を測れば図から絶対等級 $M$ がわかる（標準光源）．見かけの等級 $m$ と比べて距離を出す：$m-M=5\\log_{10}d-5$．\n\n(1) 図より周期 10 日で $M=\\boldsymbol{-4.0}$ 等．\n\n(2) $m-M=21.0-(-4.0)=25.0$ より $\\log_{10}d=\\dfrac{25.0+5}{5}=6.0$，$d=\\boldsymbol{1.0\\times10^{6}}$ パーセク．\n\n(3) 同じ銀河の中なので距離（距離指数 $m-M=25.0$）は共通．図より周期 30 日で $M\\fallingdotseq-5.2$ 等．\n\\[ m=M+25.0\\fallingdotseq\\boldsymbol{19.8}\\ \\text{等} \\]\n周期の長いケフェイドほど明るいので，同じ銀河の中では見かけの等級も小さく（明るく）なる．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "ケフェイドの変光周期から周期光度関係のグラフで絶対等級を読み，見かけの等級との差（距離指数）で銀河までの距離を求める．同じ銀河の別のケフェイドは距離指数が共通なので見かけの等級を予言できる．"
+ },
+ "concepts": [
+  "cosmology",
+  "stellar-properties",
+  "galaxy"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "ケフェイド",
+  "周期光度関係",
+  "距離指数",
+  "標準光源",
+  "銀河の距離"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

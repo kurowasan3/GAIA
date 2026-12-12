@@ -1,0 +1,136 @@
+{
+ "id": "GEO-STR-071",
+ "schema": "gaia.problem/1",
+ "field": "GEO",
+ "unit": "GEO-02",
+ "topic": "傾いた地層を鉛直の井戸と水平のトンネルで貫く長さ",
+ "course": "地学",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，地表が水平な地域の地質図である．泥岩 A，砂岩 B，石灰岩 C が整合に重なっていて，各境界面はたがいに平行な平面である．地層の逆転や断層はない．走向・傾斜は図の記号のとおり（走向は南北，$30^\\circ$ 東へ傾斜）である．地点 R は A と B の境界から東へ $100\\,\\mathrm{m}$ の位置にある．必要なら $\\sin 30^\\circ=0.50$，$\\cos 30^\\circ=0.866$，$\\tan 30^\\circ=0.577$ を使え．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "砂岩 B の層厚（境界面に垂直に測った厚さ）を求めよ．"
+     },
+     {
+      "id": "2",
+      "tex": "地点 R から鉛直に井戸を掘る．砂岩 B の上面と下面に達する深さをそれぞれ有効数字2桁で求めよ．また，井戸の中で B が占める長さは (1) の層厚の何倍か，有効数字2桁で答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "地表から深さ $40\\,\\mathrm{m}$ に，R の真下を通る東西方向の水平なトンネル T を掘る．T が砂岩 B の中を通る長さを求めよ．また，T を東から西へ進むとき B に入る地点は，地表の A と B の境界から東へ何 m の位置の真下か，有効数字2桁で答えよ．"
+     },
+     {
+      "id": "4",
+      "tex": "別の地域では，同じ層厚の砂岩 B が $60^\\circ$ 傾いている．この地域で B を鉛直の井戸で貫く長さと，走向に直交する水平のトンネルで貫く長さを求め，どちらが短いかを答えよ．さらに，一般に地層の傾斜角が何度より小さければ鉛直の井戸のほうが短くなるかを答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：傾いた地層を鉛直の井戸と水平のトンネルで貫く長さ",
+   "caption": ""
+  },
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "解答図：傾いた地層を鉛直の井戸と水平のトンネルで貫く長さ",
+   "caption": "解答図"
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$\\boldsymbol{30\\,\\mathrm{m}}$"
+   },
+   {
+    "id": "2",
+    "tex": "上面 $\\boldsymbol{23\\,\\mathrm{m}}$，下面 $\\boldsymbol{58\\,\\mathrm{m}}$，層厚の $\\boldsymbol{1.2}$ 倍"
+   },
+   {
+    "id": "3",
+    "tex": "T の中の B は $\\boldsymbol{60\\,\\mathrm{m}}$（深さによらず地表の幅と同じ）．B に入るのは $\\boldsymbol{1.3\\times10^{2}\\,\\mathrm{m}}$ の位置の真下"
+   },
+   {
+    "id": "4",
+    "tex": "井戸 $60\\,\\mathrm{m}$，トンネル $35\\,\\mathrm{m}$ で\\textbf{トンネルのほうが短い}．傾斜角が $\\boldsymbol{45^\\circ}$ より小さければ井戸のほうが短い"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig"
+    },
+    {
+     "type": "text",
+     "tex": "\\textbf{考え方}　走向に直交する東西の断面で考える．境界面は地表の境界線から東へ $1\\,\\mathrm{m}$ 進むごとに $\\tan 30^\\circ$ だけ深くなる．層厚を $t$，傾斜角を $\\delta$ とすると，水平な地表での露出幅は $t/\\sin\\delta$，鉛直に貫く長さは $t/\\cos\\delta$ である．\n\n\\textbf{(1)} 地表での B の幅は $60\\,\\mathrm{m}$ なので $t=60\\sin 30^\\circ=\\boldsymbol{30\\,\\mathrm{m}}$．\n\n\\textbf{(2)} R は B と C の境界から東へ $40\\,\\mathrm{m}$，A と B の境界から東へ $100\\,\\mathrm{m}$ にある．\n\\[ \\text{上面}=40\\tan30^\\circ=23.1\\,\\mathrm{m},\\qquad \\text{下面}=100\\tan30^\\circ=57.7\\,\\mathrm{m} \\]\nよって上面 $\\boldsymbol{23\\,\\mathrm{m}}$，下面 $\\boldsymbol{58\\,\\mathrm{m}}$．井戸の中の B の長さは $34.6\\,\\mathrm{m}=t/\\cos30^\\circ$ で，層厚の $1/\\cos 30^\\circ=\\boldsymbol{1.2}$ 倍．\n\n\\textbf{(3)} 深さ $40\\,\\mathrm{m}$ の水平面では，各境界面は地表の境界線から東へ $40/\\tan30^\\circ=69.3\\,\\mathrm{m}$ ずれた位置にある．2つの境界面は同じだけずれるので，水平面で切った B の幅は深さによらず地表の幅と同じ $\\boldsymbol{60\\,\\mathrm{m}}$（$=t/\\sin30^\\circ$）．東から進むと B と C の境界面に出会う位置は $60+69.3=129\\,\\mathrm{m}$，すなわち $\\boldsymbol{1.3\\times10^{2}\\,\\mathrm{m}}$ の真下．\n\n\\textbf{(4)} $t=30\\,\\mathrm{m}$，$\\delta=60^\\circ$ では\n\\[ \\text{井戸}=\\frac{30}{\\cos60^\\circ}=60\\,\\mathrm{m},\\qquad \\text{トンネル}=\\frac{30}{\\sin60^\\circ}=34.6\\,\\mathrm{m} \\]\nで\\textbf{トンネルのほうが短い}．$1/\\cos\\delta<1/\\sin\\delta \\iff \\sin\\delta<\\cos\\delta \\iff \\delta<45^\\circ$ なので，傾斜が $\\boldsymbol{45^\\circ}$ より緩ければ井戸，急ならトンネルのほうが短く地層を貫ける（どちらも層厚より長い）．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "傾斜 δ の地層を，鉛直の井戸は t/cos δ，走向に直交する水平のトンネルは t/sin δ の長さで貫き，後者は深さによらず水平な地表での露出幅に等しい。境界面の深さは境界線からの水平距離×tan δ で決まるので井戸の到達深さが求まり，傾斜が45°を境に井戸とトンネルの長短が入れかわる。"
+ },
+ "concepts": [
+  "stratigraphy",
+  "geologic-structures"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "地質図",
+  "走向・傾斜",
+  "層厚",
+  "井戸",
+  "トンネル",
+  "断面図"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

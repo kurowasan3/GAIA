@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" width="520" height="360" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<path d="M271.7 258.3 L328.3 201.7" stroke="currentColor" stroke-width="2.5"/>
+<path d="M300 230 L290.1 220.1" stroke="currentColor" stroke-width="2.5"/>
+<text x="262" y="224" fill="currentColor" font-size="13">30°</text>
+<circle cx="300" cy="230" r="5" fill="#c0392b"/>
+<text x="310" y="254" fill="currentColor">D（150 m）</text>
+<rect x="385.5" y="134.5" width="10" height="10" fill="currentColor"/>
+<text x="400.5" y="144.5" fill="currentColor">K（170 m）</text>
+<rect x="177.3" y="107.3" width="10" height="10" fill="currentColor"/>
+<text x="192.3" y="117.3" fill="currentColor">L（90 m）</text>
+<rect x="353.8" y="283.8" width="10" height="10" fill="currentColor"/>
+<text x="368.8" y="293.8" fill="currentColor">M（150 m）</text>
+<rect x="236.2" y="166.2" width="10" height="10" fill="currentColor"/>
+<text x="251.2" y="176.2" fill="currentColor">N（150 m）</text>
+<g stroke="currentColor" stroke-width="1.5" fill="none"><path d="M470 110 V60"/><path d="M462 72 L470 58 L478 72"/></g><text x="470" y="52" text-anchor="middle" fill="currentColor">N</text>
+<g stroke="currentColor" stroke-width="1.5"><path d="M380 330 H460"/><path d="M380 324 V336"/><path d="M460 324 V336"/></g><text x="420" y="352" text-anchor="middle" fill="currentColor" font-size="13">50 m</text>
+</svg>

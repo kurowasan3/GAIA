@@ -1,0 +1,123 @@
+{
+ "id": "AST-STR-086",
+ "schema": "gaia.problem/1",
+ "field": "AST",
+ "unit": "AST-05",
+ "topic": "恒星の見かけの大きさから決まる惑星の温度",
+ "course": "地学",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc",
+  "figure"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図のように，表面温度 $T_\\mathrm{S}$，半径 $R_\\mathrm{S}$ の恒星のまわりを，距離 $a$ だけ離れて惑星が回っている（図は模式図で，縮尺は正しくない）。惑星から見た恒星の見かけの半径（角半径）を $\\theta$ とする。$\\theta$ は十分小さく，$\\theta=R_\\mathrm{S}/a$（ラジアン）とみなせる。恒星と惑星はともに黒体として放射し，惑星は受けた放射をすべて吸収し（アルベド $0$），自転が速いので表面全体が一様な温度 $T_\\mathrm{P}$ になるとする。円周率は $\\pi=3.14$ とする。"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "惑星が受け取る放射と出す放射のつり合いから，$T_\\mathrm{P}$ を $T_\\mathrm{S}$，$R_\\mathrm{S}$，$a$ で表せ。さらに，それを $T_\\mathrm{S}$ と $\\theta$ だけで表せ。"
+     },
+     {
+      "id": "2",
+      "tex": "地球から見た太陽の視直径は $0.53^\\circ$，太陽の表面温度は $5800\\,\\mathrm{K}$ である。(1)の結果を用いて，地球の $T_\\mathrm{P}$ を有効数字2桁で求めよ。"
+     },
+     {
+      "id": "3",
+      "tex": "表面温度 $2900\\,\\mathrm{K}$ の赤色矮星のまわりを回る惑星の $T_\\mathrm{P}$ が(2)の地球と等しいとき，この惑星から見た恒星の視直径は，地球から見た太陽の視直径の何倍か。恒星までの距離を使わずに求めよ。"
+     },
+     {
+      "id": "4",
+      "tex": "(3)の赤色矮星の半径が太陽の $0.24$ 倍のとき，この惑星の軌道半径は何天文単位か。有効数字2桁で答えよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：恒星の見かけの大きさから決まる惑星の温度",
+   "caption": ""
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$T_\\mathrm{P}=T_\\mathrm{S}\\sqrt{\\dfrac{R_\\mathrm{S}}{2a}}=T_\\mathrm{S}\\sqrt{\\dfrac{\\theta}{2}}$"
+   },
+   {
+    "id": "2",
+    "tex": "$2.8\\times10^{2}\\,\\mathrm{K}$"
+   },
+   {
+    "id": "3",
+    "tex": "$4$ 倍"
+   },
+   {
+    "id": "4",
+    "tex": "$0.060$ 天文単位"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 恒星の全放射は $4\\pi R_\\mathrm{S}^2\\sigma T_\\mathrm{S}^4$ で，これが半径 $a$ の球面に広がるので，惑星の位置での単位面積あたりの放射は $\\dfrac{R_\\mathrm{S}^2\\sigma T_\\mathrm{S}^4}{a^2}$。惑星（半径 $R_\\mathrm{P}$）は断面積 $\\pi R_\\mathrm{P}^2$ で受け，表面積 $4\\pi R_\\mathrm{P}^2$ から放射するので\n\\[ \\pi R_\\mathrm{P}^2\\cdot\\frac{R_\\mathrm{S}^2\\sigma T_\\mathrm{S}^4}{a^2}=4\\pi R_\\mathrm{P}^2\\sigma T_\\mathrm{P}^4 \\quad\\Longrightarrow\\quad T_\\mathrm{P}=T_\\mathrm{S}\\sqrt{\\frac{R_\\mathrm{S}}{2a}}=T_\\mathrm{S}\\sqrt{\\frac{\\theta}{2}} \\]\n惑星の温度は，恒星の表面温度と「空に見える恒星の大きさ」だけで決まる。\n\\textbf{(2)} 角半径は $0.265^\\circ$ なので $\\theta=0.265\\times\\dfrac{3.14}{180}=4.62\\times10^{-3}$。\n\\[ T_\\mathrm{P}=5800\\times\\sqrt{2.31\\times10^{-3}}=5800\\times0.0481\\approx 279\\,\\mathrm{K} \\]\nよって $\\boldsymbol{2.8\\times10^{2}\\,\\mathrm{K}}$。（アルベドを $0$ としたので，教科書の放射平衡温度 約 $255\\,\\mathrm{K}$ より高い。）\n\\textbf{(3)} (1)より $T_\\mathrm{P}^2=\\dfrac{T_\\mathrm{S}^2\\,\\theta}{2}$。$T_\\mathrm{P}$ が等しいとき $T_\\mathrm{S}^2\\theta$ が等しいので，$\\theta$ は $T_\\mathrm{S}^2$ に反比例する。\n\\[ \\frac{\\theta'}{\\theta_\\odot}=\\left(\\frac{5800}{2900}\\right)^{2}=\\boldsymbol{4}\\ \\text{倍} \\]\n視直径も同じく $4$ 倍である（光度が $T^4$ で効くからといって $16$ 倍としないこと。$T_\\mathrm{P}$ は $T_\\mathrm{S}$ の1乗，$\\theta$ の $1/2$ 乗で効く）。\n\\textbf{(4)} $a=R_\\mathrm{S}/\\theta$ より，地球の場合 $1\\,$天文単位 $=R_\\odot/\\theta_\\odot$。赤色矮星では\n\\[ a'=\\frac{0.24R_\\odot}{4\\theta_\\odot}=0.060\\times\\frac{R_\\odot}{\\theta_\\odot}=\\boldsymbol{0.060}\\ \\text{天文単位} \\]\n（確かめ：光度は $0.24^2\\times(1/2)^4=3.6\\times10^{-3}$ 倍で，同じ放射を受ける距離は $\\sqrt{3.6\\times10^{-3}}=0.060$ 天文単位。）\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "惑星の放射平衡温度は $T_\\mathrm{S}\\sqrt{R_\\mathrm{S}/2a}$ であり，$R_\\mathrm{S}/a$ は惑星から見た恒星の角半径なので，惑星の温度は恒星の表面温度と空に見える恒星の大きさだけで決まる。温度の低い恒星のまわりで同じ温度になる惑星からは，恒星が表面温度の2乗に反比例して大きく（角半径で）見える。"
+ },
+ "concepts": [
+  "stellar-properties",
+  "radiation-balance",
+  "planet-motion"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "放射平衡温度",
+  "シュテファン・ボルツマンの法則",
+  "系外惑星",
+  "視直径",
+  "赤色矮星"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

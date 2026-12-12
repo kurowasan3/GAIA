@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="560" height="320" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<defs><marker id="q-ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
+<path d="M40,20 C60,90 30,170 55,300" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="30.0" y="160.0" font-size="15" text-anchor="middle" fill="currentColor" transform="rotate(-90 30 160)">大陸</text>
+<path d="M95,260 L95,62" fill="none" stroke="currentColor" stroke-width="6" marker-end="url(#q-ah)"/>
+<path d="M100,55 C250,30 470,50 490,150 C505,240 300,280 105,268" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="9 6" marker-end="url(#q-ah)"/>
+<text x="112.0" y="44.0" font-size="16" text-anchor="start" fill="currentColor" font-weight="bold">B</text>
+<text x="112.0" y="296.0" font-size="16" text-anchor="start" fill="currentColor" font-weight="bold">A</text>
+<text x="120.0" y="165.0" font-size="14" text-anchor="start" fill="currentColor" >西岸境界流</text>
+<text x="120.0" y="185.0" font-size="13" text-anchor="start" fill="currentColor" >A→B：4000 km</text>
+<text x="300.0" y="160.0" font-size="14" text-anchor="middle" fill="currentColor" >戻りの流れ（B→東側→A）</text>
+<text x="300.0" y="180.0" font-size="13" text-anchor="middle" fill="currentColor" >経路の長さ 15000 km</text>
+<path d="M525,95 L525,45" stroke="currentColor" stroke-width="2" marker-end="url(#q-ah)"/>
+<text x="525.0" y="112.0" font-size="14" text-anchor="middle" fill="currentColor" >北</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 470" width="600" height="470" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<defs><pattern id="q-mud" width="12" height="8" patternUnits="userSpaceOnUse"><rect width="12" height="8" fill="currentColor" fill-opacity="0.12"/><line x1="1" y1="4" x2="9" y2="4" stroke="currentColor" stroke-width="1" opacity="0.6"/></pattern><pattern id="q-sand" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="currentColor" opacity="0.7"/><circle cx="6" cy="6" r="1" fill="currentColor" opacity="0.7"/></pattern></defs>
+<rect x="110" y="288" width="60" height="132" fill="url(#q-mud)" stroke="currentColor"/>
+<rect x="110" y="68" width="60" height="220" fill="url(#q-sand)" stroke="currentColor"/>
+<rect x="110" y="197" width="60" height="6" fill="#c0392b" fill-opacity="0.6" stroke="#c0392b"/>
+<text x="178.0" y="205.0" font-size="15" text-anchor="start" fill="currentColor" font-weight="bold">T</text>
+<line x1="104" y1="420" x2="110" y2="420" stroke="currentColor"/>
+<text x="100.0" y="425.0" font-size="13" text-anchor="end" fill="currentColor" >0</text>
+<line x1="104" y1="376" x2="110" y2="376" stroke="currentColor"/>
+<text x="100.0" y="381.0" font-size="13" text-anchor="end" fill="currentColor" >4</text>
+<line x1="104" y1="332" x2="110" y2="332" stroke="currentColor"/>
+<text x="100.0" y="337.0" font-size="13" text-anchor="end" fill="currentColor" >8</text>
+<line x1="104" y1="288" x2="110" y2="288" stroke="currentColor"/>
+<text x="100.0" y="293.0" font-size="13" text-anchor="end" fill="currentColor" >12</text>
+<line x1="104" y1="244" x2="110" y2="244" stroke="currentColor"/>
+<text x="100.0" y="249.0" font-size="13" text-anchor="end" fill="currentColor" >16</text>
+<line x1="104" y1="200" x2="110" y2="200" stroke="currentColor"/>
+<text x="100.0" y="205.0" font-size="13" text-anchor="end" fill="currentColor" >20</text>
+<line x1="104" y1="156" x2="110" y2="156" stroke="currentColor"/>
+<text x="100.0" y="161.0" font-size="13" text-anchor="end" fill="currentColor" >24</text>
+<line x1="104" y1="112" x2="110" y2="112" stroke="currentColor"/>
+<text x="100.0" y="117.0" font-size="13" text-anchor="end" fill="currentColor" >28</text>
+<line x1="104" y1="68" x2="110" y2="68" stroke="currentColor"/>
+<text x="100.0" y="73.0" font-size="13" text-anchor="end" fill="currentColor" >32</text>
+<text x="140.0" y="54.0" font-size="16" text-anchor="middle" fill="currentColor" font-weight="bold">地点 A</text>
+<rect x="330" y="178" width="60" height="242" fill="url(#q-mud)" stroke="currentColor"/>
+<rect x="330" y="90" width="60" height="88" fill="url(#q-sand)" stroke="currentColor"/>
+<rect x="330" y="241" width="60" height="6" fill="#c0392b" fill-opacity="0.6" stroke="#c0392b"/>
+<text x="398.0" y="249.0" font-size="15" text-anchor="start" fill="currentColor" font-weight="bold">T</text>
+<line x1="324" y1="420" x2="330" y2="420" stroke="currentColor"/>
+<text x="320.0" y="425.0" font-size="13" text-anchor="end" fill="currentColor" >0</text>
+<line x1="324" y1="376" x2="330" y2="376" stroke="currentColor"/>
+<text x="320.0" y="381.0" font-size="13" text-anchor="end" fill="currentColor" >4</text>
+<line x1="324" y1="332" x2="330" y2="332" stroke="currentColor"/>
+<text x="320.0" y="337.0" font-size="13" text-anchor="end" fill="currentColor" >8</text>
+<line x1="324" y1="288" x2="330" y2="288" stroke="currentColor"/>
+<text x="320.0" y="293.0" font-size="13" text-anchor="end" fill="currentColor" >12</text>
+<line x1="324" y1="244" x2="330" y2="244" stroke="currentColor"/>
+<text x="320.0" y="249.0" font-size="13" text-anchor="end" fill="currentColor" >16</text>
+<line x1="324" y1="200" x2="330" y2="200" stroke="currentColor"/>
+<text x="320.0" y="205.0" font-size="13" text-anchor="end" fill="currentColor" >20</text>
+<line x1="324" y1="156" x2="330" y2="156" stroke="currentColor"/>
+<text x="320.0" y="161.0" font-size="13" text-anchor="end" fill="currentColor" >24</text>
+<line x1="324" y1="112" x2="330" y2="112" stroke="currentColor"/>
+<text x="320.0" y="117.0" font-size="13" text-anchor="end" fill="currentColor" >28</text>
+<text x="360.0" y="76.0" font-size="16" text-anchor="middle" fill="currentColor" font-weight="bold">地点 B</text>
+<line x1="196" y1="200" x2="330" y2="244" stroke="currentColor" stroke-dasharray="6 4" opacity="0.5"/>
+<text x="65.0" y="210.0" font-size="13" text-anchor="middle" fill="currentColor" transform="rotate(-90 65 210)">基底からの高さ（m）</text>
+<rect x="450" y="120" width="28" height="18" fill="url(#q-sand)" stroke="currentColor"/><text x="486.0" y="134.0" font-size="14" text-anchor="start" fill="currentColor" >砂岩</text>
+<rect x="450" y="154" width="28" height="18" fill="url(#q-mud)" stroke="currentColor"/><text x="486.0" y="168.0" font-size="14" text-anchor="start" fill="currentColor" >泥岩</text>
+<rect x="450" y="193" width="28" height="6" fill="#c0392b" fill-opacity="0.6" stroke="#c0392b"/><text x="486.0" y="202.0" font-size="14" text-anchor="start" fill="currentColor" >凝灰岩層 T</text>
+</svg>

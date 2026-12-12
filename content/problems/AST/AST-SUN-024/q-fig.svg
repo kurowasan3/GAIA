@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 640 340" width="640" height="340" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<defs><marker id="q-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker>
+<marker id="q-ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f5fbf"/></marker></defs>
+<circle cx="80" cy="200" r="34" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-width="1.5"/>
+<text x="80" y="205" text-anchor="middle">太陽</text>
+<g stroke="#1f5fbf" stroke-width="1.5" marker-end="url(#q-ahb)">
+<line x1="120" y1="200" x2="170" y2="200"/>
+<line x1="112" y1="168" x2="152" y2="138"/>
+<line x1="112" y1="232" x2="152" y2="262"/>
+</g>
+<text x="150" y="122" fill="#1f5fbf">太陽風（速さ V）</text>
+<line x1="114" y1="200" x2="610" y2="200" stroke="currentColor" stroke-dasharray="6 5" opacity="0.5"/>
+<text x="610" y="225" text-anchor="end">太陽と反対の方向 →</text>
+<circle cx="430" cy="200" r="7" fill="currentColor"/>
+<text x="444" y="192">彗星</text>
+<line x1="430" y1="200" x2="430" y2="95" stroke="currentColor" stroke-width="2" marker-end="url(#q-ah)"/>
+<text x="440" y="110">進行方向（速さ v）</text>
+<line x1="80" y1="290" x2="430" y2="290" stroke="currentColor" marker-start="url(#q-ah)" marker-end="url(#q-ah)"/>
+<text x="255" y="282" text-anchor="middle">1.0 AU</text>
+<path d="M418,200 L418,188 L430,188" fill="none" stroke="currentColor"/>
+</svg>

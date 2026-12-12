@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 505" width="780" height="505" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="none" stroke="none">
+<polygon points="750,200 640,205 600,235 500,290 400,345 310,425 260,490 320,490 360,450 450,380 560,325 640,255 750,250" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1.5"/>
+<polygon points="154.3,130 165,175 300,175 316.8,130" fill="#1f5fbf" fill-opacity="0.12"/>
+<polygon points="433.8,130 440,140 530,170 600,235 640,205 750,200 750,130" fill="#1f5fbf" fill-opacity="0.12"/>
+<polyline points="30,112 150,112 165,175 300,175 325,108 420,108 440,140 530,170 600,235 640,205 750,200" stroke="currentColor" stroke-width="1.8"/>
+<line x1="30" y1="130" x2="750" y2="130" stroke="currentColor" stroke-width="1" stroke-dasharray="6 4" opacity="0.5"/>
+<text x="705" y="122" font-size="13" text-anchor="middle" fill="currentColor" >海水面</text>
+<defs><pattern id="q-h231" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="currentColor" stroke-width="1" opacity="0.6"/></pattern></defs>
+<polygon points="530,170 600,235 590,240 560,215 530,230 505,205" fill="url(#q-h231)" stroke="currentColor" stroke-width="1"/>
+<polygon points="334,108 345,88 356,108" fill="currentColor" fill-opacity="0.35" stroke="currentColor" stroke-width="1.2"/>
+<polygon points="361,108 372,88 383,108" fill="currentColor" fill-opacity="0.35" stroke="currentColor" stroke-width="1.2"/>
+<polygon points="387,108 398,88 409,108" fill="currentColor" fill-opacity="0.35" stroke="currentColor" stroke-width="1.2"/>
+<line x1="30" y1="345" x2="750" y2="345" stroke="currentColor" stroke-width="1" stroke-dasharray="6 4" opacity="0.5"/>
+<text x="640" y="340" font-size="13" text-anchor="middle" fill="currentColor" >深さ約 100 km</text>
+<line x1="725" y1="232" x2="665" y2="235" stroke="#c0392b" stroke-width="2"/>
+<polygon points="665,229 652,235 665,241" fill="#c0392b"/>
+<text x="700" y="282" font-size="13" text-anchor="middle" fill="currentColor" >海洋プレート</text>
+<text x="640" y="178" font-size="13" text-anchor="middle" fill="currentColor" >海溝</text>
+<line x1="632" y1="184" x2="603" y2="230" stroke="currentColor" stroke-width="1" opacity="0.7"/>
+<text x="80" y="160" font-size="14" text-anchor="middle" fill="currentColor" >大陸</text>
+<path d="M165,68 V60 H300 V68" stroke="currentColor" stroke-width="1.2"/><text x="232.5" y="52" font-size="16" text-anchor="middle" fill="currentColor" font-weight="700">S</text>
+<path d="M330,68 V60 H415 V68" stroke="currentColor" stroke-width="1.2"/><text x="372.5" y="52" font-size="16" text-anchor="middle" fill="currentColor" font-weight="700">R</text>
+<path d="M435,68 V60 H505 V68" stroke="currentColor" stroke-width="1.2"/><text x="470.0" y="52" font-size="16" text-anchor="middle" fill="currentColor" font-weight="700">Q</text>
+<path d="M508,68 V60 H598 V68" stroke="currentColor" stroke-width="1.2"/><text x="553.0" y="52" font-size="16" text-anchor="middle" fill="currentColor" font-weight="700">P</text>
+<text x="40" y="30" font-size="15" text-anchor="start" fill="currentColor" >西</text>
+<text x="740" y="30" font-size="15" text-anchor="end" fill="currentColor" >東</text>
+<text x="760" y="490" font-size="13" text-anchor="end" fill="currentColor" >（縦方向は誇張してある）</text>
+</svg>

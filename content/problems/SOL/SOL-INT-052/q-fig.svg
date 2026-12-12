@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 260" width="680" height="260" font-family="Noto Sans CJK JP, sans-serif" font-size="14" fill="none" stroke="none">
+<line x1="50.0" y1="200.0" x2="220.0" y2="200.0" stroke="currentColor" stroke-width="1.5"/>
+<line x1="50.0" y1="200.0" x2="50.0" y2="30.0" stroke="currentColor" stroke-width="1.5"/>
+<text x="218.0" y="220.0" font-size="13" text-anchor="end" fill="currentColor" >距離</text>
+<text x="44.0" y="36.0" font-size="13" text-anchor="end" fill="currentColor" >時間</text>
+<polyline points="50.0,200.0 220.0,98.0" stroke="currentColor" stroke-width="2.5" fill="none"/>
+<text x="135.0" y="248.0" font-size="16" text-anchor="middle" fill="currentColor" >ア</text>
+<line x1="270.0" y1="200.0" x2="440.0" y2="200.0" stroke="currentColor" stroke-width="1.5"/>
+<line x1="270.0" y1="200.0" x2="270.0" y2="30.0" stroke="currentColor" stroke-width="1.5"/>
+<text x="438.0" y="220.0" font-size="13" text-anchor="end" fill="currentColor" >距離</text>
+<text x="264.0" y="36.0" font-size="13" text-anchor="end" fill="currentColor" >時間</text>
+<polyline points="270.0,200.0 338.0,159.2 440.0,128.6" stroke="currentColor" stroke-width="2.5" fill="none"/>
+<text x="355.0" y="248.0" font-size="16" text-anchor="middle" fill="currentColor" >イ</text>
+<line x1="490.0" y1="200.0" x2="660.0" y2="200.0" stroke="currentColor" stroke-width="1.5"/>
+<line x1="490.0" y1="200.0" x2="490.0" y2="30.0" stroke="currentColor" stroke-width="1.5"/>
+<text x="658.0" y="220.0" font-size="13" text-anchor="end" fill="currentColor" >距離</text>
+<text x="484.0" y="36.0" font-size="13" text-anchor="end" fill="currentColor" >時間</text>
+<polyline points="490.0,200.0 558.0,159.2 660.0,67.4" stroke="currentColor" stroke-width="2.5" fill="none"/>
+<text x="575.0" y="248.0" font-size="16" text-anchor="middle" fill="currentColor" >ウ</text>
+</svg>

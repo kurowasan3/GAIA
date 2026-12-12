@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" width="560" height="400" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<defs><marker id="q-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="currentColor"/></marker></defs>
+<circle cx="70" cy="200" r="34" fill="currentColor" fill-opacity="0.15" stroke="currentColor"/><text x="70" y="205" text-anchor="middle">太陽</text>
+<path d="M 338.5,45 A 310 310 0 0 1 338.5,355" fill="none" stroke="currentColor" stroke-dasharray="5 5" opacity="0.5"/><text x="262" y="60" font-size="13" opacity="0.8">地球の公転軌道</text>
+<line x1="120" y1="150" x2="290" y2="150" stroke="currentColor" opacity="0.5" marker-end="url(#q-a)"/>
+<line x1="120" y1="200" x2="290" y2="200" stroke="currentColor" opacity="0.5" marker-end="url(#q-a)"/>
+<line x1="120" y1="250" x2="290" y2="250" stroke="currentColor" opacity="0.5" marker-end="url(#q-a)"/>
+<text x="200" y="140" text-anchor="middle" font-size="13">太陽光</text>
+<path d="M380,140 A60,60 0 0 1 380,260 Z" fill="currentColor" fill-opacity="0.25"/>
+<circle cx="380" cy="200" r="60" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="380" cy="200" r="3" fill="currentColor"/>
+<path d="M 438,140 A 84,84 0 0 0 322,140" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#q-a)"/>
+<text x="470" y="112" text-anchor="middle" font-size="13">自転</text>
+<line x1="500" y1="270" x2="500" y2="130" stroke="currentColor" stroke-width="2.5" marker-end="url(#q-a)"/>
+<text x="508" y="290" font-size="13" text-anchor="middle">公転の向き</text>
+<circle cx="320" cy="200" r="5" fill="currentColor"/><text x="300" y="205" font-size="15" font-weight="bold">P</text>
+<circle cx="380" cy="260" r="5" fill="currentColor"/><text x="375" y="284" font-size="15" font-weight="bold">Q</text>
+<circle cx="440" cy="200" r="5" fill="currentColor"/><text x="448" y="205" font-size="15" font-weight="bold">R</text>
+<circle cx="380" cy="140" r="5" fill="currentColor"/><text x="375" y="132" font-size="15" font-weight="bold">S</text>
+<text x="20" y="385" font-size="13">地球の北極の上空から見た図（大きさ・距離の比は正確でない）</text>
+</svg>

@@ -45,7 +45,17 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "解答図：固有運動と視線速度から恒星の最接近の距離と時期を求める",
+   "caption": "解答図"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -75,6 +85,10 @@
    "id": "main",
    "kind": "main",
    "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig"
+    },
     {
      "type": "text",
      "tex": "\\textbf{(1) 距離と絶対等級}　距離は年周視差の逆数で $d=1/0.200=\\boldsymbol{5.00\\,\\mathrm{pc}}$．絶対等級 $M$ は\n\\[ M=m+5-5\\log_{10}d=9.8+5-5\\times0.70=\\boldsymbol{11.3} \\]\n（太陽よりずっと暗い赤色矮星と考えられる）．\n\n\\textbf{(2) 接線速度と空間速度}　接線速度は $v_t=4.74\\times2.53\\times5.00=59.96\\approx\\boldsymbol{60.0\\,\\mathrm{km/s}}$．視線速度 $v_r=80.0\\,\\mathrm{km/s}$ と直交するので\n\\[ V=\\sqrt{80.0^{2}+60.0^{2}}=\\boldsymbol{1.00\\times10^{2}\\,\\mathrm{km/s}} \\]\n\n\\textbf{(3) 最接近}　解答図のように，太陽 O，現在の星の位置 S，最接近点 C は C を直角とする直角三角形をつくる．速度の向き（SC の向き）と視線 SO のなす角を $\\theta$ とすると $\\cos\\theta=v_r/V=0.800$，$\\sin\\theta=v_t/V=0.600$．\n\\[ \\mathrm{OC}=d\\sin\\theta=5.00\\times0.600=\\boldsymbol{3.0\\,\\mathrm{pc}},\\qquad \\mathrm{SC}=d\\cos\\theta=4.00\\,\\mathrm{pc} \\]\nSC を $100\\,\\mathrm{km/s}$ で進む時間は\n\\[ t=\\frac{4.00\\times3.09\\times10^{13}\\,\\mathrm{km}}{100\\,\\mathrm{km/s}}=1.24\\times10^{12}\\,\\mathrm{s}=\\frac{1.24\\times10^{12}}{3.16\\times10^{7}}\\,\\text{年}\\approx\\boldsymbol{3.9\\times10^{4}}\\,\\text{年後} \\]\n\n\\textbf{(4) 最接近のときの見え方}　最接近点では速度がすべて視線に垂直になり，接線速度は $100\\,\\mathrm{km/s}$，距離は $3.0\\,\\mathrm{pc}$．\n\\[ \\mu=\\frac{100}{4.74\\times3.0}\\approx\\boldsymbol{7.0''/\\text{年}} \\]\n見かけの等級は距離が $3/5$ 倍になるので\n\\[ m'=9.8+5\\log_{10}\\frac{3}{5}=9.8+5\\times(0.48-0.70)=\\boldsymbol{8.7}\\ \\text{等} \\]\n（絶対等級 $11.3$ から $m'=M-5+5\\log_{10}3.0$ としても同じ）．\n\n\\textbf{(5) 変化の向き}　星が進むにつれて，視線（星と太陽を結ぶ線）と進む向きのなす角は $\\theta$ から $90^\\circ$ へ大きくなる．速さ $V$ は一定なので，視線方向の成分 $V\\cos$ は\\textbf{小さくなり}，最接近で $0$ になる．視線に垂直な成分 $V\\sin$ は大きくなり，しかも距離が近づくので，固有運動（垂直成分÷距離）は\\textbf{大きくなり}，最接近で最大になる．このように，近づく星では固有運動が年々速くなっていくことが観測される．\\hfill$\\square$"

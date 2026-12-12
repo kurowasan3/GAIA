@@ -1,0 +1,127 @@
+{
+ "id": "SOL-SHP-042",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-01",
+ "topic": "地下の重い球がつくる重力の変化を鉛直成分と水平成分に分ける",
+ "course": "地学",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "calc",
+  "figure"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，東西方向に並ぶ地表の地点 A，B，C，D を通る鉛直断面である．B の真下 $2.0\\,\\mathrm{km}$ の深さに，まわりより密度の大きい小さな球 P が埋まっている．P のまわりの岩石の密度は一様で，P は余分な質量をもつ点とみなせる．P の余分な質量が地表の点におよぼす余分な引力は，P の向きにはたらき，大きさは P までの距離の2乗に反比例する．B での余分な引力の大きさを $\\Delta g_0$ とする．A は B の西 $2.0\\,\\mathrm{km}$，C は B の東 $1.0\\,\\mathrm{km}$，D は B の東 $4.0\\,\\mathrm{km}$ にある．$\\sqrt{2}=1.41$，$\\sqrt{5}=2.24$ とする．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "A，C，D における余分な引力の鉛直成分（下向き）は，それぞれ $\\Delta g_0$ の何倍か．有効数字2桁で答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "A，C，D における余分な引力の水平成分の大きさは，それぞれ $\\Delta g_0$ の何倍か．有効数字2桁で答え，それぞれの向き（東・西）も答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "$\\Delta g_0$ は地球全体の重力にくらべてきわめて小さい．A〜D のうち，P がない場合にくらべて，重力の大きさの変化が最も大きい地点と，重力の向き（鉛直線の向き）の変化が最も大きい地点はそれぞれどこか．理由とともに答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：地下の重い球がつくる重力の変化を鉛直成分と水平成分に分ける",
+   "caption": ""
+  },
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "解答図：地下の重い球がつくる重力の変化を鉛直成分と水平成分に分ける",
+   "caption": "解答図"
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "A：$0.35$ 倍，C：$0.72$ 倍，D：$0.089$ 倍"
+   },
+   {
+    "id": "2",
+    "tex": "A：$0.35$ 倍・東向き，C：$0.36$ 倍・西向き，D：$0.18$ 倍・西向き"
+   },
+   {
+    "id": "3",
+    "tex": "大きさの変化が最大：B（重力の大きさの変化はほぼ余分な引力の鉛直成分で決まり，それが最大），向きの変化が最大：C（向きの変化は水平成分と重力の比で決まり，水平成分が最大．B では水平成分が 0 で向きは変わらない）"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig"
+    },
+    {
+     "type": "text",
+     "tex": "P の深さを $d=2.0\\,\\mathrm{km}$，B からの水平距離を $x$，P までの距離を $r=\\sqrt{x^2+d^2}$ とする．余分な引力の大きさは $\\Delta g_0\\left(\\frac{d}{r}\\right)^2$ で，P の向きにはたらく．\n\n\\textbf{(1)} 鉛直成分はこれに $\\frac{d}{r}$ をかけて $\\Delta g_0\\left(\\frac{d}{r}\\right)^3$．\n・A：$r=2\\sqrt{2}=2.83\\,\\mathrm{km}$，$\\left(\\frac{1}{\\sqrt{2}}\\right)^3\\fallingdotseq\\boldsymbol{0.35}$ 倍\n・C：$r=\\sqrt{5}=2.24\\,\\mathrm{km}$，$\\left(\\frac{2}{\\sqrt5}\\right)^3\\fallingdotseq\\boldsymbol{0.72}$ 倍\n・D：$r=\\sqrt{20}=4.47\\,\\mathrm{km}$，$\\left(\\frac{1}{\\sqrt5}\\right)^3\\fallingdotseq\\boldsymbol{0.089}$ 倍\n\n\\textbf{(2)} 水平成分は $\\frac{x}{r}$ をかけて $\\Delta g_0\\frac{x\\,d^2}{r^3}$．向きは P のある側（B のほう）．\n・A：$\\frac{2\\times4}{(2\\sqrt2)^3}\\fallingdotseq\\boldsymbol{0.35}$ 倍，\\textbf{東向き}\n・C：$\\frac{1\\times4}{(\\sqrt5)^3}\\fallingdotseq\\boldsymbol{0.36}$ 倍，\\textbf{西向き}\n・D：$\\frac{4\\times4}{(\\sqrt{20})^3}\\fallingdotseq\\boldsymbol{0.18}$ 倍，\\textbf{西向き}\n（B では真下を向くので水平成分は 0．）\n\n\\textbf{(3)} 地球の重力 $g$ は鉛直下向きで，余分な引力はずっと小さいので，重力の大きさの変化はほぼ鉛直成分に等しい（水平成分は大きさを $\\frac{(\\text{水平成分})^2}{2g}$ 程度しか変えない）．鉛直成分が最大の\\textbf{B}で変化が最大．\n鉛直線の傾きの角は（水平成分）$/g$ にほぼ等しいので，水平成分が最大の\\textbf{C}で最大（A とほぼ同じだがわずかに大きい）．水平成分は真上の B で 0，遠くでも小さく，$x=\\frac{d}{\\sqrt2}\\fallingdotseq1.4\\,\\mathrm{km}$ で最大になる．重力の大きさの変化は真上で最大，向きの変化は真上では起こらず少し離れた所で最大になる，という違いに注意する．鉛直線は P のある側へ傾く（A では東へ，C・D では西へ）．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "地下の点状の余分な質量による引力を鉛直成分と水平成分に分けると，重力の大きさの変化（鉛直成分）は真上で最大になるが，鉛直線の向きの変化（水平成分）は真上では 0 で，深さの $1/\\sqrt2$ 倍ほど離れた所で最大になり，質量のある側へ傾く．"
+ },
+ "concepts": [
+  "earth-shape",
+  "gravity-earth"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "重力異常",
+  "点質量",
+  "鉛直線偏差",
+  "ベクトルの分解",
+  "地下構造"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

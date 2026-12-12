@@ -1,0 +1,135 @@
+{
+ "id": "SOL-SHP-026",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-01",
+ "topic": "地下の重い物体がつくる重力異常の幅から深さを推定",
+ "course": "地学",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "figure",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ある平野で，東西方向の測線に沿って重力を測定し，ブーゲー異常（重力異常）$\\Delta g$ を求めたところ，図のようになった．この異常は，測線上の $x=0$ の真下の深さ $h$ にある，周囲より密度の大きい小さな球形の物体（点とみなす．周囲との質量の差を $M$ とする）によるものとする．このとき，$x$ の地点の重力異常（鉛直方向の成分）は\n\\[ \\Delta g(x)=\\frac{GMh}{(x^2+h^2)^{3/2}} \\]\nで表され，$\\Delta g$ が最大値の $\\dfrac{1}{2}$ になるのは $|x|=0.77h$ の地点である．万有引力定数を $G=6.67\\times10^{-11}\\ \\mathrm{N\\cdot m^2/kg^2}$ とする．"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "図を読み取り，物体の深さ $h$ を求めよ（有効数字2桁，$\\mathrm{km}$ の単位で）．"
+     },
+     {
+      "id": "2",
+      "tex": "物体と周囲との質量の差 $M$ を求めよ（有効数字2桁）．"
+     },
+     {
+      "id": "3",
+      "tex": "測線上の3地点 P（$x=0$），Q（$x=1.2\\ \\mathrm{km}$），R（$x=4.0\\ \\mathrm{km}$）のうち，重力の\\textbf{向き}（鉛直線の向き）が物体のない場合から最も大きくずれるのはどこか．また，その地点で鉛直線（おもりをつるした糸）は東西どちら側へ傾くか．"
+     },
+     {
+      "id": "4",
+      "tex": "同じ物体が2倍の深さにあったとすると，図の山の高さ（最大値）と，最大値の半分になる地点までの距離 $|x|$ は，それぞれ何倍になるか．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "q-fig.svg",
+   "alt": "問題図：地下の重い物体がつくる重力異常の幅から深さを推定",
+   "caption": ""
+  },
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "解答図：地下の重い物体がつくる重力異常の幅から深さを推定",
+   "caption": "解答図"
+  }
+ ],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$h\\approx 1.6\\ \\mathrm{km}$"
+   },
+   {
+    "id": "2",
+    "tex": "$M\\approx 1.5\\times10^{11}\\ \\mathrm{kg}$"
+   },
+   {
+    "id": "3",
+    "tex": "Q．鉛直線の下端は西側（物体のある側）へ傾く"
+   },
+   {
+    "id": "4",
+    "tex": "最大値は $\\dfrac{1}{4}$ 倍，距離は 2 倍"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig"
+    },
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 図の最大値は $x=0$ で $0.40\\times10^{-5}\\ \\mathrm{m/s^2}$．その半分 $0.20\\times10^{-5}\\ \\mathrm{m/s^2}$ になるのは $|x|=1.2\\ \\mathrm{km}$．$1.2=0.77h$ より $h=\\dfrac{1.2}{0.77}\\approx\\boldsymbol{1.6\\ \\mathrm{km}}$．\n\n\\textbf{(2)} $x=0$ では $\\Delta g(0)=\\dfrac{GM}{h^2}$．よって\n\\[ M=\\frac{\\Delta g(0)\\,h^2}{G}=\\frac{4.0\\times10^{-6}\\times(1.6\\times10^{3})^2}{6.67\\times10^{-11}}\\approx\\boldsymbol{1.5\\times10^{11}\\ \\mathrm{kg}} \\]\n\n\\textbf{(3)} 物体の引力は物体の方向（斜め下）を向く．P では真下を向くので重力の大きさは最も増えるが，向きは変わらない．水平成分は $\\dfrac{GMx}{(x^2+h^2)^{3/2}}$ に比例し，Q（$x=1.2$）では $\\dfrac{1.2}{(1.2^2+1.6^2)^{3/2}}\\approx0.15$，R（$x=4.0$）では $\\dfrac{4.0}{(4.0^2+1.6^2)^{3/2}}\\approx0.05$ で，\\textbf{Q} で最大．Q から見て物体は西にあるので，鉛直線の下端は\\textbf{西側}へ引かれる．（大きさの変化が最大の地点と，向きの変化が最大の地点は一致しない．）\n\n\\textbf{(4)} 最大値 $\\dfrac{GM}{h^2}$ は $h^2$ に反比例するので $\\boldsymbol{\\dfrac{1}{4}}$ 倍．半分になる距離 $0.77h$ は $h$ に比例するので \\textbf{2 倍}．深い物体ほど「低く幅の広い」異常をつくる．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "地下の点状の質量がつくる重力異常は真上で最大になり，その半値幅は深さに比例するので，異常の幅から深さを，最大値から質量を逆算できる．重力の大きさの変化が最大の地点と向きの変化が最大の地点は異なる．"
+ },
+ "concepts": [
+  "earth-shape",
+  "gravity-earth"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "重力異常",
+  "ブーゲー異常",
+  "資源探査",
+  "鉛直線の傾き",
+  "グラフの読み取り"
+ ],
+ "provenance": {
+  "created": "2026-11-24",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}
