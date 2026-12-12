@@ -24,7 +24,7 @@ import * as M_ATLAS from './knowledge/atlas.js';
 import { buildGraph, searchAll } from './knowledge/graph.js';
 import { renderAtlas, linksHTML, miscHTML, searchHitsHTML } from './knowledge/atlas.js';
 
-const VERSION = '0.4.2';
+const VERSION = '0.4.3';
 const KEY = M_STORE.KEY;   // gaia.v1（同じドメインの Lemma（lemma.v2）・ぶつりば・CELESTIA と混ざらない名前）
 let sync = null, syncApplying = false, syncStatus = null;   // アカウントと同期（initSync で用意）
 const $ = (sel, el = document) => el.querySelector(sel);
@@ -374,7 +374,7 @@ async function renderReviewTab(arg) {
   let M;
   try { M = await import('./review/view.js'); } catch (e) { view.innerHTML = `<p class="muted">確認の画面を読み込めませんでした（${esc(e.message)}）。</p>`; return; }
   if (M.FILE_VERSION !== VERSION) showBanner(`<b>古いファイルが混ざっています（v${VERSION}）</b>js/review/view.js が更新されていません。`);
-  return withGraph((G) => M.renderReview(view, { esc, math, toast, download, entryById, ENTRIES, FIELDS, LEVELS, getBody, ensureBodies, G, abilities: knowledgeCache.abilities || [], linkStats: knowledgeCache.linkStats || {}, auditChecks: knowledgeCache.auditChecks || {} }, arg));
+  return withGraph((G) => M.renderReview(view, { esc, math, toast, download, entryById, ENTRIES, FIELDS, LEVELS, getBody, ensureBodies, G, abilities: knowledgeCache.abilities || [], linkStats: knowledgeCache.linkStats || {}, auditChecks: knowledgeCache.auditChecks || {}, attemptsOf: (pid) => state.log.filter(l => l.p === pid).length }, arg));
 }
 // 探究ページに出す「このモデルについて」と、関係する概念・計算（labs.json）
 function labInfoHTML(id) {
@@ -421,9 +421,7 @@ function pickedMisconceptions(b, picks) {
   return [...out].map(([id, certainty]) => ({ id, certainty }));
 }
 function mainConceptOf(e) {
-  const lk = (getBody(e.id) || {}).lk;
-  const m = lk && lk.c.find(x => x[1] === 'main');
-  return m ? m[0] : (e.c || [])[0];
+  return (e.c || [])[0];   // 確定した主概念（人間確認済み、なければ従来のもの）。AI 確認候補は人が確かめるまで使わない
 }
 // 同じ主概念で、難易度が上の・まだ解いていない問題（発展）／補強問題（誤概念の補強問題 → 同じ主概念の同じか易しい問題）
 function advancedProblem(e, main) {
@@ -460,7 +458,7 @@ function guideHTML(e, sg, picked) {
   const lk = b.lk || null;
   const ctx = atlasCtx();
   const main = mainConceptOf(e);
-  const cons = lk ? lk.c.filter(x => x[1] === 'main' || x[1] === 'sub').map(x => x[0]) : (e.c || []);
+  const cons = e.c || [];   // 確定した概念だけ（AI 確認候補は確認画面と知識の地図の「未確認」にだけ出す）
   const linkPre = lk ? lk.c.filter(x => x[1] === 'prerequisite').map(x => x[0]) : [];   // 問題ごとの前提の概念（対応表の prerequisite）
   const autoNote = lk && ![...lk.c, ...lk.m].some(x => x[x.length - 1] === 'human')
     ? '<p class="muted small guide-note">この問題と概念・誤概念の対応は自動で推定したもの（または AI が確認候補として提案したもの）で、まだ人が確かめていません。</p>' : '';
@@ -577,6 +575,7 @@ function renderConcept(id) {
         </div>
         <p class="muted small" style="margin:8px 0 0">ホームで選んでいる難易度（${pr.levels.map(l => LEVELS[l]).join('・') || 'なし'}）の中から、この概念を主に使う問題を、まだ解いていないものからやさしい順に出します。ここから解いた結果は「概念を知らされて解いた」として記録し、習得の判定では区別します。</p>
       </div>
+      ${c.cand.length ? `<details class="cand-box"><summary>AI が主概念として提案している問題 ${c.cand.length}問<span class="muted small">（未確認）</span></summary><p class="muted small">AI が問題・解答・解説を読んで、この概念を主に使うと提案した問題です。まだ人が確かめていないので、上の「あなたの習熟」には数えていません。</p><div class="results">${c.cand.map(x => entryById.get(x)).filter(Boolean).slice(0, 60).map(e => resRow(e, '未確認')).join('')}</div></details>` : ''}
       <h2>この概念を使う問題</h2>
       <p class="muted small" style="margin:-4px 0 6px">主に使う ${c.main.length}問・補助的に使う ${c.ids.length - c.main.length}問。</p>
       ${Object.keys(byLv).length ? Object.keys(byLv).map(Number).sort((a, b) => a - b).map(lv => {

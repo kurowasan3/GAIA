@@ -4,6 +4,7 @@
  "reviewer": "AI（Claude）",
  "note": "AI が問題文・解答・解説を読み、解答に実際に必要な知識を基準に判断した確認候補。人間確認済みではない。tools/ai_link_review.py が content/problem_links.json に st: candidate として反映する。人間確認済み・修正が必要・関連性が低い・未確認（人が足した）の対応は変えない",
  "roles": "P 主概念（primary）／R 関連（related）／Q 前提（prerequisite）／X 発展（extension）。書いていない既存の主・関連概念は削除候補（drop）。hold は保留（対応を変えない）",
+ "priority": {"name": "優先確認：銀河と宇宙・海洋で主概念の変更を提案した問題", "why": "AI の主概念分類の精度と、習得度の集計先が変わる影響を評価するサンプル", "ids": ["AST-GAL-017", "AST-GAL-018", "AST-GAL-020", "AST-GAL-021", "AST-GAL-022", "AST-GAL-024", "AST-GAL-025", "AST-GAL-027", "AST-GAL-029", "AST-GAL-030", "AST-GAL-031", "AST-GAL-032", "AST-GAL-034", "AST-GAL-039", "AST-GAL-040", "AST-GAL-041", "AST-GAL-042", "AST-GAL-043", "AST-GAL-049", "AST-GAL-051", "AST-GAL-052", "AST-GAL-053", "AST-GAL-054", "AST-GAL-055", "AST-GAL-057", "AST-GAL-060", "AST-GAL-061", "AST-GAL-062", "AST-GAL-063", "AST-GAL-064", "AST-GAL-067", "ATM-OCN-016", "ATM-OCN-018", "ATM-OCN-020", "ATM-OCN-028", "ATM-OCN-032", "ATM-OCN-034", "ATM-OCN-035", "ATM-OCN-036", "ATM-OCN-037", "ATM-OCN-038", "ATM-OCN-039", "ATM-OCN-040", "ATM-OCN-043", "ATM-OCN-048", "ATM-OCN-068"]},
  "concepts": {
   "AST-GAL-017": {"P": "stellar-properties", "R": ["galaxy"], "why": "見かけの等級と距離の関係（距離指数）で星の数と減光を求める。宇宙の膨張は使わない"},
   "AST-GAL-018": {"P": "stellar-evolution", "R": ["galaxy"], "why": "主系列星の寿命と腕を出るまでの時間を比べる。宇宙の膨張は使わない"},

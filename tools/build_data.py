@@ -83,11 +83,16 @@ def plain(tex):
     return re.sub(r'[{}\\&]', ' ', t)
 
 
+BUILD_REV = 'build-0.4.3'   # v0.4.3：問題の概念（c）を確定した概念に、AI の提案を cc に分けた
+
+
 def data_version(content, problem_dirs):
     h = hashlib.sha256()
+    h.update(BUILD_REV.encode())   # data/ の作り方を変えたら上げる（同じ content/ でも data/ が変わるので、端末のキャッシュを捨てさせる）
     files = [content / n for n in ('taxonomy.json', 'concepts.json', 'laws.json', 'misconceptions.json', 'tags.json', 'choices.json', 'labs.json', 'calcs.json', 'abilities.json', 'problem_links.json', 'audit.json')]
     files += sorted((content / 'geo').rglob('*.json'))
     files += sorted((content / 'collections').glob('*.json')) if (content / 'collections').exists() else []
+    files += sorted((content / 'link_review').glob('*.json')) if (content / 'link_review').exists() else []
     for d in problem_dirs:
         files += sorted(p for p in d.iterdir() if p.is_file() and not p.name.endswith('.fig.json'))
     for p in files:
@@ -140,14 +145,42 @@ def build(content=CONTENT, out=ROOT / 'data'):
     ok_st = lambda x: x.get('st') not in ('needs-fix', 'weak') and not x.get('drop')   # noqa: E731  修正が必要・関連性が低い・AI の削除候補は使わない
 
     def concepts_of(p):
-        """問題の概念（先頭が主概念、続いて関連）。problem_links.json を正とし、なければ problem.json。
-        前提（prerequisite）・発展（extension）・本文に出てくるだけ（mention）は入れない（習得度・知識の地図の「この問題で扱う概念」）"""
+        """確定した問題の概念（習得度・知識の地図の「この問題で扱う概念」・今日の演習・類題に使う）。先頭が主概念。
+        主概念は、人間確認済み（human）の主概念があればそれ、なければ従来の主概念（problem.json の先頭）。
+        AI 確認候補（candidate）は人が確かめるまで入れない（未確認の変更で習得度の集計先を変えない）。
+        関連は、従来の概念（problem.json）と人が確かめて足した関連。AI の削除候補・人が「修正が必要」「関連性が低い」としたものは除く
+        （ただし主概念は、人が確かめるまで従来のまま）"""
+        legacy = p['concepts']
         lk = links.get(p['id'])
         if not lk:
-            return p['concepts']
+            return legacy
+        by_id = {}
+        for x in lk['concepts']:
+            by_id.setdefault(x['id'], []).append(x)
+        human_main = [x['id'] for x in lk['concepts'] if x['role'] == 'main' and x['st'] == 'human']
+        main = human_main[0] if human_main else (legacy[0] if legacy else None)
+        if main is None:
+            return []
+        rejected = lambda cid: any(x['st'] in ('needs-fix', 'weak') for x in by_id.get(cid, []))  # noqa: E731
+        dropped = lambda cid: any(x.get('drop') for x in by_id.get(cid, []))  # noqa: E731
+        subs = [c for c in legacy if c != main and not rejected(c) and not dropped(c)]
+        subs += [x['id'] for x in lk['concepts'] if x['role'] == 'sub' and x['st'] == 'human' and x['id'] not in subs and x['id'] != main]
+        if human_main and legacy and legacy[0] != main and not rejected(legacy[0]) and legacy[0] not in subs and not dropped(legacy[0]):
+            subs.append(legacy[0])   # 人が主概念を変えたとき、従来の主概念は関連に（人が外したときは除く）
+        return [main] + subs
+
+    def proposal_of(p):
+        """AI 確認候補をふくむ提案の概念（主概念 → 関連）。確定した概念と違うときだけ data/ の cc に入れる（検索・知識の地図の「未確認」表示・確認画面）"""
+        lk = links.get(p['id'])
+        if not lk:
+            return []
         cs = [x['id'] for x in lk['concepts'] if ok_st(x) and x['role'] == 'main'][:1]
         cs += [x['id'] for x in lk['concepts'] if ok_st(x) and x['role'] == 'sub' and x['id'] not in cs]
-        return cs or p['concepts']
+        return cs
+    review_meta = {}
+    for f in sorted((content / 'link_review').glob('ai-*.json')) if (content / 'link_review').exists() else []:
+        for pid in read(f).get('priority', {}).get('ids', []):
+            review_meta[pid] = 1   # 人が最初に確かめる問題（確認画面の「優先確認」）
     mc_problems = {}
     for d, p in probs:
         if p['quality']['status'] != 'published':
@@ -167,6 +200,9 @@ def build(content=CONTENT, out=ROOT / 'data'):
         cs = concepts_of(p)
         if cs:
             e['c'] = cs
+        cc = proposal_of(p)
+        if cc and cc != cs:
+            e['cc'] = cc   # AI 確認候補による提案（未確認。習得度には使わない）
         if p['misconceptions']:
             e['m'] = p['misconceptions']
         if p['laws']:
@@ -232,7 +268,7 @@ def build(content=CONTENT, out=ROOT / 'data'):
             if drop:
                 b['lkd'] = drop
             if lk.get('ai'):
-                b['rv'] = lk['ai']
+                b['rv'] = {**lk['ai'], **({'pri': 1} if review_meta.get(p['id']) else {})}
         if audit['problems'].get(p['id']):
             b['au'] = audit['problems'][p['id']]   # 品質監査の指摘（確認画面だけが使う。人が確かめるべき候補）
         wrong = {pt['id']: pt['wrong'] for pt in p['answer']['parts'] if pt.get('wrong')}
@@ -246,7 +282,7 @@ def build(content=CONTENT, out=ROOT / 'data'):
             b['laws'] = p['laws']
         index.append(e)
         bodies.setdefault(p['unit'], {'_meta': {'dataVersion': version}})[p['id']] = b
-        words = [p.get('topic', ''), field_name[p['field']]] + tg + [concept_name.get(c, '') for c in concepts_of(p)] \
+        words = [p.get('topic', ''), field_name[p['field']]] + tg + [concept_name.get(c, '') for c in dict.fromkeys(concepts_of(p) + proposal_of(p))] \
             + [law_name.get(x, '') for x in p['laws']]
         text = ' '.join(blocks_html_text(p['statement']['blocks']))
         search.append([p['id'], TG.norm(plain(' '.join(words)) + ' ' + plain(text))])

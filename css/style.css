@@ -1,5 +1,5 @@
 :root {
-  --gaia-version: '0.4.2';
+  --gaia-version: '0.4.3';
   --paper: #f6f4ee;
   --card: #ffffff;
   --ink: #1c1d21;
@@ -1159,3 +1159,7 @@ a.btn.block { display: flex; }
 .rv-ai { border-left: 3px solid var(--accent); padding: 4px 10px; margin: 6px 0; font-size: 13.5px; }
 .rv-ai p { margin: 2px 0; }
 .rv-drop b { text-decoration: line-through; text-decoration-color: var(--ink-3); }
+.cand-box { border: 1px dashed var(--accent); border-radius: 12px; padding: 8px 12px; margin: 12px 0; }
+.cand-box summary { cursor: pointer; font-weight: 600; }
+.rv-dest { font-size: 13.5px; margin: 6px 0; }
+.rv-check { margin: 4px 0 0; padding-left: 1.2em; font-size: 13px; color: var(--ink-2); }

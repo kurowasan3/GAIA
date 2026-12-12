@@ -518,6 +518,12 @@ try {
     ok(await aic.locator('.rv-ai').count() === 1 && (await aic.locator('.rv-ai').innerText()).includes('人間確認済みではありません'), 'AI の確認候補に理由と「人間確認済みではない」が出る');
     ok(await aic.locator('.rv-drop').count() >= 1 && (await aic.locator('.rv-st.st-candidate').count()) >= 2, 'AI の削除候補と AI確認候補の状態が出る');
     ok((await aic.locator('.rv-item').first().innerText()).includes('恒星の明るさ'), 'AI が提案した主概念が先頭に出る');
+    ok((await aic.locator('.rv-dest').innerText()).includes('宇宙の膨張と誕生'), '習得度の集計先は確定（従来）の主概念で、AI の提案は確かめるまで移らないと表示する');
+    await page.goto(U + '#review=' + encodeURIComponent('s=pri')); await page.waitForTimeout(3500);
+    ok((await page.locator('.review-page').innerText()).includes('46問') && await page.locator('.rv-card .rv-check').count() >= 1, '優先確認（銀河と宇宙・海洋）で 46問が並び、確認の観点が出る');
+    // 知識の地図：AI の提案は「未確認」として見せ、習熟の問題数には入れない
+    await page.goto(U + '#concept=galaxy'); await page.waitForTimeout(2000);
+    ok(await page.locator('.cand-box').count() === 1 && (await page.locator('.cand-box summary').innerText()).includes('未確認'), '概念のページに AI が主概念として提案している問題を「未確認」として出す');
     // 有効数字の曖昧な入力
     await page.goto(U + '#calc=omori'); await page.waitForTimeout(1200);
     await page.fill('#ci-T', '20'); await page.waitForTimeout(400);
@@ -565,7 +571,7 @@ try {
     await page.goto(U + '#lab=identify'); await page.waitForTimeout(1500);
     const v = JSON.parse(fs.readFileSync(path.join(root, 'data/index.json'), 'utf8')).dataVersion;
     const keys = await page.evaluate(async () => caches.keys());
-    ok(keys.includes('gaia-data-' + v) && keys.includes('gaia-v0.4.2'), `コード用とデータ用のキャッシュ ${keys}`);
+    ok(keys.includes('gaia-data-' + v) && keys.includes('gaia-v0.4.3'), `コード用とデータ用のキャッシュ ${keys}`);
     ok(keys.includes('lemma-v0.9.0') && keys.includes('celestia-v0.5.0'), '同じドメインの他のアプリのキャッシュを消さない');
     await page.context().setOffline(true);
     await page.goto(U + '#today'); await page.waitForTimeout(1200);

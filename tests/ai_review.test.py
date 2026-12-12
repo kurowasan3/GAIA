@@ -56,8 +56,12 @@ ok(all(any(x['id'] == probs[p]['concepts'][0] for x in L[p]['concepts']) for p i
 
 # 学習者向けのデータでは削除候補を使わない
 idx = {e['id']: e for e in json.loads((ROOT / 'data/index.json').read_text(encoding='utf-8'))['problems']}
-ok(all(cid not in idx[p].get('c', []) for p, cid in drops), '削除候補の概念は data/index.json の問題の概念に入らない')
-ok(all(idx[p]['c'][0] == d['P'] for p, d in REV['concepts'].items() if not d.get('hold')), 'data/ の主概念（習得度・知識の地図で使う）は AI確認候補の主概念')
+ok(all(cid not in idx[p].get('c', [])[1:] for p, cid in drops), '削除候補の概念は data/ の問題の関連概念に入らない')
+ok(all(idx[p]['c'][0] == (probs[p]['concepts'] or [None])[0] for p in probs if not any(x['st'] == 'human' for x in L[p]['concepts'])),
+   'data/ の主概念（習得度の集計先）は、人が確かめるまで従来の主概念のまま（AI確認候補を使わない）')
+ok(all(idx[p].get('cc', idx[p]['c'])[0] == d['P'] for p, d in REV['concepts'].items() if not d.get('hold')), 'AI の提案は data/ の cc（未確認の提案）に入る')
+pri = REV.get('priority', {}).get('ids', [])
+ok(len(pri) == 46 and all(L[p]['ai']['concepts']['action'] == 'change' and p[:7] in ('AST-GAL', 'ATM-OCN') for p in pri), '優先確認は銀河と宇宙・海洋で主概念の変更を提案した 46問')
 ab_drop = [(p, x['id']) for p, e in L.items() for x in e['abilities'] if x.get('drop')]
 ok(ab_drop and all(a not in idx[p].get('ab', []) for p, a in ab_drop), '削除候補の能力は data/ の能力に入らない')
 nochg = [p for p in probs if p not in REV['concepts'] and not any(x.get('by') == 'ai-review' for x in L[p]['concepts'])]
@@ -78,6 +82,23 @@ log = {'skipped': [], 'pid': None, 'base': {p: (v['concepts'] or [None])[0] for 
 AI.apply(links, REV, log)
 ok(links[pid]['concepts'] == before and (pid, 'concepts') in log['skipped'], '人間確認済みの概念のある問題は、AI が書きかえない')
 ok(links['AST-STR-019']['abilities'] == ab_before and ('AST-STR-019', 'abilities') in log['skipped'], '人が「関連性が低い」とした能力のある問題は、AI が書きかえない')
+
+# 人が AI の主概念を確かめると、その問題の習得度の集計先が変わる（build_data.concepts_of）
+import tempfile, shutil  # noqa: E401,E402
+import apply_review as AR  # noqa: E402
+import build_data as BD  # noqa: E402
+with tempfile.TemporaryDirectory() as tmp:
+    c2 = Path(tmp) / 'content'
+    shutil.copytree(ROOT / 'content', c2)
+    lj = json.loads((c2 / 'problem_links.json').read_text(encoding='utf-8'))
+    AR.apply(lj, {'edits': {'AST-GAL-017': {'concepts': {'stellar-properties': {'role': 'main', 'st': 'human'}, 'cosmology': {'st': 'weak'}, 'adiabatic': {'st': 'weak'}}},
+                            'AST-GAL-018': {'concepts': {'stellar-evolution': {'role': 'main', 'st': 'human'}, 'cosmology': {'st': 'human'}}}}})
+    (c2 / 'problem_links.json').write_text(json.dumps(lj, ensure_ascii=False), encoding='utf-8')
+    BD.build(c2, Path(tmp) / 'data')
+    ix = {e['id']: e for e in json.loads((Path(tmp) / 'data/index.json').read_text(encoding='utf-8'))['problems']}
+    ok(ix['AST-GAL-017']['c'][0] == 'stellar-properties' and 'cosmology' not in ix['AST-GAL-017']['c'], '人が主概念を確かめ、旧主概念を「関連性が低い」にすると、集計先は新しい主概念だけ')
+    ok(ix['AST-GAL-018']['c'][:2] == ['stellar-evolution', 'cosmology'], '人が旧主概念を残すと、旧主概念は関連として残る')
+    ok(ix['AST-GAL-022']['c'][0] == 'cosmology', '人が確かめていない問題の集計先は変わらない')
 
 # 何度反映しても同じ
 links2 = copy.deepcopy(L)

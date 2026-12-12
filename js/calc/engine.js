@@ -2,7 +2,7 @@
 //   MODELS[id](入力) → { out: { キー: 数値 }, steps: [TeX], notes: [文] }
 //   入力・出力の名前・単位・範囲は content/calcs.json にあり、画面（js/calc/view.js）がそれを使う。
 //   計算が正しいことは tests/calc.test.mjs で、教科書の値・別の式からの値と照らして確かめる。
-export const FILE_VERSION = '0.4.2';
+export const FILE_VERSION = '0.4.3';
 
 export const CONST = {
   sigma: 5.67e-8,        // シュテファン・ボルツマン定数 [W/(m²·K⁴)]

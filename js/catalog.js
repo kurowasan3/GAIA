@@ -2,7 +2,7 @@
 //   一覧 data/index.json、本文 data/f-<単元ID>.json、概念・法則・誤概念 data/knowledge.json、探究 data/lab.json
 import { retrievability, dueAt, TARGET_R } from './scheduler.js';
 
-export const FILE_VERSION = '0.4.2';
+export const FILE_VERSION = '0.4.3';
 
 // 難易度（data/index.json の levels で上書きされる）
 export let LEVELS = { 0: '基礎', 1: '標準', 2: '入試基礎', 3: '国公立2次', 4: '難関', 5: '最難関' };
@@ -280,10 +280,10 @@ const cmpKey = (a, b) => { for (let i = 0; i < a.length; i++) if (a[i] !== b[i])
 
 // ---------- 概念（Lemma の「解法カード」にあたるもの）：data/knowledge.json の concepts と問題の結びつき ----------
 //   問題の concepts の先頭が主な概念、残りが補助。必須の前提（pre）は concepts.json の requires。
-//   戻り値：{ list: [{ id, name, field, pre, laws, ids, main }], byId, byProblem: 問題ID → [{ id, main }], groups: [{ id, name }] }
+//   戻り値：{ list: [{ id, name, field, pre, laws, ids, main, cand（AI 確認候補で主概念に提案された問題・未確認） }], byId, byProblem: 問題ID → [{ id, main }], groups: [{ id, name }] }
 export function conceptIndex(K) {
   const byProblem = new Map();
-  const list = K.concepts.map(c => ({ id: c.id, name: c.name, field: c.field, pre: (c.requires || []).slice(), rec: [], rel: [], alt: [], laws: c.laws || [], ids: [], main: [] }));
+  const list = K.concepts.map(c => ({ id: c.id, name: c.name, field: c.field, pre: (c.requires || []).slice(), rec: [], rel: [], alt: [], laws: c.laws || [], ids: [], main: [], cand: [] }));
   const byId = new Map(list.map(c => [c.id, c]));
   for (const e of ENTRIES) {
     (e.c || []).forEach((cid, i) => {
@@ -292,6 +292,11 @@ export function conceptIndex(K) {
       if (!byProblem.has(e.id)) byProblem.set(e.id, []);
       byProblem.get(e.id).push({ id: cid, main: i === 0 });
     });
+  }
+  // AI 確認候補（未確認）が主概念として提案している問題。習得度・ids には入れず、知識の地図で「未確認」として見せるだけ
+  for (const e of ENTRIES) {
+    const p = (e.cc || [])[0];
+    if (p && p !== (e.c || [])[0] && byId.has(p)) byId.get(p).cand.push(e.id);
   }
   for (const c of list) c.pre = c.pre.filter(x => byId.has(x));
   const fieldName = {}; for (const f of FIELDS) fieldName[f.fieldKey] = f.subject;

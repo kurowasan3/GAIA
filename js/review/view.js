@@ -3,7 +3,7 @@
 //   主概念を変えたり、足したりする。結果はこの端末の gaia.review.v1 にだけ保存し（学習記録とは別。同期しない）、
 //   「確認結果を書き出す」で JSON にして、python3 tools/apply_review.py <ファイル> で content/problem_links.json に反映する。
 //   品質監査（tools/audit_problems.py）の指摘も問題ごとに見せる。指摘は人が確かめるべき候補で、対応の状態はここでは変えない。
-export const FILE_VERSION = '0.4.2';
+export const FILE_VERSION = '0.4.3';
 
 const KEY = 'gaia.review.v1';
 export const ST_NAME = { unreviewed: '未確認', auto: '自動推定', candidate: 'AI確認候補', human: '人間確認済み', 'needs-fix': '修正が必要', weak: '関連性が低い' };
@@ -43,6 +43,7 @@ export async function renderReview(view, ctx, arg) {
     if (st === 'audit') return (b.au || []).some(([k]) => (AC[k] || {}).level === 'check');
     if (st === 'audit-all') return !!(b.au || []).length;
     if (st === 'ai') return !!b.rv;
+    if (st === 'pri') return !!(b.rv && b.rv.pri);
     if (st === 'ai-change') return !!(b.rv && b.rv.concepts && b.rv.concepts.action === 'change');
     const lk = b.lk;
     if (!lk) return st === 'auto';
@@ -66,7 +67,7 @@ export async function renderReview(view, ctx, arg) {
       <div class="btn-row"><button class="btn" id="rvexp" ${nEdits ? '' : 'disabled'}>確認結果を書き出す</button><button class="btn ghost" id="rvclr" ${nEdits ? '' : 'disabled'}>この端末の確認結果を消す</button></div></div>
     <div class="rv-filter">
       <select id="rvu" aria-label="単元"><option value="">すべての単元</option>${ctx.FIELDS.map(f => `<option value="${e(f.key)}" ${f.key === unit ? 'selected' : ''}>${e(f.name)}</option>`).join('')}</select>
-      <select id="rvs" aria-label="状態"><option value="all" ${stf === 'all' ? 'selected' : ''}>すべての状態</option>${Object.entries(ST_NAME).map(([k, v]) => `<option value="${k}" ${k === stf ? 'selected' : ''}>${v}を含む</option>`).join('')}<option value="ai" ${stf === 'ai' ? 'selected' : ''}>AIの確認候補あり</option><option value="ai-change" ${stf === 'ai-change' ? 'selected' : ''}>AIが主概念の変更を提案</option><option value="audit" ${stf === 'audit' ? 'selected' : ''}>監査の指摘あり</option><option value="audit-all" ${stf === 'audit-all' ? 'selected' : ''}>監査の指摘あり（参考を含む）</option></select>
+      <select id="rvs" aria-label="状態"><option value="all" ${stf === 'all' ? 'selected' : ''}>すべての状態</option>${Object.entries(ST_NAME).map(([k, v]) => `<option value="${k}" ${k === stf ? 'selected' : ''}>${v}を含む</option>`).join('')}<option value="pri" ${stf === 'pri' ? 'selected' : ''}>優先確認（銀河と宇宙・海洋）</option><option value="ai" ${stf === 'ai' ? 'selected' : ''}>AIの確認候補あり</option><option value="ai-change" ${stf === 'ai-change' ? 'selected' : ''}>AIが主概念の変更を提案</option><option value="audit" ${stf === 'audit' ? 'selected' : ''}>監査の指摘あり</option><option value="audit-all" ${stf === 'audit-all' ? 'selected' : ''}>監査の指摘あり（参考を含む）</option></select>
       <input id="rvid" placeholder="問題ID" value="${e(idq)}" aria-label="問題IDで探す">
     </div>
     <p class="muted small">${ids.length}問（${page * PER + 1}〜${Math.min(ids.length, page * PER + PER)}）</p>
@@ -91,7 +92,12 @@ export async function renderReview(view, ctx, arg) {
     const dropName = (list, id) => list === 'concepts' ? cName(id) : list === 'misconceptions' ? ((G.misconception.get(id) || {}).wrong || id) : ((ctx.abilities.find(a => a.id === id) || {}).name || id);
     const dropRows = drops.map(([list, id]) => `<div class="rv-item rv-drop"><b>${e(dropName(list, id))}</b><span class="muted small">${e(LISTS[list])}</span>${chipBtns(pid, list, id, stOf(pid, list, id, 'candidate'), '', 'AIの削除候補')}</div>`).join('');
     const rv = b.rv;
-    const aiNote = rv ? `<div class="rv-ai"><b>AIの確認候補</b>（${e(rv.rev || '')}、人間確認済みではありません）${rv.concepts ? `<p class="small">${e(ACTION_NAME[rv.concepts.action] || '')}：${e(rv.concepts.why)}</p>` : ''}${rv.abilities ? `<p class="small">能力：${e(rv.abilities)}</p>` : ''}${rv.misconceptions ? `<p class="small">誤概念：${e(rv.misconceptions)}</p>` : ''}</div>` : '';
+    const cNow = (x && x.c) || [], cProp = (x && x.cc) || [];
+    const nTry = ctx.attemptsOf ? ctx.attemptsOf(pid) : 0;
+    const dest = cProp.length && cProp[0] !== cNow[0]
+      ? `<p class="rv-dest">習得度の集計先：いまは <b>${e(cName(cNow[0]))}</b>（確定・従来）。AI の提案 <b>${e(cName(cProp[0]))}</b> を「主概念にする」で確かめると、この問題はその概念の習得度に数えられます${nTry ? `（この端末の記録 ${nTry}回分が移ります）` : ''}。</p>` : '';
+    const checklist = rv && rv.pri ? `<ol class="rv-check"><li>解くために本当に必要な知識が主概念か</li><li>主概念と関連の区別は適切か</li><li>主概念を1つに絞ってよいか（決めにくければ「弱い」「修正」にせず残す）</li><li>記録を移したとき習得度の変化は自然か</li></ol>` : '';
+    const aiNote = rv ? `<div class="rv-ai"><b>AIの確認候補</b>（${e(rv.rev || '')}、人間確認済みではありません）${rv.pri ? '<span class="rv-st st-candidate">優先確認</span>' : ''}${dest}${checklist}${rv.concepts ? `<p class="small">${e(ACTION_NAME[rv.concepts.action] || '')}：${e(rv.concepts.why)}</p>` : ''}${rv.abilities ? `<p class="small">能力：${e(rv.abilities)}</p>` : ''}${rv.misconceptions ? `<p class="small">誤概念：${e(rv.misconceptions)}</p>` : ''}</div>` : '';
     const dmRows = (b.dm || []).map(([opt, mc, cert, st]) => `<div class="rv-item"><b>「${e(opt)}」</b><span class="muted small">→ ${e((G.misconception.get(mc) || {}).wrong || mc)}（${cert === 'likely' ? 'その誤解を表す' : 'その誤解でも選びうる'}）</span>${chipBtns(pid, 'distractors', `${opt}|${mc}`, stOf(pid, 'distractors', `${opt}|${mc}`, st))}</div>`).join('');
     const addSel = (list, opts) => `<select class="rv-add" data-pid="${e(pid)}" data-list="${list}" aria-label="${LISTS[list]}を足す"><option value="">＋ ${LISTS[list]}を足す</option>${opts.map(([v, l]) => `<option value="${e(v)}">${e(l)}</option>`).join('')}</select>`;
     return `<article class="rv-card panel" id="rv-${e(pid)}">
