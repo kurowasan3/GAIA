@@ -137,7 +137,17 @@ def build(content=CONTENT, out=ROOT / 'data'):
     choices = read(content / 'choices.json')['choices'] if (content / 'choices.json').exists() else {}
     links = K.get('links') or {}
     audit = read(content / 'audit.json') if (content / 'audit.json').exists() else {'checks': {}, 'problems': {}}   # tools/audit_problems.py の点検結果
-    ok_st = lambda x: x.get('st') not in ('needs-fix', 'weak')   # noqa: E731  修正が必要・関連性が低いと判断されたものは使わない
+    ok_st = lambda x: x.get('st') not in ('needs-fix', 'weak') and not x.get('drop')   # noqa: E731  修正が必要・関連性が低い・AI の削除候補は使わない
+
+    def concepts_of(p):
+        """問題の概念（先頭が主概念、続いて関連）。problem_links.json を正とし、なければ problem.json。
+        前提（prerequisite）・発展（extension）・本文に出てくるだけ（mention）は入れない（習得度・知識の地図の「この問題で扱う概念」）"""
+        lk = links.get(p['id'])
+        if not lk:
+            return p['concepts']
+        cs = [x['id'] for x in lk['concepts'] if ok_st(x) and x['role'] == 'main'][:1]
+        cs += [x['id'] for x in lk['concepts'] if ok_st(x) and x['role'] == 'sub' and x['id'] not in cs]
+        return cs or p['concepts']
     mc_problems = {}
     for d, p in probs:
         if p['quality']['status'] != 'published':
@@ -154,8 +164,9 @@ def build(content=CONTENT, out=ROOT / 'data'):
         tg = list(dict.fromkeys(TG.to_canonical(t, cmap) for t in p.get('tags', [])))
         if tg:
             e['tg'] = tg
-        if p['concepts']:
-            e['c'] = p['concepts']
+        cs = concepts_of(p)
+        if cs:
+            e['c'] = cs
         if p['misconceptions']:
             e['m'] = p['misconceptions']
         if p['laws']:
@@ -216,6 +227,12 @@ def build(content=CONTENT, out=ROOT / 'data'):
             dm = [[x['option'], x['mc'], x['certainty'], x['st']] for x in lk['distractors'] if ok_st(x)]
             if dm:
                 b['dm'] = dm
+            # 確認画面だけが使うもの：AI の削除候補（学習者向けの lk には入れない）と AI の判断の記録
+            drop = [[n, x['id']] for n in ('concepts', 'misconceptions', 'abilities') for x in lk[n] if x.get('drop')]
+            if drop:
+                b['lkd'] = drop
+            if lk.get('ai'):
+                b['rv'] = lk['ai']
         if audit['problems'].get(p['id']):
             b['au'] = audit['problems'][p['id']]   # 品質監査の指摘（確認画面だけが使う。人が確かめるべき候補）
         wrong = {pt['id']: pt['wrong'] for pt in p['answer']['parts'] if pt.get('wrong')}
@@ -229,7 +246,7 @@ def build(content=CONTENT, out=ROOT / 'data'):
             b['laws'] = p['laws']
         index.append(e)
         bodies.setdefault(p['unit'], {'_meta': {'dataVersion': version}})[p['id']] = b
-        words = [p.get('topic', ''), field_name[p['field']]] + tg + [concept_name.get(c, '') for c in p['concepts']] \
+        words = [p.get('topic', ''), field_name[p['field']]] + tg + [concept_name.get(c, '') for c in concepts_of(p)] \
             + [law_name.get(x, '') for x in p['laws']]
         text = ' '.join(blocks_html_text(p['statement']['blocks']))
         search.append([p['id'], TG.norm(plain(' '.join(words)) + ' ' + plain(text))])

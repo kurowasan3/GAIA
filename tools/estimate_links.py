@@ -14,6 +14,10 @@
   human       人間確認済み
   needs-fix   修正が必要（人が確かめて、誤りと判断した）
   weak        関連性が低い（人が確かめて、つながりが弱いと判断した）
+  candidate   AI 確認候補（AI が問題・解答・解説を読んで提案した。人は確かめていない。tools/ai_link_review.py が書く）
+              drop: true がついたものは AI の削除候補（人が判断するまで学習者向けのデータでは使わない）
+概念の役割（role）：main 主概念（primary）・sub 関連（related）・mention 本文に出てくるだけ・
+  prerequisite 前提（解答に必要な前提の概念）・extension 発展。推定が作るのは main・sub・mention だけ。
 自動推定（auto）の項目だけを作り直す。auto 以外（人が確かめたもの・人が足したもの）は消さずに残し、
 同じ相手の auto の項目は作らない。選択肢と誤概念の対応（distractors）は推定では作らないので、そのまま残す。
 """
@@ -26,7 +30,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from content_lib import CONTENT, load_geo, load_knowledge, load_problems, read  # noqa: E402
 
 OUT = CONTENT / 'problem_links.json'
-STATES = ('unreviewed', 'auto', 'human', 'needs-fix', 'weak')
+STATES = ('unreviewed', 'auto', 'human', 'needs-fix', 'weak', 'candidate')
 LISTS = ('concepts', 'laws', 'terms', 'misconceptions', 'abilities', 'labs', 'calcs')
 
 
@@ -144,22 +148,25 @@ def merge(old, new):
         keep = [x for x in (old or {}).get(k, []) if x.get('st') != 'auto']
         kept_ids = {x['id'] for x in keep}
         auto = [dict(x) for x in new[k] if x['id'] not in kept_ids]
-        if k == 'concepts' and any(x['role'] == 'main' and x['st'] not in ('needs-fix', 'weak') for x in keep):
+        if k == 'concepts' and any(x['role'] == 'main' and x['st'] not in ('needs-fix', 'weak') and not x.get('drop') for x in keep):
             for x in auto:   # 人が主概念を決めたときは、推定の主概念は副概念にする
                 if x['role'] == 'main':
                     x['role'] = 'sub'
         res[k] = keep + auto
     res['distractors'] = (old or {}).get('distractors', [])
+    if (old or {}).get('ai'):
+        res['ai'] = old['ai']   # AI の確認候補の記録（tools/ai_link_review.py）は残す
     # 選択肢から結びついた誤概念も、問題の誤概念に入れる（自動推定）
     have = {x['id'] for x in res['misconceptions']}
     for d in res['distractors']:
-        if d['mc'] not in have and d.get('st') not in ('needs-fix', 'weak'):
+        if d['mc'] not in have and d.get('st') not in ('needs-fix', 'weak') and not d.get('drop'):
             res['misconceptions'].append({'id': d['mc'], 'st': 'auto', 'by': 'distractor'})
             have.add(d['mc'])
     return res
 
 
-def build():
+def build(old=None):
+    """old：今の対応（省略すると content/problem_links.json を読む）"""
     K = load_knowledge()
     G = load_geo()
     probs = load_problems()
@@ -167,13 +174,15 @@ def build():
     calc_by_id = {x['id']: x for x in K['calcs']}
     concept_by_id = {c['id']: c for c in K['concepts']}
     term_names = {t['id']: [n for n in [t['name']] + t.get('aka', []) if len(n) >= 2] for t in G['terms']['terms']}
-    old = read(OUT)['problems'] if OUT.exists() else {}
+    if old is None:
+        old = read(OUT)['problems'] if OUT.exists() else {}
     out = {}
     for _, p in probs:
         out[p['id']] = merge(old.get(p['id']), estimate(p, K, G, lab_ids, calc_by_id, concept_by_id, term_names))
     return {'schema': 'gaia.problem-links/1',
-            'note': '問題と知識の対応。st：unreviewed 未確認／auto 自動推定／human 人間確認済み／needs-fix 修正が必要／weak 関連性が低い。'
-                    'auto は tools/estimate_links.py が作り直す。人が確かめた結果は tools/apply_review.py で反映する',
+            'note': '問題と知識の対応。st：unreviewed 未確認／auto 自動推定／human 人間確認済み／needs-fix 修正が必要／weak 関連性が低い／candidate AI 確認候補（drop は AI の削除候補）。'
+                    'role：main 主概念／sub 関連／mention 本文に出てくるだけ／prerequisite 前提／extension 発展。'
+                    'auto は tools/estimate_links.py が作り直す。AI の確認候補は tools/ai_link_review.py、人が確かめた結果は tools/apply_review.py で反映する',
             'problems': out}
 
 

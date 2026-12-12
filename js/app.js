@@ -24,7 +24,7 @@ import * as M_ATLAS from './knowledge/atlas.js';
 import { buildGraph, searchAll } from './knowledge/graph.js';
 import { renderAtlas, linksHTML, miscHTML, searchHitsHTML } from './knowledge/atlas.js';
 
-const VERSION = '0.4.1';
+const VERSION = '0.4.2';
 const KEY = M_STORE.KEY;   // gaia.v1（同じドメインの Lemma（lemma.v2）・ぶつりば・CELESTIA と混ざらない名前）
 let sync = null, syncApplying = false, syncStatus = null;   // アカウントと同期（initSync で用意）
 const $ = (sel, el = document) => el.querySelector(sel);
@@ -460,9 +460,10 @@ function guideHTML(e, sg, picked) {
   const lk = b.lk || null;
   const ctx = atlasCtx();
   const main = mainConceptOf(e);
-  const cons = lk ? lk.c.filter(x => x[1] !== 'mention').map(x => x[0]) : (e.c || []);
+  const cons = lk ? lk.c.filter(x => x[1] === 'main' || x[1] === 'sub').map(x => x[0]) : (e.c || []);
+  const linkPre = lk ? lk.c.filter(x => x[1] === 'prerequisite').map(x => x[0]) : [];   // 問題ごとの前提の概念（対応表の prerequisite）
   const autoNote = lk && ![...lk.c, ...lk.m].some(x => x[x.length - 1] === 'human')
-    ? '<p class="muted small guide-note">この問題と概念・誤概念の対応は自動で推定したもので、まだ人が確かめていません。</p>' : '';
+    ? '<p class="muted small guide-note">この問題と概念・誤概念の対応は自動で推定したもの（または AI が確認候補として提案したもの）で、まだ人が確かめていません。</p>' : '';
   const card = (href, kind, title, cls = '') => `<a class="link-card ${cls}" href="${esc(href)}"><span class="lc-kind">${esc(kind)}</span><b>${esc(title)}</b></a>`;
   const labs = uniq([...(lk ? lk.z.map(x => x[0]) : []), ...(main ? G.labsOf.get(main) || [] : [])]).map(x => G.lab.get(x)).filter(Boolean);
   const calcs = uniq([...(lk ? lk.x.map(x => x[0]) : []), ...(main ? G.calcsOf.get(main) || [] : [])]).map(x => G.calc.get(x)).filter(Boolean);
@@ -482,7 +483,7 @@ function guideHTML(e, sg, picked) {
   const likely = picked.some(x => x.certainty === 'likely');
   const others = uniq([...(lk ? lk.m.map(x => x[0]) : e.m || []), ...(main ? G.miscOf.get(main) || [] : [])])
     .filter(id => !pickIds.includes(id)).map(id => G.misconception.get(id)).filter(Boolean).slice(0, pickIds.length ? 1 : 2);
-  const pre = main && G.concepts.has(main) ? (G.concepts.get(main).requires || []).filter(c => G.concepts.has(c) && ctx.status(c) !== 'mastered').slice(0, 2) : [];
+  const pre = uniq([...linkPre, ...(main && G.concepts.has(main) ? G.concepts.get(main).requires || [] : [])]).filter(c => G.concepts.has(c) && c !== main && ctx.status(c) !== 'mastered').slice(0, 2);
   const rem = remedyProblem(e, [...pickIds, ...others.map(m => m.id)], main);
   return `<div class="guide g-ng fade-in"><div class="label">見直すとよいこと</div>
     <p class="small muted" style="margin:0 0 6px">まず上の解説で、自分の考えがどこで分かれたかを確かめてください。</p>

@@ -13,8 +13,8 @@
   fig-label-weak  本文の記号（A, B, P など）が図の文字に見つからない（図に描かない記号も多いので info）
   fig-dark    文字色が currentColor の図で、背景と見分けにくい色を直接指定している（ダークモードで読めなくなる）
   ans-num     解答の数値が解説にも本文にも出てこない（±2% で比べる。表記の違いでも出るので info）
-  concept-main  主概念の語が本文・解答に1度も出ず、同じ分野の別の概念の語が多く出る
-  mc-concept  結びつけた誤概念の概念が、問題の概念に1つも入っていない
+  concept-main  主概念の語が本文・解答に1度も出ず、同じ分野の別の概念の語が多く出る（自動推定の主概念だけ。AI 確認候補・人間確認済みは対象外）
+  mc-concept  結びつけた誤概念の概念が、問題の概念（前提・発展・言及もふくむ）に1つも入っていない（自動推定の対応だけ）
   ab-calc     能力「数値計算」なのに、解答に数値がない
   ab-figure   能力「図表・地図の読解」なのに、図も「図・表・地図」の語もない
   ab-graph    能力「グラフの読解」なのに、図も「グラフ」の語もない
@@ -143,7 +143,8 @@ def audit(content=CONTENT):
             stl = re.sub(r'_\{?\\(?:mathrm|text)\{[^}]*\}\}?|_\{[^}]*\}|_[A-Za-z0-9]', '', st)   # 添字は記号ではない
             stl = re.sub(r'X\s*線|[PS]\s*波', '', stl)   # X 線・P 波・S 波は記号ではない
             toks = set().union(*(svg_tokens(svg_text(d / f['src'])) for f in qfigs))
-            strong = sorted({a or b for a, b in LABEL_STRONG.findall(stl)} - toks)
+            other = set(re.findall(r'別の[^。．，、]{0,15}?([A-Z])(?![A-Za-z])', stl))   # 「別の沈み込み帯 W」のように図の外の例として出す記号
+            strong = sorted({a or b for a, b in LABEL_STRONG.findall(stl)} - toks - other)
             if strong:
                 flags[pid].append(['fig-label', '図に見つからない記号：' + '・'.join(strong)])
             weak = set()
@@ -169,8 +170,8 @@ def audit(content=CONTENT):
         if not e:
             continue
         # 主概念
-        mains = [x for x in e['concepts'] if x.get('role') == 'main']
-        if mains and mains[0]['st'] != 'human':
+        mains = [x for x in e['concepts'] if x.get('role') == 'main' and not x.get('drop')]
+        if mains and mains[0]['st'] == 'auto':   # 人や AI が確かめたもの（human・candidate）は対象外
             head = p.get('topic', '') + ' ' + ' '.join(p.get('tags', [])) + ' ' + (p.get('idea') or {}).get('tex', '')
             body = st + ' ' + ans
             ev = {cid: sum(s * (3 * head.count(w) + body.count(w)) for w, s in ws)
@@ -181,13 +182,13 @@ def audit(content=CONTENT):
                 if best != m and ev.get(m, 0) == 0 and ev[best] >= 20:
                     flags[pid].append(['concept-main', f"主概念「{CB[m]['name']}」の語が出ない。候補：「{CB[best]['name']}」"])
         # 誤概念
-        pc = {x['id'] for x in e['concepts']}
+        pc = {x['id'] for x in e['concepts'] if not x.get('drop')}   # 前提・発展・言及もふくむ
         for x in e['misconceptions']:
             mc = MC.get(x['id'])
-            if mc and x['st'] != 'human' and mc.get('concepts') and not (set(mc['concepts']) & pc):
+            if mc and x['st'] == 'auto' and mc.get('concepts') and not (set(mc['concepts']) & pc):
                 flags[pid].append(['mc-concept', f"「{mc['wrong']}」の概念（{'・'.join(CB[c]['name'] for c in mc['concepts'] if c in CB)}）が問題にない"])
         # 能力
-        ab = {x['id'] for x in e['abilities'] if x['st'] != 'human'}
+        ab = {x['id'] for x in e['abilities'] if x['st'] == 'auto'}
         has_fig = bool(p['figures']) or any(b.get('type') == 'table' for b in p['statement']['blocks'])
         if 'calc' in ab and not re.search(r'\d', ans):
             flags[pid].append(['ab-calc', '解答に数値がない'])

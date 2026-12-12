@@ -53,7 +53,8 @@
           "auto",
           "human",
           "needs-fix",
-          "weak"
+          "weak",
+          "candidate"
          ]
         },
         "by": {
@@ -66,8 +67,14 @@
          "enum": [
           "main",
           "sub",
-          "mention"
+          "mention",
+          "prerequisite",
+          "extension"
          ]
+        },
+        "drop": {
+         "const": true,
+         "description": "AI（確認候補）が削除を提案した対応。人が判断するまで学習者向けのデータでは使わない"
         }
        }
       }
@@ -91,7 +98,8 @@
           "auto",
           "human",
           "needs-fix",
-          "weak"
+          "weak",
+          "candidate"
          ]
         },
         "by": {
@@ -99,6 +107,10 @@
         },
         "note": {
          "type": "string"
+        },
+        "drop": {
+         "const": true,
+         "description": "AI（確認候補）が削除を提案した対応。人が判断するまで学習者向けのデータでは使わない"
         }
        }
       }
@@ -122,7 +134,8 @@
           "auto",
           "human",
           "needs-fix",
-          "weak"
+          "weak",
+          "candidate"
          ]
         },
         "by": {
@@ -130,6 +143,10 @@
         },
         "note": {
          "type": "string"
+        },
+        "drop": {
+         "const": true,
+         "description": "AI（確認候補）が削除を提案した対応。人が判断するまで学習者向けのデータでは使わない"
         }
        }
       }
@@ -153,7 +170,8 @@
           "auto",
           "human",
           "needs-fix",
-          "weak"
+          "weak",
+          "candidate"
          ]
         },
         "by": {
@@ -161,6 +179,10 @@
         },
         "note": {
          "type": "string"
+        },
+        "drop": {
+         "const": true,
+         "description": "AI（確認候補）が削除を提案した対応。人が判断するまで学習者向けのデータでは使わない"
         }
        }
       }
@@ -184,7 +206,8 @@
           "auto",
           "human",
           "needs-fix",
-          "weak"
+          "weak",
+          "candidate"
          ]
         },
         "by": {
@@ -192,6 +215,10 @@
         },
         "note": {
          "type": "string"
+        },
+        "drop": {
+         "const": true,
+         "description": "AI（確認候補）が削除を提案した対応。人が判断するまで学習者向けのデータでは使わない"
         }
        }
       }
@@ -215,7 +242,8 @@
           "auto",
           "human",
           "needs-fix",
-          "weak"
+          "weak",
+          "candidate"
          ]
         },
         "by": {
@@ -223,6 +251,10 @@
         },
         "note": {
          "type": "string"
+        },
+        "drop": {
+         "const": true,
+         "description": "AI（確認候補）が削除を提案した対応。人が判断するまで学習者向けのデータでは使わない"
         }
        }
       }
@@ -246,7 +278,8 @@
           "auto",
           "human",
           "needs-fix",
-          "weak"
+          "weak",
+          "candidate"
          ]
         },
         "by": {
@@ -254,6 +287,10 @@
         },
         "note": {
          "type": "string"
+        },
+        "drop": {
+         "const": true,
+         "description": "AI（確認候補）が削除を提案した対応。人が判断するまで学習者向けのデータでは使わない"
         }
        }
       }
@@ -289,7 +326,8 @@
           "auto",
           "human",
           "needs-fix",
-          "weak"
+          "weak",
+          "candidate"
          ]
         },
         "by": {
@@ -297,7 +335,50 @@
         },
         "note": {
          "type": "string"
+        },
+        "drop": {
+         "const": true,
+         "description": "AI（確認候補）が削除を提案した対応。人が判断するまで学習者向けのデータでは使わない"
         }
+       }
+      }
+     },
+     "ai": {
+      "type": "object",
+      "description": "AI による確認候補の記録（tools/ai_link_review.py が書く）。人間確認済みではない",
+      "required": [
+       "rev"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "rev": {
+        "type": "string"
+       },
+       "concepts": {
+        "type": "object",
+        "required": [
+         "action",
+         "why"
+        ],
+        "additionalProperties": false,
+        "properties": {
+         "action": {
+          "enum": [
+           "keep",
+           "change",
+           "hold"
+          ]
+         },
+         "why": {
+          "type": "string"
+         }
+        }
+       },
+       "abilities": {
+        "type": "string"
+       },
+       "misconceptions": {
+        "type": "string"
        }
       }
      }

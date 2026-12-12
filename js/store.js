@@ -7,7 +7,7 @@
 //     ・移行・読み込み（置き換え）・全消去の前に、端末の中に控えを残す
 import { review } from './scheduler.js';
 
-export const FILE_VERSION = '0.4.1';
+export const FILE_VERSION = '0.4.2';
 export const KEY = 'gaia.v1';                   // 学習記録の本体（同じドメインの Lemma＝lemma.v2 などと混ざらない名前）
 export const SNAP_KEY = 'gaia.snap.v1';        // 自動で残す控え（最大 SNAP_MAX 件。同期しない）
 export const BROKEN_PREFIX = 'gaia.v1.broken.'; // 読めなかった記録の退避先（キー名に時刻）

@@ -1,5 +1,5 @@
 :root {
-  --gaia-version: '0.4.1';
+  --gaia-version: '0.4.2';
   --paper: #f6f4ee;
   --card: #ffffff;
   --ink: #1c1d21;
@@ -1137,6 +1137,7 @@ a.btn.block { display: flex; }
 .rv-st.st-human { color: var(--good); border-color: var(--good); }
 .rv-st.st-needs-fix { color: var(--bad); border-color: var(--bad); }
 .rv-st.st-weak { color: var(--warn); border-color: var(--warn); }
+.rv-st.st-candidate { color: var(--accent); border-color: var(--accent); border-style: dashed; }
 .rv-acts { display: inline-flex; flex-wrap: wrap; gap: 4px; }
 .rv-acts button { min-height: 32px; padding: 2px 9px; border-radius: 8px; border: 1px solid var(--line); background: var(--paper); color: var(--ink); font-size: 12px; }
 .rv-add { margin-top: 4px; min-height: 34px; border-radius: 8px; border: 1px dashed var(--line); background: transparent; color: var(--ink-2); font-size: 12.5px; max-width: 100%; }
@@ -1155,3 +1156,6 @@ a.btn.block { display: flex; }
 .rv-audit { margin: 0; padding-left: 1.1em; font-size: 13.5px; line-height: 1.6; }
 .rv-audit li { margin: 2px 0; overflow-wrap: anywhere; }
 .rv-audit .rv-au-check b { color: var(--bad); }
+.rv-ai { border-left: 3px solid var(--accent); padding: 4px 10px; margin: 6px 0; font-size: 13.5px; }
+.rv-ai p { margin: 2px 0; }
+.rv-drop b { text-decoration: line-through; text-decoration-color: var(--ink-3); }

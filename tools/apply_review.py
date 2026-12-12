@@ -3,7 +3,8 @@
 
     python3 tools/apply_review.py gaia-link-review-2026-12-12.json [--dry-run]
 
-・確認結果の st（human／needs-fix／weak）をそのまま書く。auto のまま残っていた対応は、人が確かめた状態になる。
+・確認結果の st（human／needs-fix／weak）をそのまま書く。auto・candidate（AI 確認候補）のまま残っていた対応は、人が確かめた状態になる。
+・AI の削除候補（drop）に人が状態を付けたら drop は外す（human＝残す、weak／needs-fix＝使わない、を人が決めたことになる）。
 ・role: main（主概念にする）なら、その概念を主概念（人間確認済み）にし、それまでの主概念は副概念（自動推定のまま）に下げる。
 ・add（足した対応）は、st: human・by: review で足す。
 ・選択肢と誤概念の対応（distractors）は「選択肢の文字列|誤概念ID」で指す。
@@ -55,11 +56,13 @@ def apply(links, review):
                     first = next(x for x in e['concepts'] if x['id'] == key)
                     e['concepts'] = [x for x in e['concepts'] if x['id'] != key or x is first]
                     first['st'] = st
+                    first.pop('drop', None)
                     n += 1
                     continue
                 if hit:
                     for x in hit:
                         x['st'] = st
+                        x.pop('drop', None)
                 elif val.get('add'):
                     item = {'id': key, 'st': st, 'by': 'review'}
                     if lst == 'concepts':

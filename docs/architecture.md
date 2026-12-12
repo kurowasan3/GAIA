@@ -137,6 +137,7 @@ v0.4 の前の監査は [audit-v0.3.0.md](audit-v0.3.0.md)。
 | 機能 | 実装 | データ | 検査 |
 |---|---|---|---|
 | 問題と知識の対応（状態つき）、主概念と「本文に出てくるだけ」の区別 | `tools/estimate_links.py`（自動推定・人の確認を残して作り直す） | `content/problem_links.json`・スキーマ | `tests/links.test.py`・`estimate_links.py --check`・`validate_content.py` |
+| AI の確認候補（主概念・関連・前提・発展、能力・誤概念、削除候補） | `tools/ai_link_review.py`（人の判断を上書きしない） | `content/link_review/ai-*.json` → `problem_links.json` | `tests/ai_review.test.py`・`ai_link_review.py --check` |
 | 管理者の確認（確認・修正・弱い・主概念にする・足す）と反映 | `js/review/view.js`（`#review`、端末の `gaia.review.v1`）・`tools/apply_review.py` | — | `links.test.py`（反映 → 作り直しで人の判断が残る）・e2e |
 | 誤概念データベース（12 分野・52、理由・修正の説明・法則・関連問題） | — | `content/misconceptions.json` | スキーマ・`validate_content.py`・`links.test.py` |
 | 選択肢 → 誤概念（断定しない）、学習記録に `mc` | `app.js` の `wrongPicksOf`・`pickedMisconceptions`・`guideHTML` | `problem_links.json` の `distractors` | `validate_content.py`（選択肢が問題にあり、正解でない）・e2e |

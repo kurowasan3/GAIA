@@ -10,8 +10,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from content_lib import ROOT, load_knowledge, load_problems  # noqa: E402
 
-ST = ['human', 'auto', 'unreviewed', 'needs-fix', 'weak']
-ST_NAME = {'human': '人間確認済み', 'auto': '自動推定', 'unreviewed': '未確認', 'needs-fix': '修正が必要', 'weak': '関連性が低い'}
+ST = ['human', 'candidate', 'auto', 'unreviewed', 'needs-fix', 'weak']
+ST_NAME = {'human': '人間確認済み', 'candidate': 'AI確認候補', 'auto': '自動推定', 'unreviewed': '未確認', 'needs-fix': '修正が必要', 'weak': '関連性が低い'}
 AREA_NAME = {'earth-structure': '地球の構造', 'plate-tectonics': 'プレートテクトニクス', 'earthquake': '地震', 'volcano': '火山', 'rocks-minerals': '岩石・鉱物', 'strata-structure': '地層・地質構造',
              'history-fossils': '地史・化石', 'weather': '気象', 'ocean': '海洋', 'astronomy': '天文', 'solar-system': '太陽系', 'cosmology': '宇宙論'}
 LIST_NAME = {'concepts': '概念', 'laws': '法則', 'terms': '用語', 'misconceptions': '誤概念', 'abilities': '能力', 'labs': '探究', 'calcs': '計算', 'distractors': '選択肢 → 誤概念'}
@@ -29,11 +29,17 @@ def main():
     for k, name in LIST_NAME.items():
         c = collections.Counter(x['st'] for e in L.values() for x in e[k])
         out.append(f'| {name} | ' + ' | '.join(str(c.get(s, 0)) for s in ST) + f' | {sum(c.values())} |')
+    drop = collections.Counter(k for e in L.values() for k in LIST_NAME if k != 'distractors' for x in e[k] if x.get('drop'))
+    out += ['', f'AI確認候補のうち削除候補（drop。学習者向けのデータでは使わない）：' + '、'.join(f'{LIST_NAME[k]} {n}' for k, n in drop.items()) if drop else '']
+    ai = collections.Counter(e['ai']['concepts']['action'] for e in L.values() if (e.get('ai') or {}).get('concepts'))
+    if ai:
+        out.append(f'AI が主概念を確かめた問題：{sum(ai.values())}問（変更を提案 {ai.get("change", 0)}・このままでよい {ai.get("keep", 0)}・保留 {ai.get("hold", 0)}）。人間確認済みではない')
     out += ['', '## 概念', '']
-    roles = collections.Counter(x['role'] for e in L.values() for x in e['concepts'])
-    out.append(f'- 主概念 {roles["main"]}・副概念 {roles["sub"]}・本文に出てくるだけ（言及）{roles["mention"]}')
-    out.append(f'- 主概念が1つの問題：{sum(1 for e in L.values() if len([x for x in e["concepts"] if x["role"] == "main"]) == 1)}問')
-    main = collections.Counter(x['id'] for e in L.values() for x in e['concepts'] if x['role'] == 'main')
+    live = lambda x: not x.get('drop')  # noqa: E731
+    roles = collections.Counter(x['role'] for e in L.values() for x in e['concepts'] if live(x))
+    out.append(f'- 主概念（primary）{roles["main"]}・関連（related）{roles["sub"]}・前提（prerequisite）{roles["prerequisite"]}・発展（extension）{roles["extension"]}・本文に出てくるだけ（言及）{roles["mention"]}')
+    out.append(f'- 主概念が1つの問題：{sum(1 for e in L.values() if len([x for x in e["concepts"] if x["role"] == "main" and live(x)]) == 1)}問')
+    main = collections.Counter(x['id'] for e in L.values() for x in e['concepts'] if x['role'] == 'main' and live(x))
     few = sorted((n, c) for c, n in main.items() if n <= 3)
     out.append(f'- 主概念として使われる問題が 3問以下の概念：{"、".join(f"{c}（{n}）" for n, c in few) or "なし"}')
     out += ['', '## 誤概念', '']

@@ -43,7 +43,9 @@ ok(set(P) == pids, 'すべての問題に対応があり、存在しない問題
 built = EL.build()['problems']
 ok(not any(x['st'] == 'human' for e in built.values() for k in EL.LISTS for x in e[k] if x.get('by') in ('problem.json', 'text', 'rule', 'remedy', 'concept', 'fallback', 'distractor')),
    '推定（by が problem.json・text・rule など）は「人間確認済み」を作らない')
-ok(all(x['st'] == 'auto' for e in P.values() for k in EL.LISTS for x in e[k] if x.get('by') != 'review'), '人が確かめていない対応はすべて「自動推定」')
+ok(all(x['st'] == 'auto' or (x['st'] == 'candidate' and x.get('by') == 'ai-review') for e in P.values() for k in EL.LISTS for x in e[k] if x.get('by') != 'review'),
+   '人が確かめていない対応は「自動推定」か「AI確認候補」（by: ai-review）だけ')
+ok(not any(x['st'] == 'human' for e in P.values() for k in EL.LISTS for x in e[k] if x.get('by') == 'ai-review'), 'AI の確認候補は「人間確認済み」にならない')
 for pid, e in P.items():
     mains = [x for x in e['concepts'] if x['role'] == 'main' and x['st'] not in ('needs-fix', 'weak')]
     if len(mains) != 1:
@@ -54,7 +56,12 @@ ok(len(ab_ids) == 10 and all(x['id'] in ab_ids for e in P.values() for x in e['a
 # 主概念と本文に出てくるだけの概念を区別：言及は主・副に入っていない概念だけ
 pc = {p['id']: p['concepts'] for _, p in probs}
 ok(all(x['id'] not in pc[pid] for pid, e in P.items() for x in e['concepts'] if x['role'] == 'mention'), '「本文に出てくるだけ」の概念は、問題の主・副概念と重ならない')
-ok(all(e['concepts'][0]['id'] == pc[pid][0] and e['concepts'][0]['role'] == 'main' for pid, e in P.items()), '推定の主概念は problem.json の先頭の概念')
+AIR = json.loads((ROOT / 'content/link_review/ai-v0.4.2.json').read_text(encoding='utf-8'))['concepts']
+mainof = lambda e: [x for x in e['concepts'] if x['role'] == 'main' and not x.get('drop')]  # noqa: E731
+ok(all(len(mainof(e)) == 1 and mainof(e)[0]['id'] == pc[pid][0] for pid, e in P.items() if pid not in AIR or AIR[pid].get('hold')),
+   '推定の主概念は problem.json の先頭の概念（AI が確かめていない問題・保留の問題）')
+ok(all(mainof(P[pid])[0]['id'] == d['P'] and mainof(P[pid])[0]['st'] == 'candidate' for pid, d in AIR.items() if not d.get('hold')),
+   'AI が確かめた問題の主概念は AI の判断（AI確認候補）')
 # 誤概念：補強問題に挙げた問題、選択肢から結びついた問題は、その誤概念を持つ
 for m in K['misconceptions']:
     for pid in m['remedy']:

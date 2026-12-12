@@ -467,11 +467,20 @@ def check_problem_links(K, probs, R, choices=None):
                 if key in seen:
                     R.err(w, f'{k} の {x["id"]} が重複しています')
                 seen.add(key)
-        mains = [x for x in e['concepts'] if x['role'] == 'main' and x['st'] not in ('needs-fix', 'weak')]
+        mains = [x for x in e['concepts'] if x['role'] == 'main' and x['st'] not in ('needs-fix', 'weak') and not x.get('drop')]
         if len(mains) != 1:
             R.err(w, f'主概念が {len(mains)} 個です（1つにする）')
-        elif p['concepts'] and mains[0]['id'] != p['concepts'][0] and mains[0]['st'] != 'human':
-            R.err(w, f'主概念 {mains[0]["id"]} が problem.json の先頭 {p["concepts"][0]} と違います（人が確かめたときだけ変えられる）')
+        elif p['concepts'] and mains[0]['id'] != p['concepts'][0] and mains[0]['st'] not in ('human', 'candidate'):
+            R.err(w, f'主概念 {mains[0]["id"]} が problem.json の先頭 {p["concepts"][0]} と違います（人が確かめたか AI の確認候補のときだけ変えられる）')
+        elif mains[0]['st'] == 'candidate' and not (e.get('ai') or {}).get('concepts'):
+            R.err(w, 'AI の確認候補の主概念に、AI の判断の記録（ai.concepts）がありません')
+        for x in e['concepts']:
+            if x.get('drop') and x['role'] == 'main':
+                R.err(w, f'削除候補の {x["id"]} が主概念のままです')
+        for k in ('concepts', 'misconceptions', 'abilities'):
+            for x in e[k]:
+                if x.get('drop') and x['st'] != 'candidate':
+                    R.err(w, f'{k} の {x["id"]}：削除候補（drop）は AI の確認候補（candidate）だけにつける')
         if not [x for x in e['abilities'] if x['st'] not in ('needs-fix', 'weak')]:
             R.warn(w, '測る能力が1つもありません')
         opts = pick_options(p)
