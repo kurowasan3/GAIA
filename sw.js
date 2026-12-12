@@ -5,7 +5,7 @@
 // キャッシュ名は必ず gaia- で始める。同じドメイン（github.io）の Lemma・ぶつりば・CELESTIA と
 // キャッシュ置き場を共有しているので、消すときは自分の接頭辞のものだけを消す。
 const PREFIX = 'gaia-';
-const VERSION = PREFIX + 'v0.2.0';
+const VERSION = PREFIX + 'v0.3.0';
 const FILES = [
   "./",
   "index.html",
@@ -33,6 +33,10 @@ const FILES = [
   "js/lab/model/specimens.js",
   "js/lab/model/charts.js",
   "js/config.js",
+  "js/knowledge/graph.js",
+  "js/knowledge/atlas.js",
+  "js/calc/engine.js",
+  "js/calc/view.js",
   "privacy.html",
   "terms.html",
   "vendor/katex.min.js",

@@ -17,8 +17,12 @@ import {
   subjectsWithFields, pool, pickPractice, pickReview, dueEntries, nextReviewTime, loadKnowledge, loadLab, pickToday, similarTo,
 } from './catalog.js';
 import { techMastery, techCandidates, masterChecklist, makeCtx, transferTargets, transferWhy, MASTER, STATUS, TRANSFER, TRANSFER_KIND } from './mastery.js';
+import * as M_GRAPH from './knowledge/graph.js';
+import * as M_ATLAS from './knowledge/atlas.js';
+import { buildGraph, searchAll } from './knowledge/graph.js';
+import { renderAtlas, linksHTML, miscHTML, searchHitsHTML } from './knowledge/atlas.js';
 
-const VERSION = '0.2.0';
+const VERSION = '0.3.0';
 const KEY = M_STORE.KEY;   // gaia.v1（同じドメインの Lemma（lemma.v2）・ぶつりば・CELESTIA と混ざらない名前）
 let sync = null, syncApplying = false, syncStatus = null;   // アカウントと同期（initSync で用意）
 const $ = (sel, el = document) => el.querySelector(sel);
@@ -281,7 +285,7 @@ function route() {
     if (tab === 'set') openCollection(arg); else openIds(arg.split(',').map(x => x.trim()).filter(Boolean));
     return;
   }
-  const tabOf = { practice: 'today', search: 'today', concept: 'concepts', law: 'concepts' };
+  const tabOf = { practice: 'today', search: 'today', concept: 'concepts', law: 'concepts', atlas: 'concepts', calc: 'lab' };
   $$('.tabbar a').forEach(a => a.classList.toggle('on', a.dataset.tab === (tabOf[tab] || tab)));
   document.body.dataset.tab = tab;
   clearGraphs();
@@ -291,6 +295,8 @@ function route() {
   if (tab === 'lab') return renderLabTab(arg);
   if (tab === 'concepts') return renderConcepts(arg);
   if (tab === 'concept') return renderConcept(arg);
+  if (tab === 'atlas') return renderAtlasTab(arg);
+  if (tab === 'calc') return renderCalcTab(arg);
   if (tab === 'law') return renderLaw(arg);
   if (tab === 'map') return renderMap();
   if (tab === 'settings') return renderSettings();
@@ -326,6 +332,78 @@ function conChipsHTML(pid) {
   if (!cs || !cs.length) return '';
   return `<div class="tech-chips"><span class="muted small">この問題の概念</span>${cs.map(x => `<a class="chip tech${x.main ? ' main' : ''}" href="#concept=${esc(x.id)}" title="${x.main ? '主な概念' : '補助的に使う概念'}">${esc(conName(x.id))}</a>`).join('')}</div>`;
 }
+// ---------- 知識のグラフ（js/knowledge/graph.js）：概念・用語・法則・探究・計算・誤概念を共通 ID でつなぐ ----------
+let graphCache = null, graphFrom = null;
+function graph() {
+  const K = knowledgeCache;
+  if (!K) return null;
+  if (graphFrom !== K) { graphCache = buildGraph(K); graphFrom = K; }
+  return graphCache;
+}
+function atlasCtx() {
+  const memo = new Map();
+  const status = (id) => {
+    if (!memo.has(id)) { const c = CON && CON.byId.get(id); memo.set(id, c ? conM(c).status : 'none'); }
+    return memo.get(id);
+  };
+  return {
+    esc, math, toast, save, STATUS, status,
+    prefs: state.labPrefs || (state.labPrefs = {}),
+    chip: (id) => `<span class="chip st ${STATUS_CLS[status(id)]}">${STATUS[status(id)]}</span>`,
+    count: (id) => { const c = CON && CON.byId.get(id); return c ? c.ids.length : 0; },
+  };
+}
+async function withGraph(fn) {
+  view.innerHTML = '<p class="muted" style="padding:40px 4px">読み込んでいます…</p>';
+  try { const K = await loadKnowledge(); knowledgeCache = K; if (!CON) CON = buildCon(K); }
+  catch (e) { view.innerHTML = `<p class="muted" style="padding:40px 4px">知識のデータを読み込めませんでした（${esc(e.message)}）。</p>`; return; }
+  dataWarn();
+  fn(graph());
+}
+function renderAtlasTab(arg) { return withGraph((G) => renderAtlas(view, G, atlasCtx(), arg)); }
+async function renderCalcTab(arg) {
+  let M;
+  try { M = await import('./calc/view.js'); } catch (e) { view.innerHTML = `<p class="muted">計算の画面を読み込めませんでした（${esc(e.message)}）。</p>`; return; }
+  if (M.FILE_VERSION !== VERSION) showBanner(`<b>古いファイルが混ざっています（v${VERSION}）</b>js/calc/view.js が更新されていません。`);
+  return withGraph((G) => (arg ? M.renderCalc(view, G, { esc, math, toast }, arg) : M.renderCalcList(view, G, { esc, math, toast })));
+}
+// 探究ページに出す「このモデルについて」と、関係する概念・計算（labs.json）
+function labInfoHTML(id) {
+  const G = graph();
+  const x = G && G.lab.get(id);
+  if (!x) return '';
+  const cs = (G.conceptsOfLab.get(id) || []).filter(c => G.concepts.has(c));
+  const calcs = [...new Set(cs.flatMap(c => G.calcsOf.get(c) || []))].map(k => G.calc.get(k)).filter(Boolean);
+  return `<details class="panel lab-about"><summary>このモデルについて（操作・前提・限界）</summary>
+      <p class="small"><b>操作</b>　${esc(x.how)}</p>
+      <p class="small"><b>使っているモデル</b>　${esc(x.model)}</p>
+      ${x.assumptions.length ? `<p class="small"><b>前提</b></p><ul class="small">${x.assumptions.map(a => `<li>${esc(a)}</li>`).join('')}</ul>` : ''}
+      <p class="small"><b>モデルの限界</b></p><ul class="small">${x.limits.map(a => `<li>${esc(a)}</li>`).join('')}</ul>
+    </details>
+    ${cs.length || calcs.length ? `<div class="lab-links"><span class="muted small">関係する概念</span>${cs.map(c => `<a class="chip tech" href="#concept=${esc(c)}">${esc(G.concepts.get(c).name)}</a>`).join('')}${calcs.length ? `<span class="muted small">計算</span>${calcs.map(k => `<a class="chip plain" href="#calc=${esc(k.id)}">${esc(k.name)}</a>`).join('')}` : ''}</div>` : ''}`;
+}
+// 用語のつながりのページに出す「この用語が出てくる概念」
+function termConceptsHTML(tid) {
+  const G = graph();
+  const cs = G ? (G.conceptsOfTerm.get(tid) || []).filter(c => G.concepts.has(c)) : [];
+  return cs.length ? `<div class="lab-links"><span class="muted small">この用語が出てくる概念</span>${cs.map(c => `<a class="chip tech" href="#atlas=${esc(c)}">${esc(G.concepts.get(c).name)}</a>`).join('')}</div>` : '';
+}
+// 完答できなかったときの案内：この問題・主な概念のよくある誤解と、確かめる探究・計算・知識の地図
+function reviewGuideHTML(e) {
+  const G = graph();
+  if (!G) return '';
+  const main = (e.c || [])[0];
+  const ms = [...new Set([...(e.m || []), ...(main ? G.miscOf.get(main) || [] : [])])].map(id => G.misconception.get(id)).filter(Boolean).slice(0, 3);
+  const labs = main ? (G.labsOf.get(main) || []).map(x => G.lab.get(x)).filter(Boolean).slice(0, 2) : [];
+  const calcs = main ? (G.calcsOf.get(main) || []).map(x => G.calc.get(x)).filter(Boolean).slice(0, 2) : [];
+  if (!ms.length && !labs.length && !calcs.length && !main) return '';
+  const ctx = atlasCtx();
+  return `<div class="review-guide fade-in"><div class="label">見直すとよいこと</div>
+    ${ms.length ? `<p class="small muted" style="margin:0 0 6px">次のような誤解がなかったか、確かめてください。</p>${ms.map(m => miscHTML(G, ctx, m)).join('')}` : ''}
+    <div class="link-cards">${labs.map(x => `<a class="link-card" href="#lab=${esc(x.id)}"><span class="lc-kind">${x.kind === 'sim' ? 'シミュレーション' : '探究'}</span><b>${esc(x.name)}</b></a>`).join('')}${calcs.map(x => `<a class="link-card calc" href="#calc=${esc(x.id)}"><span class="lc-kind">計算</span><b>${esc(x.name)}</b></a>`).join('')}${main && G.concepts.has(main) ? `<a class="link-card atlas" href="#atlas=${esc(main)}"><span class="lc-kind">知識の地図</span><b>${esc(G.concepts.get(main).name)}のつながり</b></a>` : ''}</div>
+  </div>`;
+}
+
 // 概念の問題から出題：選んだ難易度の中で、主な概念の問題を先に、未着手（やさしい順・頻出度の高い順）→ 久しぶりの順
 function pickFromIds(ids, { levels = null, size = 8, main = null, pred = null } = {}) {
   const ls = levels && new Set(levels);
@@ -350,8 +428,10 @@ function renderConcept(id) {
   const link = (x) => { const u = CON.byId.get(x); return u ? `<a class="chip tech" href="#concept=${esc(u.id)}">${esc(u.name)}</a>` : ''; };
   const next = CON.list.filter(u => u.pre.includes(c.id)).map(u => u.id);
   const relRow = (label, ids) => ids.length ? `<dt>${label}</dt><dd class="chips">${ids.map(link).join('')}</dd>` : '';
-  const laws = (c.laws || []).map(x => K && K.law[x]).filter(Boolean);
+  const G = graph();
+  const laws = (G ? G.lawsOf.get(c.id) || [] : c.laws || []).map(x => K && K.law[x]).filter(Boolean);
   const miscs = K ? K.misconceptions.filter(x => (x.concepts || []).includes(c.id)) : [];
+  const kc = K && K.concept[c.id];
   const cx = ctxFor(c);
   const inLv = pickFromIds(c.ids, { levels: pr.levels, size: pr.size, main: c.main });
   const tSet = new Set(transferTargets(state, c, cx, m));
@@ -365,9 +445,12 @@ function renderConcept(id) {
       <a class="back" href="#concepts">‹ 概念の一覧</a>
       <div class="kicker">${esc(group)}・概念</div>
       <h1>${esc(c.name)}</h1>
+      ${kc && kc.summary ? `<p class="sub">${esc(kc.summary)}</p>` : ''}
       ${c.pre.length + next.length ? `<dl class="tech-dl rel">${relRow('先に学ぶ概念', c.pre)}${relRow('この概念のあとに学ぶ', next)}</dl>` : ''}
+      <a class="btn ghost block" href="#atlas=${esc(c.id)}">知識の地図で、ほかの概念とのつながりを見る</a>
+      ${G ? linksHTML(G, atlasCtx(), c.id, { compact: true }) : ''}
       ${laws.length ? `<h2>使う法則</h2><div class="laws">${laws.map(lawRow).join('')}</div>` : ''}
-      ${miscs.length ? `<h2>よくある誤解</h2><div class="misc-list">${miscs.map(x => `<div class="misc"><span class="wrong">✗ ${esc(x.wrong)}</span><span class="right">→ ${esc(x.right)}</span></div>`).join('')}</div>` : ''}
+      ${miscs.length ? `<h2>よくある誤解</h2><div class="misc-list">${miscs.map(x => (G ? miscHTML(G, atlasCtx(), x) : `<div class="misc"><span class="wrong">✗ ${esc(x.wrong)}</span><span class="right">→ ${esc(x.right)}</span></div>`)).join('')}</div>` : ''}
       <h2>あなたの習熟</h2>
       <div class="panel">
         <p style="margin:0">${statusChip(m)}　${m.n ? `${c.ids.length}問のうち ${m.n}問を解いた・最後に完答 ${m.full.length}問${m.score != null ? `・得意度 ${Math.round(m.score * 100)}` : ''}` : `${c.ids.length}問のうち、まだ1問も解いていません。`}</p>
@@ -727,7 +810,7 @@ async function renderSearch(q) {
   const pr = state.practice;
   const bar = levelToolbar(pr, () => renderSearch(q));
   view.innerHTML = `<div class="fade-in">
-    <div class="kicker">問題を探す</div>
+    <div class="kicker">概念・用語・法則・探究・計算・問題を探す</div>
     <h1>検索</h1>
     <form class="search" id="sform" role="search">
       <input type="search" id="sq" value="${esc(q)}" placeholder="例：フェーン現象、示準化石、HR図" enterkeyhint="search" autocomplete="off">
@@ -739,12 +822,13 @@ async function renderSearch(q) {
   bar.bind();
   $('#sform').addEventListener('submit', (ev) => { ev.preventDefault(); const v = $('#sq').value.trim(); searchShown = 30; location.hash = '#search=' + encodeURIComponent(v); });
   const box = $('#sres');
-  if (!q) { box.innerHTML = '<p class="muted">テーマ・タグ・問題文の言葉で探せます。空白で区切ると、すべてを含む問題を探します。</p>'; return; }
-  let res;
-  try { res = await M_CAT.searchProblems(q, { levels: pr.levels }); }
+  if (!q) { box.innerHTML = '<p class="muted">概念・用語（別名・旧称も）・法則・探究・計算・誤概念と、問題（テーマ・タグ・問題文）をまとめて探せます。空白で区切ると、すべてを含むものを探します。</p>'; return; }
+  let res, hits = [];
+  try { [res, hits] = await Promise.all([M_CAT.searchProblems(q, { levels: pr.levels }), crossSearch(q).catch(() => [])]); }
   catch (e) { box.innerHTML = `<p class="muted">検索の索引を読めませんでした（${esc(e.message)}）。</p>`; return; }
   dataWarn();
   const found = res.length;
+  const xhtml = hits.length ? `<h2 class="xs-h">概念・用語・法則など（${hits.length}件）</h2>${searchHitsHTML(hits, { esc })}<h2 class="xs-h">問題</h2>` : '';
   res = sortResults(filterResults(res));
   const tools = `<div class="sres-tools"><select id="sfilter" aria-label="絞り込み">${Object.entries(SFILTERS).map(([k, v]) => `<option value="${k}" ${sfilterKey() === k ? 'selected' : ''}>${v}</option>`).join('')}</select>
       <select id="ssort" aria-label="並べ方">${Object.entries(SORTS).map(([k, v]) => `<option value="${k}" ${sortKey() === k ? 'selected' : ''}>${v}順</option>`).join('')}</select></div>`;
@@ -752,15 +836,13 @@ async function renderSearch(q) {
     $('#ssort').addEventListener('change', (ev) => { pr.sort = ev.target.value; save(); renderSearch(q); });
     $('#sfilter').addEventListener('change', (ev) => { pr.sfilter = ev.target.value; save(); searchShown = 30; renderSearch(q); });
   };
-  if (!found) { box.innerHTML = '<p class="muted">見つかりませんでした。言葉を短くするか、難易度の選択を広げてみてください。</p>'; return; }
-  if (!res.length) { box.innerHTML = `<div class="toolbar" style="margin:4px 0 10px"><p class="sub" style="margin:0">${found}問のうち「${SFILTERS[sfilterKey()]}」の問題はありません</p>${tools}</div>`; bindTools(); return; }
+  if (!found) { box.innerHTML = `${xhtml}<p class="muted">${hits.length ? '問題は' : ''}見つかりませんでした。言葉を短くするか、難易度の選択を広げてみてください。</p>`; return; }
+  if (!res.length) { box.innerHTML = `${xhtml}<div class="toolbar" style="margin:4px 0 10px"><p class="sub" style="margin:0">${found}問のうち「${SFILTERS[sfilterKey()]}」の問題はありません</p>${tools}</div>`; bindTools(); return; }
   const fresh = res.filter(e => !state.problems[e.id]);
   const pickIds = [...fresh, ...res.filter(e => state.problems[e.id])].slice(0, pr.size).map(e => e.id);
-  const conHits = CON ? CON.list.filter(c => c.name.includes(q.replace(/\s+/g, '')) || q.replace(/\s+/g, '').includes(c.name)).slice(0, 3) : [];
-  box.innerHTML = `<div class="toolbar" style="margin:4px 0 10px"><p class="sub" style="margin:0">${sfilterKey() === 'all' ? `${res.length}問 見つかりました（未着手 ${fresh.length}問）` : `${found}問のうち「${SFILTERS[sfilterKey()]}」${res.length}問`}</p>
+  box.innerHTML = `${xhtml}<div class="toolbar" style="margin:4px 0 10px"><p class="sub" style="margin:0">${sfilterKey() === 'all' ? `${res.length}問 見つかりました（未着手 ${fresh.length}問）` : `${found}問のうち「${SFILTERS[sfilterKey()]}」${res.length}問`}</p>
       ${tools}</div>
     <div class="btn-row" style="margin-top:0"><button class="btn primary" id="sgo">${pickIds.length}問 演習する</button><button class="btn ghost" id="sshare">リンクをコピー</button></div>
-    ${conHits.length ? `<div class="tech-hits">${conHits.map(c => `<a class="tech-row" href="#concept=${esc(c.id)}"><b>概念</b><span>${esc(c.name)}</span><span class="muted small">${c.ids.length}問 ›</span></a>`).join('')}</div>` : ''}
     <div class="results">${res.slice(0, searchShown).map(e => resRow(e)).join('')}</div>
     ${res.length > searchShown ? `<button class="btn ghost block" id="smore">さらに表示（残り ${res.length - searchShown}問）</button>` : ''}`;
   math(box);
@@ -769,6 +851,13 @@ async function renderSearch(q) {
   $('#sshare').addEventListener('click', () => copyLink(shareURL('search=' + encodeURIComponent(q))));
   $('#smore')?.addEventListener('click', () => { searchShown += 60; renderSearch(q); });
   $$('.res-row', box).forEach(b => b.addEventListener('click', () => openIds([b.dataset.pid])));
+}
+
+// 概念・用語（全 636 語）・法則・探究・計算・誤概念の横断検索（js/knowledge/graph.js の searchAll）
+async function crossSearch(q) {
+  const [K, Z] = await Promise.all([loadKnowledge(), loadLab()]);
+  knowledgeCache = K; if (!CON) CON = buildCon(K);
+  return searchAll(graph(), q, { terms: Z.terms.terms, limit: 12 });
 }
 
 async function startSession(steps, cfg = null) {
@@ -1511,6 +1600,7 @@ function renderWritten(step, e) {
     after.innerHTML = `
       <div class="verdict v-${sg} fade-in">${ICON[sg]}<b>${SELF.find(x => x.id === sg).label}</b></div>
       ${confNoteHTML(sg, a.conf, $('#solbox') ? '' : b.k)}
+      ${sg !== 'full' ? reviewGuideHTML(e) : ''}
       ${recallHTML(e.id)}
       ${$('#solbox') ? '' : solutionHTML()}
       <div class="label">手応え（任意）</div>
@@ -1659,13 +1749,13 @@ function labButton(host, zk) {
 async function renderLabTab(arg) {
   view.innerHTML = '<p class="muted" style="padding:40px 4px">探究を読み込んでいます…</p>';
   try {
-    const [M, Z] = await Promise.all([import('./lab.js'), loadLab()]);
+    const [M, Z] = await Promise.all([import('./lab.js'), loadLab(), loadKnowledge().then(k => { knowledgeCache = k; if (!CON) CON = buildCon(k); }).catch(() => {})]);
     if (M.FILE_VERSION !== VERSION) showBanner(`<b>古いファイルが混ざっています（v${VERSION}）</b>js/lab.js が更新されていません。`);
     dataWarn();
     const g = M.renderLab(view, Z, arg, {
       esc, math, toast, prefs: state.labPrefs || (state.labPrefs = {}), save,
       problemsFor: (page, key) => ENTRIES.filter(e => e.zk && (key ? e.zk === `${page}/${key}` : e.zk.split('/')[0] === page)),
-      openIds, entryById, LEVELS,
+      openIds, entryById, LEVELS, labInfo: labInfoHTML, termConcepts: termConceptsHTML,
     });
     if (g) activeGraphs.push(g);
   } catch (e) { view.innerHTML = `<p class="muted">探究を読めませんでした（${esc(e.message)}）。</p>`; }
@@ -1689,6 +1779,7 @@ async function renderConcepts(q = '') {
       <div class="kicker">概念と法則</div>
       <h1>概念から選ぶ</h1>
       <p class="sub">地学の概念 ${CON.list.length}個。概念のページには、使う法則・よくある誤解・あなたの習熟と、その概念を使う問題があります。</p>
+      <div class="link-cards wide"><a class="link-card atlas" href="#atlas"><span class="lc-kind">知識の地図</span><b>地学の全体像と、概念どうしのつながり</b></a><a class="link-card calc" href="#calc"><span class="lc-kind">計算</span><b>地学計算ワークベンチ</b></a></div>
       <form class="search" id="cform" role="search"><input id="cq" type="search" placeholder="概念を探す（例：断熱、地震波、HR図）" value="${esc(k)}" aria-label="概念を探す"><button class="btn">探す</button></form>
       ${CON.groups.map(g => {
         const cs = CON.list.filter(c => c.field === g.id && match(c));
@@ -2172,7 +2263,7 @@ loadCatalog().then((meta) => {
 // アップロード漏れの検出：各ファイルの版が app.js と一致するか
 function staleFiles() {
   const cssV = getComputedStyle(document.documentElement).getPropertyValue('--gaia-version').replace(/['"\s]/g, '');
-  const list = { 'js/answer.js': M_ANS.FILE_VERSION, 'js/ui.js': M_UI.FILE_VERSION, 'js/catalog.js': M_CAT.FILE_VERSION, 'js/scheduler.js': M_SCHED.FILE_VERSION, 'js/parser.js': M_PARSER.FILE_VERSION, 'js/problem/figures.js': M_FIG.FILE_VERSION, 'js/store.js': M_STORE.FILE_VERSION, 'js/mastery.js': M_MAST.FILE_VERSION, 'css/style.css': cssV };
+  const list = { 'js/answer.js': M_ANS.FILE_VERSION, 'js/ui.js': M_UI.FILE_VERSION, 'js/catalog.js': M_CAT.FILE_VERSION, 'js/scheduler.js': M_SCHED.FILE_VERSION, 'js/parser.js': M_PARSER.FILE_VERSION, 'js/problem/figures.js': M_FIG.FILE_VERSION, 'js/store.js': M_STORE.FILE_VERSION, 'js/mastery.js': M_MAST.FILE_VERSION, 'js/knowledge/graph.js': M_GRAPH.FILE_VERSION, 'js/knowledge/atlas.js': M_ATLAS.FILE_VERSION, 'css/style.css': cssV };
   return Object.entries(list).filter(([, v]) => v !== VERSION).map(([k]) => k);
 }
 // 起動時の記録の読み込みで起きたこと（読めない・一部壊れていた・新しい版の記録）

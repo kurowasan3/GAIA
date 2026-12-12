@@ -1,7 +1,7 @@
 // 地学用語の関連付け：用語のネットワーク・関係を当てる練習・経路さがし・単元ごとの一覧
 import { C, Z, $, $$, e, f1, head, tabs, bindTabs, probButton, done, quiz, choicesFrom, shuffle } from './common.js';
 
-export const FILE_VERSION = '0.2.0';
+export const FILE_VERSION = '0.3.0';
 
 // 向きのある関係（A → B）。そのほかは向きなし（説明文で読む）
 const DIRECTED = { cause: '原因', form: 'できる', evidence: '証拠' };
@@ -89,6 +89,7 @@ function net(box, key) {
     $('#trback')?.addEventListener('click', () => { cur = hist.pop(); draw(); });
     $('#trdet').innerHTML = `<div class="panel zk-detail"><div class="zk-dhead">${e(t.name)}</div><div class="muted small">${e(unitName(t.unit))}</div><p>${e(t.def)}</p>${t.aka && t.aka.length ? `<p class="muted small">別名・旧称：${e(t.aka.join('、'))}</p>` : ''}
       <h3>つながり（${ns.length}）</h3><ul class="tr-links">${ns.map(x => `<li><a class="linkbtn" data-go="${x.other}">${linkText(x.l, cur)}</a>${x.l.note ? `<small class="muted">${e(x.l.note)}</small>` : ''}</li>`).join('')}</ul>
+      ${C.termConcepts ? C.termConcepts(cur) : ''}
       ${probButton('terms', cur, `「${t.name}」の問題を解く`)}</div>`;
     $$('#trdet [data-go]').forEach(a => a.addEventListener('click', () => { hist.push(cur); cur = a.dataset.go; draw(); window.scrollTo({ top: 0, behavior: 'smooth' }); }));
     done($('#trdet'));

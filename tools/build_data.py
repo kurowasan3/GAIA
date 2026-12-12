@@ -85,7 +85,7 @@ def plain(tex):
 
 def data_version(content, problem_dirs):
     h = hashlib.sha256()
-    files = [content / n for n in ('taxonomy.json', 'concepts.json', 'laws.json', 'misconceptions.json', 'tags.json', 'choices.json')]
+    files = [content / n for n in ('taxonomy.json', 'concepts.json', 'laws.json', 'misconceptions.json', 'tags.json', 'choices.json', 'labs.json', 'calcs.json')]
     files += sorted((content / 'geo').rglob('*.json'))
     files += sorted((content / 'collections').glob('*.json')) if (content / 'collections').exists() else []
     for d in problem_dirs:
@@ -220,10 +220,18 @@ def build(content=CONTENT, out=ROOT / 'data'):
     dump(out / 'index.json', idx)
     for key, b in bodies.items():
         dump(out / f'f-{key}.json', b)
+    # 概念・誤概念が参照する用語は、名前と説明だけを knowledge.json に入れる（知識の地図・検索が lab.json を読まずに済むように）
+    G = load_geo(content)
+    used = {t for c in K['concepts'] for t in c.get('terms', [])} | {t for m in K['misconceptions'] for t in m.get('terms', [])}
+    term_brief = {t['id']: {'name': t['name'], 'def': t['def'], **({'aka': t['aka']} if t.get('aka') else {})}
+                  for t in G['terms']['terms'] if t['id'] in used}
     knowledge = {'dataVersion': version,
                  'concepts': K['concepts'],
                  'laws': [law_html(x, unknown) for x in K['laws']],
-                 'misconceptions': K['misconceptions']}
+                 'misconceptions': K['misconceptions'],
+                 'labs': K['labs'],
+                 'calcs': K['calcs'],
+                 'terms': term_brief}
     dump(out / 'knowledge.json', knowledge)
     build_lab(content, out, version)
     dump(out / 'search.json', {'dataVersion': version, 'items': search})

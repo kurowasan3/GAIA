@@ -262,7 +262,7 @@ def check_geo_data(R):
 
 # ---------------------------------------------------------------- 知識（概念・法則・誤概念）
 def check_knowledge(K, problem_ids, R):
-    for name, items in (('concepts', K['concepts']), ('laws', K['laws']), ('misconceptions', K['misconceptions'])):
+    for name, items in (('concepts', K['concepts']), ('laws', K['laws']), ('misconceptions', K['misconceptions']), ('labs', K['labs']), ('calcs', K['calcs'])):
         seen = set()
         for it in items:
             if it['id'] in seen:
@@ -307,6 +307,124 @@ def check_knowledge(K, problem_ids, R):
             if pid not in problem_ids:
                 R.err('misconceptions.json', f'{m["id"]} の補強問題 {pid} がありません')
 
+# ---------------------------------------------------------------- 知識のつながり（概念の関係・用語・探究・計算・誤概念）
+REL_TYPES = ('broader', 'part', 'cause', 'spatial', 'temporal', 'evidence', 'math', 'contrast', 'principle', 'application')
+
+
+def check_links(K, R):
+    """共通 ID の参照：概念 → 概念・用語・探究・計算、探究・計算 → 概念・法則、誤概念 → 用語・探究・計算"""
+    G = load_geo()
+    concepts = {c['id']: c for c in K['concepts']}
+    terms = {t['id'] for t in G['terms']['terms']}
+    laws = {x['id'] for x in K['laws']}
+    keys = lab_keys(G, K)
+    lab_ids = [x['id'] for x in K['labs']]
+    calc_ids = [x['id'] for x in K['calcs']]
+    for name, ids in (('labs.json', lab_ids), ('calcs.json', calc_ids)):
+        for d in {x for x in ids if ids.count(x) > 1}:
+            R.err(name, f'ID {d} が重複しています')
+
+    def lab_ok(where, ref):
+        page, _, key = ref.partition('/')
+        check_lab_ref({'page': page, 'key': key or None}, R, where, keys)
+        if ref not in lab_ids:
+            R.err(where, f'探究 {ref} が labs.json に登録されていません')
+
+    names = {}
+    for c in K['concepts']:
+        w = f'concepts.json {c["id"]}'
+        for n in [c['name']] + c.get('aka', []):
+            names.setdefault(n, set()).add(c['id'])
+        pairs = set()
+        for r in c['rels']:
+            if r['to'] not in concepts:
+                R.err(w, f'関係の相手 {r["to"]} がありません')
+            if r['to'] == c['id']:
+                R.err(w, '自分自身への関係があります')
+            if r['type'] not in REL_TYPES:
+                R.err(w, f'関係の種類 {r["type"]} は使えません（{"・".join(REL_TYPES)}）')
+            if r['to'] in pairs:
+                R.err(w, f'{r["to"]} への関係が2つあります（1組に1つ）')
+            pairs.add(r['to'])
+            back = [x for x in concepts.get(r['to'], {}).get('rels', []) if x['to'] == c['id']]
+            if back:
+                R.err(w, f'{r["to"]} との関係が両方の概念に書かれています（どちらか一方に）')
+        for t in c['terms']:
+            if t not in terms:
+                R.err(w, f'用語 {t} が geo/terms.json にありません')
+        if len(set(c['terms'])) != len(c['terms']):
+            R.err(w, '用語が重複しています')
+        for x in c['labs']:
+            lab_ok(w, x)
+        for x in c['calcs']:
+            if x not in calc_ids:
+                R.err(w, f'計算モデル {x} が calcs.json にありません')
+    # 上位概念（broader）の循環
+    up = {c['id']: [r['to'] for r in c['rels'] if r['type'] == 'broader'] for c in K['concepts']}
+    for cid in up:
+        seen, stack = set(), list(up[cid])
+        while stack:
+            x = stack.pop()
+            if x == cid:
+                R.err('concepts.json', f'上位概念が循環しています（{cid}）')
+                break
+            if x not in seen:
+                seen.add(x)
+                stack += up.get(x, [])
+    # 孤立した概念（前提・関係のどちらでも、どの概念ともつながっていない）
+    deg = {cid: 0 for cid in concepts}
+    for c in K['concepts']:
+        for r in c['requires'] + [x['to'] for x in c['rels']]:
+            if r in deg:
+                deg[r] += 1
+                deg[c['id']] += 1
+    for cid, n in deg.items():
+        if n == 0:
+            R.err('concepts.json', f'概念 {cid} がどの概念ともつながっていません')
+    for n, cs in names.items():
+        if len(cs) > 1:
+            R.warn('concepts.json', f'名前・別名「{n}」が複数の概念にあります：{"・".join(sorted(cs))}')
+    for x in K['labs']:
+        w = f'labs.json {x["id"]}'
+        page, _, key = x['id'].partition('/')
+        check_lab_ref({'page': page, 'key': key or None}, R, w, keys)
+        for c in x['concepts']:
+            if c not in concepts:
+                R.err(w, f'概念 {c} がありません')
+    for x in K['calcs']:
+        w = f'calcs.json {x["id"]}'
+        for c in x['concepts']:
+            if c not in concepts:
+                R.err(w, f'概念 {c} がありません')
+        for l in x['laws']:
+            if l not in laws:
+                R.err(w, f'法則 {l} がありません')
+        ins = [i['key'] for i in x['inputs']]
+        outs = [o['key'] for o in x['outputs']]
+        if len(set(ins)) != len(ins) or len(set(outs)) != len(outs):
+            R.err(w, '入力・出力のキーが重複しています')
+        for i in x['inputs']:
+            v = float(i['value'])
+            if not (i['min'] <= v <= i['max']):
+                R.err(w, f'入力 {i["key"]} の初期値 {i["value"]} が範囲 {i["min"]}〜{i["max"]} の外です')
+        if x['sweep']['input'] not in ins or x['sweep']['output'] not in outs:
+            R.err(w, 'sweep の入力・出力がありません')
+    for m in K['misconceptions']:
+        w = f'misconceptions.json {m["id"]}'
+        for t in m.get('terms', []):
+            if t not in terms:
+                R.err(w, f'用語 {t} がありません')
+        for x in m.get('labs', []):
+            lab_ok(w, x)
+        for x in m.get('calcs', []):
+            if x not in calc_ids:
+                R.err(w, f'計算モデル {x} がありません')
+    # 誤概念が補強問題にも探究・計算にもつながっていないと、誤答のあとに案内できない
+    for m in K['misconceptions']:
+        if not (m['remedy'] or m.get('labs') or m.get('calcs')):
+            R.warn('misconceptions.json', f'{m["id"]} から案内できる問題・探究・計算がありません')
+
+
 def main():
     R = Report()
     K = load_knowledge()
@@ -315,6 +433,7 @@ def main():
     for d, p in probs:
         check_problem(d, p, K, R, ids_seen)
     check_knowledge(K, set(ids_seen), R)
+    check_links(K, R)
     check_geo_data(R)
     ids = sorted(ids_seen)
     if '--write-golden' in sys.argv:

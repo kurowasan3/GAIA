@@ -5,8 +5,40 @@
    "id": "earth-shape",
    "name": "地球の形と大きさ",
    "field": "SOL",
+   "summary": "地球は赤道方向にわずかにふくらんだ回転楕円体。大きさは、2地点の南中高度の差（緯度の差）と距離から求められる。",
+   "aka": [
+    "地球楕円体",
+    "地球の大きさ"
+   ],
    "requires": [],
    "laws": [
+    "eratosthenes"
+   ],
+   "rels": [
+    {
+     "to": "gravity-earth",
+     "type": "cause",
+     "note": "自転の遠心力で赤道方向にふくらみ、重力の大きさも緯度で変わる"
+    },
+    {
+     "to": "diurnal-annual",
+     "type": "math",
+     "note": "同じ経線上の2地点の南中高度の差が、緯度の差（地球の中心角）に等しい"
+    }
+   ],
+   "terms": [
+    "geoid",
+    "earth-ellipsoid",
+    "flattening",
+    "eratosthenes",
+    "triangulation",
+    "gnss",
+    "mean-sea-level"
+   ],
+   "labs": [
+    "sky/sphere"
+   ],
+   "calcs": [
     "eratosthenes"
    ]
   },
@@ -14,73 +46,318 @@
    "id": "gravity-earth",
    "name": "重力と重力異常",
    "field": "SOL",
+   "summary": "重力は万有引力と自転による遠心力の合力。測った重力を標準重力と比べた重力異常から、地下の密度の分布がわかる。",
+   "aka": [
+    "重力異常",
+    "ブーゲー異常",
+    "フリーエア異常"
+   ],
    "requires": [
     "earth-shape"
    ],
-   "laws": []
+   "laws": [],
+   "rels": [
+    {
+     "to": "isostasy",
+     "type": "evidence",
+     "note": "山地でブーゲー異常が大きな負になることが、山の下に軽い地殻の根がある（アイソスタシー）根拠になる"
+    }
+   ],
+   "terms": [
+    "gravity",
+    "centrifugal",
+    "gravity-accel",
+    "normal-gravity",
+    "gravity-anomaly",
+    "free-air",
+    "bouguer",
+    "gravity-survey"
+   ],
+   "labs": [],
+   "calcs": []
   },
   {
    "id": "earth-interior",
    "name": "地球の内部構造（地殻・マントル・核）",
    "field": "SOL",
+   "summary": "地球は地殻・マントル・外核・内核の層からなる。組成による区分のほかに、かたさによる区分（リソスフェア・アセノスフェア）がある。",
+   "aka": [
+    "地球の層構造",
+    "地殻",
+    "マントル",
+    "核"
+   ],
    "requires": [],
-   "laws": []
+   "laws": [],
+   "rels": [
+    {
+     "to": "geomagnetism",
+     "type": "cause",
+     "note": "液体の鉄でできた外核の運動が地磁気をつくる（ダイナモ作用）"
+    }
+   ],
+   "terms": [
+    "crust",
+    "mantle",
+    "core",
+    "outer-core",
+    "inner-core",
+    "moho",
+    "lithosphere",
+    "asthenosphere",
+    "continental-crust",
+    "oceanic-crust",
+    "geothermal-gradient",
+    "heat-flow"
+   ],
+   "labs": [
+    "phenomena/seismic"
+   ],
+   "calcs": [
+    "heat-flow"
+   ]
   },
   {
    "id": "seismic-structure",
    "name": "地震波による内部構造の推定",
    "field": "SOL",
+   "summary": "地震波の速さの変化・屈折・シャドーゾーンから、直接見ることのできない地球内部の層の構造を推定する。",
+   "aka": [
+    "シャドーゾーン",
+    "走時曲線"
+   ],
    "requires": [
     "earth-interior",
     "seismic-waves"
    ],
-   "laws": []
+   "laws": [],
+   "rels": [
+    {
+     "to": "earth-interior",
+     "type": "evidence",
+     "note": "S波が外核を伝わらないこと・シャドーゾーンなどの観測が、層の構造と外核が液体であることの根拠"
+    }
+   ],
+   "terms": [
+    "shadow-zone",
+    "moho",
+    "travel-time",
+    "refracted-wave",
+    "low-velocity",
+    "seismic-tomo",
+    "core-mantle"
+   ],
+   "labs": [
+    "phenomena/seismic"
+   ],
+   "calcs": []
   },
   {
    "id": "isostasy",
    "name": "アイソスタシー",
    "field": "SOL",
+   "summary": "地殻はマントルの上に浮いたようにつり合っている。高い山の下には、密度の小さい地殻が深く張り出す（山の根）。",
+   "aka": [
+    "地殻均衡",
+    "山の根",
+    "後氷期の隆起"
+   ],
    "requires": [
     "earth-interior"
    ],
    "laws": [
     "isostasy-airy"
+   ],
+   "rels": [
+    {
+     "to": "landforms",
+     "type": "application",
+     "note": "氷床がとけたあとの土地の隆起（後氷期の隆起）で、海岸段丘などの地形が高い位置に残る"
+    }
+   ],
+   "terms": [
+    "isostasy",
+    "postglacial-rebound",
+    "continental-crust",
+    "gravity-anomaly",
+    "bouguer"
+   ],
+   "labs": [
+    "phenomena/isostasy"
+   ],
+   "calcs": [
+    "airy-root"
    ]
   },
   {
    "id": "plate-boundaries",
    "name": "プレートとプレート境界",
    "field": "SOL",
+   "summary": "地球の表面は十数枚のプレート（リソスフェア）に分かれて動く。境界は、離れる（海嶺）・近づく（海溝・衝突帯）・すれ違う（トランスフォーム断層）の3種類。",
+   "aka": [
+    "プレートテクトニクス",
+    "プレート",
+    "プレート境界"
+   ],
    "requires": [
     "earth-interior"
    ],
-   "laws": []
+   "laws": [],
+   "rels": [
+    {
+     "to": "earthquake-types",
+     "type": "cause",
+     "note": "プレートの沈み込み・衝突でひずみがたまり、境界に沿って地震が起こる"
+    },
+    {
+     "to": "magma-generation",
+     "type": "cause",
+     "note": "海嶺では減圧で、沈み込み帯では水が加わることで、マントルがとけてマグマができる"
+    },
+    {
+     "to": "faults",
+     "type": "cause",
+     "note": "境界での力の向き（引っ張り・圧縮・ずれ）が、できる断層の型を決める"
+    },
+    {
+     "to": "japan-geology",
+     "type": "application",
+     "note": "日本列島は4枚のプレートが会う沈み込み帯にできた島弧"
+    }
+   ],
+   "terms": [
+    "plate",
+    "plate-tectonics",
+    "plate-boundary",
+    "ridge",
+    "trench",
+    "transform",
+    "subduction",
+    "collision",
+    "mantle-convection",
+    "island-arc"
+   ],
+   "labs": [
+    "phenomena/hotspot"
+   ],
+   "calcs": [
+    "plate-speed"
+   ]
   },
   {
    "id": "seafloor-spreading",
    "name": "海洋底拡大と地磁気の縞模様",
    "field": "SOL",
+   "summary": "海嶺でできた海洋底が両側へ広がっていく。海洋底の地磁気の縞模様が海嶺について対称なことが証拠。",
+   "aka": [
+    "海洋底拡大説",
+    "地磁気の縞模様"
+   ],
    "requires": [
     "plate-boundaries",
     "geomagnetism"
    ],
-   "laws": []
+   "laws": [],
+   "rels": [
+    {
+     "to": "plate-boundaries",
+     "type": "broader",
+     "note": "海洋底拡大説は、プレートテクトニクスを支える柱の1つ"
+    },
+    {
+     "to": "geomagnetism",
+     "type": "evidence",
+     "note": "海洋底の縞模様は、地磁気が過去に何度も逆転したことの記録でもある"
+    }
+   ],
+   "terms": [
+    "seafloor-spreading",
+    "magnetic-stripes",
+    "ridge",
+    "continental-drift",
+    "paleomagnetism",
+    "reversal",
+    "fracture-zone"
+   ],
+   "labs": [],
+   "calcs": [
+    "plate-speed"
+   ]
   },
   {
    "id": "hotspot",
    "name": "ホットスポット",
    "field": "SOL",
+   "summary": "プレートの下にある、ほぼ動かないマグマの供給源。プレートが動くと火山島が列をつくり、年代の並びからプレートの動きがわかる。",
+   "aka": [
+    "ホットスポット",
+    "火山島の列",
+    "天皇海山列"
+   ],
    "requires": [
     "plate-boundaries"
    ],
-   "laws": []
+   "laws": [],
+   "rels": [
+    {
+     "to": "plate-boundaries",
+     "type": "broader",
+     "note": "プレートテクトニクスの中で、プレート内部の火山活動を説明する"
+    },
+    {
+     "to": "volcano-forms",
+     "type": "cause",
+     "note": "ハワイのような、粘性の小さい玄武岩質マグマの盾状火山をつくる"
+    }
+   ],
+   "terms": [
+    "hotspot",
+    "plume",
+    "emperor",
+    "shield-volcano"
+   ],
+   "labs": [
+    "phenomena/hotspot"
+   ],
+   "calcs": [
+    "plate-speed"
+   ]
   },
   {
    "id": "seismic-waves",
    "name": "地震波（P波・S波）",
    "field": "SOL",
+   "summary": "地震波には、縦波で速い P 波と、横波で遅い S 波がある。S 波は液体の中を伝わらない。",
+   "aka": [
+    "P波",
+    "S波",
+    "地震波",
+    "初期微動",
+    "主要動"
+   ],
    "requires": [],
    "laws": [
+    "omori"
+   ],
+   "rels": [
+    {
+     "to": "seismic-structure",
+     "type": "application",
+     "note": "P 波・S 波の伝わり方のちがいから、地球内部の構造を推定する"
+    }
+   ],
+   "terms": [
+    "seismic-wave",
+    "p-wave",
+    "s-wave",
+    "surface-wave",
+    "ps-time",
+    "travel-time"
+   ],
+   "labs": [
+    "phenomena/seismic"
+   ],
+   "calcs": [
     "omori"
    ]
   },
@@ -88,10 +365,37 @@
    "id": "hypocenter-location",
    "name": "震源の決定（大森公式）",
    "field": "SOL",
+   "summary": "初期微動継続時間は震源距離に比例する（大森公式）。3つの観測点の震源距離の円から、震央と震源の深さを決める。",
+   "aka": [
+    "大森公式",
+    "震源距離",
+    "震央"
+   ],
    "requires": [
     "seismic-waves"
    ],
    "laws": [
+    "omori"
+   ],
+   "rels": [
+    {
+     "to": "seismic-waves",
+     "type": "math",
+     "note": "P 波と S 波の速さの差から、大森公式の比例定数 k が決まる"
+    }
+   ],
+   "terms": [
+    "hypocenter",
+    "epicenter",
+    "ps-time",
+    "omori",
+    "epicentral-distance",
+    "hypocentral-distance"
+   ],
+   "labs": [
+    "phenomena/seismic"
+   ],
+   "calcs": [
     "omori"
    ]
   },
@@ -99,8 +403,29 @@
    "id": "magnitude-intensity",
    "name": "マグニチュードと震度",
    "field": "SOL",
+   "summary": "マグニチュードは地震そのものの規模（エネルギー）で1つの地震に1つ、震度はそれぞれの場所のゆれの強さ。",
+   "aka": [
+    "マグニチュード",
+    "震度"
+   ],
    "requires": [],
    "laws": [
+    "magnitude-energy"
+   ],
+   "rels": [
+    {
+     "to": "hypocenter-location",
+     "type": "contrast",
+     "note": "震源からの距離が大きいほど、同じマグニチュードでも震度は小さい"
+    }
+   ],
+   "terms": [
+    "magnitude",
+    "intensity",
+    "earthquake"
+   ],
+   "labs": [],
+   "calcs": [
     "magnitude-energy"
    ]
   },
@@ -108,18 +433,73 @@
    "id": "faults",
    "name": "断層の種類と力のかかり方",
    "field": "SOL",
+   "summary": "断層は、力のかかり方で正断層（引っ張り）・逆断層（圧縮）・横ずれ断層に分かれる。くり返し動く断層が活断層。",
+   "aka": [
+    "正断層",
+    "逆断層",
+    "横ずれ断層",
+    "活断層"
+   ],
    "requires": [],
-   "laws": []
+   "laws": [],
+   "rels": [
+    {
+     "to": "geologic-structures",
+     "type": "broader",
+     "note": "断層は地質構造の1つ。地層を切るので、切断の法則で新旧を判定する"
+    }
+   ],
+   "terms": [
+    "fault",
+    "normal-fault",
+    "reverse-fault",
+    "strike-slip",
+    "active-fault",
+    "focal-mechanism"
+   ],
+   "labs": [
+    "strata"
+   ],
+   "calcs": []
   },
   {
    "id": "earthquake-types",
    "name": "プレート境界地震と内陸地震",
    "field": "SOL",
+   "summary": "プレート境界地震（海溝型地震）は沈み込み帯で、内陸地震は陸のプレート内部の活断層で起こる。深発地震面は沈み込むプレートの位置を示す。",
+   "aka": [
+    "海溝型地震",
+    "内陸地震",
+    "深発地震",
+    "津波",
+    "液状化"
+   ],
    "requires": [
     "plate-boundaries",
     "faults"
    ],
    "laws": [
+    "tsunami-speed"
+   ],
+   "rels": [
+    {
+     "to": "environment",
+     "type": "cause",
+     "note": "津波・液状化・地すべりなどの災害を起こす"
+    }
+   ],
+   "terms": [
+    "trench-quake",
+    "intraplate-quake",
+    "deep-quake",
+    "pacific-plate-arc",
+    "tsunami",
+    "liquefaction",
+    "active-fault",
+    "slow-slip"
+   ],
+   "labs": [],
+   "calcs": [
     "tsunami-speed"
    ]
   },
@@ -127,162 +507,645 @@
    "id": "magma-generation",
    "name": "マグマの発生",
    "field": "SOL",
+   "summary": "マントルはふつう固体。圧力が下がる（海嶺・ホットスポット）か、水が加わる（沈み込み帯）と融点が下がり、一部がとけてマグマができる。",
+   "aka": [
+    "部分溶融",
+    "火山前線"
+   ],
    "requires": [
     "plate-boundaries"
    ],
-   "laws": []
+   "laws": [],
+   "rels": [
+    {
+     "to": "crystallization",
+     "type": "temporal",
+     "note": "できたマグマが冷えながら結晶分化し、いろいろな岩石になる"
+    },
+    {
+     "to": "japan-geology",
+     "type": "spatial",
+     "note": "日本の火山は、海溝と平行な火山前線より大陸側に並ぶ"
+    }
+   ],
+   "terms": [
+    "magma",
+    "partial-melting",
+    "primary-magma",
+    "basaltic-magma",
+    "volcanic-front"
+   ],
+   "labs": [],
+   "calcs": []
   },
   {
    "id": "volcano-forms",
    "name": "火山の形と噴火（マグマの粘性）",
    "field": "SOL",
+   "summary": "マグマの粘性（SiO₂ の量と温度で決まる）が、噴火のしかたと火山の形（盾状火山・成層火山・溶岩ドーム）を決める。",
+   "aka": [
+    "粘性",
+    "盾状火山",
+    "成層火山",
+    "溶岩ドーム",
+    "カルデラ"
+   ],
    "requires": [
     "magma-generation"
    ],
-   "laws": []
+   "laws": [],
+   "rels": [
+    {
+     "to": "igneous-rocks",
+     "type": "principle",
+     "note": "SiO₂ の量が、マグマの粘性と、固まってできる岩石の種類の両方を決める"
+    },
+    {
+     "to": "environment",
+     "type": "cause",
+     "note": "火砕流・火山灰・溶岩流などの火山災害を起こす"
+    }
+   ],
+   "terms": [
+    "viscosity",
+    "shield-volcano",
+    "stratovolcano",
+    "lava-dome",
+    "caldera",
+    "pyroclastic-flow",
+    "eruption"
+   ],
+   "labs": [],
+   "calcs": []
   },
   {
    "id": "rock-forming-minerals",
    "name": "造岩鉱物",
    "field": "SOL",
+   "summary": "火成岩をつくる主な鉱物はケイ酸塩鉱物で、SiO₄ 四面体のつながり方で性質が決まる。有色鉱物と無色鉱物に分かれる。",
+   "aka": [
+    "造岩鉱物",
+    "有色鉱物",
+    "無色鉱物",
+    "ケイ酸塩鉱物"
+   ],
    "requires": [],
-   "laws": []
+   "laws": [],
+   "rels": [
+    {
+     "to": "igneous-rocks",
+     "type": "part",
+     "note": "鉱物の組み合わせと割合（色指数）で火成岩を分類する"
+    }
+   ],
+   "terms": [
+    "mineral",
+    "silicate-mineral",
+    "si-tetrahedron",
+    "quartz",
+    "plagioclase",
+    "olivine",
+    "pyroxene",
+    "hornblende",
+    "biotite",
+    "solid-solution"
+   ],
+   "labs": [
+    "identify/rock"
+   ],
+   "calcs": []
   },
   {
    "id": "igneous-rocks",
    "name": "火成岩の分類（組織と SiO₂）",
    "field": "SOL",
+   "summary": "火成岩は、組織（斑状なら火山岩、等粒状なら深成岩）と SiO₂ の量（色指数）で分類する。",
+   "aka": [
+    "火山岩",
+    "深成岩",
+    "斑状組織",
+    "等粒状組織",
+    "色指数"
+   ],
    "requires": [
     "rock-forming-minerals"
    ],
-   "laws": []
+   "laws": [],
+   "rels": [
+    {
+     "to": "sedimentary-rocks",
+     "type": "contrast",
+     "note": "火成岩はマグマが冷え固まってでき、堆積岩は堆積物が固まってできる"
+    }
+   ],
+   "terms": [
+    "igneous-rock",
+    "volcanic-rock",
+    "plutonic-rock",
+    "porphyritic",
+    "equigranular",
+    "color-index",
+    "basalt",
+    "andesite",
+    "rhyolite",
+    "gabbro",
+    "diorite",
+    "granite"
+   ],
+   "labs": [
+    "identify/rock"
+   ],
+   "calcs": []
   },
   {
    "id": "crystallization",
    "name": "マグマの結晶分化",
    "field": "SOL",
+   "summary": "マグマが冷えると、融点の高い鉱物（かんらん石など）から順に晶出し、残ったマグマは SiO₂ に富むように変わる。",
+   "aka": [
+    "結晶分化作用",
+    "ボーエンの反応系列"
+   ],
    "requires": [
     "igneous-rocks"
    ],
-   "laws": []
+   "laws": [],
+   "rels": [
+    {
+     "to": "igneous-rocks",
+     "type": "cause",
+     "note": "同じ初生マグマから、玄武岩から流紋岩までのいろいろな岩石ができる"
+    }
+   ],
+   "terms": [
+    "crystallization-diff",
+    "solid-solution",
+    "magma-mixing",
+    "assimilation"
+   ],
+   "labs": [
+    "identify/rock"
+   ],
+   "calcs": []
   },
   {
    "id": "geomagnetism",
    "name": "地磁気の要素",
    "field": "SOL",
+   "summary": "地磁気は偏角・伏角・全磁力などで表す。外核の液体の金属の運動でつくられ、過去に何度も逆転した。",
+   "aka": [
+    "偏角",
+    "伏角",
+    "古地磁気",
+    "地磁気の逆転"
+   ],
    "requires": [],
-   "laws": []
+   "laws": [],
+   "rels": [],
+   "terms": [
+    "geomagnetism",
+    "geomag-elements",
+    "declination",
+    "inclination",
+    "total-field",
+    "horizontal-comp",
+    "paleomagnetism",
+    "reversal",
+    "dynamo",
+    "magnetosphere"
+   ],
+   "labs": [],
+   "calcs": []
   },
   {
    "id": "weathering-erosion",
    "name": "風化・侵食・運搬・堆積",
    "field": "GEO",
+   "summary": "岩石は風化で細かくなり、流水・風・氷河で侵食・運搬され、流れが弱まると堆積する。",
+   "aka": [
+    "風化",
+    "侵食",
+    "運搬",
+    "堆積"
+   ],
    "requires": [],
-   "laws": []
+   "laws": [],
+   "rels": [
+    {
+     "to": "landforms",
+     "type": "cause",
+     "note": "V 字谷・扇状地・三角州などの地形をつくる"
+    },
+    {
+     "to": "sedimentary-rocks",
+     "type": "temporal",
+     "note": "堆積物が続成作用で固まると堆積岩になる"
+    }
+   ],
+   "terms": [
+    "weathering",
+    "physical-weathering",
+    "chemical-weathering",
+    "erosion",
+    "deposition",
+    "clastics",
+    "turbidity-current",
+    "glacier"
+   ],
+   "labs": [
+    "identify/topo"
+   ],
+   "calcs": []
   },
   {
    "id": "sedimentary-rocks",
    "name": "堆積岩の分類",
    "field": "GEO",
+   "summary": "堆積岩は、砕屑岩（粒の大きさで礫岩・砂岩・泥岩）、火山砕屑岩（凝灰岩など）、生物岩・化学岩（石灰岩・チャート）に分ける。",
+   "aka": [
+    "砕屑岩",
+    "礫岩",
+    "砂岩",
+    "泥岩",
+    "石灰岩",
+    "チャート",
+    "凝灰岩"
+   ],
    "requires": [
     "weathering-erosion"
    ],
-   "laws": []
+   "laws": [],
+   "rels": [
+    {
+     "to": "correlation",
+     "type": "application",
+     "note": "広い範囲に同時に積もる凝灰岩層は、鍵層として地層の対比に使う"
+    },
+    {
+     "to": "japan-geology",
+     "type": "part",
+     "note": "付加体は、チャート・石灰岩・砂岩・泥岩などが海溝で陸側に付け加わったもの"
+    }
+   ],
+   "terms": [
+    "sedimentary-rock",
+    "clastic-rock",
+    "conglomerate",
+    "sandstone",
+    "mudstone",
+    "tuff",
+    "limestone",
+    "chert",
+    "diagenesis",
+    "biogenic-rock"
+   ],
+   "labs": [
+    "identify/rock"
+   ],
+   "calcs": []
   },
   {
    "id": "landforms",
    "name": "河川・海岸がつくる地形",
    "field": "GEO",
+   "summary": "川は上流で V 字谷、山地を出たところで扇状地、河口で三角州をつくる。段丘は土地の隆起や海面の変化の記録。",
+   "aka": [
+    "扇状地",
+    "三角州",
+    "V字谷",
+    "河岸段丘",
+    "海岸段丘"
+   ],
    "requires": [
     "weathering-erosion"
    ],
-   "laws": []
+   "laws": [],
+   "rels": [],
+   "terms": [
+    "v-valley",
+    "alluvial-fan",
+    "delta",
+    "terrace",
+    "flood-plain",
+    "coastal-terrace",
+    "sea-cliff",
+    "ria",
+    "u-valley"
+   ],
+   "labs": [
+    "identify/topo"
+   ],
+   "calcs": []
   },
   {
    "id": "sedimentary-structures",
    "name": "堆積構造（級化層理・斜交葉理）と上下判定",
    "field": "GEO",
+   "summary": "級化層理・斜交葉理・リプルマークなどの堆積構造から、地層の上下（逆転していないか）や流れの向きがわかる。",
+   "aka": [
+    "級化層理",
+    "斜交葉理",
+    "リプルマーク",
+    "上下判定"
+   ],
    "requires": [
     "weathering-erosion"
    ],
-   "laws": []
+   "laws": [],
+   "rels": [
+    {
+     "to": "stratigraphy",
+     "type": "evidence",
+     "note": "上下判定で地層が逆転していないことを確かめてから、地層累重の法則を使う"
+    }
+   ],
+   "terms": [
+    "graded-bedding",
+    "cross-bedding",
+    "ripple",
+    "turbidite",
+    "trace-fossil"
+   ],
+   "labs": [
+    "strata"
+   ],
+   "calcs": []
   },
   {
    "id": "stratigraphy",
    "name": "地層の新旧（累重・切断の法則）",
    "field": "GEO",
+   "summary": "地層累重の法則（下ほど古い）と切断の法則（切っているものが新しい）で、地層やできごとの新旧を決める。",
+   "aka": [
+    "地層累重の法則",
+    "切断の法則",
+    "地史",
+    "地層の新旧"
+   ],
    "requires": [],
    "laws": [
     "superposition",
     "cross-cutting",
     "uniformitarianism"
-   ]
+   ],
+   "rels": [
+    {
+     "to": "radiometric-dating",
+     "type": "contrast",
+     "note": "地層の新旧は順番（相対年代）、放射年代は何年前かという数値の年代"
+    }
+   ],
+   "terms": [
+    "superposition",
+    "cross-cutting",
+    "stratum",
+    "relative-age",
+    "cross-section",
+    "geologic-map"
+   ],
+   "labs": [
+    "strata"
+   ],
+   "calcs": []
   },
   {
    "id": "unconformity",
    "name": "整合と不整合",
    "field": "GEO",
+   "summary": "不整合は堆積の中断と侵食の跡。隆起 → 侵食 → 沈降 → 再び堆積、という時間の空白を示す。",
+   "aka": [
+    "不整合",
+    "整合",
+    "基底礫岩"
+   ],
    "requires": [
     "stratigraphy"
    ],
-   "laws": []
+   "laws": [],
+   "rels": [
+    {
+     "to": "geologic-structures",
+     "type": "temporal",
+     "note": "傾いた地層を不整合面がおおう（傾斜不整合）と、傾動のあとに侵食・沈降が起きたとわかる"
+    }
+   ],
+   "terms": [
+    "unconformity",
+    "conformity",
+    "basal-conglomerate"
+   ],
+   "labs": [
+    "strata"
+   ],
+   "calcs": []
   },
   {
    "id": "geologic-structures",
    "name": "地質構造（褶曲・断層・走向傾斜）",
    "field": "GEO",
+   "summary": "褶曲（背斜・向斜）・断層・走向と傾斜で、地層の立体的な分布を表す。",
+   "aka": [
+    "褶曲",
+    "背斜",
+    "向斜",
+    "走向",
+    "傾斜"
+   ],
    "requires": [
     "stratigraphy"
    ],
    "laws": [
     "cross-cutting"
-   ]
+   ],
+   "rels": [],
+   "terms": [
+    "fold",
+    "anticline",
+    "syncline",
+    "strike-dip",
+    "strike",
+    "clinometer",
+    "geologic-map",
+    "cross-section"
+   ],
+   "labs": [
+    "strata",
+    "identify/topo"
+   ],
+   "calcs": []
   },
   {
    "id": "correlation",
    "name": "地層の対比（鍵層・示準化石）",
    "field": "GEO",
+   "summary": "鍵層（火山灰層など）や示準化石を手がかりに、離れた場所の地層を同じ時代のものとして対応させる。",
+   "aka": [
+    "地層の対比",
+    "鍵層",
+    "柱状図"
+   ],
    "requires": [
     "stratigraphy"
    ],
    "laws": [
     "faunal-succession"
-   ]
+   ],
+   "rels": [],
+   "terms": [
+    "correlation",
+    "key-bed",
+    "columnar-section",
+    "index-fossil",
+    "tuff"
+   ],
+   "labs": [
+    "strata/columns"
+   ],
+   "calcs": []
   },
   {
    "id": "metamorphism",
    "name": "変成作用と変成岩",
    "field": "GEO",
+   "summary": "岩石が高温・高圧にさらされると、固体のまま鉱物が再結晶して変成岩になる（接触変成作用・広域変成作用）。",
+   "aka": [
+    "変成岩",
+    "接触変成作用",
+    "広域変成作用",
+    "ホルンフェルス",
+    "結晶片岩",
+    "片麻岩"
+   ],
    "requires": [
     "igneous-rocks"
    ],
-   "laws": []
+   "laws": [],
+   "rels": [
+    {
+     "to": "plate-boundaries",
+     "type": "spatial",
+     "note": "低温高圧型の広域変成作用は、プレートが沈み込む海溝付近の地下で起こる"
+    }
+   ],
+   "terms": [
+    "metamorphism",
+    "contact-metamorphism",
+    "regional-metamorphism",
+    "hornfels",
+    "marble",
+    "schist",
+    "gneiss",
+    "recrystallization",
+    "hp-lt"
+   ],
+   "labs": [
+    "identify/rock",
+    "strata"
+   ],
+   "calcs": []
   },
   {
    "id": "fossils",
    "name": "示準化石と示相化石",
    "field": "GEO",
+   "summary": "示準化石は地層ができた時代を、示相化石は地層ができた環境を示す。",
+   "aka": [
+    "示準化石",
+    "示相化石",
+    "化石"
+   ],
    "requires": [],
    "laws": [
     "faunal-succession"
-   ]
+   ],
+   "rels": [
+    {
+     "to": "correlation",
+     "type": "application",
+     "note": "同じ示準化石をふくむ地層は同じ時代とみなし、離れた地層を対比する"
+    },
+    {
+     "to": "life-history",
+     "type": "evidence",
+     "note": "化石が、過去の生物とそのすんでいた環境の記録になる"
+    }
+   ],
+   "terms": [
+    "fossil",
+    "index-fossil",
+    "facies-fossil",
+    "trace-fossil",
+    "trilobite",
+    "fusulina",
+    "ammonite",
+    "nummulites",
+    "coral"
+   ],
+   "labs": [
+    "identify/fossil"
+   ],
+   "calcs": []
   },
   {
    "id": "geologic-time",
    "name": "地質時代の区分",
    "field": "GEO",
+   "summary": "地質時代は、化石に見られる生物の大きな変化で区分し、放射年代で何年前かという数値を与える。",
+   "aka": [
+    "地質年代",
+    "代・紀"
+   ],
    "requires": [
     "fossils"
    ],
-   "laws": []
+   "laws": [],
+   "rels": [],
+   "terms": [
+    "geologic-time",
+    "eon-era",
+    "geologic-age",
+    "precambrian",
+    "paleozoic",
+    "mesozoic",
+    "cenozoic"
+   ],
+   "labs": [
+    "identify/fossil"
+   ],
+   "calcs": []
   },
   {
    "id": "radiometric-dating",
    "name": "放射年代",
    "field": "GEO",
+   "summary": "放射性同位体は、温度や圧力によらない一定の半減期で壊変する。親核種と娘核種の量の比から、岩石ができてからの時間がわかる。",
+   "aka": [
+    "放射年代",
+    "半減期",
+    "絶対年代"
+   ],
    "requires": [],
    "laws": [
     "radioactive-decay",
+    "radiometric-age"
+   ],
+   "rels": [
+    {
+     "to": "geologic-time",
+     "type": "application",
+     "note": "地質時代の境界に、何年前かという数値の年代を与える"
+    }
+   ],
+   "terms": [
+    "radiometric",
+    "half-life",
+    "radioisotope",
+    "zircon"
+   ],
+   "labs": [
+    "phenomena/radiometric"
+   ],
+   "calcs": [
     "radiometric-age"
    ]
   },
@@ -290,59 +1153,224 @@
    "id": "early-earth",
    "name": "原始地球と先カンブリア時代",
    "field": "GEO",
+   "summary": "地球は微惑星の衝突ででき、マグマオーシャンの時代を経た。シアノバクテリアの光合成で酸素が増え、全球凍結も起きた。",
+   "aka": [
+    "先カンブリア時代",
+    "原始大気",
+    "シアノバクテリア",
+    "縞状鉄鉱層"
+   ],
    "requires": [
     "geologic-time"
    ],
-   "laws": []
+   "laws": [],
+   "rels": [
+    {
+     "to": "geologic-time",
+     "type": "part",
+     "note": "先カンブリア時代は、地質時代の約 9 割をしめる最初の区分"
+    },
+    {
+     "to": "life-history",
+     "type": "temporal",
+     "note": "先カンブリア時代のあと、カンブリア紀の爆発で古生代が始まる"
+    },
+    {
+     "to": "atmosphere-structure",
+     "type": "cause",
+     "note": "光合成で酸素が増え、のちに上空にオゾン層ができた"
+    }
+   ],
+   "terms": [
+    "giant-impact",
+    "magma-ocean",
+    "prokaryote",
+    "cyanobacteria",
+    "stromatolite",
+    "banded-iron",
+    "oxygen-rise",
+    "snowball-earth",
+    "eukaryote"
+   ],
+   "labs": [],
+   "calcs": []
   },
   {
    "id": "life-history",
    "name": "古生代・中生代・新生代の生物",
    "field": "GEO",
+   "summary": "古生代・中生代・新生代は、それぞれ大量絶滅で区切られ、生物の陸上進出や恐竜・哺乳類の繁栄などが起こった。",
+   "aka": [
+    "古生代",
+    "中生代",
+    "新生代",
+    "大量絶滅",
+    "生物の陸上進出"
+   ],
    "requires": [
     "geologic-time"
    ],
-   "laws": []
+   "laws": [],
+   "rels": [
+    {
+     "to": "geologic-time",
+     "type": "part",
+     "note": "古生代・中生代・新生代は、地質時代の区分（顕生代）"
+    }
+   ],
+   "terms": [
+    "paleozoic",
+    "mesozoic",
+    "cenozoic",
+    "cambrian-explosion",
+    "land-life",
+    "mass-extinction",
+    "ammonite",
+    "homo-sapiens"
+   ],
+   "labs": [
+    "identify/fossil"
+   ],
+   "calcs": []
   },
   {
    "id": "japan-geology",
    "name": "日本列島の地質と成り立ち",
    "field": "GEO",
+   "summary": "日本列島は、海洋プレートの沈み込みでできた付加体と島弧の火山活動からなり、日本海の拡大で大陸から離れた。",
+   "aka": [
+    "付加体",
+    "日本列島の成り立ち",
+    "フォッサマグナ",
+    "中央構造線"
+   ],
    "requires": [
     "plate-boundaries"
    ],
-   "laws": []
+   "laws": [],
+   "rels": [],
+   "terms": [
+    "accretionary-prism",
+    "island-arc",
+    "japan-sea",
+    "fossa-magna",
+    "median-tectonic-line",
+    "itoigawa",
+    "green-tuff",
+    "ne-japan-arc",
+    "sw-japan-arc"
+   ],
+   "labs": [],
+   "calcs": []
   },
   {
    "id": "atmosphere-structure",
    "name": "大気の層構造と組成",
    "field": "ATM",
+   "summary": "大気は気温の変化で対流圏・成層圏・中間圏・熱圏に分かれる。成層圏ではオゾンが紫外線を吸収するので、上ほど気温が高い。",
+   "aka": [
+    "対流圏",
+    "成層圏",
+    "中間圏",
+    "熱圏",
+    "オゾン層"
+   ],
    "requires": [],
-   "laws": []
+   "laws": [],
+   "rels": [
+    {
+     "to": "environment",
+     "type": "spatial",
+     "note": "オゾンホールは成層圏のオゾン層で起こる"
+    },
+    {
+     "to": "ocean-structure",
+     "type": "contrast",
+     "note": "大気（対流圏）は上ほど冷たく対流が起こりやすいが、海洋は表面が暖かく深いほど冷たくて安定している"
+    }
+   ],
+   "terms": [
+    "atmosphere",
+    "troposphere",
+    "stratosphere",
+    "mesosphere",
+    "thermosphere",
+    "tropopause",
+    "ozone-layer",
+    "lapse-rate",
+    "ionosphere",
+    "inversion"
+   ],
+   "labs": [],
+   "calcs": []
   },
   {
    "id": "atm-pressure",
    "name": "気圧",
    "field": "ATM",
+   "summary": "気圧はその上にある空気の重さによる圧力。高さとともに小さくなり、約 5.5 km 上がるごとにほぼ半分になる。",
+   "aka": [
+    "気圧",
+    "ヘクトパスカル"
+   ],
    "requires": [
     "atmosphere-structure"
    ],
-   "laws": []
+   "laws": [],
+   "rels": [],
+   "terms": [
+    "atm-pressure",
+    "isobaric-map",
+    "radiosonde"
+   ],
+   "labs": [
+    "identify/weather"
+   ],
+   "calcs": []
   },
   {
    "id": "humidity",
    "name": "水蒸気と湿度・露点",
    "field": "ATM",
+   "summary": "空気がふくむことのできる水蒸気の量（飽和水蒸気量）は温度で決まる。露点は、冷やしたときに飽和する温度。",
+   "aka": [
+    "湿度",
+    "露点",
+    "飽和水蒸気量",
+    "相対湿度"
+   ],
    "requires": [],
    "laws": [
     "condensation-height",
     "relative-humidity"
+   ],
+   "rels": [],
+   "terms": [
+    "saturation-vapor",
+    "relative-humidity",
+    "dew-point",
+    "latent-heat"
+   ],
+   "labs": [
+    "phenomena/adiabatic"
+   ],
+   "calcs": [
+    "humidity",
+    "lcl"
    ]
   },
   {
    "id": "adiabatic",
    "name": "断熱変化と雲の発生",
    "field": "ATM",
+   "summary": "上昇する空気塊は膨張して冷える。飽和するまでは約 1 ℃/100 m、雲ができてからは凝結で出る潜熱のため約 0.5 ℃/100 m で冷える。",
+   "aka": [
+    "断熱変化",
+    "乾燥断熱減率",
+    "湿潤断熱減率",
+    "凝結高度",
+    "雲のでき方"
+   ],
    "requires": [
     "humidity"
    ],
@@ -351,179 +1379,715 @@
     "moist-adiabatic",
     "condensation-height",
     "foehn-temp"
+   ],
+   "rels": [
+    {
+     "to": "foehn",
+     "type": "application",
+     "note": "山を越える空気塊に断熱変化をあてはめると、フェーン現象が説明できる"
+    },
+    {
+     "to": "weather-systems",
+     "type": "cause",
+     "note": "低気圧や前線で上昇した空気から雲ができ、雨が降る"
+    }
+   ],
+   "terms": [
+    "adiabatic",
+    "dry-adiabatic",
+    "moist-adiabatic",
+    "condensation-level",
+    "cloud",
+    "latent-heat",
+    "cloud-droplet"
+   ],
+   "labs": [
+    "phenomena/adiabatic"
+   ],
+   "calcs": [
+    "lcl",
+    "foehn"
    ]
   },
   {
    "id": "foehn",
    "name": "フェーン現象",
    "field": "ATM",
+   "summary": "風上側で雲ができて雨が降ると、山を越えて風下に下りた空気は、元より高温で乾燥する。",
+   "aka": [
+    "フェーン現象",
+    "フェーン"
+   ],
    "requires": [
     "adiabatic"
    ],
    "laws": [
     "foehn-temp"
+   ],
+   "rels": [
+    {
+     "to": "japan-weather",
+     "type": "application",
+     "note": "日本海側の春の高温・乾燥など、日本の天気でも起こる"
+    }
+   ],
+   "terms": [
+    "foehn",
+    "dry-adiabatic",
+    "moist-adiabatic",
+    "latent-heat"
+   ],
+   "labs": [
+    "phenomena/adiabatic"
+   ],
+   "calcs": [
+    "foehn"
    ]
   },
   {
    "id": "stability",
    "name": "大気の安定・不安定",
    "field": "ATM",
+   "summary": "まわりの気温減率と空気塊の断熱減率を比べ、持ち上げた空気塊が元に戻るか（安定）、さらに上がるか（不安定）を判断する。",
+   "aka": [
+    "大気の安定",
+    "大気の不安定",
+    "条件付き不安定"
+   ],
    "requires": [
     "adiabatic"
    ],
-   "laws": []
+   "laws": [],
+   "rels": [
+    {
+     "to": "weather-systems",
+     "type": "cause",
+     "note": "不安定な大気では積乱雲が発達し、雷雨や夕立になる"
+    }
+   ],
+   "terms": [
+    "atm-stability",
+    "abs-stable",
+    "lapse-rate",
+    "inversion"
+   ],
+   "labs": [
+    "phenomena/adiabatic"
+   ],
+   "calcs": []
   },
   {
    "id": "radiation-balance",
    "name": "地球の熱収支と温室効果",
    "field": "ATM",
+   "summary": "地球は太陽放射を受け取り、同じだけの地球放射（赤外線）を宇宙へ出してつり合っている。温室効果ガスは赤外線を吸収して地表を暖める。",
+   "aka": [
+    "熱収支",
+    "温室効果",
+    "放射平衡",
+    "アルベド",
+    "太陽定数"
+   ],
    "requires": [],
    "laws": [
     "stefan-boltzmann"
+   ],
+   "rels": [
+    {
+     "to": "stellar-properties",
+     "type": "principle",
+     "note": "同じシュテファン・ボルツマンの法則（E = σT⁴）で、地球の放射も恒星の光度も表す"
+    },
+    {
+     "to": "environment",
+     "type": "cause",
+     "note": "温室効果ガスが増えると、地球温暖化が進む"
+    }
+   ],
+   "terms": [
+    "solar-constant",
+    "solar-radiation",
+    "albedo",
+    "infrared",
+    "heat-budget",
+    "radiative-eq-temp",
+    "greenhouse",
+    "greenhouse-gas",
+    "atmospheric-window"
+   ],
+   "labs": [],
+   "calcs": [
+    "radiative-eq-temp"
    ]
   },
   {
    "id": "heat-transport",
    "name": "緯度による熱の過不足と輸送",
    "field": "ATM",
+   "summary": "低緯度は受け取る放射が出す放射より多く、高緯度は少ない。その差を、大気（顕熱・潜熱）と海流が低緯度から高緯度へ運ぶ。",
+   "aka": [
+    "熱の輸送",
+    "緯度による熱の過不足"
+   ],
    "requires": [
     "radiation-balance"
    ],
-   "laws": []
+   "laws": [],
+   "rels": [
+    {
+     "to": "general-circulation",
+     "type": "cause",
+     "note": "緯度による熱の過不足が、大気の大循環を動かす"
+    }
+   ],
+   "terms": [
+    "heat-transport",
+    "sensible-heat",
+    "latent-heat"
+   ],
+   "labs": [],
+   "calcs": []
   },
   {
    "id": "winds",
    "name": "風を生む力（気圧傾度力・転向力・摩擦力）",
    "field": "ATM",
+   "summary": "風は気圧傾度力・転向力・摩擦力で決まる。上空では等圧線に平行な地衡風、地上では摩擦のため低圧側へ斜めに吹く。",
+   "aka": [
+    "気圧傾度力",
+    "転向力",
+    "コリオリの力",
+    "地衡風",
+    "地上風"
+   ],
    "requires": [
     "atm-pressure"
    ],
-   "laws": []
+   "laws": [],
+   "rels": [
+    {
+     "to": "ocean-currents",
+     "type": "principle",
+     "note": "転向力は海水の流れにもはたらき、エクマン輸送や地衡流を生む"
+    }
+   ],
+   "terms": [
+    "pressure-gradient",
+    "coriolis",
+    "geostrophic",
+    "friction-wind",
+    "sea-breeze",
+    "valley-wind"
+   ],
+   "labs": [
+    "identify/weather"
+   ],
+   "calcs": []
   },
   {
    "id": "general-circulation",
    "name": "大気の大循環",
    "field": "ATM",
+   "summary": "ハドレー循環・偏西風・極偏東風などの、地球規模の大気の流れ。低緯度から高緯度へ熱を運ぶ。",
+   "aka": [
+    "大気の大循環",
+    "偏西風",
+    "貿易風",
+    "ハドレー循環",
+    "ジェット気流"
+   ],
    "requires": [
     "heat-transport",
     "winds"
    ],
-   "laws": []
+   "laws": [],
+   "rels": [
+    {
+     "to": "japan-weather",
+     "type": "cause",
+     "note": "偏西風が、日本付近の高気圧・低気圧を西から東へ運ぶ"
+    }
+   ],
+   "terms": [
+    "troposphere-circulation",
+    "hadley",
+    "trade-wind",
+    "westerlies",
+    "jet-stream",
+    "subtropical-high",
+    "itcz",
+    "westerly-wave"
+   ],
+   "labs": [],
+   "calcs": []
   },
   {
    "id": "weather-systems",
    "name": "高気圧・低気圧と前線",
    "field": "ATM",
+   "summary": "高気圧では下降気流で晴れやすく、低気圧では上昇気流で雲ができる。前線は性質のちがう気団の境界。",
+   "aka": [
+    "高気圧",
+    "低気圧",
+    "前線",
+    "寒冷前線",
+    "温暖前線",
+    "台風",
+    "気団"
+   ],
    "requires": [
     "winds"
    ],
-   "laws": []
+   "laws": [],
+   "rels": [],
+   "terms": [
+    "high-pressure",
+    "low-pressure",
+    "air-mass",
+    "front",
+    "cold-front",
+    "warm-front",
+    "stationary-front",
+    "extratropical-cyclone",
+    "typhoon"
+   ],
+   "labs": [
+    "identify/weather"
+   ],
+   "calcs": []
   },
   {
    "id": "japan-weather",
    "name": "日本の四季の天気",
    "field": "ATM",
+   "summary": "季節ごとに、日本のまわりの気団と気圧配置（西高東低・移動性高気圧・梅雨前線・太平洋高気圧・台風）が入れかわる。",
+   "aka": [
+    "日本の天気",
+    "西高東低",
+    "梅雨",
+    "季節風"
+   ],
    "requires": [
     "weather-systems"
    ],
-   "laws": []
+   "laws": [],
+   "rels": [],
+   "terms": [
+    "winter-pattern",
+    "siberian-high",
+    "migratory-high",
+    "baiu-front",
+    "okhotsk-high",
+    "pacific-high",
+    "typhoon",
+    "monsoon",
+    "yamase"
+   ],
+   "labs": [
+    "identify/weather"
+   ],
+   "calcs": []
   },
   {
    "id": "ocean-structure",
    "name": "海洋の層構造と塩分",
    "field": "ATM",
+   "summary": "海洋は表層混合層・水温躍層・深層に分かれる。塩分は約 3.5 % で、ふくまれる塩類の割合はどこでもほぼ同じ。",
+   "aka": [
+    "水温躍層",
+    "塩分",
+    "表層混合層"
+   ],
    "requires": [],
-   "laws": []
+   "laws": [],
+   "rels": [],
+   "terms": [
+    "mixed-layer",
+    "thermocline",
+    "deep-water",
+    "salinity",
+    "ts-diagram"
+   ],
+   "labs": [],
+   "calcs": []
   },
   {
    "id": "ocean-currents",
    "name": "海流と深層循環",
    "field": "ATM",
+   "summary": "表層の海流は風が動かす環流（風成循環）、深層の流れは水温と塩分による密度の差で動く（熱塩循環）。",
+   "aka": [
+    "海流",
+    "深層循環",
+    "黒潮",
+    "親潮",
+    "エルニーニョ",
+    "潮汐"
+   ],
    "requires": [
     "ocean-structure",
     "general-circulation"
    ],
-   "laws": []
+   "laws": [],
+   "rels": [
+    {
+     "to": "heat-transport",
+     "type": "part",
+     "note": "海流は、低緯度から高緯度へ熱を運ぶしくみの1つ"
+    },
+    {
+     "to": "environment",
+     "type": "cause",
+     "note": "エルニーニョ現象などの海の変化が、世界各地の異常気象につながる"
+    }
+   ],
+   "terms": [
+    "wind-driven",
+    "gyre",
+    "kuroshio",
+    "oyashio",
+    "western-intensification",
+    "ekman",
+    "upwelling",
+    "thermohaline",
+    "el-nino",
+    "enso"
+   ],
+   "labs": [],
+   "calcs": []
   },
   {
    "id": "environment",
    "name": "地球環境問題と自然災害",
    "field": "ATM",
+   "summary": "地球温暖化・オゾン層の破壊・酸性雨などの地球環境問題と、地震・火山・気象による自然災害、その備え。",
+   "aka": [
+    "地球温暖化",
+    "オゾンホール",
+    "酸性雨",
+    "自然災害",
+    "ハザードマップ"
+   ],
    "requires": [
     "radiation-balance"
    ],
-   "laws": []
+   "laws": [],
+   "rels": [],
+   "terms": [
+    "global-warming",
+    "co2",
+    "carbon-cycle",
+    "sea-level-rise",
+    "ozone-hole",
+    "acid-rain",
+    "heat-island",
+    "hazard-map",
+    "debris-flow",
+    "landslide"
+   ],
+   "labs": [],
+   "calcs": []
   },
   {
    "id": "celestial-sphere",
    "name": "天球と天体の座標",
    "field": "AST",
+   "summary": "天体の位置を、地球を中心とする大きな球（天球）の上の赤経・赤緯で表す。",
+   "aka": [
+    "天球",
+    "赤緯",
+    "赤経",
+    "天の赤道",
+    "黄道"
+   ],
    "requires": [],
    "laws": [
     "culmination-altitude"
+   ],
+   "rels": [],
+   "terms": [
+    "celestial-sphere",
+    "celestial-equator",
+    "celestial-pole",
+    "ecliptic",
+    "declination-sky",
+    "right-ascension"
+   ],
+   "labs": [
+    "sky/sphere"
+   ],
+   "calcs": [
+    "culmination"
    ]
   },
   {
    "id": "diurnal-annual",
    "name": "日周運動・年周運動と季節",
    "field": "AST",
+   "summary": "日周運動は地球の自転、年周運動は公転による見かけの動き。地軸の傾きで南中高度と昼の長さが変わり、季節が生じる。",
+   "aka": [
+    "日周運動",
+    "年周運動",
+    "南中高度",
+    "季節",
+    "周極星"
+   ],
    "requires": [
     "celestial-sphere"
    ],
    "laws": [
     "culmination-altitude"
+   ],
+   "rels": [
+    {
+     "to": "radiation-balance",
+     "type": "cause",
+     "note": "南中高度と昼の長さが、地表が受け取る太陽放射の量を決める"
+    }
+   ],
+   "terms": [
+    "diurnal-motion",
+    "annual-motion",
+    "culmination",
+    "culmination-altitude",
+    "axial-tilt",
+    "seasons",
+    "circumpolar",
+    "sidereal-day",
+    "solar-day"
+   ],
+   "labs": [
+    "sky/sphere"
+   ],
+   "calcs": [
+    "culmination"
    ]
   },
   {
    "id": "planet-motion",
    "name": "惑星の運動と見え方",
    "field": "AST",
+   "summary": "内惑星は最大離角までしか太陽から離れず満ち欠けし、外惑星は衝のころ一晩中見える。見え方は会合周期でくり返す。",
+   "aka": [
+    "内惑星",
+    "外惑星",
+    "最大離角",
+    "衝",
+    "会合周期",
+    "逆行"
+   ],
    "requires": [
     "celestial-sphere"
    ],
    "laws": [
     "synodic-period"
+   ],
+   "rels": [
+    {
+     "to": "moon",
+     "type": "principle",
+     "note": "金星の満ち欠けも月の満ち欠けも、太陽に照らされた半球がどれだけ見えるかで決まる"
+    }
+   ],
+   "terms": [
+    "inner-planet",
+    "outer-planet",
+    "elongation",
+    "opposition",
+    "conjunction",
+    "opp-conj",
+    "retrograde",
+    "stationary",
+    "synodic-period"
+   ],
+   "labs": [
+    "sky/planets"
+   ],
+   "calcs": [
+    "synodic"
    ]
   },
   {
    "id": "kepler",
    "name": "ケプラーの法則",
    "field": "AST",
+   "summary": "惑星は太陽を焦点の1つとする楕円軌道を回り（第1法則）、面積速度が一定（第2法則）で、公転周期の2乗は軌道長半径の3乗に比例する（第3法則）。",
+   "aka": [
+    "ケプラーの法則",
+    "面積速度一定",
+    "楕円軌道"
+   ],
    "requires": [
     "planet-motion"
    ],
    "laws": [
     "kepler-second",
     "kepler-third"
+   ],
+   "rels": [
+    {
+     "to": "planet-motion",
+     "type": "broader",
+     "note": "ケプラーの法則は、惑星の運動を表す法則"
+    },
+    {
+     "to": "galaxy",
+     "type": "application",
+     "note": "銀河の回転の速さが、見える物質から予想される値とずれることから、ダークマターの存在が推定された"
+    }
+   ],
+   "terms": [
+    "kepler-laws",
+    "kepler-1",
+    "kepler-2",
+    "kepler-3",
+    "eccentricity",
+    "perihelion",
+    "gravitation"
+   ],
+   "labs": [
+    "sky/kepler"
+   ],
+   "calcs": [
+    "kepler3"
    ]
   },
   {
    "id": "solar-system",
    "name": "太陽系の天体と形成",
    "field": "AST",
+   "summary": "太陽系は原始太陽系円盤の微惑星が集まってでき、内側に岩石の地球型惑星、外側にガスと氷の木星型惑星ができた。",
+   "aka": [
+    "太陽系",
+    "地球型惑星",
+    "木星型惑星",
+    "微惑星"
+   ],
    "requires": [],
-   "laws": []
+   "laws": [],
+   "rels": [
+    {
+     "to": "early-earth",
+     "type": "temporal",
+     "note": "微惑星の衝突で地球ができ、マグマオーシャンの時代を経た"
+    }
+   ],
+   "terms": [
+    "solar-nebula",
+    "planetesimal",
+    "snow-line",
+    "terrestrial-planet",
+    "jovian-planet",
+    "asteroid",
+    "comet",
+    "meteorite",
+    "dwarf-planet",
+    "au"
+   ],
+   "labs": [
+    "sky/planets"
+   ],
+   "calcs": [
+    "kepler3"
+   ]
   },
   {
    "id": "moon",
    "name": "月の運動と満ち欠け・食",
    "field": "AST",
+   "summary": "月の満ち欠けは太陽・地球・月の位置関係で決まる。新月のころに日食、満月のころに月食が起こることがある。",
+   "aka": [
+    "月の満ち欠け",
+    "月齢",
+    "日食",
+    "月食"
+   ],
    "requires": [
     "celestial-sphere"
    ],
-   "laws": []
+   "laws": [],
+   "rels": [
+    {
+     "to": "solar-system",
+     "type": "broader",
+     "note": "月は地球の衛星で、太陽系の天体の1つ"
+    },
+    {
+     "to": "ocean-currents",
+     "type": "cause",
+     "note": "月（と太陽）の起潮力が潮汐を起こす"
+    }
+   ],
+   "terms": [
+    "moon-phase",
+    "solar-eclipse",
+    "lunar-eclipse",
+    "satellite",
+    "tidal-force"
+   ],
+   "labs": [
+    "sky/moon"
+   ],
+   "calcs": []
   },
   {
    "id": "sun",
    "name": "太陽の構造と活動",
    "field": "AST",
+   "summary": "太陽は中心の核融合でエネルギーを出す恒星。光球・彩層・コロナの構造をもち、黒点やフレアなどの活動は約 11 年の周期で変わる。",
+   "aka": [
+    "太陽",
+    "黒点",
+    "フレア",
+    "コロナ",
+    "太陽風"
+   ],
    "requires": [],
-   "laws": []
+   "laws": [],
+   "rels": [
+    {
+     "to": "stellar-properties",
+     "type": "broader",
+     "note": "太陽は恒星の1つで、光度・質量などは恒星の性質の基準になる"
+    },
+    {
+     "to": "geomagnetism",
+     "type": "cause",
+     "note": "太陽風が地球の磁気圏をゆらし、磁気嵐やオーロラを起こす"
+    }
+   ],
+   "terms": [
+    "sun",
+    "nuclear-fusion",
+    "photosphere",
+    "sunspot",
+    "granulation",
+    "chromosphere",
+    "corona",
+    "prominence",
+    "flare",
+    "solar-wind"
+   ],
+   "labs": [
+    "sky/hr"
+   ],
+   "calcs": [
+    "luminosity"
+   ]
   },
   {
    "id": "stellar-properties",
    "name": "恒星の明るさ・距離・温度",
    "field": "AST",
+   "summary": "恒星の明るさは等級で表し、見かけの等級と距離から絶対等級と光度がわかる。色（スペクトル型）は表面温度を示す。",
+   "aka": [
+    "等級",
+    "絶対等級",
+    "年周視差",
+    "スペクトル型",
+    "光度",
+    "表面温度"
+   ],
    "requires": [],
    "laws": [
     "stefan-boltzmann",
@@ -532,16 +2096,64 @@
     "magnitude-def",
     "distance-modulus",
     "parallax"
+   ],
+   "rels": [],
+   "terms": [
+    "apparent-mag",
+    "absolute-mag",
+    "annual-parallax",
+    "parsec",
+    "light-year",
+    "spectral-type",
+    "surface-temperature",
+    "luminosity",
+    "stefan-boltzmann",
+    "wien"
+   ],
+   "labs": [
+    "sky/hr"
+   ],
+   "calcs": [
+    "parallax",
+    "distance-modulus",
+    "luminosity"
    ]
   },
   {
    "id": "hr-diagram",
    "name": "HR図",
    "field": "AST",
+   "summary": "横軸に表面温度（スペクトル型）、縦軸に光度（絶対等級）をとった図。主系列星・巨星・白色矮星が別々の領域に並ぶ。",
+   "aka": [
+    "HR図",
+    "ヘルツシュプルング・ラッセル図",
+    "主系列星"
+   ],
    "requires": [
     "stellar-properties"
    ],
    "laws": [
+    "luminosity"
+   ],
+   "rels": [
+    {
+     "to": "stellar-properties",
+     "type": "math",
+     "note": "L = 4πR²σT⁴ により、HR 図の上の位置から恒星の半径が決まる"
+    }
+   ],
+   "terms": [
+    "hr-diagram",
+    "main-sequence",
+    "red-giant",
+    "supergiant",
+    "white-dwarf",
+    "mass-luminosity"
+   ],
+   "labs": [
+    "sky/hr"
+   ],
+   "calcs": [
     "luminosity"
    ]
   },
@@ -549,26 +2161,107 @@
    "id": "stellar-evolution",
    "name": "恒星の誕生と進化",
    "field": "AST",
+   "summary": "恒星は分子雲から原始星として生まれ、主系列星として長く輝いたあと、質量に応じて赤色巨星から白色矮星へ、または超新星爆発をへて中性子星・ブラックホールになる。",
+   "aka": [
+    "恒星の進化",
+    "恒星の一生",
+    "赤色巨星",
+    "白色矮星",
+    "超新星"
+   ],
    "requires": [
     "hr-diagram"
    ],
-   "laws": []
+   "laws": [],
+   "rels": [
+    {
+     "to": "solar-system",
+     "type": "application",
+     "note": "太陽も分子雲から生まれた恒星の1つで、そのまわりの円盤から惑星ができた"
+    }
+   ],
+   "terms": [
+    "molecular-cloud",
+    "protostar",
+    "t-tauri",
+    "main-sequence",
+    "red-giant",
+    "planetary-nebula",
+    "white-dwarf",
+    "supernova",
+    "neutron-star",
+    "black-hole",
+    "element-synthesis"
+   ],
+   "labs": [
+    "sky/hr"
+   ],
+   "calcs": []
   },
   {
    "id": "galaxy",
    "name": "銀河系と銀河",
    "field": "AST",
+   "summary": "銀河系は円盤部・バルジ・ハローからなる渦巻銀河で、太陽系は円盤部にある。銀河は形で渦巻銀河・楕円銀河・不規則銀河に分ける。",
+   "aka": [
+    "銀河系",
+    "天の川銀河",
+    "銀河"
+   ],
    "requires": [],
-   "laws": []
+   "laws": [],
+   "rels": [],
+   "terms": [
+    "galaxy",
+    "milky-way",
+    "galactic-disk",
+    "bulge",
+    "halo",
+    "globular-cluster",
+    "open-cluster",
+    "dark-matter",
+    "local-group",
+    "spiral-galaxy"
+   ],
+   "labs": [],
+   "calcs": []
   },
   {
    "id": "cosmology",
    "name": "宇宙の膨張と誕生",
    "field": "AST",
+   "summary": "遠くの銀河ほど速く遠ざかる（ハッブル・ルメートルの法則）ことから、宇宙が膨張していることがわかる。宇宙背景放射はビッグバンの証拠。",
+   "aka": [
+    "宇宙の膨張",
+    "ビッグバン",
+    "ハッブルの法則",
+    "宇宙背景放射"
+   ],
    "requires": [
     "galaxy"
    ],
    "laws": [
+    "hubble"
+   ],
+   "rels": [
+    {
+     "to": "galaxy",
+     "type": "math",
+     "note": "v = H₀r を使うと、後退速度（赤方偏移）から遠い銀河までの距離がわかる"
+    }
+   ],
+   "terms": [
+    "hubble-law",
+    "redshift",
+    "expanding-universe",
+    "big-bang",
+    "cmb",
+    "cosmic-clear",
+    "universe-age",
+    "dark-energy"
+   ],
+   "labs": [],
+   "calcs": [
     "hubble"
    ]
   }

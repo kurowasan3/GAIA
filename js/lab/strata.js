@@ -2,7 +2,7 @@
 import { C, $, $$, e, head, tabs, bindTabs, probButton, done, shuffle } from './common.js';
 import { simulate, strataSVG, makeHistory, describe, reasons, TEMPLATES, MATERIALS, column, patternDefs, rng } from './model/strata.js';
 
-export const FILE_VERSION = '0.2.0';
+export const FILE_VERSION = '0.3.0';
 
 let uid = 0;
 const nextId = () => 'sp' + (++uid);
@@ -12,9 +12,10 @@ export function strataPage(view, key) {
   view.innerHTML = `<div class="fade-in lab-strata">${head('地層・地質構造の理解', '地層と地史', '断面図の中で、地層の堆積・傾斜・断層・不整合・貫入を1つずつ再生できます。「新旧を当てる」では、断面図からできごとの順番を考えます。')}
     ${tabs('stmode', [['replay', '地史の再生'], ['order', '新旧を当てる'], ['columns', '柱状図の対比']], mode)}
     <div id="stbody"></div>
+    <div id="stinfo"></div>
     ${probButton('strata', null, '地層・地質構造の問題を解く')}
   </div>`;
-  const draw = (m, k) => { C.prefs.stMode = m; C.save(); ({ replay, order, columns })[m]($('#stbody'), k); };
+  const draw = (m, k) => { C.prefs.stMode = m; C.save(); ({ replay, order, columns })[m]($('#stbody'), k); $('#stinfo').innerHTML = C.labInfo ? C.labInfo(m === 'columns' ? 'strata/columns' : 'strata') : ''; };
   bindTabs('stmode', (m) => draw(m, null));
   draw(mode, key);
   done(view);

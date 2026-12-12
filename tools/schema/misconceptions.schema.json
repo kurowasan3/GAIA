@@ -19,6 +19,7 @@
      "id",
      "wrong",
      "right",
+     "why",
      "concepts",
      "remedy"
     ],
@@ -34,7 +35,32 @@
      "right": {
       "type": "string"
      },
+     "why": {
+      "type": "string",
+      "minLength": 6
+     },
      "concepts": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      }
+     },
+     "terms": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      }
+     },
+     "labs": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[a-z]+(/[a-z0-9-]+)?$"
+      }
+     },
+     "calcs": {
       "type": "array",
       "items": {
        "type": "string",

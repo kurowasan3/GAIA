@@ -1,0 +1,80 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "gaia.labs/1",
+ "type": "object",
+ "required": [
+  "schema",
+  "labs"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "schema": {
+   "const": "gaia.labs/1"
+  },
+  "note": {
+   "type": "string"
+  },
+  "labs": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "name",
+     "kind",
+     "concepts",
+     "how",
+     "model",
+     "assumptions",
+     "limits"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^[a-z]+(/[a-z0-9-]+)?$"
+     },
+     "name": {
+      "type": "string"
+     },
+     "kind": {
+      "enum": [
+       "sim",
+       "explore",
+       "catalog"
+      ]
+     },
+     "concepts": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+       "type": "string",
+       "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      }
+     },
+     "how": {
+      "type": "string",
+      "minLength": 10
+     },
+     "model": {
+      "type": "string",
+      "minLength": 10
+     },
+     "assumptions": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "limits": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+       "type": "string"
+      }
+     }
+    }
+   }
+  }
+ }
+}

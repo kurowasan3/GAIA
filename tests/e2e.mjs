@@ -125,7 +125,7 @@ try {
   {
     const page = await newPage();
     await page.goto(U + '#lab'); await page.waitForTimeout(1200);
-    ok(await page.locator('.zk-card').count() === 6, '探究のトップに5つのページ＋法則');
+    ok(await page.locator('.zk-card').count() === 8, '探究のトップに5つのページ＋法則・計算・知識の地図');
     // 識別
     await page.goto(U + '#lab=identify'); await page.waitForTimeout(1200);
     ok(await page.locator('.spec').count() >= 17, '岩石の図鑑に17種以上');
@@ -352,6 +352,101 @@ try {
     ok(await bp.evaluate(() => Object.keys(localStorage).some(k => k.startsWith('gaia.v1.broken.'))), '読めない記録は消さずに退避する');
     await bad.close();
   }
+  // 6c. v0.3.0：知識の地図・横断検索・誤概念への誘導・計算ワークベンチ・探究のモデルの説明
+  {
+    const page = await newPage({ state: fixture });
+    const noOverflow = async (what) => ok(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1), `${what}：横にはみ出さない（390 px）`);
+    // 全体像
+    await page.goto(U + '#atlas'); await page.waitForTimeout(1500);
+    ok(await page.locator('.anode').count() === 61, `全体像に概念 61個（${await page.locator('.anode').count()}）`);
+    ok(await page.locator('.atlas-field').count() === 4 && await page.locator('.am-field').count() === 4, '4つの分野と、分野の小さな地図');
+    ok(await page.locator('.tabbar a.on').getAttribute('data-tab') === 'concepts', '知識の地図は「概念」タブ');
+    ok(await page.locator('.anode.an-learning, .anode.an-review').count() > 0, '記録のある端末では、学習中・要復習の概念に色が付く');
+    const tap = await page.locator('.anode').first().boundingBox();
+    ok(tap && tap.height >= 36, `概念のボタンは押しやすい高さ（${tap && tap.height}px）`);
+    await noOverflow('全体像');
+    // 検索から概念へ（別名）
+    await page.fill('#atq', '地殻均衡'); await page.press('#atq', 'Enter'); await page.waitForTimeout(1200);
+    ok(page.url().endsWith('#atlas=isostasy'), `別名「地殻均衡」で探すとアイソスタシーが開く（${page.url().split('#')[1]}）`);
+    // 局所の図：プレート境界
+    await page.goto(U + '#atlas=plate-boundaries'); await page.waitForTimeout(1200);
+    const nb = await page.locator('#atnet .an-nb').count();
+    ok(nb >= 8, `プレート境界のまわりに概念 ${nb}個`);
+    ok(await page.locator('.atlas-updown a.chip').count() >= 2, '下位概念（海洋底拡大・ホットスポット）へ移動できる');
+    ok(await page.locator('#atlist li').count() === nb, '図と同じつながりが文章の一覧にもある（読み上げ・小さい画面用）');
+    // 関係の種類で絞り込む
+    const before = nb;
+    await page.locator('.atlas-filter .rf.r-cause').click(); await page.waitForTimeout(300);
+    const after = await page.locator('#atnet .an-nb').count();
+    ok(after < before && await page.locator('#atlist .rel-tag:has-text("結果")').count() === 0, `「原因・結果」を外すと消える（${before} → ${after}）`);
+    ok((await LS(page)).labPrefs.atlasOff.includes('cause'), '絞り込みは保存される');
+    await page.locator('.atlas-filter .rf.r-cause').click(); await page.waitForTimeout(300);
+    // ノードをタップしてたどる・たどった道
+    await page.locator('#atnet .an-nb[data-id="hotspot"]').click(); await page.waitForTimeout(900);
+    ok(page.url().endsWith('#atlas=hotspot'), 'ノードをタップするとその概念へ');
+    ok((await page.locator('.atlas-hist').innerText()).includes('プレートとプレート境界'), 'たどってきた概念が表示される');
+    ok(await page.locator('.atlas-updown a.btn:has-text("上位概念")').count() === 1, '上位概念へ戻るボタン');
+    ok(await page.locator('.link-card[href="#lab=phenomena/hotspot"]').count() === 1 && await page.locator('.link-card[href="#calc=plate-speed"]').count() === 1, 'ホットスポット → シミュレーションと計算');
+    await noOverflow('知識の地図（局所）');
+    // 概念ページ：要約・地図へのリンク・確かめる場所・誤解の理由
+    await page.goto(U + '#concept=foehn'); await page.waitForTimeout(1200);
+    ok(await page.locator('a[href="#atlas=foehn"]').count() === 1, '概念ページから知識の地図へ');
+    ok(await page.locator('.concept-links .link-card[href="#lab=phenomena/adiabatic"]').count() === 1, '概念ページ → 断熱変化のシミュレーション');
+    ok(await page.locator('.mc-card .mc-why').count() >= 1, '概念ページの誤解に「なぜ誤解しやすいか」');
+    // 横断検索：種類を明示して、別名・旧称でも
+    await page.goto(U + '#search=' + encodeURIComponent('コリオリ')); await page.waitForTimeout(1800);
+    const types = await page.locator('.xrow .xt').allInnerTexts();
+    ok(types.includes('用語') && types.includes('概念'), `「コリオリ」で用語と概念が出る（${types}）`);
+    ok(await page.locator('.res-row').count() > 0, '問題の検索結果も続けて出る');
+    await page.goto(U + '#search=' + encodeURIComponent('会合周期')); await page.waitForTimeout(1500);
+    const t2 = await page.locator('.xrow .xt').allInnerTexts();
+    ok(['法則', '計算', '誤概念'].every(t => t2.includes(t)), `「会合周期」で法則・計算・誤概念（${t2}）`);
+    await page.locator('.xrow:has(.t-calc)').first().click(); await page.waitForTimeout(1200);
+    ok(page.url().includes('#calc=synodic'), '検索結果から計算へ移動できる');
+    await noOverflow('検索');
+    // 計算ワークベンチ
+    await page.goto(U + '#calc'); await page.waitForTimeout(1200);
+    ok(await page.locator('.calc-row').count() === 19, `計算モデル 19（${await page.locator('.calc-row').count()}）`);
+    await page.goto(U + '#calc=omori'); await page.waitForTimeout(1200);
+    const D = async () => (await page.locator('.calc-table tbody tr').nth(1).innerText());
+    ok((await D()).includes('84'), `大森公式の初期値で D ＝ 84 km（${await D()}）`);
+    await page.fill('#ci-T', '20'); await page.waitForTimeout(400);
+    ok((await D()).includes('168'), `T ＝ 20 s で D ＝ 168 km（${await D()}）`);
+    ok(await page.locator('.calc-steps li').count() === 3 && await page.locator('.calc-steps .katex').count() >= 3, '途中の計算が数式で出る');
+    ok(await page.locator('#csweep svg .g-line').count() === 1 && await page.locator('#csweep svg .g-pt').count() === 1, '条件を変えたときのグラフと、いまの値の点');
+    await page.fill('#ci-vs', '7'); await page.waitForTimeout(400);
+    ok(await page.locator('.calc-err').count() === 1, 'P 波より S 波が速いと、計算せずに理由を出す');
+    await page.fill('#ci-vs', '3.5'); await page.waitForTimeout(400);
+    await page.locator('input[data-r="T"]').fill('30'); await page.waitForTimeout(400);
+    ok((await page.locator('#ci-T').inputValue()) === '30' && (await D()).includes('252'), 'スライダーと入力欄が連動する');
+    await noOverflow('計算');
+    await page.goto(U + '#calc=foehn'); await page.waitForTimeout(1000);
+    ok((await page.locator('.calc-table thead').innerText()).includes('有効数字 2 桁') && (await page.locator('.calc-table tbody tr').first().innerText()).includes('10'), '有効数字の桁数を示す');
+    // 探究：モデルの説明と関係する概念・計算
+    await page.goto(U + '#lab=phenomena/isostasy'); await page.waitForTimeout(1500);
+    ok(await page.locator('.lab-about').count() === 1 && (await page.locator('.lab-about').textContent()).includes('モデルの限界'), 'シミュレーションに「このモデルについて」（前提・限界）');
+    ok(await page.locator('.lab-links a[href="#calc=airy-root"]').count() === 1, 'シミュレーション → 計算');
+    await page.goto(U + '#lab=sky/hr'); await page.waitForTimeout(1500);
+    ok((await page.locator('.lab-about').textContent()).includes('黒体'), 'HR 図のモデルの説明');
+    await page.goto(U + '#lab=strata'); await page.waitForTimeout(1500);
+    ok(await page.locator('#stinfo .lab-about').count() === 1, '地層の探究にもモデルの説明');
+    await page.goto(U + '#lab=terms/foehn'); await page.waitForTimeout(1500);
+    ok(await page.locator('#trdet a[href="#atlas=foehn"]').count() === 1, '用語のページ → その用語が出てくる概念');
+    await page.goto(U + '#lab'); await page.waitForTimeout(1000);
+    ok(await page.locator('.zk-card[href="#calc"]').count() === 1 && await page.locator('.zk-card[href="#atlas"]').count() === 1, '探究のトップから計算・知識の地図へ');
+    // 完答できなかったとき：誤解と、確かめる探究・計算・知識の地図へ誘導
+    await page.goto(U + '#today'); await page.waitForTimeout(1000);
+    await page.evaluate("__gaia.open(['SOL-EQK-003'])"); await page.waitForTimeout(1500);
+    await conf(page);
+    await page.locator('#inputs input').first().fill('1');
+    await page.click('#judge'); await page.waitForTimeout(600);
+    await page.click('#giveup'); await page.waitForTimeout(900);
+    ok(await page.locator('.review-guide').count() === 1, '完答できないと「見直すとよいこと」が出る');
+    ok(await page.locator('.review-guide .mc-card').count() >= 1, '主な概念のよくある誤解が出る');
+    ok(await page.locator('.review-guide .link-card[href="#calc=omori"]').count() === 1 && await page.locator('.review-guide a[href^="#atlas="]').count() === 1, '計算と知識の地図へ誘導する');
+    ok(page.errors.length === 0, `v0.3 の画面でエラーなし ${page.errors.slice(0, 3)}`);
+    await page.context().close();
+  }
   // 7'. Service Worker：自分のキャッシュだけを管理し、同じドメインの他のアプリのキャッシュは消さない。オフラインでも問題・探究が使える
   {
     const page = await newPage({ sw: true });
@@ -363,7 +458,7 @@ try {
     await page.goto(U + '#lab=identify'); await page.waitForTimeout(1500);
     const v = JSON.parse(fs.readFileSync(path.join(root, 'data/index.json'), 'utf8')).dataVersion;
     const keys = await page.evaluate(async () => caches.keys());
-    ok(keys.includes('gaia-data-' + v) && keys.includes('gaia-v0.2.0'), `コード用とデータ用のキャッシュ ${keys}`);
+    ok(keys.includes('gaia-data-' + v) && keys.includes('gaia-v0.3.0'), `コード用とデータ用のキャッシュ ${keys}`);
     ok(keys.includes('lemma-v0.9.0') && keys.includes('celestia-v0.5.0'), '同じドメインの他のアプリのキャッシュを消さない');
     await page.context().setOffline(true);
     await page.goto(U + '#today'); await page.waitForTimeout(1200);
@@ -371,6 +466,10 @@ try {
     ok(await page.locator('#inputs input').count() === 1, 'オフラインでも開いた問題が解ける');
     await page.goto(U + '#lab=identify'); await page.waitForTimeout(1500);
     ok(await page.locator('.spec svg').count() >= 17, 'オフラインでも探究（岩石の図鑑）が使える');
+    await page.goto(U + '#atlas=foehn'); await page.waitForTimeout(1500);
+    ok(await page.locator('#atnet .an-nb').count() >= 2, 'オフラインでも知識の地図が使える');
+    await page.goto(U + '#calc=lcl'); await page.waitForTimeout(1500);
+    ok((await page.locator('.calc-table').innerText()).includes('1000'), 'オフラインでも計算ワークベンチが使える');
     await page.context().setOffline(false);
     fakeDataVersion = 'e2enewversion';
     await page.goto(U + '#today'); await page.waitForTimeout(1500);

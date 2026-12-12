@@ -1,0 +1,382 @@
+{
+  "schema": "gaia.calcs/1",
+  "note": "地学計算ワークベンチの計算モデル。計算そのものは js/calc/engine.js の MODELS[id]。inputs.value は初期値（入力の有効数字の数え方にも使う）。exact：有効数字に数えない（定数・定義値）。sweep：グラフで動かす入力と見る出力",
+  "calcs": [
+    {
+      "id": "eratosthenes", "name": "地球の大きさ（エラトステネスの方法）", "field": "SOL",
+      "concepts": ["earth-shape"], "laws": ["eratosthenes"],
+      "formula": "2\\pi R = L\\times\\dfrac{360^\\circ}{\\theta}",
+      "meaning": "同じ経線上の2地点の南中高度の差 θ は、2地点を地球の中心から見た角度に等しい。その角度に対応する弧の長さが2地点の距離 L。",
+      "background": "太陽はとても遠いので、太陽の光は平行とみなせる。そのため南中高度の差がそのまま緯度の差（中心角）になる。",
+      "conditions": "2地点が同じ経線上（南北）にあり、同じ日に南中高度を測ったとき。地球を球とみなす。",
+      "dims": "km × (° ÷ °) ＝ km",
+      "inputs": [
+        { "key": "L", "label": "2地点の距離", "symbol": "L", "unit": "km", "value": "925", "min": 100, "max": 3000, "step": 5 },
+        { "key": "theta", "label": "南中高度の差", "symbol": "\\theta", "unit": "°", "value": "7.2", "min": 1, "max": 30, "step": 0.1 }
+      ],
+      "outputs": [
+        { "key": "C", "label": "地球の周囲の長さ", "unit": "km" },
+        { "key": "R", "label": "地球の半径", "unit": "km" }
+      ],
+      "example": "L ＝ 925 km、θ ＝ 7.2° → 2πR ＝ 925 × 360/7.2 ＝ 4.6×10⁴ km（実際は約 4.0×10⁴ km）",
+      "sweep": { "input": "theta", "output": "C" }
+    },
+    {
+      "id": "omori", "name": "大森公式（震源距離）", "field": "SOL",
+      "concepts": ["hypocenter-location", "seismic-waves"], "laws": ["omori"],
+      "formula": "D = kT,\\quad k=\\dfrac{V_PV_S}{V_P-V_S}",
+      "meaning": "P 波と S 波は同時に出発するが速さがちがうので、遠い観測点ほど到着時刻の差（初期微動継続時間 T）が大きくなる。T は震源距離 D に比例する。",
+      "background": "D/V_S − D/V_P ＝ T を D について解くと、D ＝ V_PV_S/(V_P − V_S) × T。",
+      "conditions": "P 波・S 波の速さが途中で変わらないとみなせる範囲（数百 km 以内）。求まるのは震源距離で、震央距離ではない。",
+      "dims": "(km/s × km/s) ÷ (km/s) × s ＝ km",
+      "inputs": [
+        { "key": "vp", "label": "P 波の速さ", "symbol": "V_P", "unit": "km/s", "value": "6.0", "min": 4, "max": 9, "step": 0.1 },
+        { "key": "vs", "label": "S 波の速さ", "symbol": "V_S", "unit": "km/s", "value": "3.5", "min": 2, "max": 5.5, "step": 0.1 },
+        { "key": "T", "label": "初期微動継続時間", "symbol": "T", "unit": "s", "value": "10", "min": 1, "max": 60, "step": 0.5 }
+      ],
+      "outputs": [
+        { "key": "k", "label": "比例定数 k", "unit": "km/s" },
+        { "key": "D", "label": "震源距離", "unit": "km" },
+        { "key": "tp", "label": "P 波が届くまでの時間", "unit": "s" },
+        { "key": "ts", "label": "S 波が届くまでの時間", "unit": "s" }
+      ],
+      "example": "V_P ＝ 6.0 km/s、V_S ＝ 3.5 km/s → k ＝ 8.4 km/s。T ＝ 10 s なら D ＝ 84 km",
+      "sweep": { "input": "T", "output": "D" }
+    },
+    {
+      "id": "magnitude-energy", "name": "マグニチュードとエネルギー", "field": "SOL",
+      "concepts": ["magnitude-intensity"], "laws": ["magnitude-energy"],
+      "formula": "\\log_{10}E = 4.8 + 1.5M",
+      "meaning": "マグニチュードが 1 大きいと、地震のエネルギーは 10^1.5 ≒ 32 倍、2 大きいと 1000 倍になる。",
+      "background": "マグニチュードは地震計の記録の振幅の対数から決めた量で、エネルギーとは対数で結びついている（グーテンベルク・リヒターの関係）。",
+      "conditions": "E は地震波として出るエネルギー [J]。大きな地震ではマグニチュードの決め方（モーメントマグニチュード）に注意。",
+      "dims": "log₁₀(J) は無次元の数",
+      "inputs": [
+        { "key": "M1", "label": "地震 1 のマグニチュード", "symbol": "M_1", "unit": "", "value": "6.0", "min": 1, "max": 9.5, "step": 0.1 },
+        { "key": "M2", "label": "地震 2 のマグニチュード", "symbol": "M_2", "unit": "", "value": "8.0", "min": 1, "max": 9.5, "step": 0.1 }
+      ],
+      "outputs": [
+        { "key": "E1", "label": "地震 1 のエネルギー", "unit": "J" },
+        { "key": "E2", "label": "地震 2 のエネルギー", "unit": "J" },
+        { "key": "ratio", "label": "E₂ ÷ E₁", "unit": "倍" }
+      ],
+      "example": "M が 6.0 から 8.0 になると、エネルギーは 10^(1.5×2) ＝ 1000 倍",
+      "sweep": { "input": "M2", "output": "ratio", "log": true }
+    },
+    {
+      "id": "airy-root", "name": "アイソスタシー（山の根の深さ）", "field": "SOL",
+      "concepts": ["isostasy"], "laws": ["isostasy-airy"],
+      "formula": "r=\\dfrac{\\rho_c}{\\rho_m-\\rho_c}\\,h",
+      "meaning": "高さ h の山の下では、地殻がマントルの中へ深さ r だけ張り出して（山の根）、山の重さとつり合っている。",
+      "background": "地下の十分深い面（補償面）で、どの柱の上の重さ（圧力）も等しいとする：ρ_c t₀ ＋ ρ_m r ＝ ρ_c (h ＋ t₀ ＋ r)。",
+      "conditions": "地殻とマントルの密度がそれぞれ一定で、地殻が浮いてつり合っている（エアリーのモデル）。広い山地に使う。",
+      "dims": "(g/cm³ ÷ g/cm³) × km ＝ km",
+      "inputs": [
+        { "key": "h", "label": "山の高さ", "symbol": "h", "unit": "km", "value": "3.0", "min": 0, "max": 9, "step": 0.1 },
+        { "key": "t0", "label": "ふつうの地殻の厚さ", "symbol": "t_0", "unit": "km", "value": "30", "min": 5, "max": 50, "step": 1 },
+        { "key": "rc", "label": "地殻の密度", "symbol": "\\rho_c", "unit": "g/cm³", "value": "2.7", "min": 2.4, "max": 3.0, "step": 0.05 },
+        { "key": "rm", "label": "マントルの密度", "symbol": "\\rho_m", "unit": "g/cm³", "value": "3.3", "min": 3.1, "max": 3.6, "step": 0.05 }
+      ],
+      "outputs": [
+        { "key": "r", "label": "山の根の深さ", "unit": "km" },
+        { "key": "t", "label": "山の下の地殻の厚さ", "unit": "km" }
+      ],
+      "example": "h ＝ 3.0 km、ρ_c ＝ 2.7、ρ_m ＝ 3.3 → r ＝ 2.7/0.6 × 3.0 ＝ 13.5 km",
+      "sweep": { "input": "h", "output": "r" }
+    },
+    {
+      "id": "heat-flow", "name": "地殻熱流量と地球の熱", "field": "SOL",
+      "concepts": ["earth-interior"], "laws": [],
+      "formula": "q = k\\,\\dfrac{\\Delta T}{\\Delta z}",
+      "meaning": "地下の温度は深いほど高く（地温勾配）、熱は高温の地下から地表へ流れ出ている。1 m² あたりに流れ出る熱が地殻熱流量 q。",
+      "background": "熱伝導の法則：熱の流れは温度勾配と岩石の熱伝導率 k に比例する。地球全体から流れ出る熱は、地球の表面積をかけて求める。",
+      "conditions": "地表付近で、熱が伝導で運ばれる範囲。k は岩石の種類で 1.5〜4 W/(m·K) ほど。",
+      "dims": "W/(m·K) × K/m ＝ W/m²",
+      "inputs": [
+        { "key": "k", "label": "岩石の熱伝導率", "symbol": "k", "unit": "W/(m·K)", "value": "2.5", "min": 1, "max": 5, "step": 0.1 },
+        { "key": "grad", "label": "地温勾配", "symbol": "\\Delta T/\\Delta z", "unit": "K/km", "value": "30", "min": 5, "max": 80, "step": 1 }
+      ],
+      "outputs": [
+        { "key": "q", "label": "地殻熱流量", "unit": "mW/m²" },
+        { "key": "total", "label": "地球全体から出る熱（同じ値が一様なら）", "unit": "W" }
+      ],
+      "example": "k ＝ 2.5 W/(m·K)、30 K/km → q ＝ 75 mW/m²。地球全体では約 3.8×10¹³ W（実測は約 4.6×10¹³ W）",
+      "sweep": { "input": "grad", "output": "q" }
+    },
+    {
+      "id": "plate-speed", "name": "プレートの速さ（年代と距離）", "field": "SOL",
+      "concepts": ["plate-boundaries", "hotspot", "seafloor-spreading"], "laws": [],
+      "formula": "v = \\dfrac{d}{t}",
+      "meaning": "ホットスポットからの火山島の距離と年代、または海嶺からの距離と海洋底の年代（縞模様）から、プレートの動く速さがわかる。",
+      "background": "1 km/百万年 ＝ 10⁵ cm ÷ 10⁶ 年 ＝ 0.1 cm/年。プレートの速さは年に数 cm（つめが伸びる速さと同じくらい）。",
+      "conditions": "プレートが一定の速さ・向きで動いてきたとき。海嶺の両側に広がる場合、片側の速さ（拡大速度の半分）になる。",
+      "dims": "km ÷ 百万年 → cm/年",
+      "inputs": [
+        { "key": "d", "label": "距離", "symbol": "d", "unit": "km", "value": "3000", "min": 50, "max": 6000, "step": 50 },
+        { "key": "age", "label": "年代", "symbol": "t", "unit": "百万年", "value": "40", "min": 1, "max": 80, "step": 1 }
+      ],
+      "outputs": [
+        { "key": "v", "label": "速さ", "unit": "km/百万年" },
+        { "key": "vcm", "label": "速さ", "unit": "cm/年" }
+      ],
+      "example": "3000 km を 4000 万年 → 75 km/百万年 ＝ 7.5 cm/年",
+      "sweep": { "input": "age", "output": "vcm" }
+    },
+    {
+      "id": "tsunami-speed", "name": "津波の速さ", "field": "SOL",
+      "concepts": ["earthquake-types"], "laws": ["tsunami-speed"],
+      "formula": "v = \\sqrt{gh}",
+      "meaning": "津波は海の深さ全体が動く波なので、深い海ほど速く伝わる。浅くなると遅くなり、そのぶん波が高くなる。",
+      "background": "波長が水深よりずっと長い波（長波）の速さは、水深 h だけで決まる。",
+      "conditions": "水深が波長に比べて十分浅いとき（津波の波長は数十〜数百 km）。",
+      "dims": "√(m/s² × m) ＝ m/s",
+      "inputs": [
+        { "key": "h", "label": "水深", "symbol": "h", "unit": "m", "value": "4000", "min": 10, "max": 8000, "step": 10 },
+        { "key": "L", "label": "伝わる距離", "symbol": "L", "unit": "km", "value": "1000", "min": 10, "max": 10000, "step": 10 }
+      ],
+      "outputs": [
+        { "key": "v", "label": "速さ", "unit": "m/s" },
+        { "key": "kmh", "label": "速さ", "unit": "km/h" },
+        { "key": "time", "label": "伝わるのにかかる時間", "unit": "分" }
+      ],
+      "example": "水深 4000 m → v ＝ √(9.8×4000) ≒ 198 m/s ≒ 713 km/h（ジェット機ほど）",
+      "sweep": { "input": "h", "output": "kmh" }
+    },
+    {
+      "id": "radiometric-age", "name": "放射年代", "field": "GEO",
+      "concepts": ["radiometric-dating", "geologic-time"], "laws": ["radiometric-age", "radioactive-decay"],
+      "formula": "t = T\\log_2\\!\\left(1+\\dfrac{D}{P}\\right)",
+      "meaning": "親核種 P は半減期 T ごとに半分になり、そのぶん娘核種 D が増える。D/P の比から、岩石ができてからの時間がわかる。",
+      "background": "P ＝ P₀(1/2)^(t/T)、P₀ ＝ P ＋ D より、(1/2)^(t/T) ＝ P/(P ＋ D)。",
+      "conditions": "岩石ができたとき娘核種がなく、その後に親核種・娘核種の出入りがない。半減期は温度・圧力によらない。",
+      "dims": "年 × (無次元) ＝ 年",
+      "inputs": [
+        { "key": "T", "label": "半減期", "symbol": "T", "unit": "年", "value": "4.47e9", "min": 5000, "max": 5e10, "step": 1000, "log": true },
+        { "key": "ratio", "label": "娘核種 ÷ 親核種", "symbol": "D/P", "unit": "", "value": "1.0", "min": 0, "max": 15, "step": 0.1 }
+      ],
+      "outputs": [
+        { "key": "t", "label": "経過した時間", "unit": "年" },
+        { "key": "n", "label": "半減期の何倍か", "unit": "倍" },
+        { "key": "left", "label": "残っている親核種", "unit": "%" }
+      ],
+      "example": "²³⁸U（半減期 44.7 億年）で D/P ＝ 1 → t ＝ T ＝ 44.7 億年。D/P ＝ 3 なら 2T",
+      "sweep": { "input": "ratio", "output": "n" }
+    },
+    {
+      "id": "lcl", "name": "凝結高度（雲ができる高さ）", "field": "ATM",
+      "concepts": ["adiabatic", "humidity"], "laws": ["condensation-height", "dry-adiabatic"],
+      "formula": "h\\,[\\mathrm m] \\fallingdotseq 125\\,(T-T_d)",
+      "meaning": "上昇する空気塊は 1 ℃/100 m で冷え、露点は 0.2 ℃/100 m で下がるので、気温と露点の差は 100 m で 0.8 ℃ ずつ縮む。差が 0 になる高さで雲ができる。",
+      "background": "(T − T_d) ÷ 0.8 × 100 ＝ 125(T − T_d)。露点の低下を考えないときは 100(T − T_d)。",
+      "conditions": "地表の空気塊が飽和していない（T > T_d）とき。乾燥断熱減率 1 ℃/100 m。",
+      "dims": "℃ ÷ (℃/100 m) ＝ m",
+      "inputs": [
+        { "key": "T", "label": "地表の気温", "symbol": "T", "unit": "℃", "value": "25", "min": -10, "max": 40, "step": 0.5 },
+        { "key": "Td", "label": "地表の露点", "symbol": "T_d", "unit": "℃", "value": "17", "min": -20, "max": 35, "step": 0.5 }
+      ],
+      "outputs": [
+        { "key": "h", "label": "凝結高度", "unit": "m" },
+        { "key": "Tc", "label": "凝結高度での気温", "unit": "℃" },
+        { "key": "h100", "label": "（露点の低下を考えないとき）", "unit": "m" }
+      ],
+      "example": "T ＝ 25 ℃、T_d ＝ 17 ℃ → h ＝ 125 × 8 ＝ 1000 m",
+      "sweep": { "input": "Td", "output": "h" }
+    },
+    {
+      "id": "foehn", "name": "フェーン現象（風下の気温）", "field": "ATM",
+      "concepts": ["foehn", "adiabatic"], "laws": ["foehn-temp", "dry-adiabatic", "moist-adiabatic", "condensation-height"],
+      "formula": "\\Delta T=(\\Gamma_d-\\Gamma_m)\\,(H-h)",
+      "meaning": "風上では凝結高度 h から山頂 H まで湿潤断熱減率でゆっくり冷え、風下では乾燥断熱減率で暖まる。その差のぶん、風下の気温が上がる。",
+      "background": "雲ができるとき出る潜熱が空気を暖め、その水が雨として風上に落ちるので、風下には熱だけが残る。",
+      "conditions": "風上で雲ができ、その水がすべて雨として落ちるとき（Γ_d ＝ 1.0、Γ_m ＝ 0.5 ℃/100 m）。凝結高度が山より高ければ気温は変わらない。",
+      "dims": "(℃/100 m) × m ＝ ℃",
+      "inputs": [
+        { "key": "T", "label": "風上のふもとの気温", "symbol": "T", "unit": "℃", "value": "25", "min": -10, "max": 40, "step": 0.5 },
+        { "key": "Td", "label": "風上のふもとの露点", "symbol": "T_d", "unit": "℃", "value": "17", "min": -20, "max": 35, "step": 0.5 },
+        { "key": "H", "label": "山の高さ", "symbol": "H", "unit": "m", "value": "2000", "min": 200, "max": 4000, "step": 50 }
+      ],
+      "outputs": [
+        { "key": "zc", "label": "凝結高度", "unit": "m" },
+        { "key": "Ttop", "label": "山頂での気温", "unit": "℃" },
+        { "key": "T2", "label": "風下のふもとの気温", "unit": "℃" },
+        { "key": "dT", "label": "気温の上がり方", "unit": "℃" }
+      ],
+      "example": "25 ℃・露点 17 ℃・山 2000 m → 凝結高度 1000 m、山頂 10 ℃、風下 30 ℃（5 ℃ 上昇）",
+      "sweep": { "input": "H", "output": "T2" }
+    },
+    {
+      "id": "humidity", "name": "相対湿度と露点", "field": "ATM",
+      "concepts": ["humidity"], "laws": ["relative-humidity"],
+      "formula": "\\text{相対湿度}=\\dfrac{e_s(T_d)}{e_s(T)}\\times100\\,\\%",
+      "meaning": "露点で飽和するということは、いまの水蒸気の量（水蒸気圧）が、露点での飽和水蒸気圧に等しいということ。",
+      "background": "飽和水蒸気圧 e_s は温度でほぼ指数関数的に増える。ここではテテンスの近似式 e_s ＝ 6.11×10^(7.5T/(T+237.3)) hPa を使う。",
+      "conditions": "テテンスの式は −30〜40 ℃ くらいで、表の値と 1 % 以内で合う近似式。問題では表の値を使うので、表と少しずれることがある。",
+      "dims": "hPa ÷ hPa × 100 ＝ %",
+      "inputs": [
+        { "key": "T", "label": "気温", "symbol": "T", "unit": "℃", "value": "25", "min": -20, "max": 40, "step": 0.5 },
+        { "key": "Td", "label": "露点", "symbol": "T_d", "unit": "℃", "value": "17", "min": -30, "max": 35, "step": 0.5 }
+      ],
+      "outputs": [
+        { "key": "rh", "label": "相対湿度", "unit": "%" },
+        { "key": "E", "label": "飽和水蒸気圧", "unit": "hPa" },
+        { "key": "e", "label": "水蒸気圧", "unit": "hPa" },
+        { "key": "a", "label": "飽和水蒸気量", "unit": "g/m³" },
+        { "key": "av", "label": "水蒸気量", "unit": "g/m³" }
+      ],
+      "example": "25 ℃・露点 17 ℃ → 相対湿度 約 61 %",
+      "sweep": { "input": "Td", "output": "rh" }
+    },
+    {
+      "id": "radiative-eq-temp", "name": "放射平衡温度と温室効果", "field": "ATM",
+      "concepts": ["radiation-balance"], "laws": ["stefan-boltzmann"],
+      "formula": "\\sigma T_e^4 = \\dfrac{S(1-A)}{4}",
+      "meaning": "地球が吸収する太陽放射と、地球が出す放射（σT⁴）がつり合う温度。大気の温室効果がなければ、地表はこの温度になる。",
+      "background": "地球は断面積 πR² で太陽光を受け、表面積 4πR² 全体から放射するので 4 で割る。反射される割合がアルベド A。",
+      "conditions": "地球全体を1つの温度の黒体とみなしたとき。大気による吸収・再放射（温室効果）は含まない。",
+      "dims": "W/m² ÷ (W/(m²·K⁴)) ＝ K⁴",
+      "inputs": [
+        { "key": "S", "label": "太陽定数", "symbol": "S", "unit": "W/m²", "value": "1366", "min": 500, "max": 3000, "step": 1 },
+        { "key": "A", "label": "アルベド", "symbol": "A", "unit": "", "value": "0.30", "min": 0, "max": 0.9, "step": 0.01 }
+      ],
+      "outputs": [
+        { "key": "absorbed", "label": "1 m² あたりの平均の吸収量", "unit": "W/m²" },
+        { "key": "Te", "label": "放射平衡温度", "unit": "K" },
+        { "key": "Tc", "label": "放射平衡温度", "unit": "℃" }
+      ],
+      "example": "S ＝ 1366 W/m²、A ＝ 0.30 → T_e ≒ 255 K（−18 ℃）。実際の地表は約 288 K",
+      "sweep": { "input": "A", "output": "Tc" }
+    },
+    {
+      "id": "culmination", "name": "南中高度と昼の長さ", "field": "AST",
+      "concepts": ["diurnal-annual", "celestial-sphere"], "laws": ["culmination-altitude"],
+      "formula": "h = 90^\\circ - |\\varphi-\\delta|",
+      "meaning": "天体が子午線を通るときの高度。天体の赤緯 δ が緯度 φ より小さければ南の空、大きければ北の空で南中する。",
+      "background": "天の赤道の南中高度は 90° − φ。赤緯 δ の天体はそこから δ だけ北にずれる。出ている時間は cos H₀ ＝ −tan φ tan δ（H₀ は出から南中までの時角）。",
+      "conditions": "大気による屈折を考えない。太陽の赤緯は、春分・秋分 0°、夏至 ＋23.4°、冬至 −23.4°。",
+      "dims": "° − ° ＝ °",
+      "inputs": [
+        { "key": "phi", "label": "観測地の緯度（北が正）", "symbol": "\\varphi", "unit": "°", "value": "35", "min": -90, "max": 90, "step": 0.5 },
+        { "key": "dec", "label": "天体の赤緯", "symbol": "\\delta", "unit": "°", "value": "23.4", "min": -90, "max": 90, "step": 0.1 }
+      ],
+      "outputs": [
+        { "key": "h", "label": "南中高度", "unit": "°" },
+        { "key": "day", "label": "地平線の上にある時間（太陽なら昼の長さ）", "unit": "時間" }
+      ],
+      "example": "北緯 35°、夏至の太陽（δ ＝ ＋23.4°）→ h ＝ 78.4°、昼の長さ 約 14.3 時間",
+      "sweep": { "input": "dec", "output": "h" }
+    },
+    {
+      "id": "synodic", "name": "会合周期", "field": "AST",
+      "concepts": ["planet-motion"], "laws": ["synodic-period"],
+      "formula": "\\dfrac{1}{S}=\\left|\\dfrac{1}{E}-\\dfrac{1}{P}\\right|",
+      "meaning": "地球と惑星が、太陽に対して同じ並び（例：衝や内合）にもどるまでの時間。1 年あたりに回る角度の差が 360° になるまでの時間。",
+      "background": "1 年に地球は 360°、惑星は 360°/P 回る。差 360°|1 − 1/P| が 360° になる時間が S。",
+      "conditions": "地球と惑星が同じ平面の円軌道を一定の速さで回るとみなす（E ＝ 1 年）。",
+      "dims": "1/年 − 1/年 ＝ 1/年",
+      "inputs": [
+        { "key": "P", "label": "惑星の公転周期", "symbol": "P", "unit": "年", "value": "1.88", "min": 0.2, "max": 30, "step": 0.01 }
+      ],
+      "outputs": [
+        { "key": "S", "label": "会合周期", "unit": "年" },
+        { "key": "days", "label": "会合周期", "unit": "日" }
+      ],
+      "example": "火星（P ＝ 1.88 年）→ S ＝ 2.14 年（約 780 日）。金星（0.615 年）→ 1.60 年",
+      "sweep": { "input": "P", "output": "S" }
+    },
+    {
+      "id": "kepler3", "name": "ケプラーの第3法則", "field": "AST",
+      "concepts": ["kepler", "solar-system"], "laws": ["kepler-third"],
+      "formula": "P^2 = \\dfrac{a^3}{M}",
+      "meaning": "軌道長半径 a が大きい惑星ほど、公転周期 P は長い（a³ に比例して P² が大きくなる）。",
+      "background": "万有引力が向心力になることから導ける。P を年、a を天文単位、中心の天体の質量 M を太陽質量で表すと比例定数が 1 になる。",
+      "conditions": "中心の天体に比べて回る天体の質量が十分小さいとき。M ＝ 1 なら太陽のまわり。",
+      "dims": "天文単位³ ÷ 太陽質量 → 年²",
+      "inputs": [
+        { "key": "a", "label": "軌道長半径", "symbol": "a", "unit": "天文単位", "value": "5.20", "min": 0.1, "max": 50, "step": 0.01 },
+        { "key": "M", "label": "中心の天体の質量", "symbol": "M", "unit": "太陽質量", "value": "1", "min": 0.1, "max": 10, "step": 0.1, "exact": true }
+      ],
+      "outputs": [
+        { "key": "P", "label": "公転周期", "unit": "年" }
+      ],
+      "example": "木星（a ＝ 5.20 天文単位）→ P ＝ √(5.20³) ≒ 11.9 年",
+      "sweep": { "input": "a", "output": "P" }
+    },
+    {
+      "id": "luminosity", "name": "恒星の光度・半径・表面温度", "field": "AST",
+      "concepts": ["stellar-properties", "hr-diagram", "sun"], "laws": ["luminosity", "wien", "stefan-boltzmann"],
+      "formula": "\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4",
+      "meaning": "光度は表面積（R²）と、1 m² あたりの放射（T⁴）の積。低温でも半径が大きい赤色巨星は明るく、高温でも小さい白色矮星は暗い。",
+      "background": "L ＝ 4πR²σT⁴（シュテファン・ボルツマンの法則）を太陽との比にした。最も強い波長はウィーンの変位則 λ_max ＝ 2.90×10⁻³/T m。",
+      "conditions": "恒星を黒体とみなす。太陽の表面温度 5772 K、絶対等級 4.83 を基準にする。",
+      "dims": "(無次元)² × (K/K)⁴ ＝ 無次元",
+      "inputs": [
+        { "key": "R", "label": "半径（太陽 ＝ 1）", "symbol": "R", "unit": "", "value": "1.0", "min": 0.01, "max": 1000, "step": 0.01, "log": true },
+        { "key": "T", "label": "表面温度", "symbol": "T", "unit": "K", "value": "5772", "min": 2500, "max": 40000, "step": 10 }
+      ],
+      "outputs": [
+        { "key": "L", "label": "光度（太陽 ＝ 1）", "unit": "" },
+        { "key": "Mabs", "label": "絶対等級", "unit": "等" },
+        { "key": "lam", "label": "最も強く放射する波長", "unit": "nm" }
+      ],
+      "example": "ベテルギウス（R ≒ 760、T ≒ 3600 K）→ L ≒ 8.7×10⁴",
+      "sweep": { "input": "T", "output": "L", "log": true }
+    },
+    {
+      "id": "parallax", "name": "年周視差と距離", "field": "AST",
+      "concepts": ["stellar-properties"], "laws": ["parallax"],
+      "formula": "d\\,[\\mathrm{pc}]=\\dfrac{1}{p\\,[^{\\prime\\prime}]}",
+      "meaning": "地球の公転で恒星の見える方向がずれる角度の半分が年周視差 p。近い星ほど大きい。",
+      "background": "1 天文単位を底辺とする細長い三角形で、p が小さいので tan p ≒ p。p ＝ 1″ となる距離が 1 パーセク（3.26 光年）。",
+      "conditions": "年周視差が小さいとき（すべての恒星であてはまる）。測れるのは数千 pc 以内の恒星。",
+      "dims": "1 ÷ ″ ＝ pc（定義）",
+      "inputs": [
+        { "key": "p", "label": "年周視差", "symbol": "p", "unit": "″", "value": "0.10", "min": 0.001, "max": 1, "step": 0.001 }
+      ],
+      "outputs": [
+        { "key": "d", "label": "距離", "unit": "pc" },
+        { "key": "ly", "label": "距離", "unit": "光年" }
+      ],
+      "example": "p ＝ 0.10″ → 10 pc ＝ 32.6 光年",
+      "sweep": { "input": "p", "output": "d", "log": true }
+    },
+    {
+      "id": "distance-modulus", "name": "見かけの等級・絶対等級・距離", "field": "AST",
+      "concepts": ["stellar-properties"], "laws": ["distance-modulus", "magnitude-def"],
+      "formula": "m-M=5\\log_{10}d-5",
+      "meaning": "絶対等級 M は、恒星を 10 pc の距離に置いたときの等級。見かけの等級 m との差は距離だけで決まる。",
+      "background": "明るさは距離の2乗に反比例し、5 等級の差が明るさ 100 倍。m − M ＝ 2.5 log₁₀(d/10)² ＝ 5 log₁₀ d − 5。",
+      "conditions": "d はパーセク。星間物質による減光を考えないとき。",
+      "dims": "等級（無次元）",
+      "inputs": [
+        { "key": "m", "label": "見かけの等級", "symbol": "m", "unit": "等", "value": "5.0", "min": -2, "max": 20, "step": 0.1 },
+        { "key": "d", "label": "距離", "symbol": "d", "unit": "pc", "value": "100", "min": 1, "max": 100000, "step": 1, "log": true }
+      ],
+      "outputs": [
+        { "key": "M", "label": "絶対等級", "unit": "等" },
+        { "key": "ratio", "label": "10 pc に置いたときに比べた暗さ", "unit": "倍" }
+      ],
+      "example": "m ＝ 5.0、d ＝ 100 pc → M ＝ 5.0 − 10 ＋ 5 ＝ 0.0",
+      "sweep": { "input": "d", "output": "M", "log": true }
+    },
+    {
+      "id": "hubble", "name": "ハッブル・ルメートルの法則", "field": "AST",
+      "concepts": ["cosmology", "galaxy"], "laws": ["hubble"],
+      "formula": "v = H_0\\,r",
+      "meaning": "遠い銀河ほど速く遠ざかる。どの銀河から見ても同じように見えるのは、宇宙全体が一様に膨張しているから。",
+      "background": "後退速度 v は、スペクトルの赤方偏移 z から v ≒ cz で求める。1/H₀ は、膨張の速さが一定だったとしたときの宇宙の年齢の目安。",
+      "conditions": "局部銀河群の外の銀河。z が小さい（v が光速よりずっと小さい）とき。",
+      "dims": "km/s/Mpc × Mpc ＝ km/s",
+      "inputs": [
+        { "key": "d", "label": "銀河までの距離", "symbol": "r", "unit": "Mpc", "value": "100", "min": 1, "max": 1000, "step": 1 },
+        { "key": "H0", "label": "ハッブル定数", "symbol": "H_0", "unit": "km/s/Mpc", "value": "70", "min": 50, "max": 100, "step": 1 }
+      ],
+      "outputs": [
+        { "key": "v", "label": "後退速度", "unit": "km/s" },
+        { "key": "z", "label": "赤方偏移 z（近似）", "unit": "" },
+        { "key": "age", "label": "1/H₀（宇宙の年齢の目安）", "unit": "億年" }
+      ],
+      "example": "r ＝ 100 Mpc、H₀ ＝ 70 → v ＝ 7000 km/s、1/H₀ ≒ 140 億年",
+      "sweep": { "input": "d", "output": "v" }
+    }
+  ]
+}

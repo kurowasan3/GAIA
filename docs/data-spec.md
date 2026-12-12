@@ -1,4 +1,4 @@
-# GAIA データ仕様（v0.1）
+# GAIA データ仕様（v0.3）
 
 正規データ `content/`（マスター）→ `tools/build_data.py` → アプリ用データ `data/`。アプリが読むのは `data/` だけ。
 JSON Schema は `tools/schema/`、Schema で見られない関係の検査は `tools/validate_content.py`。
@@ -101,9 +101,11 @@ JSON Schema は `tools/schema/`、Schema で見られない関係の検査は `t
 
 | ファイル | 1件の形 |
 | --- | --- |
-| `concepts.json` | `{id, name, field, requires: [前提の概念], laws: [法則]}`（前提関係の循環は検査でエラー） |
+| `concepts.json` | `{id, name, field, summary, aka?: [別名], requires: [前提の概念], laws: [法則], rels: [{to, type, note}], terms: [用語], labs: [探究], calcs: [計算]}`。`type` は `broader`（相手が上位概念）・`part`（自分が相手の構成要素）・`cause`（自分が原因で相手が結果）・`temporal`（自分のあとに相手）・`evidence`（自分が観測事実で相手が解釈）・`application`（自分を相手に応用）・`spatial`・`math`・`contrast`・`principle`（向きなし）。1組の概念の関係はどちらか一方の概念に1つだけ書く。前提関係・上位概念の循環、孤立した概念は検査でエラー |
 | `laws.json` | `{id, name, tex, conditions, concepts, origin, basis?, derivation?}`。`origin` は `fundamental`／`empirical`／`derived`／`definition`。`derived` は `derivation`（1段ずつ）が必須、`fundamental`・`empirical` は `basis` が必須 |
-| `misconceptions.json` | `{id, wrong, right, concepts, remedy: [補強問題の ID]}` |
+| `misconceptions.json` | `{id, wrong, right, why（誤解が生じる理由）, concepts, terms?, labs?, calcs?, remedy: [補強問題の ID]}` |
+| `labs.json` | `{id（＝ 画面の #lab=<ID>）, name, kind: sim/explore/catalog, concepts, how（操作）, model（使っているモデル）, assumptions: [前提], limits: [限界]}` |
+| `calcs.json` | `{id, name, field, concepts, laws, formula（TeX）, meaning, background, conditions, dims（単位の確認）, inputs: [{key, label, symbol, unit, value（文字列。有効数字を数える）, min, max, step, exact?, log?}], outputs: [{key, label, unit}], example, sweep: {input, output, log?}}`。計算は `js/calc/engine.js` の `MODELS[id]`（`tests/calc.test.mjs` が対応を確かめる） |
 
 ## 探究のデータ（`content/geo/`）
 

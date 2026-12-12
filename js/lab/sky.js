@@ -2,7 +2,7 @@
 import { C, Z, $, $$, e, f1, head, tabs, bindTabs, probButton, done, slider, bindSlider, animator } from './common.js';
 import { hrSVG, hrFrame, starColor } from './model/charts.js';
 
-export const FILE_VERSION = '0.2.0';
+export const FILE_VERSION = '0.3.0';
 
 const SKY = [['sphere', '天球'], ['planets', '惑星'], ['moon', '月'], ['kepler', 'ケプラー'], ['hr', 'HR図']];
 const D2R = Math.PI / 180;
@@ -18,7 +18,7 @@ export function skyPage(view, key) {
     if (anim) anim.destroy();
     C.prefs.skyMode = m; C.save();
     anim = ({ sphere, planets, moon, kepler, hr })[m]($('#skybody'));
-    $('#skyprob').innerHTML = probButton('sky', m, 'この内容の問題を解く');
+    $('#skyprob').innerHTML = (C.labInfo ? C.labInfo(`sky/${m}`) : '') + probButton('sky', m, 'この内容の問題を解く');
     done($('#skyprob'));
   };
   bindTabs('skymode', draw);

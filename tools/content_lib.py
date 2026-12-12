@@ -27,6 +27,8 @@ def load_knowledge(content=CONTENT):
         'concepts': read(c / 'concepts.json')['concepts'],
         'laws': read(c / 'laws.json')['laws'],
         'misconceptions': read(c / 'misconceptions.json')['misconceptions'],
+        'labs': read(c / 'labs.json')['labs'] if (c / 'labs.json').exists() else [],
+        'calcs': read(c / 'calcs.json')['calcs'] if (c / 'calcs.json').exists() else [],
     }
 
 

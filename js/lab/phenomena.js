@@ -2,7 +2,7 @@
 import { C, $, $$, e, f1, head, tabs, bindTabs, probButton, done, slider, bindSlider, animator } from './common.js';
 import { travelTimeSVG, omoriK } from './model/charts.js';
 
-export const FILE_VERSION = '0.2.0';
+export const FILE_VERSION = '0.3.0';
 
 const SIMS = [['seismic', '地震波'], ['adiabatic', '断熱変化'], ['hotspot', 'ホットスポット'], ['isostasy', 'アイソスタシー'], ['radiometric', '放射年代']];
 
@@ -18,7 +18,7 @@ export function phenomenaPage(view, key) {
     if (anim) anim.destroy();
     C.prefs.phMode = m; C.save();
     anim = ({ seismic, adiabatic, hotspot, isostasy, radiometric })[m]($('#phbody'));
-    $('#phprob').innerHTML = probButton('phenomena', m, 'このシミュレーションに関係する問題を解く');
+    $('#phprob').innerHTML = (C.labInfo ? C.labInfo(`phenomena/${m}`) : '') + probButton('phenomena', m, 'このシミュレーションに関係する問題を解く');
     done($('#phprob'));
   };
   bindTabs('phmode', draw);

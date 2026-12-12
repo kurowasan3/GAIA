@@ -47,6 +47,9 @@ sys.exit(0 if ok else 1)`]],
   ['概念の習熟（mastery.js）：実力を過大評価しない', 'node', ['tests/mastery.test.mjs']],
   ['今日の演習の推薦（架空の学習者8人・境界条件）', 'node', ['tests/recommend.test.mjs']],
   ['すべての JS モジュールを読み込める（構文エラーがない）', 'node', ['tests/syntax.test.mjs']],
+  ['参照整合性の検証が壊れたデータを見逃さない（概念・用語・法則・探究・計算・誤概念）', py, ['tests/validate_links.test.py']],
+  ['知識のグラフ（つながりの向き・逆引き・全体図の段・横断検索）', 'node', ['tests/graph.test.mjs']],
+  ['計算ワークベンチの計算（教科書の値・別の方法で求めた値・有効数字）', 'node', ['tests/calc.test.mjs']],
 ];
 // サーバー側の保全（supabase/guard.sql）：PGlite（@electric-sql/pglite）があるときだけ
 //   npm install --no-save --no-package-lock @electric-sql/pglite（CI では入れる）

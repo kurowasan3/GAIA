@@ -3,7 +3,7 @@ import { C, Z, $, $$, e, f1, head, tabs, bindTabs, probButton, done, quiz, choic
 import { rockSVG, fossilSVG, MINERAL_LOOK } from './model/specimens.js';
 import { weatherSVG, WEATHER, topoSVG, TOPO } from './model/maps.js';
 
-export const FILE_VERSION = '0.2.0';
+export const FILE_VERSION = '0.3.0';
 
 const MODES = [['rock', '岩石'], ['fossil', '化石'], ['weather', '天気図'], ['topo', '地形図']];
 
@@ -13,8 +13,9 @@ export function identifyPage(view, key) {
   view.innerHTML = `<div class="fade-in lab-id">${head('地図・画像からの識別', '固体地球・大気・地質', '特徴を言葉にしてから見分ける練習です。「図鑑」で特徴を確かめ、「クイズ」で見分けられるか試せます。')}
     ${tabs('idmode', MODES, mode)}
     <div id="idbody"></div>
+    <div id="idinfo"></div>
   </div>`;
-  const draw = (m, sel) => { C.prefs.idMode = m; C.save(); ({ rock: rockTab, fossil: fossilTab, weather: weatherTab, topo: topoTab })[m]($('#idbody'), sel); };
+  const draw = (m, sel) => { C.prefs.idMode = m; C.save(); ({ rock: rockTab, fossil: fossilTab, weather: weatherTab, topo: topoTab })[m]($('#idbody'), sel); $('#idinfo').innerHTML = C.labInfo ? C.labInfo(`identify/${m}`) : ''; };
   bindTabs('idmode', (m) => draw(m, null));
   draw(mode, kind === mode ? id : null);
 }

@@ -19,8 +19,13 @@
      "id",
      "name",
      "field",
+     "summary",
      "requires",
-     "laws"
+     "laws",
+     "rels",
+     "terms",
+     "labs",
+     "calcs"
     ],
     "additionalProperties": false,
     "properties": {
@@ -35,6 +40,17 @@
       "type": "string",
       "pattern": "^[A-Z]{3}$"
      },
+     "summary": {
+      "type": "string",
+      "minLength": 10
+     },
+     "aka": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
      "requires": {
       "type": "array",
       "items": {
@@ -43,6 +59,66 @@
       }
      },
      "laws": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      }
+     },
+     "rels": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "to",
+        "type",
+        "note"
+       ],
+       "additionalProperties": false,
+       "properties": {
+        "to": {
+         "type": "string",
+         "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "type": {
+         "enum": [
+          "broader",
+          "part",
+          "cause",
+          "spatial",
+          "temporal",
+          "evidence",
+          "math",
+          "contrast",
+          "principle",
+          "application"
+         ]
+        },
+        "note": {
+         "type": "string",
+         "minLength": 4
+        },
+        "basis": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "terms": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      }
+     },
+     "labs": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[a-z]+(/[a-z0-9-]+)?$"
+      }
+     },
+     "calcs": {
       "type": "array",
       "items": {
        "type": "string",

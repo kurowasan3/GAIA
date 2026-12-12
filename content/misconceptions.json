@@ -5,9 +5,19 @@
    "id": "MC-CORE-SOLID",
    "wrong": "外核は固体の鉄でできている",
    "right": "外核は液体（S波が伝わらない）。内核は高圧のため固体",
+   "why": "核は鉄でできていて、とても圧力が高いので、全体が固体だと思いこみやすい。地震波の観測（S 波が外核を伝わらない）を知らないと、液体の部分があることに気づけない。",
    "concepts": [
     "earth-interior",
     "seismic-structure"
+   ],
+   "terms": [
+    "outer-core",
+    "inner-core",
+    "s-wave",
+    "shadow-zone"
+   ],
+   "labs": [
+    "phenomena/seismic"
    ],
    "remedy": [
     "SOL-INT-003",
@@ -18,8 +28,18 @@
    "id": "MC-MANTLE-LIQUID",
    "wrong": "マントルはどろどろにとけた液体",
    "right": "マントルはほとんど固体（S波が伝わる）。長い時間ではゆっくり流れる（対流）",
+   "why": "火山からマグマが出てくることや、「マントル対流」という言葉から、マントル全体がとけていると考えやすい。実際にとけているのは、ごく一部の場所だけ。",
    "concepts": [
     "earth-interior"
+   ],
+   "terms": [
+    "mantle",
+    "mantle-convection",
+    "partial-melting",
+    "s-wave"
+   ],
+   "labs": [
+    "phenomena/seismic"
    ],
    "remedy": []
   },
@@ -27,8 +47,15 @@
    "id": "MC-PLATE-CRUST",
    "wrong": "プレート＝地殻",
    "right": "プレートはリソスフェア（地殻＋マントル最上部、厚さ約100 km）",
+   "why": "「地殻」と「プレート」がどちらも地球の表面のかたい部分を指すので、同じものだと考えやすい。プレートはかたさで決めた区分、地殻は岩石の組成で決めた区分。",
    "concepts": [
     "plate-boundaries"
+   ],
+   "terms": [
+    "plate",
+    "lithosphere",
+    "asthenosphere",
+    "crust"
    ],
    "remedy": [
     "SOL-INT-007"
@@ -38,8 +65,16 @@
    "id": "MC-MAG-INTENSITY",
    "wrong": "マグニチュードが大きいほど、どこでも震度が大きい",
    "right": "マグニチュードは地震の規模（1つの地震に1つ）、震度は場所ごとのゆれ。震源から遠いと震度は小さい",
+   "why": "ニュースで「マグニチュード」と「震度」が並んで出るので、どちらも同じゆれの強さだと考えやすい。",
    "concepts": [
     "magnitude-intensity"
+   ],
+   "terms": [
+    "magnitude",
+    "intensity"
+   ],
+   "calcs": [
+    "magnitude-energy"
    ],
    "remedy": [
     "SOL-EQK-010"
@@ -49,8 +84,15 @@
    "id": "MC-MAG-LINEAR",
    "wrong": "マグニチュードが 2 大きいとエネルギーは 2 倍",
    "right": "M が 1 大きいとエネルギーは約 32 倍、2 大きいと 1000 倍",
+   "why": "マグニチュードの数字が 1 ずつ増えるので、エネルギーもふつうの数のように足し算で増えると考えやすい。実際は対数の目盛り。",
    "concepts": [
     "magnitude-intensity"
+   ],
+   "terms": [
+    "magnitude"
+   ],
+   "calcs": [
+    "magnitude-energy"
    ],
    "remedy": [
     "SOL-EQK-006",
@@ -61,8 +103,21 @@
    "id": "MC-PS-EPI",
    "wrong": "初期微動継続時間から震央距離が直接求まる",
    "right": "大森公式で求まるのは震源距離。震源が深いと震央距離より大きい",
+   "why": "地図の上で震央からの距離を考える問題が多いので、地下の震源の深さを忘れやすい。",
    "concepts": [
     "hypocenter-location"
+   ],
+   "terms": [
+    "ps-time",
+    "epicentral-distance",
+    "hypocentral-distance",
+    "omori"
+   ],
+   "labs": [
+    "phenomena/seismic"
+   ],
+   "calcs": [
+    "omori"
    ],
    "remedy": [
     "SOL-EQK-008",
@@ -73,8 +128,19 @@
    "id": "MC-VOLCANIC-COLOR",
    "wrong": "黒い岩石は深成岩、白い岩石は火山岩",
    "right": "色は SiO₂ の量（有色鉱物の割合）で決まる。火山岩か深成岩かは組織（斑状か等粒状か）で決まる",
+   "why": "深成岩の代表の花こう岩は白っぽく、火山岩の代表の玄武岩は黒っぽいので、色で深成岩・火山岩を見分けられると考えやすい。色を決めるのは SiO₂ の量で、でき方（組織）とは別の軸。",
    "concepts": [
     "igneous-rocks"
+   ],
+   "terms": [
+    "color-index",
+    "porphyritic",
+    "equigranular",
+    "granite",
+    "basalt"
+   ],
+   "labs": [
+    "identify/rock"
    ],
    "remedy": [
     "SOL-IGN-011"
@@ -84,8 +150,15 @@
    "id": "MC-VISCOSITY",
    "wrong": "玄武岩質マグマは粘性が大きい",
    "right": "玄武岩質マグマは SiO₂ が少なく高温で、粘性は小さい（さらさら）。流紋岩質マグマは粘性が大きい",
+   "why": "温度が高いマグマほど「激しく噴火する」と結びつけ、玄武岩質マグマの粘性も大きいと考えやすい。粘性は SiO₂ が多いほど、温度が低いほど大きい。",
    "concepts": [
     "volcano-forms"
+   ],
+   "terms": [
+    "viscosity",
+    "basaltic-magma",
+    "shield-volcano",
+    "lava-dome"
    ],
    "remedy": [
     "SOL-VOL-001",
@@ -96,8 +169,18 @@
    "id": "MC-LOWER-YOUNGER",
    "wrong": "断層や岩脈が切っている地層の方が新しい",
    "right": "切っている断層・岩脈の方が新しい（切断の法則）",
+   "why": "「上の地層ほど新しい」を、断層や岩脈にもそのままあてはめてしまう。断層や岩脈は、すでにある地層をあとから切る。",
    "concepts": [
     "stratigraphy"
+   ],
+   "terms": [
+    "cross-cutting",
+    "superposition",
+    "dike",
+    "fault"
+   ],
+   "labs": [
+    "strata"
    ],
    "remedy": [
     "GEO-STR-003",
@@ -108,8 +191,17 @@
    "id": "MC-UNCONF-GAP",
    "wrong": "不整合面の上下の地層は連続して堆積した",
    "right": "不整合面は堆積の中断と侵食の跡。上下で長い時間の空白がある（隆起・侵食・沈降）",
+   "why": "断面図では、不整合面の上下の地層がすぐ接して見えるので、時間も連続していると考えやすい。",
    "concepts": [
     "unconformity"
+   ],
+   "terms": [
+    "unconformity",
+    "basal-conglomerate",
+    "conformity"
+   ],
+   "labs": [
+    "strata"
    ],
    "remedy": [
     "GEO-STR-002"
@@ -119,8 +211,16 @@
    "id": "MC-INDEX-FACIES",
    "wrong": "示準化石は地層ができた環境を示す",
    "right": "示準化石は時代、示相化石は環境を示す",
+   "why": "「示準」と「示相」の字が似ているうえ、どちらも化石から何かを「示す」ので、取りちがえやすい。",
    "concepts": [
     "fossils"
+   ],
+   "terms": [
+    "index-fossil",
+    "facies-fossil"
+   ],
+   "labs": [
+    "identify/fossil"
    ],
    "remedy": [
     "GEO-FOS-001",
@@ -131,8 +231,18 @@
    "id": "MC-DINO-HUMAN",
    "wrong": "恐竜と人類は同じ時代に生きていた",
    "right": "恐竜（鳥類以外）は中生代末（約6600万年前）に絶滅。人類が現れたのは新生代の終わりごろ（約700万年前以降）",
+   "why": "映画や物語で恐竜と人が一緒に描かれることが多く、時間の長さ（6600 万年の差）の実感がもちにくい。",
    "concepts": [
     "life-history"
+   ],
+   "terms": [
+    "mesozoic",
+    "cenozoic",
+    "mass-extinction",
+    "homo-sapiens"
+   ],
+   "labs": [
+    "identify/fossil"
    ],
    "remedy": [
     "GEO-FOS-012",
@@ -143,8 +253,15 @@
    "id": "MC-OXYGEN-EARLY",
    "wrong": "地球は誕生したときから酸素を多く含む大気をもっていた",
    "right": "原始大気は主に CO₂・水蒸気・N₂。酸素は光合成生物が出して、約25億年前ごろから増えた",
+   "why": "いまの大気を当たり前と考えて、昔から同じだったと思いこみやすい。酸素は生物（光合成）がつくったもの。",
    "concepts": [
     "early-earth"
+   ],
+   "terms": [
+    "oxygen-rise",
+    "cyanobacteria",
+    "banded-iron",
+    "stromatolite"
    ],
    "remedy": [
     "GEO-HIS-004"
@@ -154,8 +271,14 @@
    "id": "MC-STRATO-COLD",
    "wrong": "成層圏は上ほど寒い",
    "right": "成層圏はオゾンが紫外線を吸収するので、上ほど気温が高い（対流圏とは逆）",
+   "why": "対流圏で「上ほど寒い」ことを知っているので、その上の成層圏も同じだと考えやすい。",
    "concepts": [
     "atmosphere-structure"
+   ],
+   "terms": [
+    "stratosphere",
+    "ozone-layer",
+    "troposphere"
    ],
    "remedy": [
     "ATM-STR-004"
@@ -165,8 +288,21 @@
    "id": "MC-MOIST-FASTER",
    "wrong": "雲ができると空気塊は速く冷える",
    "right": "凝結で潜熱が出るので、雲ができてからの方がゆっくり冷える（湿潤断熱減率 約0.5℃/100 m）",
+   "why": "雲ができる＝冷えた、という印象から、雲ができてからの方が速く冷えると考えやすい。凝結で出る潜熱が空気を暖めることを忘れやすい。",
    "concepts": [
     "adiabatic"
+   ],
+   "terms": [
+    "moist-adiabatic",
+    "dry-adiabatic",
+    "latent-heat"
+   ],
+   "labs": [
+    "phenomena/adiabatic"
+   ],
+   "calcs": [
+    "lcl",
+    "foehn"
    ],
    "remedy": [
     "ATM-CLD-007"
@@ -176,7 +312,20 @@
    "id": "MC-FOEHN-SAME",
    "wrong": "山を越えればどんな風でも高温になる",
    "right": "風上で雲ができて雨を降らせたときだけ、風下で気温が上がる（潜熱の分）",
+   "why": "「下りる空気は圧縮されて暖まる」ことだけを覚えて、上りで冷えた分と打ち消し合うことを忘れやすい。",
    "concepts": [
+    "foehn"
+   ],
+   "terms": [
+    "foehn",
+    "dry-adiabatic",
+    "moist-adiabatic",
+    "latent-heat"
+   ],
+   "labs": [
+    "phenomena/adiabatic"
+   ],
+   "calcs": [
     "foehn"
    ],
    "remedy": [
@@ -187,8 +336,18 @@
    "id": "MC-WIND-HIGH",
    "wrong": "風は高気圧から低気圧へまっすぐ吹く",
    "right": "転向力で北半球では右にそれる。上空では等圧線に平行（地衡風）、地上では摩擦で斜めに低圧側へ吹く",
+   "why": "気圧の差（気圧傾度力）だけを考えて、地球の自転による転向力と摩擦力を忘れやすい。",
    "concepts": [
     "winds"
+   ],
+   "terms": [
+    "pressure-gradient",
+    "coriolis",
+    "geostrophic",
+    "friction-wind"
+   ],
+   "labs": [
+    "identify/weather"
    ],
    "remedy": [
     "ATM-CIR-003"
@@ -198,8 +357,21 @@
    "id": "MC-SEASON-DIST",
    "wrong": "夏は地球が太陽に近いので暑い",
    "right": "季節の原因は地軸の傾き（南中高度と昼の長さの変化）。北半球の夏に地球は太陽から遠い（遠日点は7月はじめ）",
+   "why": "ストーブに近いと暖かいという日常の感覚から、太陽との距離で季節が決まると考えやすい。地球の軌道は円に近く、距離の変化は約 3 % しかない。",
    "concepts": [
     "diurnal-annual"
+   ],
+   "terms": [
+    "seasons",
+    "axial-tilt",
+    "culmination-altitude",
+    "perihelion"
+   ],
+   "labs": [
+    "sky/sphere"
+   ],
+   "calcs": [
+    "culmination"
    ],
    "remedy": [
     "AST-SKY-009"
@@ -209,8 +381,17 @@
    "id": "MC-MIDNIGHT-VENUS",
    "wrong": "金星は真夜中に南の空に見える",
    "right": "内惑星の金星は太陽から最大で約47°しか離れないので、真夜中には見えない（明け方か夕方）",
+   "why": "明るい惑星はどれも夜中に見えると考えやすい。内惑星は地球より内側を回るので、地球から見て太陽の近くにしか見えない。",
    "concepts": [
     "planet-motion"
+   ],
+   "terms": [
+    "inner-planet",
+    "elongation",
+    "venus"
+   ],
+   "labs": [
+    "sky/planets"
    ],
    "remedy": [
     "AST-PLN-008"
@@ -220,8 +401,16 @@
    "id": "MC-MOON-SHADOW",
    "wrong": "月の満ち欠けは地球の影でおこる",
    "right": "満ち欠けは太陽・地球・月の位置関係で、光の当たった面の見え方が変わるため。地球の影に入るのは月食",
+   "why": "欠けて見える暗い部分を「影」と呼ぶので、地球の影が月にかかると考えやすい。",
    "concepts": [
     "moon"
+   ],
+   "terms": [
+    "moon-phase",
+    "lunar-eclipse"
+   ],
+   "labs": [
+    "sky/moon"
    ],
    "remedy": [
     "AST-SSY-011",
@@ -232,8 +421,20 @@
    "id": "MC-BRIGHT-NEAR",
    "wrong": "明るく見える星ほど地球に近い",
    "right": "見かけの明るさは光度と距離の両方で決まる。比べるには絶対等級を使う",
+   "why": "街灯は近いほど明るく見えるので、星の明るさも距離だけで決まると考えやすい。星ごとに光度（もともとの明るさ）がちがう。",
    "concepts": [
     "stellar-properties"
+   ],
+   "terms": [
+    "apparent-mag",
+    "absolute-mag",
+    "luminosity"
+   ],
+   "labs": [
+    "sky/hr"
+   ],
+   "calcs": [
+    "distance-modulus"
    ],
    "remedy": [
     "AST-STR-012"
@@ -243,8 +444,21 @@
    "id": "MC-RED-COOL-FAINT",
    "wrong": "赤い星はすべて暗い",
    "right": "赤い（低温の）星でも、半径が大きい赤色巨星・超巨星は非常に明るい（L = 4πR²σT⁴）",
+   "why": "低温＝暗い、と温度だけで明るさを判断しやすい。光度は表面積（半径の2乗）にも比例する。",
    "concepts": [
     "hr-diagram"
+   ],
+   "terms": [
+    "red-giant",
+    "supergiant",
+    "hr-diagram",
+    "stefan-boltzmann"
+   ],
+   "labs": [
+    "sky/hr"
+   ],
+   "calcs": [
+    "luminosity"
    ],
    "remedy": [
     "AST-STR-011"
@@ -254,8 +468,13 @@
    "id": "MC-SUNSPOT-HOT",
    "wrong": "黒点は周りより温度が高い",
    "right": "黒点は周り（約5800 K）より低温（約4000 K）なので暗く見える。強い磁場が対流をさまたげている",
+   "why": "黒点では活動が活発（フレアなど）と聞くので、温度も高いと考えやすい。黒く見えるのは周りより低温だから。",
    "concepts": [
     "sun"
+   ],
+   "terms": [
+    "sunspot",
+    "photosphere"
    ],
    "remedy": [
     "AST-SUN-001",
@@ -266,11 +485,88 @@
    "id": "MC-EXPANSION-CENTER",
    "wrong": "宇宙は地球（銀河系）を中心に膨張している",
    "right": "どの銀河から見ても、遠くの銀河ほど速く遠ざかって見える。宇宙全体が一様に膨張していて中心はない",
+   "why": "爆発のイメージから、ビッグバンにも中心があり、そこから広がっていると考えやすい。",
    "concepts": [
     "cosmology"
    ],
+   "terms": [
+    "expanding-universe",
+    "hubble-law",
+    "big-bang",
+    "cosmological-principle"
+   ],
+   "calcs": [
+    "hubble"
+   ],
    "remedy": [
     "AST-GAL-007"
+   ]
+  },
+  {
+   "id": "MC-SWAVE-LIQUID",
+   "wrong": "S 波も液体の中を伝わる",
+   "right": "S 波（横波）は液体の中を伝わらない。P 波（縦波）は固体・液体・気体のどれも伝わる",
+   "why": "音（縦波）が水の中を伝わることから、地震波はどれも液体を伝わると考えやすい。横波は、物質が形の変化にさからう力（かたさ）がないと伝わらない。",
+   "concepts": [
+    "seismic-waves",
+    "seismic-structure"
+   ],
+   "terms": [
+    "p-wave",
+    "s-wave",
+    "outer-core",
+    "shadow-zone"
+   ],
+   "labs": [
+    "phenomena/seismic"
+   ],
+   "remedy": [
+    "SOL-EQK-002",
+    "SOL-INT-010"
+   ]
+  },
+  {
+   "id": "MC-QUAKE-BOUNDARY-ONLY",
+   "wrong": "地震はプレート境界でしか起こらない",
+   "right": "プレート内部の活断層でも内陸地震（内陸地殻内地震）が起こる。プレートが押し合う力で、陸のプレートの中にもひずみがたまる",
+   "why": "「地震はプレートの動きで起こる」と覚えると、境界の海溝だけを思い浮かべやすい。",
+   "concepts": [
+    "earthquake-types",
+    "faults"
+   ],
+   "terms": [
+    "intraplate-quake",
+    "active-fault",
+    "trench-quake"
+   ],
+   "remedy": [
+    "SOL-PLT-011",
+    "SOL-PLT-021"
+   ]
+  },
+  {
+   "id": "MC-SYNODIC-ORBIT",
+   "wrong": "会合周期は惑星の公転周期と同じ",
+   "right": "会合周期は、地球と惑星の並び（衝・内合など）がもとにもどるまでの時間。地球も公転しているので公転周期とはちがう（火星：公転 1.88 年、会合 2.14 年）",
+   "why": "惑星だけが動いていて、地球は止まっていると考えてしまいやすい。",
+   "concepts": [
+    "planet-motion"
+   ],
+   "terms": [
+    "synodic-period",
+    "opposition",
+    "conjunction"
+   ],
+   "labs": [
+    "sky/planets"
+   ],
+   "calcs": [
+    "synodic"
+   ],
+   "remedy": [
+    "AST-PLN-004",
+    "AST-PLN-005",
+    "AST-PLN-013"
    ]
   }
  ]
