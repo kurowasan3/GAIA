@@ -1,0 +1,107 @@
+{
+ "id": "AST-SSY-041",
+ "schema": "gaia.problem/1",
+ "field": "AST",
+ "unit": "AST-03",
+ "topic": "公転周期から小天体の放射平衡温度を求める",
+ "course": "地学",
+ "level": 1,
+ "minutes": 10,
+ "format": [
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "大気のない黒体の小天体が太陽のまわりを円軌道で公転している．小天体は速く自転しており，表面温度は一様で，太陽から吸収するエネルギーと宇宙へ放射するエネルギーがつり合っているとする．同じ条件の黒体が太陽から $1\\,\\mathrm{au}$（天文単位）の距離にあるとき，その温度は $278\\,\\mathrm{K}$ である．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "太陽からの距離を $a\\,(\\mathrm{au})$ とする．小天体が受ける放射の強さと放射平衡（シュテファン・ボルツマンの法則）から，温度 $T$ が $a$ の何乗に比例するかを示せ．"
+     },
+     {
+      "id": "2",
+      "tex": "公転周期が $8.0$ 年の小天体の温度を有効数字2桁で求めよ．"
+     },
+     {
+      "id": "3",
+      "tex": "小天体 X の公転周期は小天体 Y の $27$ 倍である．X の温度は Y の温度の何倍か．"
+     },
+     {
+      "id": "4",
+      "tex": "表面の水の氷が昇華せずに残るには温度が $170\\,\\mathrm{K}$ 以下であればよいとする．氷が残る小天体の公転周期は何年以上か．有効数字2桁で答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$T\\propto a^{-1/2}$"
+   },
+   {
+    "id": "2",
+    "tex": "$1.4\\times10^{2}\\,\\mathrm{K}$"
+   },
+   {
+    "id": "3",
+    "tex": "$\\dfrac{1}{3}$ 倍"
+   },
+   {
+    "id": "4",
+    "tex": "$4.4$ 年以上"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 太陽から受ける放射の強さは距離の2乗に反比例するので，断面積 $\\pi R^2$ で吸収する量は $\\propto R^2/a^2$．表面積 $4\\pi R^2$ から $\\sigma T^4$ で放射するので $\\sigma T^4\\cdot 4\\pi R^2\\propto \\pi R^2/a^2$，よって $T^4\\propto a^{-2}$，$\\boldsymbol{T\\propto a^{-1/2}}$（半径 $R$ によらない）．\n\\textbf{(2)} ケプラーの第3法則 $a^3=P^2$（$a$ は au，$P$ は年）より $a=8.0^{2/3}=4.0\\,\\mathrm{au}$．$T=278/\\sqrt{4.0}=139\\,\\mathrm{K}\\approx\\boldsymbol{1.4\\times10^{2}\\,\\mathrm{K}}$．\n\\textbf{(3)} $a\\propto P^{2/3}$ なので $T\\propto a^{-1/2}\\propto P^{-1/3}$．周期が $27$ 倍なら温度は $27^{-1/3}=\\boldsymbol{1/3}$ 倍．周期の比がそのまま温度の比にならないことに注意．\n\\textbf{(4)} $T\\le170\\,\\mathrm{K}$ より $a\\ge(278/170)^2=2.67\\,\\mathrm{au}$．$P=a^{3/2}=4.37$ 年，よって \\textbf{約 4.4 年以上}（小惑星帯の外側寄り）．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "黒体の小天体の放射平衡温度は大きさによらず太陽からの距離の −1/2 乗に比例し，ケプラーの第3法則と組み合わせると公転周期の −1/3 乗に比例する．周期の比から温度の比を，温度の条件から周期の範囲を逆に求められる．"
+ },
+ "concepts": [
+  "solar-system",
+  "radiation-balance",
+  "kepler"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "放射平衡",
+  "シュテファン・ボルツマンの法則",
+  "ケプラーの第3法則",
+  "小惑星"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

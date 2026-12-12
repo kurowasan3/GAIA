@@ -1,0 +1,116 @@
+{
+ "id": "SOL-INT-059",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-02",
+ "topic": "岩石・隕石試料の密度から地球の層の物質を推定する",
+ "course": "地学",
+ "level": 1,
+ "minutes": 10,
+ "format": [
+  "calc",
+  "choice"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "一辺 $3.0\\,\\mathrm{cm}$ の立方体に切りそろえた6つの試料の質量を測った。\n\\[ \\begin{array}{c|l|c} \\text{試料} & \\text{観察} & \\text{質量}\\,(\\mathrm{g}) \\\\ \\hline \\mathrm{A} & \\text{緑色の粒（かんらん石）がほとんどをしめる粗粒の岩石} & 89.1 \\\\ \\mathrm{B} & \\text{白っぽく，石英・長石・黒雲母からなる粗粒の岩石} & 72.9 \\\\ \\mathrm{C} & \\text{金属光沢があり磁石につく隕石（鉄とニッケルの合金）} & 213.3 \\\\ \\mathrm{D} & \\text{白っぽく，小さな穴がたくさんあいた岩石} & 18.9 \\\\ \\mathrm{E} & \\text{C と同じ金属と A と同じかんらん石が混ざった隕石} & 151.2 \\\\ \\mathrm{F} & \\text{黒っぽく細粒の岩石} & 81.0 \\\\ \\end{array} \\]"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "各試料の密度を求めよ。"
+     },
+     {
+      "id": "2",
+      "tex": "水（密度 $1.0\\,\\mathrm{g/cm^3}$）に浮くものをすべて選べ。"
+     },
+     {
+      "id": "3",
+      "tex": "大陸地殻の上部，海洋地殻，上部マントルを代表する物質として最も適当な試料を，A，B，F からそれぞれ選べ。"
+     },
+     {
+      "id": "4",
+      "tex": "E の金属とかんらん石の密度はそれぞれ C，A と同じとして，E にふくまれる金属の体積の割合は何 $\\%$ か。"
+     },
+     {
+      "id": "5",
+      "tex": "地球の核の密度は約 $10\\sim13\\,\\mathrm{g/cm^3}$ と推定されており，核の主成分と考えられる C の密度より大きい。この理由として最も適当なものを選べ。\nア　核は高温のため，物質が膨張しているから．イ　核は非常に高い圧力で圧縮されているから．ウ　核には岩石が多くふくまれているから．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "A $3.3$，B $2.7$，C $7.9$，D $0.70$，E $5.6$，F $3.0$（単位 $\\mathrm{g/cm^3}$）"
+   },
+   {
+    "id": "2",
+    "tex": "\\textbf{D}"
+   },
+   {
+    "id": "3",
+    "tex": "大陸地殻の上部 \\textbf{B}，海洋地殻 \\textbf{F}，上部マントル \\textbf{A}"
+   },
+   {
+    "id": "4",
+    "tex": "$\\boldsymbol{50\\,\\%}$"
+   },
+   {
+    "id": "5",
+    "tex": "\\textbf{イ}"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 体積は $3.0^3=27\\,\\mathrm{cm^3}$。密度＝質量÷体積より\n\\[ \\begin{array}{c|cccccc} \\text{試料} & \\mathrm{A} & \\mathrm{B} & \\mathrm{C} & \\mathrm{D} & \\mathrm{E} & \\mathrm{F} \\\\ \\hline \\text{密度}\\,(\\mathrm{g/cm^3}) & 3.3 & 2.7 & 7.9 & 0.70 & 5.6 & 3.0 \\\\ \\end{array} \\]\n\n\\textbf{(2)} 密度が $1.0\\,\\mathrm{g/cm^3}$ より小さい \\textbf{D}（軽石）だけが浮く。D の鉱物自体は水より重いが，穴（空気）が多いため全体の密度が小さい。\n\n\\textbf{(3)} B は花こう岩で密度 $2.7$：\\textbf{大陸地殻の上部}。F は玄武岩で $3.0$：\\textbf{海洋地殻}。A はかんらん岩で $3.3$：\\textbf{上部マントル}。密度は地殻からマントルへ大きくなる。\n\n\\textbf{(4)} 金属の体積の割合を $x$ とすると\n\\[ 7.9x+3.3(1-x)=5.6 \\quad\\Rightarrow\\quad x=\\frac{5.6-3.3}{7.9-3.3}=0.50=\\boldsymbol{50\\,\\%} \\]\n（質量では金属が $7.9\\times0.50/5.6\\approx70\\%$ をしめる。）\n\n\\textbf{(5)} 核は数百万気圧という高圧のもとにあり，鉄も強く圧縮されて地表での密度より大きくなる。高温による膨張はあるが，圧縮の効果のほうがずっと大きい。\\textbf{イ}。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "試料の質量と体積から密度を求め，花こう岩・玄武岩・かんらん岩・鉄ニッケル合金の密度の大小を地殻からマントル，核への層の並びに対応させる。2つの物質が混ざった試料の密度からは体積の割合が求まり，核の推定密度が地表の鉄より大きいことは高圧による圧縮で説明される。"
+ },
+ "concepts": [
+  "earth-interior"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "密度",
+  "地球の層構造",
+  "隕石",
+  "かんらん岩",
+  "花こう岩",
+  "玄武岩"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

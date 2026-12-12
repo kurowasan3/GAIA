@@ -1,0 +1,94 @@
+{
+ "id": "AST-SKY-030",
+ "schema": "gaia.problem/1",
+ "field": "AST",
+ "unit": "AST-01",
+ "topic": "赤経の表から春分の夜の惑星・恒星の見え方を判断する",
+ "course": "地学",
+ "level": 1,
+ "minutes": 12,
+ "format": [
+  "choice",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "春分の日（太陽の赤経 $0^\\mathrm{h}0^\\mathrm{m}$，赤緯 $0^\\circ$）に，北緯 $35^\\circ$ の地点で夜空を観察する．次の表は，この日の惑星 A〜F と恒星 G，H の赤経・赤緯である．\n\\[\\begin{array}{c|cccccccc} \\text{天体} & \\text{A} & \\text{B} & \\text{C} & \\text{D} & \\text{E} & \\text{F} & \\text{G} & \\text{H} \\\\ \\hline \\text{赤経} & 21^\\mathrm{h}00^\\mathrm{m} & 6^\\mathrm{h}00^\\mathrm{m} & 0^\\mathrm{h}20^\\mathrm{m} & 3^\\mathrm{h}00^\\mathrm{m} & 11^\\mathrm{h}40^\\mathrm{m} & 18^\\mathrm{h}00^\\mathrm{m} & 12^\\mathrm{h}00^\\mathrm{m} & 0^\\mathrm{h}20^\\mathrm{m} \\\\ \\text{赤緯} & \\text{約}0^\\circ & \\text{約}0^\\circ & \\text{約}0^\\circ & \\text{約}0^\\circ & \\text{約}0^\\circ & \\text{約}0^\\circ & -70^\\circ & +70^\\circ \\\\ \\end{array}\\]\n惑星 A〜F は天の赤道付近にあるものとし，赤経の差 $1^\\mathrm{h}$ を角度 $15^\\circ$ の離角とみなしてよい．日の出・日の入りは6時・18時，空が十分暗いのは19時から翌朝5時までとし，大気による屈折や1日の間の赤経の変化は考えない．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "A〜H のこの夜の見え方として最も適当なものを，次のア〜カからそれぞれ1つずつ選べ（同じ記号を何度使ってもよい）．\nア　日没後しばらく西の空に見え，夜半前に沈む，イ　夕方に南の空に見え，真夜中ごろ西に沈む（前半夜に見える），ウ　一晩中見える，エ　真夜中ごろ東から昇り，明け方に南の空に見える（後半夜に見える），オ　明け方前に東の空に見える，カ　この夜は見えない"
+     },
+     {
+      "id": "2",
+      "tex": "金星の最大離角を $47^\\circ$ とする．惑星 A〜F のうち，内惑星（水星・金星）ではありえないものをすべて選べ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "A オ，B イ，C カ，D ア，E ウ，F エ，G カ，H ウ"
+   },
+   {
+    "id": "2",
+    "tex": "B，E，F"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{考え方}　1日のあいだ天体は赤経の差を保ったまま日周運動するので，太陽より赤経が $\\Delta$ 時間大きい（東にある）天体は，太陽より $\\Delta$ 時間遅れて南中し，遅れて昇り沈む．赤道上の天体は南中の6時間前に東から昇り，6時間後に西に沈む（地平線の上にいるのは12時間）．太陽は12時に南中する．\n\n\\textbf{(1)} 太陽との赤経差 $\\Delta$（東を正）と，南中・出・入りの時刻は次のとおり．\n\\[\\begin{array}{c|cccc} \\text{天体} & \\Delta & \\text{出} & \\text{南中} & \\text{入り} \\\\ \\hline \\text{A} & -3^\\mathrm{h} & 3\\text{時} & 9\\text{時} & 15\\text{時} \\\\ \\text{B} & +6^\\mathrm{h} & 12\\text{時} & 18\\text{時} & 24\\text{時} \\\\ \\text{C} & +0^\\mathrm{h}20^\\mathrm{m} & 6\\text{時}20\\text{分} & 12\\text{時}20\\text{分} & 18\\text{時}20\\text{分} \\\\ \\text{D} & +3^\\mathrm{h} & 9\\text{時} & 15\\text{時} & 21\\text{時} \\\\ \\text{E} & +11^\\mathrm{h}40^\\mathrm{m} & 17\\text{時}40\\text{分} & 23\\text{時}40\\text{分} & 5\\text{時}40\\text{分} \\\\ \\text{F} & -6^\\mathrm{h} & 0\\text{時} & 6\\text{時} & 12\\text{時} \\\\ \\end{array}\\]\nA は3時に昇るので明け方前の東の空（\\textbf{オ}），B は夕方に南中して真夜中に沈む（\\textbf{イ}），C は太陽とほぼ同時に沈むので暗い空では見えない（\\textbf{カ}），D は日没後3時間で沈む（\\textbf{ア}），E は太陽のほぼ反対側（衝の近く）で一晩中見える（\\textbf{ウ}），F は真夜中に昇り明け方に南中する（\\textbf{エ}）．\n\n恒星は赤緯も効く．北緯 $35^\\circ$ では天の北極の高度が $35^\\circ$ なので，赤緯 $+55^\\circ$ より北の星は沈まない周極星，赤緯 $-55^\\circ$ より南の星は昇らない．G は太陽の反対側（赤経差 $12^\\mathrm{h}$）にあるが赤緯 $-70^\\circ$ なので決して昇らず \\textbf{カ}．H は太陽とほぼ同じ赤経だが赤緯 $+70^\\circ$ の周極星なので，夜のあいだ北の空にずっと見えている（\\textbf{ウ}）．赤経差だけで判断できるのは，赤緯が小さい天体に限られる．\n\n\\textbf{(2)} 離角は A，D が $45^\\circ$，C が $5^\\circ$，B，F が $90^\\circ$，E が $175^\\circ$．内惑星は最大離角（金星でも $47^\\circ$）より太陽から離れられないので，\\textbf{B，E，F} は内惑星ではありえない（外惑星）．A，D は西方・東方最大離角付近の金星であってもよい．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "同じ日の天体は太陽との赤経差だけ遅れて（または早く）南中・出没するので，赤経差から夜のどの時間帯に見えるかが決まる．ただし赤緯の大きい恒星は周極星や昇らない星になり赤経差によらない．離角が最大離角をこえる惑星は内惑星ではありえない．"
+ },
+ "concepts": [
+  "diurnal-annual",
+  "celestial-sphere",
+  "planet-motion"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "赤経",
+  "赤緯",
+  "日周運動",
+  "周極星",
+  "最大離角",
+  "惑星の見え方"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "id": "ATM-CIR-043",
+ "schema": "gaia.problem/1",
+ "field": "ATM",
+ "unit": "ATM-04",
+ "topic": "角運動量の保存で見積もる亜熱帯の西風と貿易風の向き",
+ "course": "地学",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "calc",
+  "choice"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "地球の半径を $a$，自転の角速度を $\\Omega$ とする．緯度 $\\varphi$ の地表は地軸から $a\\cos\\varphi$ の距離を東向きに $\\Omega a\\cos\\varphi$ の速さで回っている．地表に対して東向きに $u$ の速さで吹く風（西風）の空気は，宇宙から見ると東向きに $\\Omega a\\cos\\varphi+u$ の速さで回っている．\n\nハドレー循環の上空で，緯線にそった空気の輪が南北に移動するとき，摩擦がなければ\n\\[ L=(\\text{地軸からの距離})\\times(\\text{宇宙から見た東向きの速さ}) \\]\nが保存されるとする．$\\Omega a=460\\,\\mathrm{m/s}$，$\\sin20^\\circ=0.34$，$\\cos20^\\circ=0.94$，$\\sin30^\\circ=\\dfrac{1}{2}$ とする．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "赤道で地表に対して静止していた空気の輪が，$L$ を保ったまま緯度 $\\varphi$ まで北上した．そこでの風速 $u$ を $\\Omega a$ と $\\varphi$ で表せ．"
+     },
+     {
+      "id": "2",
+      "tex": "(1) の輪が北緯 $20^\\circ$ に達したときの風速 $u$ を有効数字2桁で求めよ．風向（東風か西風か）も答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "逆に，北緯 $30^\\circ$ で地表に対して静止していた空気の輪が，$L$ を保ったまま地表付近を赤道まで南下した．赤道での風向と風速を求めよ．"
+     },
+     {
+      "id": "4",
+      "tex": "実際の北緯 $30^\\circ$ 付近上空の西風（亜熱帯ジェット気流）は冬でも $40\\,\\mathrm{m/s}$ 程度で，(1) の式で計算した値（約 $130\\,\\mathrm{m/s}$）よりずっと弱い．また，実際の貿易風も (3) の値よりずっと弱い．この差の理由として最も適当なものを1つ選べ．\\\\\nア　地球の自転の角速度が緯度によって違うから，イ　空気は南北に動くとき，地表との摩擦や偏西風の波（渦）によって東西方向の運動量をやりとりし，$L$ が保存されないから，ウ　上空の空気は地表より冷たく密度が大きいから，エ　転向力は赤道で最も大きいから"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$u=\\Omega a\\left(\\dfrac{1}{\\cos\\varphi}-\\cos\\varphi\\right)=\\Omega a\\dfrac{\\sin^{2}\\varphi}{\\cos\\varphi}$"
+   },
+   {
+    "id": "2",
+    "tex": "西風，$57\\,\\mathrm{m/s}$"
+   },
+   {
+    "id": "3",
+    "tex": "東風，$115\\,\\mathrm{m/s}$"
+   },
+   {
+    "id": "4",
+    "tex": "イ"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 赤道で静止していた輪は $L=a\\times\\Omega a$．緯度 $\\varphi$ で\n\\[ a\\cos\\varphi\\,(\\Omega a\\cos\\varphi+u)=\\Omega a\\cdot a \\]\nより $\\boldsymbol{u=\\Omega a\\left(\\dfrac{1}{\\cos\\varphi}-\\cos\\varphi\\right)=\\Omega a\\dfrac{\\sin^{2}\\varphi}{\\cos\\varphi}}$．地軸に近づくと回転半径が小さくなるので，宇宙から見た速さが地表の回転より速くなり，西風になる．\n\n\\textbf{(2)} $u=460\\times\\dfrac{0.34^{2}}{0.94}\\fallingdotseq460\\times0.123\\fallingdotseq\\boldsymbol{57\\,\\mathrm{m/s}}$，$u>0$ なので\\textbf{西風}．\n\n\\textbf{(3)} 北緯 $30^\\circ$ で静止していた輪は $L=a\\cos30^\\circ\\times\\Omega a\\cos30^\\circ$．赤道で $a(\\Omega a+u)=\\Omega a\\cdot a\\cos^{2}30^\\circ$ より\n\\[ u=\\Omega a(\\cos^{2}30^\\circ-1)=-\\Omega a\\sin^{2}30^\\circ=-460\\times\\frac{1}{4}=-115\\,\\mathrm{m/s} \\]\n負なので西向きに吹く\\textbf{東風}，速さ $\\boldsymbol{115\\,\\mathrm{m/s}}$．回転半径が大きくなるので地表の回転に遅れ，赤道へ向かう空気は東風になる．これが貿易風が東よりの風になる理由と同じ考え方である．\n\n\\textbf{(4)} 実際の空気は地表との摩擦や，中緯度の偏西風の波・渦による混合で東西方向の運動量をやりとりするので $L$ は保存されない．そのため風速は計算値よりずっと小さい．答えは\\textbf{イ}．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "南北に動く空気の輪の角運動量（地軸からの距離×宇宙から見た東向きの速さ）が保存されるとすると，極向きに動けば回転半径が小さくなって西風に，赤道向きに動けば東風になる．亜熱帯ジェット気流と貿易風の向きが同じ原理で説明でき，実際の風速が小さいのは摩擦や渦による運動量の交換のためである．"
+ },
+ "concepts": [
+  "general-circulation"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "角運動量保存",
+  "ハドレー循環",
+  "亜熱帯ジェット気流",
+  "貿易風",
+  "偏西風"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

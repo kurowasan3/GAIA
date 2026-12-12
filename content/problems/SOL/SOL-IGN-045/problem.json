@@ -1,0 +1,100 @@
+{
+ "id": "SOL-IGN-045",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-06",
+ "topic": "化学分析と単位胞から輝石の原子数と組成式を決める",
+ "course": "地学",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "calc",
+  "written"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ある斜方輝石の化学分析値（質量%）は $\\ce{SiO2}$ $56.2$，$\\ce{MgO}$ $30.2$，$\\ce{FeO}$ $13.5$ であった．この鉱物の単位胞の体積は $8.38\\times10^{-22}\\,\\mathrm{cm^3}$，密度は $3.40\\,\\mathrm{g/cm^3}$ である．式量は $\\ce{SiO2}=60.1$，$\\ce{MgO}=40.3$，$\\ce{FeO}=71.8$，アボガドロ定数は $6.0\\times10^{23}\\,\\mathrm{/mol}$ とする．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "単位胞1個の質量は何 g か．有効数字3桁で答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "単位胞1個に含まれる Si，Mg，Fe，O の原子の数をそれぞれ求めよ（小数第1位まで）．"
+     },
+     {
+      "id": "3",
+      "tex": "Si と O の数はほぼ整数になるのに，Mg と Fe はそれぞれ整数にならず，その和がほぼ整数になる．このことから，Mg と Fe は結晶の中でどのような関係にあるといえるか．また，この鉱物の組成式を $(\\mathrm{Mg}_x\\mathrm{Fe}_{1-x})\\ce{SiO3}$ の形で表せ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$2.85\\times10^{-21}\\,\\mathrm{g}$"
+   },
+   {
+    "id": "2",
+    "tex": "Si $16.0$，Mg $12.8$，Fe $3.2$，O $48.0$"
+   },
+   {
+    "id": "3",
+    "tex": "Mg と Fe は結晶中の同じ位置を互いに置き換えて入っている（固溶体をつくる）．組成式 $(\\mathrm{Mg}_{0.8}\\mathrm{Fe}_{0.2})\\ce{SiO3}$"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 質量＝密度×体積 $=3.40\\times8.38\\times10^{-22}=\\boldsymbol{2.85\\times10^{-21}\\,\\mathrm{g}}$．\n\\textbf{(2)} 鉱物 $100\\,\\mathrm{g}$ 中の物質量は $\\ce{SiO2}$ $56.2/60.1=0.935\\,\\mathrm{mol}$，$\\ce{MgO}$ $0.749\\,\\mathrm{mol}$，$\\ce{FeO}$ $0.188\\,\\mathrm{mol}$．単位胞1個は $2.85\\times10^{-21}\\,\\mathrm{g}$ なので，$100\\,\\mathrm{g}$ あたりの物質量に $6.0\\times10^{23}\\times2.85\\times10^{-23}=17.1$ をかければ単位胞1個中の個数になる．Si $=0.935\\times17.1=\\boldsymbol{16.0}$，Mg $=\\boldsymbol{12.8}$，Fe $=\\boldsymbol{3.2}$，O $=2\\times16.0+12.8+3.2=\\boldsymbol{48.0}$．\n\\textbf{(3)} 骨組みの Si と O は決まった数だが，Mg と Fe は和が $16$ で一定，割合だけが変わる．イオンの大きさと電荷（2価）が近い Mg と Fe が\\textbf{同じ位置を互いに置き換えている（固溶体）}ためである．Mg：Fe：Si：O $=12.8:3.2:16:48=0.8:0.2:1:3$ なので $\\boldsymbol{(\\mathrm{Mg}_{0.8}\\mathrm{Fe}_{0.2})\\ce{SiO3}}$（単位胞に16単位）．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "化学分析の質量%を物質量に直し，密度×単位胞体積で求めた単位胞の質量を掛けると，単位胞1個中の原子の数が決まる．骨組みの Si・O が整数なのに Mg・Fe が和だけ整数になることは，両者が同じ位置を置き換える固溶体であることを示す．"
+ },
+ "concepts": [
+  "igneous-rocks",
+  "crystallization"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "単位胞",
+  "組成式",
+  "固溶体",
+  "輝石",
+  "物質量"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "id": "SOL-SHP-049",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-01",
+ "topic": "浮かぶ板の実験で比べる2つのアイソスタシーの考え方",
+ "course": "地学",
+ "level": 1,
+ "minutes": 10,
+ "format": [
+  "calc",
+  "choice"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "アイソスタシーのしくみを，水（密度 $1.00\\,\\mathrm{g/cm^3}$）に浮かべた直方体の板で調べる。板はすべて底面積が同じで，水面に水平に浮かんで静止するものとする。\n・実験 I：密度 $0.60\\,\\mathrm{g/cm^3}$ の同じ材質で，厚さ $5.0\\,\\mathrm{cm}$ と $8.0\\,\\mathrm{cm}$ の2枚の板を浮かべた。\n・実験 II：材質のちがう3枚の板（密度 $0.50$，$0.60$，$0.75\\,\\mathrm{g/cm^3}$）を，どれも板の底面が水面下 $4.5\\,\\mathrm{cm}$ にそろうような厚さに切って浮かべた。"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "密度 $\\rho_\\mathrm{c}$，厚さ $t$ の板を密度 $\\rho_\\mathrm{w}$ の水に浮かべたとき，水面から上に出る高さ $h$ を求める式を示し，実験 I の2枚について $h$ をそれぞれ有効数字2桁で求めよ。"
+     },
+     {
+      "id": "2",
+      "tex": "実験 II の3枚の板の厚さと，水面から上に出る高さをそれぞれ求めよ。また，最も高く突き出す板はどれか。"
+     },
+     {
+      "id": "3",
+      "tex": "山脈の高まりの成り立ちについて，実験 I にあたる考え（A）と実験 II にあたる考え（B）がある。地震波の観測から「山脈の下ほどモホ面が深く，地殻の岩石の密度は山脈の下でも平野の下でもほとんど変わらない」ことがわかった。この観測と合うのは A，B のどちらか。また，観測結果がもし B の考えどおりであったとすると，モホ面の深さは山脈の下と平野の下でどのようになっているはずか。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$h=\\left(1-\\dfrac{\\rho_\\mathrm{c}}{\\rho_\\mathrm{w}}\\right)t$．厚さ $5.0\\,\\mathrm{cm}$ の板は $\\boldsymbol{2.0\\,\\mathrm{cm}}$，$8.0\\,\\mathrm{cm}$ の板は $\\boldsymbol{3.2\\,\\mathrm{cm}}$"
+   },
+   {
+    "id": "2",
+    "tex": "密度 $0.50$：厚さ $9.0\\,\\mathrm{cm}$・高さ $4.5\\,\\mathrm{cm}$，密度 $0.60$：厚さ $7.5\\,\\mathrm{cm}$・高さ $3.0\\,\\mathrm{cm}$，密度 $0.75$：厚さ $6.0\\,\\mathrm{cm}$・高さ $1.5\\,\\mathrm{cm}$．最も高いのは\\textbf{密度 0.50 の板}"
+   },
+   {
+    "id": "3",
+    "tex": "\\textbf{A}．B ならモホ面（地殻の底）の深さは山脈の下でも平野の下でも\\textbf{同じ}で，山脈の地殻が軽いはず"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 浮力と重さのつり合いから，水面下の深さ $d$ は $\\rho_\\mathrm{w}d=\\rho_\\mathrm{c}t$。$h=t-d$ より\n\\[ h=\\left(1-\\frac{\\rho_\\mathrm{c}}{\\rho_\\mathrm{w}}\\right)t=0.40\\,t \\]\n$t=5.0\\,\\mathrm{cm}$ で $\\boldsymbol{2.0\\,\\mathrm{cm}}$，$t=8.0\\,\\mathrm{cm}$ で $\\boldsymbol{3.2\\,\\mathrm{cm}}$。同じ材質なら，突き出す高さも沈む深さも厚さに比例し，厚い板ほど高く突き出すと同時に深く沈む。\n\n\\textbf{(2)} 底面の深さが $4.5\\,\\mathrm{cm}$ なので，$\\rho_\\mathrm{c}t=1.00\\times4.5$。\n\\[ \\begin{array}{c|c|c} \\text{密度}\\,(\\mathrm{g/cm^3}) & \\text{厚さ}\\,(\\mathrm{cm}) & \\text{水面上の高さ}\\,(\\mathrm{cm}) \\\\ \\hline 0.50 & 9.0 & 4.5 \\\\ 0.60 & 7.5 & 3.0 \\\\ 0.75 & 6.0 & 1.5 \\\\ \\end{array} \\]\n底をそろえると，\\textbf{軽い板ほど厚く，高く突き出す}。最も高いのは密度 $0.50$ の板。\n\n\\textbf{(3)} 実験 I（考え A，アイリーの考え）では，高い所ほど地殻が厚く，その分だけ地殻の底が深い（山の根）。実験 II（考え B，プラットの考え）では，地殻の底の深さはどこでも同じで，高い所ほど地殻が軽い。観測は「山脈の下ほどモホ面が深い」「密度はほぼ同じ」なので \\textbf{A} と合う。B が正しければ，モホ面の深さは山脈の下と平野の下で\\textbf{同じ}になり，山脈の地殻の密度が小さく測られるはずである。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "浮かぶ物体では，同じ密度なら突き出す高さも沈む深さも厚さに比例する（厚さの違いで補償）。一方，底の深さをそろえると軽いものほど高く突き出す（密度の違いで補償）。地震波で見たモホ面の深さと地殻の密度から，どちらの補償のしかたが実際に近いかを判定する。"
+ },
+ "concepts": [
+  "earth-shape",
+  "isostasy",
+  "earthquake-types"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "アイソスタシー",
+  "浮力",
+  "山の根",
+  "モホ面",
+  "モデル実験"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

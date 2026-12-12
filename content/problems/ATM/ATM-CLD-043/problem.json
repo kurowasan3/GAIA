@@ -1,0 +1,118 @@
+{
+ "id": "ATM-CLD-043",
+ "schema": "gaia.problem/1",
+ "field": "ATM",
+ "unit": "ATM-02",
+ "topic": "氷晶の成長速度と落下距離・氷晶核の数",
+ "course": "地学",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "calc",
+  "written"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "過冷却の水滴と氷晶がまじった雲の中で，水蒸気が水に対してつねに飽和している（水蒸気圧 $=p_\\mathrm{w}$）とする．このとき氷晶は昇華によって成長し，氷晶の大きさ（さしわたし）$L$ は一定の速さ\n\\[ G=\\frac{a\\,(p_\\mathrm{w}-p_\\mathrm{i})}{T},\\qquad a=400\\ \\mu\\mathrm{m\\cdot K/(s\\cdot hPa)} \\]\nで増えるものとする（$1\\,\\mu\\mathrm{m}=10^{-6}\\,\\mathrm{m}$）．気温ごとの値は表のとおりである．氷晶の落下速度は $U=kL$（$k=0.80\\times10^{3}\\,/\\mathrm{s}$）で，上昇気流は無視する．\n\\[\\begin{array}{c|c|c|c} \\text{気温} & \\text{絶対温度}\\,T & \\text{水に対する飽和水蒸気圧}\\ p_\\mathrm{w} & \\text{氷に対する飽和水蒸気圧}\\ p_\\mathrm{i} \\\\ \\hline -15\\,^\\circ\\mathrm{C} & 258\\,\\mathrm{K} & 1.91\\,\\mathrm{hPa} & 1.65\\,\\mathrm{hPa} \\\\ -5\\,^\\circ\\mathrm{C} & 268\\,\\mathrm{K} & 4.22\\,\\mathrm{hPa} & 4.02\\,\\mathrm{hPa} \\\\ \\end{array}\\]"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "$-15\\,^\\circ\\mathrm{C}$ と $-5\\,^\\circ\\mathrm{C}$ での $G$ をそれぞれ有効数字2桁で求めよ．また，どちらの気温で氷晶が速く成長するか，その理由とともに答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "時刻 $0$ に $L=0$ とみなせる小さな氷晶が $-15\\,^\\circ\\mathrm{C}$ の雲の中で成長するとき，$L=600\\,\\mu\\mathrm{m}$ になるまでの時間を有効数字2桁で求めよ．"
+     },
+     {
+      "id": "3",
+      "tex": "(2)の氷晶が $L=600\\,\\mu\\mathrm{m}$ まで成長する間に落下する距離を，$-15\\,^\\circ\\mathrm{C}$ と $-5\\,^\\circ\\mathrm{C}$ の場合についてそれぞれ有効数字2桁で求めよ．また，成長の速い気温のほうが落下距離が短くなる理由を簡潔に述べよ．"
+     },
+     {
+      "id": "4",
+      "tex": "氷晶の質量は $M=bL^2$（$b=1.5\\times10^{-14}\\,\\mathrm{kg}/\\mu\\mathrm{m^2}$）で表され，成長に使われる水蒸気はすべて周囲の半径 $5.0\\,\\mu\\mathrm{m}$ の水滴（密度 $1.0\\times10^{3}\\,\\mathrm{kg/m^3}$）の蒸発でまかなわれるとする．$L=600\\,\\mu\\mathrm{m}$ の氷晶1個をつくるのに水滴何個分の蒸発が必要か，有効数字2桁で求めよ．円周率は $3.14$ とする．"
+     },
+     {
+      "id": "5",
+      "tex": "雲の中で氷晶に変わることのできる水の総量は同じまま，氷晶核の数だけが100倍に増えたとする．氷晶はすべて同じ大きさに育つとすると，1個の氷晶が到達できる大きさ $L$ と落下速度は，(4)の $600\\,\\mu\\mathrm{m}$ の場合のそれぞれ何倍になるか．また，このとき雪や雨が降りやすくなるか降りにくくなるか答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$-15\\,^\\circ\\mathrm{C}$：$0.40\\,\\mu\\mathrm{m/s}$，$-5\\,^\\circ\\mathrm{C}$：$0.30\\,\\mu\\mathrm{m/s}$．$-15\\,^\\circ\\mathrm{C}$ のほうが速い（水と氷の飽和水蒸気圧の差が大きく，氷に対する過飽和が大きいから）"
+   },
+   {
+    "id": "2",
+    "tex": "$1.5\\times10^{3}\\,\\mathrm{s}$"
+   },
+   {
+    "id": "3",
+    "tex": "$-15\\,^\\circ\\mathrm{C}$：$3.6\\times10^{2}\\,\\mathrm{m}$，$-5\\,^\\circ\\mathrm{C}$：$4.8\\times10^{2}\\,\\mathrm{m}$．成長が速いと同じ大きさになるまでの時間が短く，その間の平均の落下速度は同じなので落下距離が短い"
+   },
+   {
+    "id": "4",
+    "tex": "$1.0\\times10^{4}$ 個"
+   },
+   {
+    "id": "5",
+    "tex": "大きさ $0.10$ 倍（$1/10$），落下速度 $0.10$ 倍（$1/10$）．降りにくくなる"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} \\[ G_{-15}=\\frac{400\\times(1.91-1.65)}{258}\\approx\\boldsymbol{0.40\\,\\mu\\mathrm{m/s}},\\qquad G_{-5}=\\frac{400\\times(4.22-4.02)}{268}\\approx\\boldsymbol{0.30\\,\\mu\\mathrm{m/s}} \\]\n飽和水蒸気圧そのものは $-5\\,^\\circ\\mathrm{C}$ のほうが大きいが，成長を決めるのは水と氷の飽和水蒸気圧の\\textbf{差}（氷に対する過飽和の度合い）で，それは $-15\\,^\\circ\\mathrm{C}$ 付近で大きい．よって $\\boldsymbol{-15\\,^\\circ\\mathrm{C}}$ のほうが速く成長する．\n\n\\textbf{(2)} $L=Gt$ なので $t=\\dfrac{600}{0.403}\\approx\\boldsymbol{1.5\\times10^{3}\\,\\mathrm{s}}$（約25分）．\n\n\\textbf{(3)} 落下速度 $U=kGt$ は時間に比例して増えるので，時刻 $t_1$ までの平均の落下速度は $\\dfrac{kGt_1}{2}=\\dfrac{kL_1}{2}$ で，落下距離は\n\\[ D=\\frac{kL_1}{2}\\,t_1=\\frac{kL_1^2}{2G} \\]\n$kL_1^2=0.80\\times10^{3}\\times600^2=2.88\\times10^{8}\\,\\mu\\mathrm{m^2/s}$ なので\n\\[ D_{-15}=\\frac{2.88\\times10^{8}}{2\\times0.403}\\,\\mu\\mathrm{m}\\approx\\boldsymbol{3.6\\times10^{2}\\,\\mathrm{m}},\\qquad D_{-5}=\\frac{2.88\\times10^{8}}{2\\times0.299}\\,\\mu\\mathrm{m}\\approx\\boldsymbol{4.8\\times10^{2}\\,\\mathrm{m}} \\]\n$600\\,\\mu\\mathrm{m}$ になるまでの平均の落下速度 $kL_1/2$ はどちらも同じ（$0.24\\,\\mathrm{m/s}$）なので，落下距離は成長にかかる時間に比例し，\\textbf{速く成長するほど短い距離で大きくなれる}．\n\n\\textbf{(4)} 氷晶の質量 $M=1.5\\times10^{-14}\\times600^2=5.4\\times10^{-9}\\,\\mathrm{kg}$．水滴1個の質量は\n\\[ m=\\frac43\\times3.14\\times(5.0\\times10^{-6})^3\\times1.0\\times10^{3}\\approx5.23\\times10^{-13}\\,\\mathrm{kg} \\]\nよって $M/m\\approx\\boldsymbol{1.0\\times10^{4}}$ 個．1個の氷晶が周囲の約1万個の水滴を食って育つ．\n\n\\textbf{(5)} 氷の総量が同じで氷晶の数が100倍なら，1個の質量は $1/100$．$M\\propto L^2$ より $L$ は $\\sqrt{1/100}=\\boldsymbol{1/10}$ 倍（$60\\,\\mu\\mathrm{m}$），落下速度 $U=kL$ も $\\boldsymbol{1/10}$ 倍になる．氷晶が水蒸気を分け合ってどれも小さいままになり，ほとんど落下できないので，雪や雨は\\textbf{降りにくくなる}．氷晶核が少ないからこそ，少数の氷晶が多くの水滴の水を集めて落ちるほど大きく育つ．\n\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "氷晶の成長速度は水と氷の飽和水蒸気圧の差で決まり，大きさが時間に比例して増えると落下速度も比例して増えるので，落下距離は kL²/(2G) となって速く成長するほど短い距離で大きくなれる．氷晶1個は多数の水滴の水を集めて育ち，氷晶核が多すぎると水を分け合って小さいままになり降水が起こりにくい．"
+ },
+ "concepts": [
+  "adiabatic",
+  "humidity",
+  "atm-pressure"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "冷たい雨",
+  "氷晶",
+  "過冷却",
+  "飽和水蒸気圧",
+  "氷晶核",
+  "落下速度"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

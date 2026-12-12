@@ -1,0 +1,110 @@
+{
+ "id": "SOL-INT-060",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-02",
+ "topic": "化学組成表から火成岩の発熱量を求め，どの元素が熱を出すか比べる",
+ "course": "地学",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "calc",
+  "written"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "表は，3種類の火成岩 X，Y，Z の SiO$_2$ の含有量，放射性同位体をふくむ元素（ウラン U，トリウム Th，カリウム K）の含有量，および岩石の密度を示したものである（ppm は質量で 100 万分の 1）。各元素の天然の同位体組成での，元素 $1\\,\\mathrm{kg}$ あたりの発熱量は U が $9.8\\times10^{-5}\\,\\mathrm{W}$，Th が $2.6\\times10^{-5}\\,\\mathrm{W}$，K が $3.5\\times10^{-9}\\,\\mathrm{W}$ とする。\n\\[ \\begin{array}{c|c|c|c|c|c} \\text{岩石} & \\ce{SiO2}\\,(\\%) & \\mathrm{U}\\,(\\mathrm{ppm}) & \\mathrm{Th}\\,(\\mathrm{ppm}) & \\mathrm{K}\\,(\\%) & \\text{密度}\\,(\\mathrm{g/cm^3}) \\\\ \\hline \\mathrm{X} & 49 & 0.50 & 2.0 & 0.80 & 2.9 \\\\ \\mathrm{Y} & 43 & 0.010 & 0.040 & 0.010 & 3.3 \\\\ \\mathrm{Z} & 72 & 4.0 & 16 & 3.5 & 2.7 \\\\ \\end{array} \\]"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "X，Y，Z に最も適する岩石名を，次から選べ。〔花こう岩，玄武岩，かんらん岩〕"
+     },
+     {
+      "id": "2",
+      "tex": "Z と X について，岩石 $1\\,\\mathrm{m^3}$ あたりの発熱量 $(\\mathrm{W/m^3})$ をそれぞれ有効数字2桁で求めよ。"
+     },
+     {
+      "id": "3",
+      "tex": "Z の発熱に最も大きく寄与している元素はどれか。U の $1\\,\\mathrm{kg}$ あたりの発熱量が最も大きいにもかかわらず，その元素の寄与が最大になる理由も述べよ。"
+     },
+     {
+      "id": "4",
+      "tex": "表のように，SiO$_2$ に富む岩石ほど U・Th・K を多くふくむ。その理由を，マントルの部分溶融と関連づけて簡潔に述べよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "X 玄武岩，Y かんらん岩，Z 花こう岩"
+   },
+   {
+    "id": "2",
+    "tex": "Z：$\\boldsymbol{2.5\\times10^{-6}\\,\\mathrm{W/m^3}}$，X：$\\boldsymbol{3.7\\times10^{-7}\\,\\mathrm{W/m^3}}$"
+   },
+   {
+    "id": "3",
+    "tex": "\\textbf{Th}．$1\\,\\mathrm{kg}$ あたりの発熱量は U の約 $1/4$ だが，含有量が U の 4 倍あるので寄与が U をわずかに上回るから"
+   },
+   {
+    "id": "4",
+    "tex": "U・Th・K はイオンが大きいなどの理由でマントルの鉱物（かんらん石・輝石）の結晶に入りにくく，部分溶融のときマグマ側に集まる．マグマの分化が進んだ SiO$_2$ に富むマグマほど濃集するから"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} SiO$_2$ の量で分ける。$43\\%$ の Y は超苦鉄質の\\textbf{かんらん岩}，$49\\%$ の X は苦鉄質の\\textbf{玄武岩}，$72\\%$ の Z はケイ長質の\\textbf{花こう岩}。\n\n\\textbf{(2)} 岩石 $1\\,\\mathrm{kg}$ あたりの発熱量は（含有率）×（元素 $1\\,\\mathrm{kg}$ あたりの発熱量）の和で，それに密度（$\\mathrm{kg/m^3}$）をかける。\nZ：\n\\[ \\begin{array}{l} \\mathrm{U}:\\ 4.0\\times10^{-6}\\times9.8\\times10^{-5}=3.92\\times10^{-10}\\\\ \\mathrm{Th}:\\ 16\\times10^{-6}\\times2.6\\times10^{-5}=4.16\\times10^{-10}\\\\ \\mathrm{K}:\\ 0.035\\times3.5\\times10^{-9}=1.23\\times10^{-10} \\\\ \\end{array} \\]\n合計 $9.31\\times10^{-10}\\,\\mathrm{W/kg}$，$\\times2700\\,\\mathrm{kg/m^3}$ で $\\boldsymbol{2.5\\times10^{-6}\\,\\mathrm{W/m^3}}$。\nX：$0.49\\times10^{-10}+0.52\\times10^{-10}+0.28\\times10^{-10}=1.29\\times10^{-10}\\,\\mathrm{W/kg}$，$\\times2900$ で $\\boldsymbol{3.7\\times10^{-7}\\,\\mathrm{W/m^3}}$。\n（Y は $7.8\\times10^{-9}\\,\\mathrm{W/m^3}$ で，花こう岩の約 300 分の 1。）\n\n\\textbf{(3)} Z では Th の寄与 $4.16\\times10^{-10}$ が U の $3.92\\times10^{-10}$ を上回り，\\textbf{Th} が最大。Th の $1\\,\\mathrm{kg}$ あたりの発熱量は U の約 $0.27$ 倍だが，含有量が U の 4 倍あるので，積は U より大きくなる。発熱への寄与は「元素ごとの発熱の強さ」と「含有量」の積で決まる。\n\n\\textbf{(4)} U・Th・K はイオンが大きい（または電荷が大きい）ため，マントルをつくるかんらん石や輝石の結晶の中に入りにくい。マントルが部分溶融するとマグマ側に移り，さらに結晶分化が進んだ SiO$_2$ に富むマグマほど濃集する。そのため大陸地殻をつくる花こう岩は発熱量が大きく，大陸の地殻熱流量の大きな部分を地殻内の放射性同位体がまかなうことになる。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "岩石の発熱量は，元素ごとの単位質量あたりの発熱量と含有量の積の和で決まるので，単位質量あたりでは U が最大でも含有量の多い Th の寄与が上回ることがある。U・Th・K はマントルの鉱物に入りにくく部分溶融でマグマに集まるため，SiO2 に富む岩石ほど発熱量が大きい。"
+ },
+ "concepts": [
+  "earth-interior",
+  "magma-generation",
+  "igneous-rocks"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "放射性同位体",
+  "発熱量",
+  "花こう岩",
+  "化学組成",
+  "部分溶融",
+  "地殻熱流量"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

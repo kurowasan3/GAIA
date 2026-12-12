@@ -1,0 +1,99 @@
+{
+ "id": "SOL-SHP-033",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-01",
+ "topic": "鉛球の引力と小球の重さの比から地球の質量を量る（万有引力定数を使わない方法）",
+ "course": "地学",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc",
+  "written"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "地表の実験室で，質量 $150\\,\\mathrm{kg}$ の一様な鉛球の中心から $0.250\\,\\mathrm{m}$ の位置に小球を置き，鉛球が小球を引く力（水平方向）をねじればかりで測ったところ，その大きさは同じ小球の重さ（地球が小球を引く力）の $1.64\\times10^{-8}$ 倍であった．地球は半径 $6.37\\times10^{6}\\,\\mathrm{m}$ の球で，その引力は全質量が中心に集まったときと同じとみなし，自転の影響は考えない．万有引力定数の値は使わずに答えよ．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "地球の質量は何 $\\mathrm{kg}$ か．有効数字2桁で求めよ．"
+     },
+     {
+      "id": "2",
+      "tex": "地球の平均密度は何 $\\mathrm{kg/m^3}$ か．有効数字2桁で求めよ．また，地表に多い岩石の密度を $2.7\\times10^{3}\\,\\mathrm{kg/m^3}$ とするとき，平均密度はその約何倍か．この比較から地球の内部についていえることを簡潔に述べよ．"
+     },
+     {
+      "id": "3",
+      "tex": "同じ装置（同じ鉛球・同じ小球・同じ距離）で月面上で同じ測定をすると，「鉛球の引力÷小球の重さ」の値は地表での値の何倍になるか．有効数字2桁で答えよ．ただし，地表と月面の重力加速度をそれぞれ $9.80\\,\\mathrm{m/s^2}$，$1.62\\,\\mathrm{m/s^2}$ とする．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$5.9\\times10^{24}\\,\\mathrm{kg}$"
+   },
+   {
+    "id": "2",
+    "tex": "$5.5\\times10^{3}\\,\\mathrm{kg/m^3}$，約 $2.0$ 倍．地球の内部には地表の岩石より密度の大きい物質（深部ほど高密度の物質，鉄を主とする核など）がある"
+   },
+   {
+    "id": "3",
+    "tex": "$6.0$ 倍"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{考え方}　鉛球（質量 $M$，距離 $d$）と地球（質量 $M_\\mathrm{E}$，距離 $R$）が同じ小球（質量 $m$）を引く力は，どちらも万有引力の法則にしたがうので\n\\[ \\frac{F_{\\text{鉛}}}{F_{\\text{地}}}=\\frac{GMm/d^{2}}{GM_\\mathrm{E}m/R^{2}}=\\frac{M}{M_\\mathrm{E}}\\left(\\frac{R}{d}\\right)^{2} \\]\nとなり，万有引力定数 $G$ と小球の質量 $m$ は消える．つまり，引力の比を測ることは，鉛球をおもりにして地球の質量を「てんびんで量る」ことにあたる．\n\n\\textbf{(1)}\n\\[ M_\\mathrm{E}=\\frac{M}{F_{\\text{鉛}}/F_{\\text{地}}}\\left(\\frac{R}{d}\\right)^{2}=\\frac{150}{1.64\\times10^{-8}}\\times\\left(\\frac{6.37\\times10^{6}}{0.250}\\right)^{2}\\fallingdotseq 5.94\\times10^{24}\\,\\mathrm{kg} \\]\nよって $\\boldsymbol{5.9\\times10^{24}\\,\\mathrm{kg}}$．\n\n\\textbf{(2)} 体積は $V=\\dfrac{4}{3}\\pi R^{3}\\fallingdotseq1.08\\times10^{21}\\,\\mathrm{m^3}$ なので\n\\[ \\bar\\rho=\\frac{M_\\mathrm{E}}{V}\\fallingdotseq5.48\\times10^{3}\\,\\mathrm{kg/m^3} \\]\nすなわち $\\boldsymbol{5.5\\times10^{3}\\,\\mathrm{kg/m^3}}$ で，地表の岩石の $5.48/2.7\\fallingdotseq\\boldsymbol{2.0}$ 倍である．表面の岩石が平均より軽いのだから，内部には地表の岩石よりずっと密度の大きい物質がなければならない（実際，マントルは深いほど密度が大きく，中心部には鉄を主成分とする核がある）．\n\n\\textbf{(3)} 鉛球の引力 $GMm/d^{2}$ は場所によらず同じで，小球の重さ $mg$ だけが変わる．比は $g$ に反比例するので\n\\[ \\frac{9.80}{1.62}\\fallingdotseq6.05 \\]\nより $\\boldsymbol{6.0}$ 倍．月面のほうが重さが小さいぶん，鉛球の引力が相対的に目立つ．\n\n\\textbf{補足}　$g=GM_\\mathrm{E}/R^{2}$ を使うと，この比の測定は $G$ の測定と同じことになる．$G$ がわかれば $M_\\mathrm{E}=gR^{2}/G$ で地球の質量が出るので，$G$ を測ることは「地球の重さを量る」ことだといわれる．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "鉛球と地球が同じ小球を引く力の比は（質量比）×（距離の逆数の比の2乗）なので，万有引力定数を知らなくても引力の比の測定から地球の質量と平均密度が求まる．平均密度が地表の岩石の約2倍であることは，内部に高密度の物質があることを示す．"
+ },
+ "concepts": [
+  "earth-shape"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "万有引力",
+  "地球の質量",
+  "平均密度",
+  "ねじればかり",
+  "キャベンディッシュの実験"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

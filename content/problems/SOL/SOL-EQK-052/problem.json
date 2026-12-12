@@ -1,0 +1,108 @@
+{
+ "id": "SOL-EQK-052",
+ "schema": "gaia.problem/1",
+ "field": "SOL",
+ "unit": "SOL-04",
+ "topic": "初期微動継続時間の増加から観測点の下の堆積層の厚さを推定する",
+ "course": "地学",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ある地震を，震源からの距離が等しい2つの観測点 A，B で観測した。A は硬い岩盤の上にあり，初期微動継続時間は $5.0$ 秒であった。B は堆積盆地の中にあり，初期微動継続時間は $5.7$ 秒であった。岩盤中の P 波の速さを $6.0\\,\\mathrm{km/s}$，S 波の速さを $3.0\\,\\mathrm{km/s}$ とする。"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "A の震源距離を求めよ。"
+     },
+     {
+      "id": "2",
+      "tex": "B でも岩盤中の速さが使えると誤って考えて震源距離を求めると，何 $\\mathrm{km}$ になるか。有効数字2桁で答えよ。"
+     },
+     {
+      "id": "3",
+      "tex": "B の初期微動継続時間が長いのは，B の真下に P 波の速さ $2.0\\,\\mathrm{km/s}$，S 波の速さ $0.80\\,\\mathrm{km/s}$ の堆積層があり，地震波がその層を鉛直に通りぬけてくる（その分だけ岩盤中の経路が短くなる）ためと考える。堆積層の厚さを有効数字2桁で求めよ。"
+     },
+     {
+      "id": "4",
+      "tex": "(3) のとき，B の P 波は，堆積層がない場合に比べて何秒遅れて届くか。有効数字2桁で答えよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$\\boldsymbol{30\\,\\mathrm{km}}$"
+   },
+   {
+    "id": "2",
+    "tex": "$\\boldsymbol{34\\,\\mathrm{km}}$"
+   },
+   {
+    "id": "3",
+    "tex": "$\\boldsymbol{1.2\\,\\mathrm{km}}$"
+   },
+   {
+    "id": "4",
+    "tex": "$\\boldsymbol{0.40}$ 秒"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 震源距離 $D$ の初期微動継続時間は $T=D\\left(\\dfrac{1}{V_\\mathrm{S}}-\\dfrac{1}{V_\\mathrm{P}}\\right)$。\n\\[ D=\\frac{T}{\\frac{1}{3.0}-\\frac{1}{6.0}}=\\frac{5.0}{1/6.0}=\\boldsymbol{30\\,\\mathrm{km}} \\]\n\n\\textbf{(2)} $D'=5.7\\times6.0=34.2\\,\\mathrm{km}\\approx\\boldsymbol{34\\,\\mathrm{km}}$。実際は A と同じ $30\\,\\mathrm{km}$ なので，遅い堆積層の影響を無視すると震源距離を\\textbf{過大に}見積もる。\n\n\\textbf{(3)} 厚さ $d$ の区間を岩盤の代わりに堆積層が占めると，その区間での初期微動継続時間の増加は\n\\[ d\\left[\\left(\\frac{1}{0.80}-\\frac{1}{2.0}\\right)-\\left(\\frac{1}{3.0}-\\frac{1}{6.0}\\right)\\right]=d\\,(0.750-0.167)=0.583\\,d \\]\nこれが $5.7-5.0=0.70$ 秒に等しいので，$d=\\dfrac{0.70}{0.583}=\\boldsymbol{1.2\\,\\mathrm{km}}$。\n\n\\textbf{(4)} P 波の遅れは\n\\[ d\\left(\\frac{1}{2.0}-\\frac{1}{6.0}\\right)=1.2\\times0.333=\\boldsymbol{0.40}\\ \\text{秒} \\]\nS 波は $1.2\\times\\left(\\dfrac{1}{0.80}-\\dfrac{1}{3.0}\\right)=1.1$ 秒遅れるので，その差 $0.70$ 秒が初期微動継続時間の増加になっている。S 波のほうが堆積層で大きく遅くなることが，盆地で初期微動継続時間が長くなる原因である。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "震源距離が同じでも，観測点の下に遅い堆積層があると P 波・S 波の遅れの差だけ初期微動継続時間が長くなり，岩盤の速さで大森公式を使うと震源距離を過大に見積もる。逆に，継続時間の増加を層の中と岩盤中の (1/VS−1/VP) の差で割ると堆積層の厚さが推定できる。"
+ },
+ "concepts": [
+  "seismic-waves",
+  "hypocenter-location",
+  "earthquake-types"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "初期微動継続時間",
+  "大森公式",
+  "堆積盆地",
+  "地震波速度",
+  "堆積層"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

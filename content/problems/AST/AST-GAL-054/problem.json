@@ -1,0 +1,109 @@
+{
+ "id": "AST-GAL-054",
+ "schema": "gaia.problem/1",
+ "field": "AST",
+ "unit": "AST-06",
+ "topic": "回転の速さの変化率から中心の質量を見積もる",
+ "course": "地学",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc",
+  "choice"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "銀河の円盤の星が，中心にある質量 $M$ の天体（質点とみなす）の万有引力だけを受けて，半径 $R$ の円軌道を速さ $V$ で回っている（ケプラー回転）と仮定する．万有引力定数を $G$ とする．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "$V$ を $G$，$M$，$R$ で表せ．"
+     },
+     {
+      "id": "2",
+      "tex": "半径が $R$ から $R+\\Delta R$（$\\Delta R$ は $R$ に比べて十分小さい）に変わると速さは $V+\\Delta V$ になる．ケプラー回転では $\\dfrac{\\Delta V}{\\Delta R} = -\\dfrac{V}{2R}$ となることを示せ．必要なら，$|\\varepsilon|$ が $1$ より十分小さいとき $(1+\\varepsilon)^{n} \\fallingdotseq 1+n\\varepsilon$ を用いよ．"
+     },
+     {
+      "id": "3",
+      "tex": "ある銀河の円盤で，中心から $R = 8.0\\,\\mathrm{kpc}$ の場所の近くの星を調べると，外側へ $1\\,\\mathrm{kpc}$ 進むごとに回転の速さが $14\\,\\mathrm{km/s}$ ずつ小さくなっていた．ケプラー回転を仮定すると，この場所の回転の速さ $V$ は何 $\\mathrm{km/s}$ か．また，中心の質量は太陽の質量の何倍か，有効数字1桁で求めよ．$G = 6.7\\times10^{-11}\\,\\mathrm{N\\,m^2/kg^2}$，$1\\,\\mathrm{kpc} = 3.1\\times10^{19}\\,\\mathrm{m}$，太陽の質量を $2.0\\times10^{30}\\,\\mathrm{kg}$ とする．"
+     },
+     {
+      "id": "4",
+      "tex": "別の銀河では，$R = 8.0\\,\\mathrm{kpc}$ での回転の速さは (3) で求めた値と同じだったが，その付近で半径が変わっても速さはほとんど変わらなかった．この観測についての説明として最も適当なものを次から1つ選べ．\nア　中心の質量は (3) と同じで，ケプラー回転が成り立っている，\nイ　質量は中心に集中しておらず，$R$ より外側にも質量が広がっているので，ケプラー回転は成り立っていない，\nウ　中心の質量が (3) の場合よりずっと大きいので，速さが半径によらなくなった，\nエ　この付近の星は万有引力を受けていない．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$V = \\sqrt{\\dfrac{GM}{R}}$"
+   },
+   {
+    "id": "2",
+    "tex": "解説のとおり（$V\\propto R^{-1/2}$ より $\\Delta V/V = -\\Delta R/(2R)$）"
+   },
+   {
+    "id": "3",
+    "tex": "$V = 2.2\\times10^{2}\\,\\mathrm{km/s}$（$224\\,\\mathrm{km/s}$），質量は太陽の約 $9\\times10^{10}$ 倍"
+   },
+   {
+    "id": "4",
+    "tex": "イ"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)}　万有引力が円運動の向心力になるので $\\dfrac{GMm}{R^2} = \\dfrac{mV^2}{R}$．よって $V = \\sqrt{GM/R}$．\n\n\\textbf{(2)}　$V \\propto R^{-1/2}$ なので\n\\[ \\frac{V+\\Delta V}{V} = \\left(1+\\frac{\\Delta R}{R}\\right)^{-1/2} \\fallingdotseq 1-\\frac{1}{2}\\frac{\\Delta R}{R} \\]\nしたがって $\\Delta V = -\\dfrac{V}{2R}\\Delta R$，すなわち $\\dfrac{\\Delta V}{\\Delta R} = -\\dfrac{V}{2R}$．\n\n\\textbf{(3)}　$\\dfrac{\\Delta V}{\\Delta R} = -14\\,\\mathrm{km/s/kpc}$ を (2) に入れると\n\\[ V = 2R\\times 14 = 2\\times 8.0\\times 14 = 224\\,\\mathrm{km/s} \\]\n(1) より $M = \\dfrac{V^2R}{G}$．$V = 2.24\\times10^{5}\\,\\mathrm{m/s}$，$R = 8.0\\times3.1\\times10^{19} = 2.48\\times10^{20}\\,\\mathrm{m}$ なので\n\\[ M = \\frac{(2.24\\times10^{5})^2\\times 2.48\\times10^{20}}{6.7\\times10^{-11}} \\fallingdotseq 1.9\\times10^{41}\\,\\mathrm{kg} \\]\n太陽の質量で割って \\textbf{約} $\\boldsymbol{9\\times10^{10}}$ \\textbf{倍}．速さそのものを測らなくても，速さの「変わり方」から中心の質量が見積もれるのがこの方法の要点である．\n\n\\textbf{(4)}　ケプラー回転なら速さは外側ほど $R^{-1/2}$ で必ず遅くなり，この場所では $1\\,\\mathrm{kpc}$ あたり $14\\,\\mathrm{km/s}$ 減るはずである．速さが変わらないことは，ケプラー回転の仮定が成り立っていないことを示す．速さ一定なら内側の質量 $V^2R/G$ は $R$ に比例して増えるので，質量は中心に集中せず外側まで広がっている．ウのように中心の質量を変えても $V\\propto R^{-1/2}$ の形は変わらない．よって\\textbf{イ}．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "中心に質量が集中したケプラー回転では回転の速さが半径の −1/2 乗に比例するので，速さの半径に対する変化率は −V/(2R) となる．この関係を使うと，速さの変化率と距離だけから回転の速さと中心の質量が求まり，変化率が予想と合わなければケプラー回転の仮定そのものが否定される．"
+ },
+ "concepts": [
+  "cosmology",
+  "kepler",
+  "galaxy"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "ケプラー回転",
+  "銀河回転",
+  "中心の質量",
+  "回転曲線",
+  "近似式"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "id": "ATM-RAD-037",
+ "schema": "gaia.problem/1",
+ "field": "ATM",
+ "unit": "ATM-03",
+ "topic": "日射の変化に対する地表温度の応答（乾いた地表と湿った地表）",
+ "course": "地学",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc",
+  "written"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "地表 $1\\,\\mathrm{m^2}$ が単位時間に受け取るエネルギーは，吸収した日射 $S$ と大気からの赤外放射 $F_a$ であり，失うエネルギーは地表からの赤外放射 $\\sigma T_s^4$（$T_s$ は地表温度，$\\sigma=5.67\\times10^{-8}\\,\\mathrm{W/(m^2\\cdot K^4)}$），顕熱 $H=C_H(T_s-T_a)$，潜熱 $E=C_E(T_s-T_a)$ である（$T_a$ は気温，$C_H,\\ C_E$ は定数）．地表から深さ $1\\,\\mathrm{m}$ までの土壌 $1\\,\\mathrm{m^2}$ の熱容量を $C_g$ とし，それより深い地中との熱のやりとりは無視する．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "ある時刻に，受け取るエネルギーが失うエネルギーを $60\\,\\mathrm{W/m^2}$ 上回っていた．$C_g=2.4\\times10^{6}\\,\\mathrm{J/K}$ のとき，土壌の温度は1時間あたり何 $\\mathrm{K}$ 上がるか．有効数字2桁で答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "地表温度 $T_s$ でつり合っていた状態から，日射が $\\Delta S$ だけ増えて，地表温度 $T_s+\\Delta T_s$ で再びつり合った．$T_a$ と $F_a$ は変わらず，$|\\Delta T_s|\\ll T_s$ で $(1+x)^4\\fallingdotseq1+4x$ と近似できるとして，$\\Delta T_s$ を $\\Delta S,\\ \\sigma,\\ T_s,\\ C_H,\\ C_E$ で表せ．"
+     },
+     {
+      "id": "3",
+      "tex": "$T_s=290\\,\\mathrm{K}$，$\\Delta S=15\\,\\mathrm{W/m^2}$ とする．乾いた裸地（$C_H=12$，$C_E=1\\ \\mathrm{W/(m^2\\cdot K)}$）と，よく湿った草地（$C_H=12$，$C_E=24\\ \\mathrm{W/(m^2\\cdot K)}$）のそれぞれについて，$\\Delta T_s$ を有効数字2桁で求めよ．"
+     },
+     {
+      "id": "4",
+      "tex": "(3) の結果の違いが生じる理由を，地表が熱を失うしくみに注目して2行程度で説明せよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$9.0\\times10^{-2}\\,\\mathrm{K}$"
+   },
+   {
+    "id": "2",
+    "tex": "$\\Delta T_s=\\dfrac{\\Delta S}{4\\sigma T_s^3+C_H+C_E}$"
+   },
+   {
+    "id": "3",
+    "tex": "乾いた裸地 $0.81\\,\\mathrm{K}$，湿った草地 $0.36\\,\\mathrm{K}$"
+   },
+   {
+    "id": "4",
+    "tex": "湿った地表では，温度が少し上がるだけで蒸発がさかんになり，増えた日射の多くが潜熱として大気へ運び去られるので，温度上昇が小さい（乾いた地表では赤外放射と顕熱しか逃げ道がない）．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} $C_g\\dfrac{\\Delta T}{\\Delta t}=(S+F_a)-(\\sigma T_s^4+H+E)$ より，$\\dfrac{\\Delta T}{\\Delta t}=\\dfrac{60}{2.4\\times10^{6}}=2.5\\times10^{-5}\\,\\mathrm{K/s}$．1時間（$3600\\,\\mathrm{s}$）では $\\boldsymbol{9.0\\times10^{-2}\\,\\mathrm{K}}$．\n\n\\textbf{(2)} はじめのつり合い：$S+F_a=\\sigma T_s^4+(C_H+C_E)(T_s-T_a)$．あとのつり合いでは\n\\[ \\sigma(T_s+\\Delta T_s)^4=\\sigma T_s^4\\left(1+\\dfrac{\\Delta T_s}{T_s}\\right)^4\\fallingdotseq\\sigma T_s^4+4\\sigma T_s^3\\Delta T_s \\]\nなので，2式の差をとると $\\Delta S=(4\\sigma T_s^3+C_H+C_E)\\Delta T_s$，\n\\[ \\boldsymbol{\\Delta T_s=\\dfrac{\\Delta S}{4\\sigma T_s^3+C_H+C_E}} \\]\n分母は「地表温度が $1\\,\\mathrm{K}$ 上がったときに余分に失う熱」で，放射・顕熱・潜熱の3つの逃げ道の和である．\n\n\\textbf{(3)} $4\\sigma T_s^3=4\\times5.67\\times10^{-8}\\times290^3\\fallingdotseq5.5\\,\\mathrm{W/(m^2\\cdot K)}$．\n乾いた裸地：$\\Delta T_s=\\dfrac{15}{5.5+12+1}\\fallingdotseq\\boldsymbol{0.81\\,\\mathrm{K}}$．\n湿った草地：$\\Delta T_s=\\dfrac{15}{5.5+12+24}\\fallingdotseq\\boldsymbol{0.36\\,\\mathrm{K}}$．\n\n\\textbf{(4)} 湿った地表では $C_E$ が大きく，地表がわずかに暖まるだけで蒸発が大きく増える．増えた日射のうち約 $8.7\\,\\mathrm{W/m^2}$（$24\\times0.36$）が潜熱で運ばれ，温度上昇は乾いた地表の半分以下にとどまる．砂漠の地表が昼に非常に高温になり，水田や森林の地表がそれほど暑くならないのはこのためである．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "地表の熱収支のつり合いを線形化すると，日射の変化に対する地表温度の変化は「温度1 Kあたりに余分に失う熱（放射・顕熱・潜熱の和）」に反比例する。蒸発のさかんな湿った地表は潜熱の逃げ道が大きいので，同じ日射の変化でも温度変化が小さい。"
+ },
+ "concepts": [
+  "radiation-balance"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "熱収支",
+  "顕熱",
+  "潜熱",
+  "シュテファン・ボルツマンの法則",
+  "線形近似"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

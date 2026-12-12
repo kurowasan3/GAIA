@@ -1,0 +1,116 @@
+{
+ "id": "GEO-HIS-038",
+ "schema": "gaia.problem/1",
+ "field": "GEO",
+ "unit": "GEO-05",
+ "topic": "微惑星の落下エネルギーで原始地球の放射をまかなうときの成長の時間",
+ "course": "地学",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "次の値を用いて，以下の問いに有効数字2桁で答えよ。太陽定数 $1.37\\times10^{3}\\,\\mathrm{W/m^2}$，1天文単位 $1.50\\times10^{11}\\,\\mathrm{m}$，シュテファン・ボルツマン定数 $\\sigma=5.67\\times10^{-8}\\,\\mathrm{W/(m^2\\cdot K^4)}$，万有引力定数 $G=6.67\\times10^{-11}\\,\\mathrm{N\\cdot m^2/kg^2}$，地球の質量 $M=6.0\\times10^{24}\\,\\mathrm{kg}$，地球の半径 $R=6.4\\times10^{6}\\,\\mathrm{m}$，1年 $=3.2\\times10^{7}\\,\\mathrm{s}$。"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "太陽の光度（1秒間に放出する全エネルギー）を求めよ。"
+     },
+     {
+      "id": "2",
+      "tex": "誕生まもない地球は，微惑星の衝突によって表面がとけ，表面温度が約 $1500\\,\\mathrm{K}$ であったとする。半径を現在と同じとして，この原始地球が黒体として宇宙空間に放射する全エネルギー（光度）を求めよ。また，それは現在の太陽の光度の何倍か。"
+     },
+     {
+      "id": "3",
+      "tex": "微惑星は地球の脱出速度 $v=\\sqrt{2GM/R}$ 程度の速さで地表に衝突し，その運動エネルギーがすべて熱になって (2) の放射をまかなっていたとする。衝突する微惑星の質量 $1\\,\\mathrm{kg}$ あたりの運動エネルギーを求め，1秒あたりに降り積もる微惑星の質量を求めよ。"
+     },
+     {
+      "id": "4",
+      "tex": "(3) の割合で微惑星が降り続けるとすると，地球の質量に等しい量が降り積もるのに何秒かかるか。また，それは約何万年か。有効数字1桁で答えよ。"
+     },
+     {
+      "id": "5",
+      "tex": "表面温度が $1000\\,\\mathrm{K}$ であったとすると，(4) の時間は何倍になるか。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$3.9\\times10^{26}\\,\\mathrm{W}$"
+   },
+   {
+    "id": "2",
+    "tex": "$1.5\\times10^{20}\\,\\mathrm{W}$，太陽の約 $3.8\\times10^{-7}$ 倍"
+   },
+   {
+    "id": "3",
+    "tex": "$6.3\\times10^{7}\\,\\mathrm{J/kg}$，$2.4\\times10^{12}\\,\\mathrm{kg/s}$"
+   },
+   {
+    "id": "4",
+    "tex": "$2.5\\times10^{12}\\,\\mathrm{s}$，約 $8$ 万年"
+   },
+   {
+    "id": "5",
+    "tex": "$5.1$ 倍"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 太陽を中心とする半径1天文単位の球面全体を太陽定数の放射が通るので\n\\[ L_\\odot=4\\pi d^2\\times1.37\\times10^{3}=4\\pi(1.50\\times10^{11})^2\\times1.37\\times10^{3}\\fallingdotseq\\boldsymbol{3.9\\times10^{26}\\,\\mathrm{W}} \\]\n\n\\textbf{(2)} $L=4\\pi R^2\\sigma T^4=4\\pi(6.4\\times10^{6})^2\\times5.67\\times10^{-8}\\times1500^4\\fallingdotseq\\boldsymbol{1.5\\times10^{20}\\,\\mathrm{W}}$。太陽の $1.48\\times10^{20}/3.87\\times10^{26}\\fallingdotseq\\boldsymbol{3.8\\times10^{-7}}$ 倍。\n\n\\textbf{(3)} $1\\,\\mathrm{kg}$ あたりの運動エネルギーは $\\dfrac12v^2=\\dfrac{GM}{R}=\\dfrac{6.67\\times10^{-11}\\times6.0\\times10^{24}}{6.4\\times10^{6}}\\fallingdotseq\\boldsymbol{6.3\\times10^{7}\\,\\mathrm{J/kg}}$。（$v\\fallingdotseq1.1\\times10^{4}\\,\\mathrm{m/s}$）\n放射と落下のエネルギーがつり合うので，1秒あたりの落下量は\n\\[ \\frac{L}{GM/R}=\\frac{1.48\\times10^{20}}{6.25\\times10^{7}}\\fallingdotseq\\boldsymbol{2.4\\times10^{12}\\,\\mathrm{kg/s}} \\]\n\n\\textbf{(4)} $\\dfrac{6.0\\times10^{24}}{2.36\\times10^{12}}\\fallingdotseq\\boldsymbol{2.5\\times10^{12}\\,\\mathrm{s}}$。$2.5\\times10^{12}/3.2\\times10^{7}\\fallingdotseq7.9\\times10^{4}$ 年なので，約 $\\boldsymbol{8}$ 万年。地球の大きさの天体が，地質時代にくらべてごく短い時間で集まりうることになる。\n\n\\textbf{(5)} 光度は $T^4$ に比例し，落下量は光度に比例するので，必要な時間は $T^4$ に反比例する。$(1500/1000)^4=\\boldsymbol{5.1}$ 倍（約 $41$ 万年）。表面温度の見積もりの少しのちがいが，時間の見積もりを大きく変える。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "原始地球の放射（4πR²σT⁴）を，脱出速度程度で衝突する微惑星の運動エネルギー（1 kg あたり GM/R）でまかなうと考えると，エネルギーのつり合いから微惑星の落下率が決まり，地球の質量をそれで割れば成長にかかる時間が見積もれる。時間は表面温度の4乗に反比例する。"
+ },
+ "concepts": [
+  "life-history",
+  "planet-motion",
+  "solar-system"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "原始地球",
+  "微惑星",
+  "脱出速度",
+  "シュテファン・ボルツマンの法則",
+  "太陽の光度"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

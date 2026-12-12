@@ -1,0 +1,108 @@
+{
+ "id": "AST-STR-093",
+ "schema": "gaia.problem/1",
+ "field": "AST",
+ "unit": "AST-05",
+ "topic": "白色矮星と中性子星の密度",
+ "course": "地学",
+ "level": 1,
+ "minutes": 8,
+ "format": [
+  "calc",
+  "choice"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "質量が太陽と同じ $2.0\\times10^{30}\\,\\mathrm{kg}$ の天体が，次の3通りの大きさをとる場合を考える．どれも一様な球とし，球の体積は $\\dfrac{4}{3}\\pi R^{3}$，円周率 $\\pi$ は $3$ とする．\n・太陽（主系列星）：半径 $7.0\\times10^{8}\\,\\mathrm{m}$\n・白色矮星：半径 $6.0\\times10^{6}\\,\\mathrm{m}$（地球程度）\n・中性子星：半径 $1.5\\times10^{4}\\,\\mathrm{m}$"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "白色矮星の平均密度は何 $\\mathrm{kg/m^3}$ か．有効数字2桁で答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "質量が同じなので，密度の比は半径だけで決まる．中性子星の平均密度は白色矮星の何倍か．有効数字2桁で答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "地球（質量 $6.0\\times10^{24}\\,\\mathrm{kg}$）を中性子星と同じ平均密度になるまで押し縮めたとすると，半径は何 $\\mathrm{m}$ になるか．有効数字2桁で答えよ．"
+     },
+     {
+      "id": "4",
+      "tex": "主系列の段階での質量が，太陽の　ア　$0.8$ 倍，イ　$1$ 倍，ウ　$4$ 倍，エ　$20$ 倍　の4つの恒星のうち，一生の最後に超新星爆発を起こして中性子星（またはブラックホール）を残すと考えられるものをすべて選べ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$2.3\\times10^{9}\\,\\mathrm{kg/m^3}$"
+   },
+   {
+    "id": "2",
+    "tex": "$6.4\\times10^{7}$ 倍"
+   },
+   {
+    "id": "3",
+    "tex": "$2.2\\times10^{2}\\,\\mathrm{m}$"
+   },
+   {
+    "id": "4",
+    "tex": "エ"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} $\\rho=\\dfrac{M}{\\frac{4}{3}\\pi R^{3}}=\\dfrac{M}{4R^{3}}$（$\\pi=3$）より\n\\[ \\rho_{\\mathrm{WD}}=\\frac{2.0\\times10^{30}}{4\\times(6.0\\times10^{6})^{3}}=\\frac{2.0\\times10^{30}}{8.64\\times10^{20}}\\fallingdotseq 2.3\\times10^{9}\\,\\mathrm{kg/m^3} \\]\nこれは水の約 $10^{6}$ 倍，太陽の平均密度（約 $1.5\\times10^{3}\\,\\mathrm{kg/m^3}$）の約 $10^{6}$ 倍である．\n\\textbf{(2)} 質量が等しいので $\\rho\\propto R^{-3}$．\n\\[ \\frac{\\rho_{\\mathrm{NS}}}{\\rho_{\\mathrm{WD}}}=\\left(\\frac{6.0\\times10^{6}}{1.5\\times10^{4}}\\right)^{3}=400^{3}=\\boldsymbol{6.4\\times10^{7}}\\ \\text{倍} \\]\n（中性子星の密度は約 $1.5\\times10^{17}\\,\\mathrm{kg/m^3}$ で，原子核と同程度である．）\n\\textbf{(3)} 密度が同じなら $M\\propto R^{3}$，すなわち $R\\propto M^{1/3}$ なので\n\\[ R=1.5\\times10^{4}\\times\\left(\\frac{6.0\\times10^{24}}{2.0\\times10^{30}}\\right)^{1/3}=1.5\\times10^{4}\\times(3.0\\times10^{-6})^{1/3}\\fallingdotseq \\boldsymbol{2.2\\times10^{2}\\,\\mathrm{m}} \\]\n地球全体が半径 $200\\,\\mathrm{m}$ ほどの球に収まってしまうほどの密度である．\n\\textbf{(4)} 太陽の約8倍以上の質量をもつ恒星は，中心部で鉄まで核融合が進んだのち重力崩壊して超新星爆発を起こし，中性子星やブラックホールを残す．それより軽い星は赤色巨星から外層を放出して（惑星状星雲），白色矮星を残す．よって \\textbf{エ} のみ．ウ（4倍）は太陽より重いが8倍に届かないので白色矮星になる．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "同じ質量なら平均密度は半径の3乗に反比例するので，白色矮星（地球程度の大きさ）と中性子星（10 km 程度）では密度がけた違いに異なる．密度を固定すると半径は質量の1/3乗に比例し，どの最期をたどるかは主系列での質量（約8倍が境）で決まる．"
+ },
+ "concepts": [
+  "stellar-properties",
+  "stellar-evolution"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "白色矮星",
+  "中性子星",
+  "密度",
+  "恒星の最期",
+  "超新星爆発"
+ ],
+ "provenance": {
+  "created": "2026-12-12",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "facts": true,
+   "human": false
+  },
+  "verified": false
+ }
+}
