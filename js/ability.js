@@ -3,7 +3,7 @@
 //   能力ごとに「解いた問題の数」と「最近の結果の平均」を出す。
 //   少ない問題の正答率を確定的な評価として扱わないよう、問題が MIN_PROBLEMS 未満なら「評価データ不足」にする。
 //   能力の対応はほとんどが自動推定なので、その割合も返す（画面で明示する）。
-export const FILE_VERSION = '0.4.0';
+export const FILE_VERSION = '0.4.1';
 
 export const MIN_PROBLEMS = 5;      // これより少ない問題では評価しない
 export const SOLID_PROBLEMS = 15;   // これ以上で「目安」の幅を狭いとみなす

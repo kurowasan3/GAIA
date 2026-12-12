@@ -507,6 +507,11 @@ try {
     const [dl] = await Promise.all([page.waitForEvent('download'), page.click('#rvexp')]);
     const body = JSON.parse(fs.readFileSync(await dl.path(), 'utf8'));
     ok(body.schema === 'gaia.link-review/1' && Object.keys(body.edits).length === 1, '確認結果を書き出せる（tools/apply_review.py 用）');
+    // 品質監査の指摘：確認画面で絞り込める。指摘を見ても状態は変わらない
+    await page.goto(U + '#review=' + encodeURIComponent('s=audit&u=AST-06')); await page.waitForTimeout(2500);
+    ok(await page.locator('.rv-card').count() >= 1 && await page.locator('.rv-card .rv-audit .rv-au-check').count() >= 1, '「監査の指摘あり」で指摘のある問題だけが並び、指摘の中身が出る');
+    ok((await page.locator('.rv-card').first().innerText()).includes('機械的な点検'), '指摘は確認すべき候補であると表示する');
+    ok((await page.locator('#rvn').innerText()) === '1', '監査の指摘を見ても確認結果は増えない（状態を変えない）');
     // 有効数字の曖昧な入力
     await page.goto(U + '#calc=omori'); await page.waitForTimeout(1200);
     await page.fill('#ci-T', '20'); await page.waitForTimeout(400);
@@ -531,6 +536,14 @@ try {
     ok(/rgb\((1\d|2\d|3\d),/.test(bg), `ダークモードの背景（${bg}）`);
     const ink = await pc.evaluate(() => getComputedStyle(document.querySelector('h1')).color);
     ok(ink !== bg && /rgb\((2[0-5]\d|1[5-9]\d)/.test(ink), `ダークモードの文字は明るい（${ink}）`);
+    // ダークモードの図：ラベルの白い下地は背景色に、黒い文字は文字色になる（SOL-VOL-022 は白い下地、GEO-STR-070 は黒い文字の図）
+    await pc.goto(U + '#today'); await pc.waitForTimeout(1200);
+    await pc.evaluate("__gaia.open(['SOL-VOL-022'])"); await pc.waitForTimeout(1800);
+    const halo = await pc.evaluate(() => { const r = document.querySelector('.pfig .fig-body svg rect[fill="white"], .pfig .fig-body svg rect[fill="#ffffff"]'); return r ? getComputedStyle(r).fill : 'none'; });
+    ok(/rgb\((1\d|2\d|3\d),/.test(halo), `ダークモードでラベルの下地が暗くなる（${halo}）`);
+    await pc.evaluate("__gaia.open(['GEO-STR-070'])"); await pc.waitForTimeout(1800);
+    const blk = await pc.evaluate(() => { const t = document.querySelector('.pfig .fig-body svg text[fill="black"]'); return t ? getComputedStyle(t).fill : 'none'; });
+    ok(/rgb\((2[0-5]\d|1[5-9]\d)/.test(blk), `ダークモードで黒と指定した文字が明るくなる（${blk}）`);
     ok(errs.length === 0, `PC・ダークでエラーなし ${errs.slice(0, 2)}`);
     await ctx.close();
     void before;
@@ -546,7 +559,7 @@ try {
     await page.goto(U + '#lab=identify'); await page.waitForTimeout(1500);
     const v = JSON.parse(fs.readFileSync(path.join(root, 'data/index.json'), 'utf8')).dataVersion;
     const keys = await page.evaluate(async () => caches.keys());
-    ok(keys.includes('gaia-data-' + v) && keys.includes('gaia-v0.4.0'), `コード用とデータ用のキャッシュ ${keys}`);
+    ok(keys.includes('gaia-data-' + v) && keys.includes('gaia-v0.4.1'), `コード用とデータ用のキャッシュ ${keys}`);
     ok(keys.includes('lemma-v0.9.0') && keys.includes('celestia-v0.5.0'), '同じドメインの他のアプリのキャッシュを消さない');
     await page.context().setOffline(true);
     await page.goto(U + '#today'); await page.waitForTimeout(1200);

@@ -24,7 +24,7 @@ import * as M_ATLAS from './knowledge/atlas.js';
 import { buildGraph, searchAll } from './knowledge/graph.js';
 import { renderAtlas, linksHTML, miscHTML, searchHitsHTML } from './knowledge/atlas.js';
 
-const VERSION = '0.4.0';
+const VERSION = '0.4.1';
 const KEY = M_STORE.KEY;   // gaia.v1（同じドメインの Lemma（lemma.v2）・ぶつりば・CELESTIA と混ざらない名前）
 let sync = null, syncApplying = false, syncStatus = null;   // アカウントと同期（initSync で用意）
 const $ = (sel, el = document) => el.querySelector(sel);
@@ -374,7 +374,7 @@ async function renderReviewTab(arg) {
   let M;
   try { M = await import('./review/view.js'); } catch (e) { view.innerHTML = `<p class="muted">確認の画面を読み込めませんでした（${esc(e.message)}）。</p>`; return; }
   if (M.FILE_VERSION !== VERSION) showBanner(`<b>古いファイルが混ざっています（v${VERSION}）</b>js/review/view.js が更新されていません。`);
-  return withGraph((G) => M.renderReview(view, { esc, math, toast, download, entryById, ENTRIES, FIELDS, LEVELS, getBody, ensureBodies, G, abilities: knowledgeCache.abilities || [], linkStats: knowledgeCache.linkStats || {} }, arg));
+  return withGraph((G) => M.renderReview(view, { esc, math, toast, download, entryById, ENTRIES, FIELDS, LEVELS, getBody, ensureBodies, G, abilities: knowledgeCache.abilities || [], linkStats: knowledgeCache.linkStats || {}, auditChecks: knowledgeCache.auditChecks || {} }, arg));
 }
 // 探究ページに出す「このモデルについて」と、関係する概念・計算（labs.json）
 function labInfoHTML(id) {

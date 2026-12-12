@@ -1,5 +1,5 @@
 :root {
-  --gaia-version: '0.4.0';
+  --gaia-version: '0.4.1';
   --paper: #f6f4ee;
   --card: #ffffff;
   --ink: #1c1d21;
@@ -571,11 +571,17 @@ body.immersive #mascot:not(.talk) { opacity: 0; }
   --fig-vel: #2f5bd3;        /* 速度 */
   --fig-comp: #7a5bc7;       /* 成分 */
   --fig-cur: #b7791f;        /* 電流 */
+  --fig-halo: #fff;          /* 図の文字の下に敷く白（ダークモードでは背景色にする） */
 }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) { --fig-force: #f08572; --fig-vel: #8eaaf5; --fig-comp: #b9a3ef; --fig-cur: #e6b45c; }
+  :root:not([data-theme="light"]) { --fig-force: #f08572; --fig-vel: #8eaaf5; --fig-comp: #b9a3ef; --fig-cur: #e6b45c; --fig-halo: var(--paper); }
 }
-:root[data-theme="dark"] { --fig-force: #f08572; --fig-vel: #8eaaf5; --fig-comp: #b9a3ef; --fig-cur: #e6b45c; }
+:root[data-theme="dark"] { --fig-force: #f08572; --fig-vel: #8eaaf5; --fig-comp: #b9a3ef; --fig-cur: #e6b45c; --fig-halo: var(--paper); }
+/* 文字色が currentColor の図で、ラベルの下地として白で塗った図形は背景色に合わせる（ダークモードで白地に明るい文字になって読めなくなるのを防ぐ）。マスクの中は塗りの意味が違うので変えない */
+figure.pfig .fig-body:not(.paper) svg :is([fill="white"], [fill="#fff"], [fill="#ffffff"], [fill="#FFF"], [fill="#FFFFFF"]):not(mask *) { fill: var(--fig-halo); }
+/* 同じ図で黒を直接指定した文字・線は文字色に合わせる（ダークモードで暗い背景に黒になって見えなくなるのを防ぐ） */
+figure.pfig .fig-body:not(.paper) svg :is([fill="black"], [fill="#000"], [fill="#000000"]):not(mask *) { fill: currentColor; }
+figure.pfig .fig-body:not(.paper) svg :is([stroke="black"], [stroke="#000"], [stroke="#000000"]):not(mask *) { stroke: currentColor; }
 
 /* 図（本文中の枠に figures.js が中身を入れる） */
 figure.pfig { margin: 14px 0; text-align: center; color: var(--ink); }
@@ -1144,3 +1150,8 @@ a.btn.block { display: flex; }
 .calc-amb { border-left: 3px solid var(--accent); background: var(--accent-soft); border-radius: 8px; padding: 8px 10px; margin-bottom: 10px; font-size: 13px; line-height: 1.7; }
 .rv-row > div { min-width: 0; }
 .rv-add { width: 100%; }
+
+/* 確認画面：品質監査の指摘 */
+.rv-audit { margin: 0; padding-left: 1.1em; font-size: 13.5px; line-height: 1.6; }
+.rv-audit li { margin: 2px 0; overflow-wrap: anywhere; }
+.rv-audit .rv-au-check b { color: var(--bad); }

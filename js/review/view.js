@@ -2,7 +2,8 @@
 //   自動推定の対応（概念・誤概念・能力・選択肢の誤概念）を1問ずつ見て、「確認済み」「修正が必要」「関連性が低い」を付けたり、
 //   主概念を変えたり、足したりする。結果はこの端末の gaia.review.v1 にだけ保存し（学習記録とは別。同期しない）、
 //   「確認結果を書き出す」で JSON にして、python3 tools/apply_review.py <ファイル> で content/problem_links.json に反映する。
-export const FILE_VERSION = '0.4.0';
+//   品質監査（tools/audit_problems.py）の指摘も問題ごとに見せる。指摘は人が確かめるべき候補で、対応の状態はここでは変えない。
+export const FILE_VERSION = '0.4.1';
 
 const KEY = 'gaia.review.v1';
 export const ST_NAME = { unreviewed: '未確認', auto: '自動推定', human: '人間確認済み', 'needs-fix': '修正が必要', weak: '関連性が低い' };
@@ -32,9 +33,13 @@ export async function renderReview(view, ctx, arg) {
   const PER = 10;
   const stOf = (pid, list, key, base) => ((((R.edits[pid] || {})[list] || {})[key]) || {}).st || base;
   let ids = ctx.ENTRIES.filter(x => (!unit || x.f === unit) && (!idq || x.id.includes(idq))).map(x => x.id);
-  await ctx.ensureBodies(ids.slice(0, 400)).catch(() => {});
+  await ctx.ensureBodies(ids).catch(() => {});   // 絞り込みは本文（対応・監査の指摘）を見て行うので、対象の問題をすべて読む
+  const AC = ctx.auditChecks || {};
   const hasSt = (pid, st) => {
-    const lk = (ctx.getBody(pid) || {}).lk;
+    const b = ctx.getBody(pid) || {};
+    if (st === 'audit') return (b.au || []).some(([k]) => (AC[k] || {}).level === 'check');
+    if (st === 'audit-all') return !!(b.au || []).length;
+    const lk = b.lk;
     if (!lk) return st === 'auto';
     const all = [...lk.c.map(x => stOf(pid, 'concepts', x[0], x[2])), ...lk.m.map(x => stOf(pid, 'misconceptions', x[0], x[1])), ...lk.a.map(x => stOf(pid, 'abilities', x[0], x[1]))];
     return st === 'all' || all.includes(st);
@@ -55,7 +60,7 @@ export async function renderReview(view, ctx, arg) {
       <div class="btn-row"><button class="btn" id="rvexp" ${nEdits ? '' : 'disabled'}>確認結果を書き出す</button><button class="btn ghost" id="rvclr" ${nEdits ? '' : 'disabled'}>この端末の確認結果を消す</button></div></div>
     <div class="rv-filter">
       <select id="rvu" aria-label="単元"><option value="">すべての単元</option>${ctx.FIELDS.map(f => `<option value="${e(f.key)}" ${f.key === unit ? 'selected' : ''}>${e(f.name)}</option>`).join('')}</select>
-      <select id="rvs" aria-label="状態"><option value="all" ${stf === 'all' ? 'selected' : ''}>すべての状態</option>${Object.entries(ST_NAME).map(([k, v]) => `<option value="${k}" ${k === stf ? 'selected' : ''}>${v}を含む</option>`).join('')}</select>
+      <select id="rvs" aria-label="状態"><option value="all" ${stf === 'all' ? 'selected' : ''}>すべての状態</option>${Object.entries(ST_NAME).map(([k, v]) => `<option value="${k}" ${k === stf ? 'selected' : ''}>${v}を含む</option>`).join('')}<option value="audit" ${stf === 'audit' ? 'selected' : ''}>監査の指摘あり</option><option value="audit-all" ${stf === 'audit-all' ? 'selected' : ''}>監査の指摘あり（参考を含む）</option></select>
       <input id="rvid" placeholder="問題ID" value="${e(idq)}" aria-label="問題IDで探す">
     </div>
     <p class="muted small">${ids.length}問（${page * PER + 1}〜${Math.min(ids.length, page * PER + PER)}）</p>
@@ -85,6 +90,7 @@ export async function renderReview(view, ctx, arg) {
       ${row('誤概念', (mcRows || '<span class="muted small">なし</span>') + addSel('misconceptions', [...G.misconception.values()].map(m => [m.id, m.wrong])))}
       ${row('能力', abRows + addSel('abilities', ctx.abilities.map(a => [a.id, a.name])))}
       ${dmRows ? row('選択肢', dmRows) : ''}
+      ${(b.au || []).length ? row('監査', `<ul class="rv-audit">${b.au.map(([k, msg]) => { const c = AC[k] || {}; return `<li class="${c.level === 'check' ? 'rv-au-check' : 'rv-au-info'}"><b>${e(c.name || k)}</b>${c.level === 'check' ? '' : '<span class="muted small">（参考）</span>'}：${e(msg)}</li>`; }).join('')}</ul><p class="muted small">機械的な点検で見つけた候補です。正しいかどうかは問題・図・解説を見て判断してください（ここでは状態を変えません）。</p>`) : ''}
     </article>`;
   }
   const save = () => { if (!saveEdits(R)) ctx.toast('この端末に保存できませんでした'); const n = Object.values(R.edits).reduce((s, p) => s + Object.values(p).reduce((t, l) => t + Object.keys(l).length, 0), 0); view.querySelector('#rvn').textContent = n; view.querySelector('#rvexp').disabled = !n; view.querySelector('#rvclr').disabled = !n; };

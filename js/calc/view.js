@@ -2,7 +2,7 @@
 //   計算は engine.js（画面に依存しない）。ここは入力・表示・グラフだけ。
 import { MODELS, run, fmt, fmtSig } from './engine.js';
 
-export const FILE_VERSION = '0.4.0';
+export const FILE_VERSION = '0.4.1';
 
 const FIELD_NAME = { SOL: '固体地球', GEO: '地層・岩石と地球の歴史', ATM: '大気と海洋', AST: '宇宙' };
 

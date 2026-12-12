@@ -85,7 +85,7 @@ def plain(tex):
 
 def data_version(content, problem_dirs):
     h = hashlib.sha256()
-    files = [content / n for n in ('taxonomy.json', 'concepts.json', 'laws.json', 'misconceptions.json', 'tags.json', 'choices.json', 'labs.json', 'calcs.json', 'abilities.json', 'problem_links.json')]
+    files = [content / n for n in ('taxonomy.json', 'concepts.json', 'laws.json', 'misconceptions.json', 'tags.json', 'choices.json', 'labs.json', 'calcs.json', 'abilities.json', 'problem_links.json', 'audit.json')]
     files += sorted((content / 'geo').rglob('*.json'))
     files += sorted((content / 'collections').glob('*.json')) if (content / 'collections').exists() else []
     for d in problem_dirs:
@@ -136,6 +136,7 @@ def build(content=CONTENT, out=ROOT / 'data'):
         return 3 if n > hi_n or (n == hi_n and n > lo_n) else 1 if n <= lo_n else 2
     choices = read(content / 'choices.json')['choices'] if (content / 'choices.json').exists() else {}
     links = K.get('links') or {}
+    audit = read(content / 'audit.json') if (content / 'audit.json').exists() else {'checks': {}, 'problems': {}}   # tools/audit_problems.py の点検結果
     ok_st = lambda x: x.get('st') not in ('needs-fix', 'weak')   # noqa: E731  修正が必要・関連性が低いと判断されたものは使わない
     mc_problems = {}
     for d, p in probs:
@@ -215,6 +216,8 @@ def build(content=CONTENT, out=ROOT / 'data'):
             dm = [[x['option'], x['mc'], x['certainty'], x['st']] for x in lk['distractors'] if ok_st(x)]
             if dm:
                 b['dm'] = dm
+        if audit['problems'].get(p['id']):
+            b['au'] = audit['problems'][p['id']]   # 品質監査の指摘（確認画面だけが使う。人が確かめるべき候補）
         wrong = {pt['id']: pt['wrong'] for pt in p['answer']['parts'] if pt.get('wrong')}
         if wrong:
             b['wrong'] = wrong
@@ -254,6 +257,7 @@ def build(content=CONTENT, out=ROOT / 'data'):
                  'abilities': K['abilities'],
                  'mcProblems': mc_problems,
                  'linkStats': link_stats(links),
+                 'auditChecks': audit['checks'],
                  'terms': term_brief}
     dump(out / 'knowledge.json', knowledge)
     build_lab(content, out, version)
