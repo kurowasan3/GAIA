@@ -1,4 +1,4 @@
-# GAIA の構造と改修計画（v0.3）
+# GAIA の構造と改修計画（v0.4）
 
 この文書は、v0.2 の main を調べた結果（Phase 1：現状監査）と、v0.3 で入れた共通データモデルの設計をまとめたものです。
 README やこれまでの設計書に書かれていた機能と、実際に動く機能を区別して書いています。
@@ -129,3 +129,26 @@ README やこれまでの設計書に書かれていた機能と、実際に動�
 4. 観測データのワークベンチ（まず走時曲線と気象データ。出典つき）
 5. 世界地図のレイヤー（まずプレート境界と震央。軽い形式・出典つき）
 6. `app.js` の段階的な分割（今日・演習・設定を別ファイルへ）
+
+## 7. v0.4 で実装したこと（問題・知識の地図・誤概念・能力の統合）
+
+v0.4 の前の監査は [audit-v0.3.0.md](audit-v0.3.0.md)。
+
+| 機能 | 実装 | データ | 検査 |
+|---|---|---|---|
+| 問題と知識の対応（状態つき）、主概念と「本文に出てくるだけ」の区別 | `tools/estimate_links.py`（自動推定・人の確認を残して作り直す） | `content/problem_links.json`・スキーマ | `tests/links.test.py`・`estimate_links.py --check`・`validate_content.py` |
+| 管理者の確認（確認・修正・弱い・主概念にする・足す）と反映 | `js/review/view.js`（`#review`、端末の `gaia.review.v1`）・`tools/apply_review.py` | — | `links.test.py`（反映 → 作り直しで人の判断が残る）・e2e |
+| 誤概念データベース（12 分野・52、理由・修正の説明・法則・関連問題） | — | `content/misconceptions.json` | スキーマ・`validate_content.py`・`links.test.py` |
+| 選択肢 → 誤概念（断定しない）、学習記録に `mc` | `app.js` の `wrongPicksOf`・`pickedMisconceptions`・`guideHTML` | `problem_links.json` の `distractors` | `validate_content.py`（選択肢が問題にあり、正解でない）・e2e |
+| 能力ごとの理解（データ不足・暫定・不確かさの幅） | `js/ability.js`・`app.js` の `abilityHTML`（定着度） | `content/abilities.json`、`data/index.json` の `ab` | `tests/ability.test.mjs`・e2e |
+| 解答後の案内（正解：次に進む、不正解：見直すとよいこと） | `app.js` の `guideHTML`・`advancedProblem`・`remedyProblem` | `data/f-*.json` の `lk`・`dm` | e2e |
+| 有効数字の曖昧さ・桁数の指定・適用範囲の注意 | `js/calc/engine.js`（`sigInfo`・`LIMITS`・`run`）・`js/calc/view.js` | `calcs.json` の `sig` | `tests/calc.test.mjs`・e2e。監査は [calc-audit.md](calc-audit.md) |
+
+学習記録の形は変えていない（解答の記録に任意の `mc` が増えるだけ。同期・バックアップ・移行はそのまま）。確認画面の結果は学習記録とは別のキーに保存し、同期しない。
+
+## 8. v0.4 でも実装していないこと
+
+- **人間による確認**：対応 5000 件以上はすべて自動推定のまま（人間確認済み 0）。確認の仕組みはあるが、確認の作業はこれから。
+- **選択肢以外の誤答の分析**：入力した数値・語句の誤り方から誤概念を推定すること（例：震央距離と震源距離の取り違えを数値から見分ける）。`problem.json` の `answer.parts[].wrong` の欄はあるが、問題データを変えない方針のため使っていない。
+- **能力の推定の改善**：言葉の手がかりによる推定のため、グラフの読解（11 問）などが少なく出ている可能性がある。図の種類（`*.fig.json`）からの推定は未実装。
+- 世界地図・観測データ・地質断面の編集・暦の計算（§5 のまま）。

@@ -85,7 +85,7 @@ def plain(tex):
 
 def data_version(content, problem_dirs):
     h = hashlib.sha256()
-    files = [content / n for n in ('taxonomy.json', 'concepts.json', 'laws.json', 'misconceptions.json', 'tags.json', 'choices.json', 'labs.json', 'calcs.json')]
+    files = [content / n for n in ('taxonomy.json', 'concepts.json', 'laws.json', 'misconceptions.json', 'tags.json', 'choices.json', 'labs.json', 'calcs.json', 'abilities.json', 'problem_links.json')]
     files += sorted((content / 'geo').rglob('*.json'))
     files += sorted((content / 'collections').glob('*.json')) if (content / 'collections').exists() else []
     for d in problem_dirs:
@@ -135,6 +135,9 @@ def build(content=CONTENT, out=ROOT / 'data'):
         n = main_n.get(p['concepts'][0], 0) if p['concepts'] else 0
         return 3 if n > hi_n or (n == hi_n and n > lo_n) else 1 if n <= lo_n else 2
     choices = read(content / 'choices.json')['choices'] if (content / 'choices.json').exists() else {}
+    links = K.get('links') or {}
+    ok_st = lambda x: x.get('st') not in ('needs-fix', 'weak')   # noqa: E731  修正が必要・関連性が低いと判断されたものは使わない
+    mc_problems = {}
     for d, p in probs:
         if p['quality']['status'] != 'published':
             hidden += 1
@@ -160,6 +163,16 @@ def build(content=CONTENT, out=ROOT / 'data'):
             e['zk'] = p['lab']['page'] + ('/' + p['lab']['key'] if p['lab'].get('key') else '')
         if p['quality'].get('verified'):
             e['ok'] = 1
+        lk = links.get(p['id'])
+        if lk:
+            ab = [x['id'] for x in lk['abilities'] if ok_st(x)]
+            if ab:
+                e['ab'] = ab
+            if any(x['st'] == 'human' for x in lk['abilities']):
+                e['abh'] = 1
+            for x in lk['misconceptions']:
+                if ok_st(x):
+                    mc_problems.setdefault(x['id'], []).append(p['id'])
         v = freq(p)
         if v != 2:
             e['v'] = v
@@ -195,6 +208,13 @@ def build(content=CONTENT, out=ROOT / 'data'):
             e['in'] = 1
             if choices.get(p['id']):
                 b['ch'] = choices[p['id']]   # 選択式の選択肢（欄ごと。先頭が正解。tools/make_choices.mjs が作る）
+        if lk:
+            # 問題と知識の対応（状態つき）。[ID, 状態] の組。概念は [ID, 役割, 状態]
+            b['lk'] = {'c': [[x['id'], x['role'], x['st']] for x in lk['concepts'] if ok_st(x)],
+                       **{k[0]: [[x['id'], x['st']] for x in lk[n] if ok_st(x)] for k, n in (('l', 'laws'), ('t', 'terms'), ('m', 'misconceptions'), ('a', 'abilities'), ('z', 'labs'), ('x', 'calcs'))}}
+            dm = [[x['option'], x['mc'], x['certainty'], x['st']] for x in lk['distractors'] if ok_st(x)]
+            if dm:
+                b['dm'] = dm
         wrong = {pt['id']: pt['wrong'] for pt in p['answer']['parts'] if pt.get('wrong')}
         if wrong:
             b['wrong'] = wrong
@@ -231,6 +251,9 @@ def build(content=CONTENT, out=ROOT / 'data'):
                  'misconceptions': K['misconceptions'],
                  'labs': K['labs'],
                  'calcs': K['calcs'],
+                 'abilities': K['abilities'],
+                 'mcProblems': mc_problems,
+                 'linkStats': link_stats(links),
                  'terms': term_brief}
     dump(out / 'knowledge.json', knowledge)
     build_lab(content, out, version)
@@ -249,6 +272,17 @@ def build(content=CONTENT, out=ROOT / 'data'):
     return {'count': len(index), 'fields': len(fields), 'hidden': hidden, 'auto': sum(1 for e in index if e.get('in')),
             'figures': sum(len(b.get('figs', {})) for v in bodies.values() for k, b in v.items() if k != '_meta'),
             'dataVersion': version, 'unknown': sorted(unknown), 'warn': list(WARN)}
+
+
+def link_stats(links):
+    """対応表の状態ごとの数（画面の「対応の確認状況」と docs 用）"""
+    out = {}
+    for e in links.values():
+        for k in ('concepts', 'laws', 'terms', 'misconceptions', 'abilities', 'labs', 'calcs', 'distractors'):
+            for x in e[k]:
+                d = out.setdefault(k, {})
+                d[x['st']] = d.get(x['st'], 0) + 1
+    return out
 
 
 def build_lab(content, out, version):

@@ -2,7 +2,7 @@
 //   計算は engine.js（画面に依存しない）。ここは入力・表示・グラフだけ。
 import { MODELS, run, fmt, fmtSig } from './engine.js';
 
-export const FILE_VERSION = '0.3.0';
+export const FILE_VERSION = '0.4.0';
 
 const FIELD_NAME = { SOL: '固体地球', GEO: '地層・岩石と地球の歴史', ATM: '大気と海洋', AST: '宇宙' };
 
@@ -46,6 +46,7 @@ export function renderCalc(view, G, ctx, id) {
       <div class="ci-row"><input type="text" inputmode="decimal" id="ci-${e(i.key)}" value="${e(i.value)}" data-k="${e(i.key)}" autocomplete="off">
       <input type="range" min="${i.log ? Math.log10(i.min) : i.min}" max="${i.log ? Math.log10(i.max) : i.max}" step="${i.log ? 0.01 : i.step}" value="${i.log ? Math.log10(+i.value) : i.value}" data-r="${e(i.key)}" aria-label="${e(i.label)}（スライダー）"></div>
     </div>`).join('')}</div>
+    <label class="ci-digits">有効数字 <select id="cdig" aria-label="有効数字の桁数"><option value="">入力から決める</option>${[1, 2, 3, 4, 5, 6].map(k => `<option value="${k}">${k} 桁</option>`).join('')}</select></label>
     <div id="cout" aria-live="polite"></div>
     <h2>条件を変えると</h2>
     <div class="lab-fig" id="csweep"></div>
@@ -55,17 +56,22 @@ export function renderCalc(view, G, ctx, id) {
     ${concepts.length || d.laws.length ? `<h2>関係する概念・法則</h2><div class="chips-row">${concepts.map(c => `<a class="chip tech" href="#concept=${e(c)}">${e(G.concepts.get(c).name)}</a>`).join('')}${d.laws.filter(l => G.law.get(l)).map(l => `<a class="chip plain" href="#law=${e(l)}">${e(G.law.get(l).name)}</a>`).join('')}</div>` : ''}
   </div>`;
   const out = view.querySelector('#cout');
+  let digits = null;
+  const assumed = {};   // スライダーで決めた入力の有効数字（刻みの桁まで有効とみなす）
   const compute = () => {
     let r;
-    try { r = run(d, raw); }
+    try { r = run(d, raw, { digits, assumed }); }
     catch (err) {
       out.innerHTML = `<div class="panel calc-err" role="alert">${e(err.message)}</div>`;
       view.querySelector('#csweep').innerHTML = '';
       return;
     }
     const sig = r.sig;
+    const amb = !digits && r.ambiguous.length;
     out.innerHTML = `<div class="panel calc-result">
-      <table class="calc-table"><thead><tr><th>求める量</th><th>計算した値</th><th>${sig ? `有効数字 ${sig} 桁` : ''}</th></tr></thead><tbody>
+      ${r.warnings.length ? `<div class="calc-warn" role="note"><b>注意</b><ul>${r.warnings.map(w => `<li>${e(w)}</li>`).join('')}</ul></div>` : ''}
+      ${amb ? `<div class="calc-amb" role="note">有効数字を決められません：${r.ambiguous.map(a => `「${e(a.label)}」の ${e(a.value)}（${a.min}〜${a.max} 桁のどれか）`).join('、')}。末尾の 0 が有効数字かどうかは、整数の書き方からはわかりません。<b>2.0e3</b>（2 桁）・<b>2.000e3</b>（4 桁）・<b>2000.</b>（4 桁）のように書くか、上で桁数を選んでください。</div>` : ''}
+      <table class="calc-table"><thead><tr><th>求める量</th><th>計算した値</th><th>${sig ? `有効数字 ${sig} 桁${digits ? '（指定）' : ''}` : amb ? '有効数字 不明' : ''}</th></tr></thead><tbody>
       ${d.outputs.map(o => {
         const v = r.out[o.key];
         return `<tr><th>${e(o.label)}</th><td class="qhtml">$${fmt(v, 4)}$ ${e(o.unit)}</td><td class="qhtml">${sig ? `<b>$${fmtSig(v, sig)}$</b> ${e(o.unit)}` : ''}</td></tr>`;
@@ -73,13 +79,15 @@ export function renderCalc(view, G, ctx, id) {
       <h3>途中の計算</h3>
       <ol class="calc-steps">${r.steps.map(s => `<li class="qhtml">$${s}$</li>`).join('')}</ol>
       ${(r.notes || []).map(n => `<p class="small muted">${e(n)}</p>`).join('')}
-      ${sig ? `<p class="small muted">有効数字は、入力した測定値のうち最も桁数の少ないもの（${sig} 桁）に合わせています。途中の計算は丸めずに進めます。整数の末尾の 0 も有効数字に数えます（2 桁の 1200 は 1.2e3 と入力）。</p>` : ''}
+      ${sig ? `<p class="small muted">${digits ? `有効数字を ${sig} 桁に指定しています。` : `有効数字は、入力した測定値のうち最も桁数の少ないもの（${sig} 桁）に合わせています。`}途中の計算は丸めずに進め、表示するときだけ丸めます。</p>` : ''}
     </div>`;
     ctx.math(out);
     sweep(view, d, raw, ctx);
   };
+  view.querySelector('#cdig').addEventListener('change', (ev) => { digits = ev.target.value ? +ev.target.value : null; compute(); });
   view.querySelectorAll('.ci input[type=text]').forEach(inp => inp.addEventListener('input', () => {
     raw[inp.dataset.k] = inp.value;
+    delete assumed[inp.dataset.k];
     const i = d.inputs.find(x => x.key === inp.dataset.k);
     const v = Number(inp.value);
     const rg = view.querySelector(`[data-r="${inp.dataset.k}"]`);
@@ -92,6 +100,8 @@ export function renderCalc(view, G, ctx, id) {
     v = i.log ? +v.toPrecision(3) : +(+v).toFixed(Math.max(0, -Math.floor(Math.log10(i.step))));
     const s = String(v);
     raw[i.key] = s;
+    // スライダーの値の有効数字：刻み（step）の位まで有効とみなす（対数のスライダーは 3 桁）
+    assumed[i.key] = i.log ? 3 : Math.max(1, Math.floor(Math.log10(Math.abs(v) || 1)) - Math.floor(Math.log10(i.step)) + 1);
     view.querySelector(`#ci-${CSS.escape(i.key)}`).value = s;
     compute();
   }));

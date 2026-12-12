@@ -30,7 +30,8 @@ def main():
     errs = []
     for name, file in (('taxonomy', 'taxonomy.json'), ('content-meta', 'meta.json'), ('tags', 'tags.json'),
                        ('concepts', 'concepts.json'), ('laws', 'laws.json'), ('misconceptions', 'misconceptions.json'),
-                       ('labs', 'labs.json'), ('calcs', 'calcs.json')):
+                       ('labs', 'labs.json'), ('calcs', 'calcs.json'),
+                       ('abilities', 'abilities.json'), ('problem-links', 'problem_links.json')):
         check(validator(name), read(C / file), file, errs)
     pv = validator('problem')
     dirs = problem_dirs()

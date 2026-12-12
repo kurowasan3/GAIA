@@ -22,7 +22,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from content_lib import CONTENT, ROOT, figure_refs, load_geo, load_knowledge, load_problems, part_ids  # noqa: E402
+from content_lib import CONTENT, ROOT, figure_refs, load_geo, load_knowledge, load_problems, part_ids, read  # noqa: E402
 
 GOLDEN = ROOT / 'tests' / 'golden' / 'ids.txt'
 SVGNS = '{http://www.w3.org/2000/svg}'
@@ -425,6 +425,75 @@ def check_links(K, R):
             R.warn('misconceptions.json', f'{m["id"]} から案内できる問題・探究・計算がありません')
 
 
+# ---------------------------------------------------------------- 問題と知識の対応（problem_links.json）
+def pick_options(p):
+    """問題の「選ぶ」「すべて選ぶ」欄の選択肢と正解：[(選択肢の list, 正解の番号の set（0 始まり）)]"""
+    out = []
+    for part in p['answer']['parts']:
+        g = part.get('grading')
+        if not isinstance(g, str):
+            continue
+        for m in re.finditer(r'(すべて選ぶ|選ぶ)\{([^{}]*)\}\s*=\s*([\d,\s]+)', g):
+            opts = [o.strip() for o in m.group(2).split('|')]
+            ans = {int(x) - 1 for x in re.findall(r'\d+', m.group(3))}
+            out.append((opts, ans))
+    return out
+
+
+def check_problem_links(K, probs, R, choices=None):
+    L = K.get('links') or {}
+    pids = {p['id']: p for _, p in probs}
+    if not L:
+        R.err('problem_links.json', 'ありません（python3 tools/estimate_links.py で作る）')
+        return
+    sets = {'concepts': {c['id'] for c in K['concepts']}, 'laws': {x['id'] for x in K['laws']},
+            'terms': {t['id'] for t in load_geo()['terms']['terms']}, 'misconceptions': {m['id'] for m in K['misconceptions']},
+            'abilities': {a['id'] for a in K['abilities']}, 'labs': {x['id'] for x in K['labs']}, 'calcs': {x['id'] for x in K['calcs']}}
+    for pid in L:
+        if pid not in pids:
+            R.err('problem_links.json', f'問題 {pid} がありません')
+    for pid, p in pids.items():
+        w = f'problem_links.json {pid}'
+        e = L.get(pid)
+        if not e:
+            R.err(w, '対応がありません（tools/estimate_links.py を実行）')
+            continue
+        for k, ids in sets.items():
+            seen = set()
+            for x in e[k]:
+                if x['id'] not in ids:
+                    R.err(w, f'{k} の {x["id"]} がありません')
+                key = (x['id'], x.get('role')) if k == 'concepts' else x['id']
+                if key in seen:
+                    R.err(w, f'{k} の {x["id"]} が重複しています')
+                seen.add(key)
+        mains = [x for x in e['concepts'] if x['role'] == 'main' and x['st'] not in ('needs-fix', 'weak')]
+        if len(mains) != 1:
+            R.err(w, f'主概念が {len(mains)} 個です（1つにする）')
+        elif p['concepts'] and mains[0]['id'] != p['concepts'][0] and mains[0]['st'] != 'human':
+            R.err(w, f'主概念 {mains[0]["id"]} が problem.json の先頭 {p["concepts"][0]} と違います（人が確かめたときだけ変えられる）')
+        if not [x for x in e['abilities'] if x['st'] not in ('needs-fix', 'weak')]:
+            R.warn(w, '測る能力が1つもありません')
+        opts = pick_options(p)
+        extra = [o for o in (choices or {}).get(pid, [])]
+        for d in e['distractors']:
+            if d['mc'] not in sets['misconceptions']:
+                R.err(w, f'選択肢の誤概念 {d["mc"]} がありません')
+            hit = [(o, a) for o, a in opts if d['option'] in o]
+            if not hit and not any(d['option'] in c for c in extra):
+                R.err(w, f'選択肢「{d["option"]}」が問題の選択肢にありません')
+            for o, a in hit:
+                if o.index(d['option']) in a:
+                    R.err(w, f'選択肢「{d["option"]}」は正解です（誤答の選択肢にだけ誤概念を結びつける）')
+    for m in K['misconceptions']:
+        for l in m.get('laws', []):
+            if l not in sets['laws']:
+                R.err(f'misconceptions.json {m["id"]}', f'法則 {l} がありません')
+        used = any(any(x['id'] == m['id'] for x in L[pid]['misconceptions']) for pid in L)
+        if not used and not m['remedy']:
+            R.warn('misconceptions.json', f'{m["id"]} につながる問題がありません')
+
+
 def main():
     R = Report()
     K = load_knowledge()
@@ -434,6 +503,8 @@ def main():
         check_problem(d, p, K, R, ids_seen)
     check_knowledge(K, set(ids_seen), R)
     check_links(K, R)
+    ch = read(CONTENT / 'choices.json')['choices'] if (CONTENT / 'choices.json').exists() else {}
+    check_problem_links(K, probs, R, {pid: [o for f in v for o in (f if isinstance(f, list) else [])] for pid, v in ch.items()} if isinstance(ch, dict) else {})
     check_geo_data(R)
     ids = sorted(ids_seen)
     if '--write-golden' in sys.argv:

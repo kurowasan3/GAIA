@@ -1,0 +1,111 @@
+// 問題と知識の対応の確認（管理者用、#review）
+//   自動推定の対応（概念・誤概念・能力・選択肢の誤概念）を1問ずつ見て、「確認済み」「修正が必要」「関連性が低い」を付けたり、
+//   主概念を変えたり、足したりする。結果はこの端末の gaia.review.v1 にだけ保存し（学習記録とは別。同期しない）、
+//   「確認結果を書き出す」で JSON にして、python3 tools/apply_review.py <ファイル> で content/problem_links.json に反映する。
+export const FILE_VERSION = '0.4.0';
+
+const KEY = 'gaia.review.v1';
+export const ST_NAME = { unreviewed: '未確認', auto: '自動推定', human: '人間確認済み', 'needs-fix': '修正が必要', weak: '関連性が低い' };
+const LISTS = { concepts: '概念', misconceptions: '誤概念', abilities: '能力', laws: '法則', labs: '探究', calcs: '計算', distractors: '選択肢の誤概念' };
+
+export function loadEdits(ls = globalThis.localStorage) {
+  try { const d = JSON.parse(ls.getItem(KEY) || 'null'); return d && d.edits ? d : { edits: {} }; } catch { return { edits: {} }; }
+}
+function saveEdits(R, ls = globalThis.localStorage) { try { ls.setItem(KEY, JSON.stringify(R)); return true; } catch { return false; } }
+// 1件の変更：edits[pid][list][key] = { st, role?, add? }（key は ID、選択肢は「選択肢の文字列|誤概念」）
+export function setEdit(R, pid, list, key, val) {
+  const p = (R.edits[pid] = R.edits[pid] || {});
+  const l = (p[list] = p[list] || {});
+  l[key] = { ...(l[key] || {}), ...val };
+  return R;
+}
+export function exportReview(R) {
+  return { schema: 'gaia.link-review/1', exported: new Date().toISOString(), note: 'python3 tools/apply_review.py <このファイル> で content/problem_links.json に反映する', edits: R.edits };
+}
+
+// ctx：{ esc, math, toast, download, entryById, ENTRIES, FIELDS, LEVELS, getBody, ensureBodies, G, abilities }
+export async function renderReview(view, ctx, arg) {
+  const e = ctx.esc;
+  const R = loadEdits();
+  const q = new URLSearchParams(arg || '');
+  const unit = q.get('u') || '', stf = q.get('s') || 'auto', page = +(q.get('p') || 0), idq = (q.get('id') || '').trim().toUpperCase();
+  const PER = 10;
+  const stOf = (pid, list, key, base) => ((((R.edits[pid] || {})[list] || {})[key]) || {}).st || base;
+  let ids = ctx.ENTRIES.filter(x => (!unit || x.f === unit) && (!idq || x.id.includes(idq))).map(x => x.id);
+  await ctx.ensureBodies(ids.slice(0, 400)).catch(() => {});
+  const hasSt = (pid, st) => {
+    const lk = (ctx.getBody(pid) || {}).lk;
+    if (!lk) return st === 'auto';
+    const all = [...lk.c.map(x => stOf(pid, 'concepts', x[0], x[2])), ...lk.m.map(x => stOf(pid, 'misconceptions', x[0], x[1])), ...lk.a.map(x => stOf(pid, 'abilities', x[0], x[1]))];
+    return st === 'all' || all.includes(st);
+  };
+  ids = ids.filter(pid => hasSt(pid, stf));
+  const shown = ids.slice(page * PER, page * PER + PER);
+  await ctx.ensureBodies(shown).catch(() => {});
+  const nEdits = Object.values(R.edits).reduce((s, p) => s + Object.values(p).reduce((t, l) => t + Object.keys(l).length, 0), 0);
+  const stats = ctx.linkStats || {};
+  const sumSt = (st) => Object.values(stats).reduce((s, d) => s + (d[st] || 0), 0);
+  const href = (o) => '#review=' + new URLSearchParams({ u: unit, s: stf, p: String(page), id: idq, ...o }).toString();
+  view.innerHTML = `<div class="fade-in review-page">
+    <a class="back" href="#settings">‹ 設定</a>
+    <div class="kicker">管理者用</div>
+    <h1>問題と知識の対応の確認</h1>
+    <p class="sub">自動で推定した対応（概念・誤概念・能力・選択肢）を確かめます。確かめた結果はこの端末にだけ保存され、学習記録には入りません。「確認結果を書き出す」で JSON にし、<code>python3 tools/apply_review.py</code> でデータに反映します。</p>
+    <div class="panel small">データ全体：人間確認済み <b>${sumSt('human')}</b>・自動推定 ${sumSt('auto')}・修正が必要 ${sumSt('needs-fix')}・関連性が低い ${sumSt('weak')}・未確認 ${sumSt('unreviewed')}<br>この端末で確かめた（まだ反映していない）変更：<b id="rvn">${nEdits}</b>件
+      <div class="btn-row"><button class="btn" id="rvexp" ${nEdits ? '' : 'disabled'}>確認結果を書き出す</button><button class="btn ghost" id="rvclr" ${nEdits ? '' : 'disabled'}>この端末の確認結果を消す</button></div></div>
+    <div class="rv-filter">
+      <select id="rvu" aria-label="単元"><option value="">すべての単元</option>${ctx.FIELDS.map(f => `<option value="${e(f.key)}" ${f.key === unit ? 'selected' : ''}>${e(f.name)}</option>`).join('')}</select>
+      <select id="rvs" aria-label="状態"><option value="all" ${stf === 'all' ? 'selected' : ''}>すべての状態</option>${Object.entries(ST_NAME).map(([k, v]) => `<option value="${k}" ${k === stf ? 'selected' : ''}>${v}を含む</option>`).join('')}</select>
+      <input id="rvid" placeholder="問題ID" value="${e(idq)}" aria-label="問題IDで探す">
+    </div>
+    <p class="muted small">${ids.length}問（${page * PER + 1}〜${Math.min(ids.length, page * PER + PER)}）</p>
+    <div id="rvlist">${shown.map(pid => card(pid)).join('') || '<p class="muted">当てはまる問題はありません。</p>'}</div>
+    <div class="btn-row">${page > 0 ? `<a class="btn" href="${href({ p: String(page - 1) })}">‹ 前の${PER}問</a>` : ''}${(page + 1) * PER < ids.length ? `<a class="btn" href="${href({ p: String(page + 1) })}">次の${PER}問 ›</a>` : ''}</div>
+  </div>`;
+  function chipBtns(pid, list, key, st, extra = '') {
+    return `<span class="rv-st st-${e(st)}">${e(ST_NAME[st] || st)}</span>
+      <span class="rv-acts" data-pid="${e(pid)}" data-list="${e(list)}" data-key="${e(key)}">
+        <button data-st="human" title="確かめて正しい">✓ 確認</button><button data-st="needs-fix" title="誤り">修正</button><button data-st="weak" title="つながりが弱い">弱い</button>${extra}</span>`;
+  }
+  function card(pid) {
+    const x = ctx.entryById.get(pid), b = ctx.getBody(pid) || {}, lk = b.lk || { c: [], m: [], a: [], l: [], z: [], x: [], t: [] };
+    const G = ctx.G;
+    const cName = (id) => (G.concepts.get(id) || {}).name || id;
+    const q = (b.q || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').slice(0, 160);
+    const row = (label, inner) => `<div class="rv-row"><span class="rv-l">${label}</span><div>${inner}</div></div>`;
+    const conRows = lk.c.map(([id, role, st]) => `<div class="rv-item"><b>${e(cName(id))}</b><span class="muted small">${role === 'main' ? '主' : role === 'sub' ? '副' : '本文に出てくるだけ'}</span>${chipBtns(pid, 'concepts', id, stOf(pid, 'concepts', id, st), role !== 'main' ? '<button data-role="main">主概念にする</button>' : '')}</div>`).join('');
+    const mcRows = lk.m.map(([id, st]) => `<div class="rv-item"><b>${e((G.misconception.get(id) || {}).wrong || id)}</b>${chipBtns(pid, 'misconceptions', id, stOf(pid, 'misconceptions', id, st))}</div>`).join('');
+    const abRows = lk.a.map(([id, st]) => `<div class="rv-item"><b>${e((ctx.abilities.find(a => a.id === id) || {}).name || id)}</b>${chipBtns(pid, 'abilities', id, stOf(pid, 'abilities', id, st))}</div>`).join('');
+    const dmRows = (b.dm || []).map(([opt, mc, cert, st]) => `<div class="rv-item"><b>「${e(opt)}」</b><span class="muted small">→ ${e((G.misconception.get(mc) || {}).wrong || mc)}（${cert === 'likely' ? 'その誤解を表す' : 'その誤解でも選びうる'}）</span>${chipBtns(pid, 'distractors', `${opt}|${mc}`, stOf(pid, 'distractors', `${opt}|${mc}`, st))}</div>`).join('');
+    const addSel = (list, opts) => `<select class="rv-add" data-pid="${e(pid)}" data-list="${list}" aria-label="${LISTS[list]}を足す"><option value="">＋ ${LISTS[list]}を足す</option>${opts.map(([v, l]) => `<option value="${e(v)}">${e(l)}</option>`).join('')}</select>`;
+    return `<article class="rv-card panel" id="rv-${e(pid)}">
+      <div class="rv-head"><b>${e(pid)}</b> <span class="muted small">${e(x ? x.th || '' : '')}・${e(x ? ctx.LEVELS[x.lv] : '')}・${e(x ? (x.fm || []).join('・') : '')}</span> <a class="linkbtn" href="#ids=${e(pid)}">解いてみる</a></div>
+      <p class="small rv-q">${e(q)}…</p>
+      ${row('概念', conRows + addSel('concepts', [...G.concepts.values()].map(c => [c.id, c.name])))}
+      ${row('誤概念', (mcRows || '<span class="muted small">なし</span>') + addSel('misconceptions', [...G.misconception.values()].map(m => [m.id, m.wrong])))}
+      ${row('能力', abRows + addSel('abilities', ctx.abilities.map(a => [a.id, a.name])))}
+      ${dmRows ? row('選択肢', dmRows) : ''}
+    </article>`;
+  }
+  const save = () => { if (!saveEdits(R)) ctx.toast('この端末に保存できませんでした'); const n = Object.values(R.edits).reduce((s, p) => s + Object.values(p).reduce((t, l) => t + Object.keys(l).length, 0), 0); view.querySelector('#rvn').textContent = n; view.querySelector('#rvexp').disabled = !n; view.querySelector('#rvclr').disabled = !n; };
+  view.querySelectorAll('.rv-acts button').forEach(btn => btn.addEventListener('click', () => {
+    const box = btn.parentElement, { pid, list, key } = box.dataset;
+    if (btn.dataset.role) setEdit(R, pid, list, key, { role: 'main', st: 'human' });
+    else setEdit(R, pid, list, key, { st: btn.dataset.st });
+    save();
+    const st = btn.dataset.role ? 'human' : btn.dataset.st;
+    const tag = box.previousElementSibling; tag.className = `rv-st st-${st}`; tag.textContent = ST_NAME[st] + (btn.dataset.role ? '（主概念に）' : '');
+  }));
+  view.querySelectorAll('.rv-add').forEach(sel => sel.addEventListener('change', () => {
+    if (!sel.value) return;
+    setEdit(R, sel.dataset.pid, sel.dataset.list, sel.value, { st: 'human', add: true, ...(sel.dataset.list === 'concepts' ? { role: 'sub' } : {}) });
+    save(); ctx.toast(`${LISTS[sel.dataset.list]}を足しました（確認済みとして）`);
+    sel.selectedIndex = 0;
+  }));
+  const go = (o) => { location.hash = href({ p: '0', ...o }); };
+  view.querySelector('#rvu').addEventListener('change', (ev) => go({ u: ev.target.value }));
+  view.querySelector('#rvs').addEventListener('change', (ev) => go({ s: ev.target.value }));
+  view.querySelector('#rvid').addEventListener('change', (ev) => go({ id: ev.target.value }));
+  view.querySelector('#rvexp').addEventListener('click', () => ctx.download(`gaia-link-review-${new Date().toISOString().slice(0, 10)}.json`, JSON.stringify(exportReview(R), null, 1), 'application/json'));
+  view.querySelector('#rvclr').addEventListener('click', () => { if (confirm('この端末で確かめた結果（まだ反映していないもの）を消しますか？')) { R.edits = {}; save(); location.reload(); } });
+}

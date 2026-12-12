@@ -50,6 +50,9 @@ sys.exit(0 if ok else 1)`]],
   ['参照整合性の検証が壊れたデータを見逃さない（概念・用語・法則・探究・計算・誤概念）', py, ['tests/validate_links.test.py']],
   ['知識のグラフ（つながりの向き・逆引き・全体図の段・横断検索）', 'node', ['tests/graph.test.mjs']],
   ['計算ワークベンチの計算（教科書の値・別の方法で求めた値・有効数字）', 'node', ['tests/calc.test.mjs']],
+  ['問題と知識の対応が最新の推定と一致する（content/problem_links.json）', py, ['tools/estimate_links.py', '--check']],
+  ['問題と知識の対応（主概念・能力・誤概念・選択肢・確認結果の反映・壊れた対応の検出）', py, ['tests/links.test.py']],
+  ['能力ごとの理解（データ不足の判定・不確かさの幅・学習記録を書きかえない）', 'node', ['tests/ability.test.mjs']],
 ];
 // サーバー側の保全（supabase/guard.sql）：PGlite（@electric-sql/pglite）があるときだけ
 //   npm install --no-save --no-package-lock @electric-sql/pglite（CI では入れる）

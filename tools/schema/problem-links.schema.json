@@ -1,0 +1,308 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "gaia.problem-links/1",
+ "type": "object",
+ "required": [
+  "schema",
+  "problems"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "schema": {
+   "const": "gaia.problem-links/1"
+  },
+  "note": {
+   "type": "string"
+  },
+  "problems": {
+   "type": "object",
+   "propertyNames": {
+    "pattern": "^[A-Z]{3}-[A-Z]{3}-\\d{3,}$"
+   },
+   "additionalProperties": {
+    "type": "object",
+    "required": [
+     "concepts",
+     "laws",
+     "terms",
+     "misconceptions",
+     "abilities",
+     "labs",
+     "calcs",
+     "distractors"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "concepts": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "id",
+        "role",
+        "st"
+       ],
+       "additionalProperties": false,
+       "properties": {
+        "id": {
+         "type": "string"
+        },
+        "st": {
+         "enum": [
+          "unreviewed",
+          "auto",
+          "human",
+          "needs-fix",
+          "weak"
+         ]
+        },
+        "by": {
+         "type": "string"
+        },
+        "note": {
+         "type": "string"
+        },
+        "role": {
+         "enum": [
+          "main",
+          "sub",
+          "mention"
+         ]
+        }
+       }
+      }
+     },
+     "laws": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "id",
+        "st"
+       ],
+       "additionalProperties": false,
+       "properties": {
+        "id": {
+         "type": "string"
+        },
+        "st": {
+         "enum": [
+          "unreviewed",
+          "auto",
+          "human",
+          "needs-fix",
+          "weak"
+         ]
+        },
+        "by": {
+         "type": "string"
+        },
+        "note": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "terms": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "id",
+        "st"
+       ],
+       "additionalProperties": false,
+       "properties": {
+        "id": {
+         "type": "string"
+        },
+        "st": {
+         "enum": [
+          "unreviewed",
+          "auto",
+          "human",
+          "needs-fix",
+          "weak"
+         ]
+        },
+        "by": {
+         "type": "string"
+        },
+        "note": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "misconceptions": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "id",
+        "st"
+       ],
+       "additionalProperties": false,
+       "properties": {
+        "id": {
+         "type": "string"
+        },
+        "st": {
+         "enum": [
+          "unreviewed",
+          "auto",
+          "human",
+          "needs-fix",
+          "weak"
+         ]
+        },
+        "by": {
+         "type": "string"
+        },
+        "note": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "abilities": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "id",
+        "st"
+       ],
+       "additionalProperties": false,
+       "properties": {
+        "id": {
+         "type": "string"
+        },
+        "st": {
+         "enum": [
+          "unreviewed",
+          "auto",
+          "human",
+          "needs-fix",
+          "weak"
+         ]
+        },
+        "by": {
+         "type": "string"
+        },
+        "note": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "labs": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "id",
+        "st"
+       ],
+       "additionalProperties": false,
+       "properties": {
+        "id": {
+         "type": "string"
+        },
+        "st": {
+         "enum": [
+          "unreviewed",
+          "auto",
+          "human",
+          "needs-fix",
+          "weak"
+         ]
+        },
+        "by": {
+         "type": "string"
+        },
+        "note": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "calcs": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "id",
+        "st"
+       ],
+       "additionalProperties": false,
+       "properties": {
+        "id": {
+         "type": "string"
+        },
+        "st": {
+         "enum": [
+          "unreviewed",
+          "auto",
+          "human",
+          "needs-fix",
+          "weak"
+         ]
+        },
+        "by": {
+         "type": "string"
+        },
+        "note": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "distractors": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "option",
+        "mc",
+        "certainty",
+        "st"
+       ],
+       "additionalProperties": false,
+       "properties": {
+        "option": {
+         "type": "string",
+         "minLength": 1
+        },
+        "mc": {
+         "type": "string"
+        },
+        "certainty": {
+         "enum": [
+          "likely",
+          "possible"
+         ]
+        },
+        "st": {
+         "enum": [
+          "unreviewed",
+          "auto",
+          "human",
+          "needs-fix",
+          "weak"
+         ]
+        },
+        "by": {
+         "type": "string"
+        },
+        "note": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

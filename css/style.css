@@ -1,5 +1,5 @@
 :root {
-  --gaia-version: '0.3.0';
+  --gaia-version: '0.4.0';
   --paper: #f6f4ee;
   --card: #ffffff;
   --ink: #1c1d21;
@@ -1096,3 +1096,51 @@ a.btn { text-decoration: none; display: inline-flex; align-items: center; justif
 a.btn.block { display: flex; }
 .atlas-rels a { color: var(--accent); font-weight: 600; text-decoration: none; }
 .concept-links a.chip { text-decoration: none; }
+
+/* ================================================================ v0.4：解答後の案内・能力ごとの理解・対応の確認 ================ */
+.guide { margin: 14px 0; padding: 12px 14px; border-radius: var(--radius); border: 1px solid var(--line); background: var(--card); }
+.guide.g-ng { border-color: var(--warn); }
+.guide .label { margin-top: 0; }
+.guide h3 { font-size: 12.5px; color: var(--ink-3); margin: 12px 0 6px; }
+.guide .btn { margin-top: 10px; }
+.guide-pick { border-left: 3px solid var(--warn); padding-left: 10px; margin: 6px 0; }
+.guide-note { margin: 10px 0 0; }
+.mc-fix { margin-top: 4px; }
+.mc-fix summary { cursor: pointer; font-size: 12.5px; color: var(--accent); min-height: 28px; }
+.mc-fix p { margin: 4px 0 2px; font-size: 13px; line-height: 1.7; color: var(--ink); }
+.ab-list { display: grid; gap: 8px; }
+.ab-row { display: grid; grid-template-columns: 8.5em 1fr 4.6em; gap: 8px; align-items: center; font-size: 13px; }
+.ab-name { color: var(--ink); }
+.ab-none { grid-column: 2 / 4; color: var(--ink-3); font-size: 12px; }
+.ab-bar { position: relative; height: 12px; border-radius: 6px; background: var(--line); }
+.ab-bar .rng { position: absolute; top: 0; bottom: 0; border-radius: 6px; background: var(--accent-soft); border: 1px solid var(--accent); }
+.ab-bar .pt { position: absolute; top: -3px; width: 4px; height: 18px; margin-left: -2px; border-radius: 2px; background: var(--accent); }
+.ab-val { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+.ab-val small { display: block; font-weight: 400; color: var(--ink-3); font-size: 10.5px; }
+.ab-row.tentative .ab-bar .rng { opacity: .7; }
+.review-page code { font-size: 12px; }
+.rv-filter { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 4px; }
+.rv-filter select, .rv-filter input { min-height: 40px; border-radius: 10px; border: 1px solid var(--line); background: var(--card); color: var(--ink); padding: 0 10px; font-size: 14px; }
+.rv-card { margin: 10px 0; }
+.rv-head { display: flex; flex-wrap: wrap; gap: 6px; align-items: baseline; }
+.rv-q { color: var(--ink-2); margin: 6px 0; line-height: 1.6; }
+.rv-row { display: grid; grid-template-columns: 4em 1fr; gap: 8px; padding: 6px 0; border-top: 1px dashed var(--line); }
+.rv-l { font-size: 12px; color: var(--ink-3); padding-top: 4px; }
+.rv-item { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; padding: 3px 0; font-size: 13px; }
+.rv-st { font-size: 11px; font-weight: 700; border-radius: 6px; padding: 1px 6px; border: 1px solid var(--line); color: var(--ink-2); }
+.rv-st.st-human { color: var(--good); border-color: var(--good); }
+.rv-st.st-needs-fix { color: var(--bad); border-color: var(--bad); }
+.rv-st.st-weak { color: var(--warn); border-color: var(--warn); }
+.rv-acts { display: inline-flex; flex-wrap: wrap; gap: 4px; }
+.rv-acts button { min-height: 32px; padding: 2px 9px; border-radius: 8px; border: 1px solid var(--line); background: var(--paper); color: var(--ink); font-size: 12px; }
+.rv-add { margin-top: 4px; min-height: 34px; border-radius: 8px; border: 1px dashed var(--line); background: transparent; color: var(--ink-2); font-size: 12.5px; max-width: 100%; }
+@media (min-width: 900px) {
+  .ab-row { grid-template-columns: 12em 1fr 5em; }
+}
+.ci-digits { display: flex; align-items: center; gap: 8px; margin: 12px 0 0; font-size: 13.5px; color: var(--ink-2); }
+.ci-digits select { min-height: 40px; border-radius: 10px; border: 1px solid var(--line); background: var(--card); color: var(--ink); padding: 0 8px; font-size: 14px; }
+.calc-warn { border-left: 3px solid var(--warn); background: var(--warn-soft); border-radius: 8px; padding: 6px 10px; margin-bottom: 10px; font-size: 13px; }
+.calc-warn ul { margin: 2px 0 0; padding-left: 1.2em; }
+.calc-amb { border-left: 3px solid var(--accent); background: var(--accent-soft); border-radius: 8px; padding: 8px 10px; margin-bottom: 10px; font-size: 13px; line-height: 1.7; }
+.rv-row > div { min-width: 0; }
+.rv-add { width: 100%; }

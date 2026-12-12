@@ -2,7 +2,7 @@
 //   計算は graph.js（画面に依存しない）。ここは表示だけ。
 import { REL, REL_ORDER, neighbors, relLabel, relShort, band, broaderOf, narrowerOf, fieldTiers, fieldLinks, searchAll, TYPE_NAME, norm } from './graph.js';
 
-export const FILE_VERSION = '0.3.0';
+export const FILE_VERSION = '0.4.0';
 
 const FIELD_ORDER = ['SOL', 'GEO', 'ATM', 'AST'];
 const FIELD_NAME = { SOL: '固体地球', GEO: '地層・岩石と地球の歴史', ATM: '大気と海洋', AST: '宇宙' };
@@ -209,13 +209,14 @@ export function linksHTML(G, ctx, id, { compact = false } = {}) {
 }
 
 // 誤概念1つ（誤解・正しい理解・誤解が生じる理由・確かめる場所）
-export function miscHTML(G, ctx, m) {
+export function miscHTML(G, ctx, m, { fixOpen = false } = {}) {
   const e = ctx.esc;
   const labs = (m.labs || []).map(x => G.lab.get(x)).filter(Boolean);
   const calcs = (m.calcs || []).map(x => G.calc.get(x)).filter(Boolean);
   return `<div class="misc mc-card">
     <span class="wrong">✗ ${e(m.wrong)}</span><span class="right">→ ${e(m.right)}</span>
     ${m.why ? `<small class="mc-why"><b>なぜ誤解しやすいか</b> ${e(m.why)}</small>` : ''}
+    ${m.correction ? `<details class="mc-fix"${fixOpen ? ' open' : ''}><summary>正しく考えるには</summary><p>${e(m.correction)}</p></details>` : ''}
     ${labs.length || calcs.length ? `<div class="mc-go">${labs.map(x => `<a class="linkbtn" href="#lab=${e(x.id)}">${e(x.name)}で確かめる ›</a>`).join('')}${calcs.map(x => `<a class="linkbtn" href="#calc=${e(x.id)}">計算：${e(x.name)} ›</a>`).join('')}</div>` : ''}
   </div>`;
 }

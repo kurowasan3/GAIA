@@ -7,7 +7,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { MODELS, run, sigFigs, roundSig, fmt, fmtSig, CONST } from '../js/calc/engine.js';
+import { MODELS, run, sigFigs, sigInfo, roundSig, fmt, fmtSig, CONST, LIMITS } from '../js/calc/engine.js';
 import { horizonVec, riseSet } from '../js/lab/sky.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -157,8 +157,11 @@ throws(() => MODELS.synodic({ P: 1 }), '公転周期 1 年は会合周期が定�
 throws(() => run(calcs.find(c => c.id === 'omori'), { vp: 'abc' }), '数でない入力は誤り');
 
 // ---------------------------------------------------------------- 有効数字
-ok(sigFigs('0.0350') === 3, '0.0350 は 3 桁'); ok(sigFigs('1200') === 4, '1200 は 4 桁（整数の末尾の 0 も数える）'); ok(sigFigs('1.2e3') === 2, '1.2e3 は 2 桁'); ok(sigFigs('1.20e3') === 3, '1.20e3 は 3 桁');
-ok(sigFigs('6.0') === 2, '6.0 は 2 桁'); ok(sigFigs('25') === 2, '25 は 2 桁'); ok(sigFigs('x') === null, '数でなければ null');
+ok(sigFigs('0.0350') === 3, '0.0350 は 3 桁'); ok(sigFigs('1200') === null && sigInfo('1200').ambiguous && sigInfo('1200').min === 2 && sigInfo('1200').max === 4, '1200 は曖昧（2〜4 桁）');
+ok(sigFigs('1.2e3') === 2, '1.2e3 は 2 桁'); ok(sigFigs('2.0e3') === 2 && sigFigs('2.000e3') === 4, '2.0e3 は 2 桁、2.000e3 は 4 桁');
+ok(sigFigs('2000.') === 4, '2000. は 4 桁（小数点で末尾の 0 も有効と示す）'); ok(sigFigs('10') === null && sigFigs('2000') === null, '10・2000 は曖昧');
+ok(sigFigs('0') === 1 && sigFigs('305') === 3 && sigFigs('0.010') === 2, '0・305・0.010'); ok(sigFigs('1.20e3') === 3, '1.20e3 は 3 桁');
+ok(sigFigs('6.0') === 2, '6.0 は 2 桁'); ok(sigFigs('25') === 2, '25 は 2 桁'); ok(sigFigs('x') === null && sigInfo('x') === null, '数でなければ null');
 ok(roundSig(84.0, 2) === 84 && roundSig(8.4e4, 1) === 8e4 && roundSig(0.012345, 3) === 0.0123, '有効数字の丸め');
 ok(fmt(46250, 2) === '46000' || fmt(46250, 2) === '4.6\\times10^{4}', `表示：${fmt(46250, 2)}`);
 ok(fmt(6.31e13, 3) === '6.31\\times10^{13}', `大きい数は ×10ⁿ：${fmt(6.31e13, 3)}`);
@@ -170,7 +173,28 @@ ok(fmtSig(9.96, 2) === '10', `繰り上がり 9.96 → 10：${fmtSig(9.96, 2)}`)
 ok(fmtSig(99.6, 2) === '1.0\\times10^{2}', `繰り上がり 99.6 → 1.0×10²：${fmtSig(99.6, 2)}`);
 ok(fmtSig(6.31e13, 2) === '6.3\\times10^{13}' && fmtSig(2.5e-5, 2) === '2.5\\times10^{-5}', `大きい・小さい数：${fmtSig(6.31e13, 2)} ${fmtSig(2.5e-5, 2)}`);
 ok(fmtSig(-18.15, 2) === '-18', `負の数：${fmtSig(-18.15, 2)}`);
-{ const r = run(calcs.find(c => c.id === 'omori'), { vp: '6.0', vs: '3.5', T: '10' }); ok(r.sig === 2, `大森公式の入力（6.0・3.5・10）は 2 桁：${r.sig}`); }
+{ const d = calcs.find(c => c.id === 'omori');
+  const r0 = run(d, {}); ok(r0.sig === 2 && !r0.ambiguous.length, `初期値（10 は sig: 2 と登録）は 2 桁：${r0.sig}`);
+  const r = run(d, { vp: '6.0', vs: '3.5', T: '20' }); ok(r.sig === null && r.ambiguous.length === 1 && r.ambiguous[0].key === 'T', '人が 20 と入れると曖昧で、有効数字は不明');
+  const r2 = run(d, { vp: '6.0', vs: '3.5', T: '20' }, { digits: 3 }); ok(r2.sig === 3, '桁数を指定すれば、その桁数');
+  ok(JSON.stringify(r.out) === JSON.stringify(r2.out), '有効数字の指定で計算の値は変わらない（丸めは表示だけ）');
+  const r3 = run(d, { vp: '6.0', vs: '3.5', T: '2.0e1' }); ok(r3.sig === 2 && r3.out.D === 168, '2.0e1 は 2 桁、値は 20 として計算');
+  const r4 = run(d, { vp: '6.0', vs: '3.5', T: '20' }, { assumed: { T: 3 } }); ok(r4.sig === 2, 'スライダーで決めた値は刻みの桁（3）まで有効とみなし、全体は 6.0・3.5 の 2 桁');
+  ok(run(d, { T: '70' }).warnings.some(w => w.includes('60 秒')), '大森公式：T > 60 s で近似の注意');
+  ok(run(d, { T: '1000' }).warnings.some(w => w.includes('範囲')), '想定の範囲の外の入力に注意'); }
+// 適用範囲の注意（境界の内側では出ない）
+const W = (id, v) => (LIMITS[id] ? LIMITS[id](v) : []).filter(Boolean);
+ok(W('hubble', { d: 5, H0: 70 }).length === 1 && W('hubble', { d: 100, H0: 70 }).length === 0, 'ハッブル：10 Mpc 未満で注意、100 Mpc では出ない');
+ok(W('hubble', { d: 1000, H0: 70 }).some(w => w.includes('0.1')), 'ハッブル：z > 0.1 で注意');
+ok(W('parallax', { p: 1 }).length === 1 && W('parallax', { p: 0.1 }).length === 0, '年周視差：0.77″ をこえると注意');
+ok(W('humidity', { T: 45, Td: 10 }).length === 1 && W('humidity', { T: 25, Td: 17 }).length === 0, 'テテンスの式：40 ℃ をこえると注意');
+ok(W('radiometric-age', { T: 4.47e9, ratio: 2 }).length === 1 && W('radiometric-age', { T: 4.47e9, ratio: 0.5 }).length === 0, '放射年代：地球の年齢より古いと注意');
+ok(W('plate-speed', { d: 3000, age: 10 }).length === 1 && W('plate-speed', { d: 3000, age: 40 }).length === 0, 'プレートの速さ：20 cm/年をこえると注意');
+ok(W('synodic', { P: 1.05 }).length === 1 && W('synodic', { P: 1.88 }).length === 0, '会合周期：1 年に近いと注意');
+ok(Object.keys(LIMITS).sort().join() === Object.keys(MODELS).sort().join(), 'すべての計算モデルに適用範囲の注意の関数がある');
+// 初期値の有効数字：曖昧な初期値には sig がある
+for (const d of calcs) for (const i of d.inputs) if (!i.exact && sigInfo(i.value).ambiguous) ok(i.sig >= 1, `${d.id}.${i.key}：曖昧な初期値 ${i.value} に sig がある`);
+for (const d of calcs) { const r = run(d, {}); ok(r.sig !== null && !r.ambiguous.length && !r.warnings.length, `${d.id}：初期値で有効数字が決まり、注意が出ない（${r.sig}・${r.warnings}）`); }
 { const r = run(calcs.find(c => c.id === 'kepler3'), { a: '5.20', M: '1' }); ok(r.sig === 3, `定数（exact）は有効数字に数えない：${r.sig}`); }
 
 console.log(`calc.test: ${n} 件中 ${n - bad} 件 OK（計算モデル ${calcs.length}）`);

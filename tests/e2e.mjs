@@ -62,7 +62,7 @@ async function newPage({ state = null, route = null, sw = false } = {}) {
   if (route) await route(page);
   return page;
 }
-const next = (page) => page.locator('button:has-text("次")').first().click();
+const next = async (page) => ((await page.locator('#next').count()) ? page.locator('#next').click() : page.locator('button:has-text("次")').first().click());
 
 try {
   const fixture = JSON.parse(fs.readFileSync(path.join(root, 'tests/fixtures/state-v1.json'), 'utf8'));
@@ -441,11 +441,99 @@ try {
     await page.locator('#inputs input').first().fill('1');
     await page.click('#judge'); await page.waitForTimeout(600);
     await page.click('#giveup'); await page.waitForTimeout(900);
-    ok(await page.locator('.review-guide').count() === 1, '完答できないと「見直すとよいこと」が出る');
-    ok(await page.locator('.review-guide .mc-card').count() >= 1, '主な概念のよくある誤解が出る');
-    ok(await page.locator('.review-guide .link-card[href="#calc=omori"]').count() === 1 && await page.locator('.review-guide a[href^="#atlas="]').count() === 1, '計算と知識の地図へ誘導する');
+    ok(await page.locator('.guide.g-ng').count() === 1, '完答できないと「見直すとよいこと」が出る');
+    ok(await page.locator('.guide.g-ng .mc-card').count() >= 1, '主な概念のよくある誤解が出る');
+    ok(await page.locator('.guide.g-ng .link-card[href="#calc=omori"]').count() === 1 && await page.locator('.guide.g-ng a[href^="#atlas="]').count() === 1, '計算と知識の地図へ誘導する');
     ok(page.errors.length === 0, `v0.3 の画面でエラーなし ${page.errors.slice(0, 3)}`);
     await page.context().close();
+  }
+  // 6d. v0.4.0：解答後の案内（誤答の選択肢 → 誤概念、正解 → 次に進む）・能力ごとの理解・対応の確認・有効数字の曖昧さ・PC 幅・ダーク
+  {
+    const page = await newPage({ state: fixture });
+    const before = JSON.stringify(await page.evaluate(() => 0));
+    // 誤答の選択肢から誤概念へ（断定しない言い方）
+    await page.goto(U + '#today'); await page.waitForTimeout(1000);
+    await page.evaluate("__gaia.open(['SOL-EQK-010', 'SOL-INT-007', 'SOL-VOL-001'])"); await page.waitForTimeout(1500);
+    await conf(page);
+    await page.locator('.field.pick .opt:has-text("マグニチュードが大きい地震では、どこでも震度が大きい")').click();
+    await page.click('#judge'); await page.waitForTimeout(600);
+    if (await page.locator('#giveup').count()) { await page.click('#giveup'); await page.waitForTimeout(900); }
+    ok(await page.locator('.guide.g-ng').count() === 1, '不正解のあとに「見直すとよいこと」');
+    const gt = await page.locator('.guide-pick').innerText();
+    ok(gt.includes('選ばれることが多い') && gt.includes('原因がこれとは限りません'), `選んだ選択肢の誤解を、断定せずに示す（${gt.slice(0, 60)}）`);
+    ok(gt.includes('マグニチュードが大きいほど'), '選んだ選択肢に結びついた誤概念（震度とマグニチュード）');
+    ok(await page.locator('.guide-pick .mc-fix[open]').count() === 1, '誤解を直すための説明が開いて出る');
+    ok(await page.locator('.guide #grem').count() === 1, '補強問題を追加できる');
+    ok((await page.locator('.guide').innerText()).includes('自動で推定'), '対応が自動推定であることを明示');
+    let L = await LS(page);
+    ok(JSON.stringify(L.log[L.log.length - 1].mc) === '["MC-MAG-INTENSITY"]', '学習記録に、選んだ選択肢の誤概念を残す');
+    const n0 = L.log.length;
+    await page.click('#grem'); await page.waitForTimeout(800);
+    ok((await page.locator('#grem').innerText()).includes('追加しました'), '補強問題を追加');
+    await next(page); await page.waitForTimeout(1000);
+    ok((await page.locator('.why').innerText()).includes('補強問題'), '追加した補強問題が次に出る（出題の理由つき）');
+    await page.locator('#quit, .quit, button:has-text("やめる")').first().click().catch(() => {});
+    // 「その誤解でも選びうる」選択肢は、可能性として示す
+    await page.goto(U + '#today'); await page.waitForTimeout(800);
+    await page.evaluate("__gaia.open(['SOL-INT-007'])"); await page.waitForTimeout(1400);
+    await conf(page);
+    await page.locator('.field.pick .opt:has-text("化学組成")').click();
+    await page.click('#judge'); await page.waitForTimeout(600);
+    if (await page.locator('#giveup').count()) { await page.click('#giveup'); await page.waitForTimeout(900); }
+    ok((await page.locator('.guide-pick').innerText()).includes('可能性があります'), '確からしさが低い対応は「可能性」として示す');
+    // 正解のあと：次に進む（概念・次に学ぶ概念・発展問題）
+    await page.goto(U + '#today'); await page.waitForTimeout(800);
+    await page.evaluate("__gaia.open(['SOL-VOL-001'])"); await page.waitForTimeout(1400);
+    await conf(page);
+    await page.locator('.field.pick .opt:has-text("SiO₂ が多く、温度が低いマグマほど粘性が大きい")').click();
+    await page.click('#judge'); await page.waitForTimeout(900);
+    ok(await page.locator('.guide.g-ok').count() === 1 && await page.locator('.guide.g-ng').count() === 0, '正解のあとは「次に進む」');
+    ok(await page.locator('.guide.g-ok a.chip.tech.main').count() === 1, '正解：この問題の主概念');
+    const gl = await page.locator('.guide.g-ok .link-card').count();
+    ok(gl <= 3, `正解：リンクは少なく（${gl}）`);
+    // 能力ごとの理解
+    await page.goto(U + '#map'); await page.waitForTimeout(1500);
+    ok(await page.locator('.ab-row').count() === 10, '定着度に能力 10 行');
+    ok(await page.locator('.ab-row .ab-none:has-text("評価データ不足")').count() >= 5, '記録が少ない能力は「評価データ不足」');
+    // 対応の確認（管理者用）：学習記録とは別に保存
+    const stBefore = JSON.stringify((await LS(page)).log);
+    await page.goto(U + '#review=' + encodeURIComponent('s=auto&u=SOL-04')); await page.waitForTimeout(2000);
+    ok(await page.locator('.rv-card').count() >= 1, '確認の画面に問題が並ぶ');
+    await page.locator('.rv-card .rv-acts button[data-st="human"]').first().click(); await page.waitForTimeout(300);
+    ok((await page.locator('#rvn').innerText()) === '1' && (await page.locator('.rv-card .rv-st.st-human').count()) >= 1, '確認すると「人間確認済み」になり、件数が増える');
+    const rv = await page.evaluate(() => JSON.parse(localStorage.getItem('gaia.review.v1')));
+    ok(rv && Object.keys(rv.edits).length === 1, '確認結果は gaia.review.v1 に保存');
+    ok(JSON.stringify((await LS(page)).log) === stBefore, '確認しても学習記録は変わらない');
+    const [dl] = await Promise.all([page.waitForEvent('download'), page.click('#rvexp')]);
+    const body = JSON.parse(fs.readFileSync(await dl.path(), 'utf8'));
+    ok(body.schema === 'gaia.link-review/1' && Object.keys(body.edits).length === 1, '確認結果を書き出せる（tools/apply_review.py 用）');
+    // 有効数字の曖昧な入力
+    await page.goto(U + '#calc=omori'); await page.waitForTimeout(1200);
+    await page.fill('#ci-T', '20'); await page.waitForTimeout(400);
+    ok(await page.locator('.calc-amb').count() === 1 && (await page.locator('.calc-table thead').innerText()).includes('不明'), '20 と入れると有効数字は「不明」として理由を出す');
+    await page.selectOption('#cdig', '3'); await page.waitForTimeout(300);
+    ok((await page.locator('.calc-table thead').innerText()).includes('3 桁（指定）') && (await page.locator('.calc-table tbody tr').nth(1).innerText()).includes('168'), '桁数を選べる');
+    await page.selectOption('#cdig', ''); await page.fill('#ci-T', '2.0e1'); await page.waitForTimeout(400);
+    ok(await page.locator('.calc-amb').count() === 0 && (await page.locator('.calc-table thead').innerText()).includes('2 桁'), '2.0e1 なら 2 桁');
+    await page.fill('#ci-T', '70'); await page.waitForTimeout(400);
+    ok((await page.locator('.calc-warn').innerText()).includes('60 秒'), '適用範囲の外では注意を出す');
+    ok(page.errors.length === 0, `v0.4 の画面でエラーなし ${page.errors.slice(0, 3)}`);
+    await page.context().close();
+    // PC の幅（1280）とダークモード
+    const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 }, colorScheme: 'dark', serviceWorkers: 'block' });
+    await ctx.addInitScript((s) => { if (!sessionStorage.getItem('seeded')) { sessionStorage.setItem('seeded', '1'); localStorage.setItem('gaia.v1', s); } }, JSON.stringify(fixture));
+    const pc = await ctx.newPage(); const errs = []; pc.on('pageerror', e => errs.push(String(e)));
+    for (const h of ['#atlas', '#atlas=foehn', '#calc=foehn', '#map', '#review', '#search=' + encodeURIComponent('フェーン')]) {
+      await pc.goto(U + h); await pc.waitForTimeout(1300);
+      ok(await pc.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1), `PC 幅で横にはみ出さない（${h}）`);
+    }
+    const bg = await pc.evaluate(() => getComputedStyle(document.body).backgroundColor);
+    ok(/rgb\((1\d|2\d|3\d),/.test(bg), `ダークモードの背景（${bg}）`);
+    const ink = await pc.evaluate(() => getComputedStyle(document.querySelector('h1')).color);
+    ok(ink !== bg && /rgb\((2[0-5]\d|1[5-9]\d)/.test(ink), `ダークモードの文字は明るい（${ink}）`);
+    ok(errs.length === 0, `PC・ダークでエラーなし ${errs.slice(0, 2)}`);
+    await ctx.close();
+    void before;
   }
   // 7'. Service Worker：自分のキャッシュだけを管理し、同じドメインの他のアプリのキャッシュは消さない。オフラインでも問題・探究が使える
   {
@@ -458,7 +546,7 @@ try {
     await page.goto(U + '#lab=identify'); await page.waitForTimeout(1500);
     const v = JSON.parse(fs.readFileSync(path.join(root, 'data/index.json'), 'utf8')).dataVersion;
     const keys = await page.evaluate(async () => caches.keys());
-    ok(keys.includes('gaia-data-' + v) && keys.includes('gaia-v0.3.0'), `コード用とデータ用のキャッシュ ${keys}`);
+    ok(keys.includes('gaia-data-' + v) && keys.includes('gaia-v0.4.0'), `コード用とデータ用のキャッシュ ${keys}`);
     ok(keys.includes('lemma-v0.9.0') && keys.includes('celestia-v0.5.0'), '同じドメインの他のアプリのキャッシュを消さない');
     await page.context().setOffline(true);
     await page.goto(U + '#today'); await page.waitForTimeout(1200);
@@ -470,6 +558,8 @@ try {
     ok(await page.locator('#atnet .an-nb').count() >= 2, 'オフラインでも知識の地図が使える');
     await page.goto(U + '#calc=lcl'); await page.waitForTimeout(1500);
     ok((await page.locator('.calc-table').innerText()).includes('1000'), 'オフラインでも計算ワークベンチが使える');
+    await page.goto(U + '#map'); await page.waitForTimeout(1500);
+    ok(await page.locator('h2:has-text("能力ごとの理解")').count() === 1, 'オフラインでも能力ごとの理解の欄が出る（記録がなければ「まだ記録がありません」）');
     await page.context().setOffline(false);
     fakeDataVersion = 'e2enewversion';
     await page.goto(U + '#today'); await page.waitForTimeout(1500);

@@ -2,7 +2,7 @@
 //   MODELS[id](入力) → { out: { キー: 数値 }, steps: [TeX], notes: [文] }
 //   入力・出力の名前・単位・範囲は content/calcs.json にあり、画面（js/calc/view.js）がそれを使う。
 //   計算が正しいことは tests/calc.test.mjs で、教科書の値・別の式からの値と照らして確かめる。
-export const FILE_VERSION = '0.3.0';
+export const FILE_VERSION = '0.4.0';
 
 export const CONST = {
   sigma: 5.67e-8,        // シュテファン・ボルツマン定数 [W/(m²·K⁴)]
@@ -33,14 +33,22 @@ export function fmt(x, n = 3) {
 }
 const F = (x) => fmt(x, 4);
 
-// 入力の文字列から有効数字の桁数を数える（"0.0350" → 3、"1.2e3" → 2、"1200" → 4）
-//   整数の末尾の 0 は、測定値として書かれたものとして有効数字に数える（2 桁にしたいときは 1.2e3 と書く）
-export function sigFigs(s) {
+// 入力の文字列から有効数字を読む。
+//   "0.0350" → 3、"2.0e3" → 2、"2.000e3" → 4、"2000." → 4（小数点で末尾の 0 まで有効と示す）
+//   "2000" のように小数点のない整数の末尾の 0 は、有効数字かどうか決められない（曖昧）。
+//   → { n: 数えられる桁数（曖昧なら null）, min, max: 考えられる桁数の範囲, ambiguous }
+export function sigInfo(s) {
   const t = String(s).trim().toLowerCase().replace(/^[+-]/, '').split('e')[0];
   if (!/^\d*\.?\d*$/.test(t) || !/\d/.test(t)) return null;
-  const d = t.replace('.', '').replace(/^0+/, '');
-  return Math.max(1, d.length);
+  if (t.includes('.')) { const d = t.replace('.', '').replace(/^0+/, ''); const k = Math.max(1, d.length); return { n: k, min: k, max: k, ambiguous: false }; }
+  const d = t.replace(/^0+/, '');
+  if (!d) return { n: 1, min: 1, max: 1, ambiguous: false };   // 0
+  const core = d.replace(/0+$/, '');
+  if (core.length === d.length) return { n: d.length, min: d.length, max: d.length, ambiguous: false };
+  return { n: null, min: core.length, max: d.length, ambiguous: true };
 }
+// 有効数字の桁数（曖昧・数でないときは null）
+export function sigFigs(s) { const i = sigInfo(s); return i ? i.n : null; }
 // 有効数字 n 桁の表記（TeX）。末尾の 0 も残し、整数部が n 桁より多いときは ×10ⁿ にする（1000 を 2 桁 → 1.0×10³）
 export function fmtSig(x, n) {
   if (!Number.isFinite(x)) return '—';
@@ -253,18 +261,52 @@ export const MODELS = {
   },
 };
 
-// 1つのモデルを計算する（入力の検査つき）。def は content/calcs.json の1件
-export function run(def, raw) {
+// 適用範囲の注意（計算はするが、モデルや近似が成り立たないおそれがあるとき）
+export const LIMITS = {
+  eratosthenes: (v) => [v.theta > 90 && '南中高度の差が 90° をこえることはない（同じ半球・同じ日の測定か確かめる）'],
+  omori: (v) => [v.T > 60 && '初期微動継続時間が 60 秒をこえる（震源距離がおよそ 500 km 以上）と、地震波が曲がって進むので大森公式の近似が悪くなる'],
+  'magnitude-energy': (v) => [Math.max(v.M1, v.M2) > 9.5 && '観測された最大の地震は M9.5（1960 年チリ地震）。それより大きい値は想定の外'],
+  'airy-root': (v) => [v.h > 8.9 && '地球で最も高い山は約 8.8 km'],
+  'heat-flow': (v) => [v.grad > 100 && '地温勾配が 100 K/km をこえるのは火山地域などに限られ、熱伝導だけの式では表せないことが多い'],
+  'plate-speed': (v) => [v.d / v.age * 0.1 > 20 && '年に 20 cm をこえる速さで動くプレートは知られていない（距離か年代を確かめる）'],
+  'tsunami-speed': (v) => [v.h > 11000 && '最も深い海溝でも約 1.1 万 m'],
+  'radiometric-age': (v) => [v.T * Math.log2(1 + v.ratio) > 4.6e9 && '地球の年齢（約 46 億年）より古い。いん石などでなければ、娘核種がはじめからあったか、出入りがあった可能性'],
+  lcl: (v) => [],
+  foehn: (v) => [],
+  humidity: (v) => [(v.T < -30 || v.T > 40 || v.Td < -30) && 'テテンスの式は −30〜40 ℃ くらいで表の値とよく合う近似。その外では誤差が大きくなる'],
+  'radiative-eq-temp': (v) => [],
+  culmination: (v) => [Math.abs(v.phi) > 90 && '緯度は −90°〜90°', Math.abs(v.dec) > 90 && '赤緯は −90°〜90°'],
+  synodic: (v) => [Math.abs(v.P - 1) < 0.1 && '公転周期が 1 年に近いと、会合周期はとても長くなる（並びがなかなか変わらない）'],
+  kepler3: (v) => [],
+  luminosity: (v) => [(v.T < 2000 || v.T > 50000) && '恒星の表面温度はおよそ 2000〜50000 K の範囲'],
+  parallax: (v) => [v.p > 0.77 && '最も近い恒星（プロキシマ・ケンタウリ）でも年周視差は約 0.77″'],
+  'distance-modulus': (v) => [v.d < 1.3 && '最も近い恒星でも約 1.3 pc'],
+  hubble: (v) => [v.d < 10 && '近い銀河（10 Mpc 以内）では、銀河自身の運動（固有運動）が後退速度と同じくらいになり、法則からずれる',
+    v.H0 * v.d / CONST.c > 0.1 && 'z が 0.1 をこえると、v ≒ cz・v ＝ H₀r の近似が悪くなる（宇宙の膨張の歴史を考える必要がある）'],
+};
+
+// 1つのモデルを計算する（入力の検査つき）。def は content/calcs.json の1件。
+//   opts.digits：有効数字の桁数を人が指定したとき。指定がなく、曖昧な入力（2000 など）があれば、有効数字は不明（sig: null）にする。
+//   入力が初期値のままで、初期値に sig があれば、その桁数を使う。opts.assumed[key]：スライダーで決めた値の桁数。内部の計算は丸めない（丸めるのは表示だけ）。
+export function run(def, raw, opts = {}) {
   const fn = MODELS[def.id];
   if (!fn) throw new Error(`計算モデル ${def.id} がありません`);
-  const vals = {}, sig = [];
+  const vals = {}, sig = [], ambiguous = [], warnings = [];
   for (const inp of def.inputs) {
     const s = raw[inp.key] ?? String(inp.value);
     const x = Number(String(s).replace(/[，,]/g, '').replace(/[−–]/g, '-'));
     if (!Number.isFinite(x)) throw new RangeError(`「${inp.label}」に数値を入れてください`);
     vals[inp.key] = x;
-    if (!inp.exact) { const n = sigFigs(s); if (n) sig.push(n); }
+    if (x < inp.min || x > inp.max) warnings.push(`「${inp.label}」が想定の範囲（${inp.min}〜${inp.max} ${inp.unit}）の外です`);
+    if (inp.exact) continue;
+    const info = sigInfo(s);
+    if (opts.assumed && opts.assumed[inp.key]) sig.push(opts.assumed[inp.key]);   // スライダーで決めた値（桁数はスライダーの刻みから）
+    else if (String(s) === String(inp.value) && inp.sig) sig.push(inp.sig);
+    else if (info && info.ambiguous) ambiguous.push({ key: inp.key, label: inp.label, value: s, min: info.min, max: info.max });
+    else if (info && info.n) sig.push(info.n);
   }
   const r = fn(vals);
-  return { ...r, sig: sig.length ? Math.min(...sig) : null, vals };
+  for (const w of (LIMITS[def.id] ? LIMITS[def.id](vals) : [])) if (w) warnings.push(w);
+  const auto = ambiguous.length ? null : (sig.length ? Math.min(...sig) : null);
+  return { ...r, sig: opts.digits || auto, sigAuto: auto, ambiguous, warnings, vals };
 }

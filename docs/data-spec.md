@@ -1,4 +1,4 @@
-# GAIA データ仕様（v0.3）
+# GAIA データ仕様（v0.4）
 
 正規データ `content/`（マスター）→ `tools/build_data.py` → アプリ用データ `data/`。アプリが読むのは `data/` だけ。
 JSON Schema は `tools/schema/`、Schema で見られない関係の検査は `tools/validate_content.py`。
@@ -103,9 +103,11 @@ JSON Schema は `tools/schema/`、Schema で見られない関係の検査は `t
 | --- | --- |
 | `concepts.json` | `{id, name, field, summary, aka?: [別名], requires: [前提の概念], laws: [法則], rels: [{to, type, note}], terms: [用語], labs: [探究], calcs: [計算]}`。`type` は `broader`（相手が上位概念）・`part`（自分が相手の構成要素）・`cause`（自分が原因で相手が結果）・`temporal`（自分のあとに相手）・`evidence`（自分が観測事実で相手が解釈）・`application`（自分を相手に応用）・`spatial`・`math`・`contrast`・`principle`（向きなし）。1組の概念の関係はどちらか一方の概念に1つだけ書く。前提関係・上位概念の循環、孤立した概念は検査でエラー |
 | `laws.json` | `{id, name, tex, conditions, concepts, origin, basis?, derivation?}`。`origin` は `fundamental`／`empirical`／`derived`／`definition`。`derived` は `derivation`（1段ずつ）が必須、`fundamental`・`empirical` は `basis` が必須 |
-| `misconceptions.json` | `{id, wrong, right, why（誤解が生じる理由）, concepts, terms?, labs?, calcs?, remedy: [補強問題の ID]}` |
+| `misconceptions.json` | `{id, area（12分野）, wrong, right, why（誤解が生じる理由）, correction（直すための説明）, concepts, laws, terms, labs?, calcs?, remedy: [補強問題の ID]}`。詳しくは [misconceptions.md](misconceptions.md) |
+| `abilities.json` | `{id, name, desc, signals}`（問題が測る能力 10。設計は [abilities.md](abilities.md)） |
+| `problem_links.json` | 問題ID → `{concepts: [{id, role: main/sub/mention, st, by}], laws, terms, misconceptions, abilities, labs, calcs: [{id, st, by}], distractors: [{option, mc, certainty: likely/possible, st, by}]}`。`st` は `unreviewed`（未確認）・`auto`（自動推定）・`human`（人間確認済み）・`needs-fix`（修正が必要）・`weak`（関連性が低い）。`tools/estimate_links.py` は `auto` だけを作り直し、それ以外は残す。主概念は1問に1つ（`problem.json` の先頭と違ってよいのは `human` のときだけ）。難易度・出題形式は problem.json、前提知識は主概念の `requires` から作るので、ここには持たない |
 | `labs.json` | `{id（＝ 画面の #lab=<ID>）, name, kind: sim/explore/catalog, concepts, how（操作）, model（使っているモデル）, assumptions: [前提], limits: [限界]}` |
-| `calcs.json` | `{id, name, field, concepts, laws, formula（TeX）, meaning, background, conditions, dims（単位の確認）, inputs: [{key, label, symbol, unit, value（文字列。有効数字を数える）, min, max, step, exact?, log?}], outputs: [{key, label, unit}], example, sweep: {input, output, log?}}`。計算は `js/calc/engine.js` の `MODELS[id]`（`tests/calc.test.mjs` が対応を確かめる） |
+| `calcs.json` | `{id, name, field, concepts, laws, formula（TeX）, meaning, background, conditions, dims（単位の確認）, inputs: [{key, label, symbol, unit, value（文字列。有効数字を数える）, sig?（初期値が 2000 のように曖昧なときの桁数）, min, max, step, exact?, log?}], outputs: [{key, label, unit}], example, sweep: {input, output, log?}}`。計算は `js/calc/engine.js` の `MODELS[id]`（`tests/calc.test.mjs` が対応を確かめる） |
 
 ## 探究のデータ（`content/geo/`）
 

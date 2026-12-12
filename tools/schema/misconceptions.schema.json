@@ -17,10 +17,14 @@
     "type": "object",
     "required": [
      "id",
+     "area",
      "wrong",
      "right",
      "why",
+     "correction",
      "concepts",
+     "laws",
+     "terms",
      "remedy"
     ],
     "additionalProperties": false,
@@ -28,6 +32,22 @@
      "id": {
       "type": "string",
       "pattern": "^MC-[A-Z0-9]+(-[A-Z0-9]+)*$"
+     },
+     "area": {
+      "enum": [
+       "earth-structure",
+       "plate-tectonics",
+       "earthquake",
+       "volcano",
+       "rocks-minerals",
+       "strata-structure",
+       "history-fossils",
+       "weather",
+       "ocean",
+       "astronomy",
+       "solar-system",
+       "cosmology"
+      ]
      },
      "wrong": {
       "type": "string"
@@ -39,7 +59,18 @@
       "type": "string",
       "minLength": 6
      },
+     "correction": {
+      "type": "string",
+      "minLength": 20
+     },
      "concepts": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      }
+     },
+     "laws": {
       "type": "array",
       "items": {
        "type": "string",

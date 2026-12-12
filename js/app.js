@@ -18,11 +18,13 @@ import {
 } from './catalog.js';
 import { techMastery, techCandidates, masterChecklist, makeCtx, transferTargets, transferWhy, MASTER, STATUS, TRANSFER, TRANSFER_KIND } from './mastery.js';
 import * as M_GRAPH from './knowledge/graph.js';
+import * as M_ABIL from './ability.js';
+import { abilityStats, MIN_PROBLEMS } from './ability.js';
 import * as M_ATLAS from './knowledge/atlas.js';
 import { buildGraph, searchAll } from './knowledge/graph.js';
 import { renderAtlas, linksHTML, miscHTML, searchHitsHTML } from './knowledge/atlas.js';
 
-const VERSION = '0.3.0';
+const VERSION = '0.4.0';
 const KEY = M_STORE.KEY;   // gaia.v1（同じドメインの Lemma（lemma.v2）・ぶつりば・CELESTIA と混ざらない名前）
 let sync = null, syncApplying = false, syncStatus = null;   // アカウントと同期（initSync で用意）
 const $ = (sel, el = document) => el.querySelector(sel);
@@ -285,7 +287,7 @@ function route() {
     if (tab === 'set') openCollection(arg); else openIds(arg.split(',').map(x => x.trim()).filter(Boolean));
     return;
   }
-  const tabOf = { practice: 'today', search: 'today', concept: 'concepts', law: 'concepts', atlas: 'concepts', calc: 'lab' };
+  const tabOf = { practice: 'today', search: 'today', concept: 'concepts', law: 'concepts', atlas: 'concepts', calc: 'lab', review: 'settings' };
   $$('.tabbar a').forEach(a => a.classList.toggle('on', a.dataset.tab === (tabOf[tab] || tab)));
   document.body.dataset.tab = tab;
   clearGraphs();
@@ -297,6 +299,7 @@ function route() {
   if (tab === 'concept') return renderConcept(arg);
   if (tab === 'atlas') return renderAtlasTab(arg);
   if (tab === 'calc') return renderCalcTab(arg);
+  if (tab === 'review') return renderReviewTab(arg);
   if (tab === 'law') return renderLaw(arg);
   if (tab === 'map') return renderMap();
   if (tab === 'settings') return renderSettings();
@@ -367,6 +370,12 @@ async function renderCalcTab(arg) {
   if (M.FILE_VERSION !== VERSION) showBanner(`<b>古いファイルが混ざっています（v${VERSION}）</b>js/calc/view.js が更新されていません。`);
   return withGraph((G) => (arg ? M.renderCalc(view, G, { esc, math, toast }, arg) : M.renderCalcList(view, G, { esc, math, toast })));
 }
+async function renderReviewTab(arg) {
+  let M;
+  try { M = await import('./review/view.js'); } catch (e) { view.innerHTML = `<p class="muted">確認の画面を読み込めませんでした（${esc(e.message)}）。</p>`; return; }
+  if (M.FILE_VERSION !== VERSION) showBanner(`<b>古いファイルが混ざっています（v${VERSION}）</b>js/review/view.js が更新されていません。`);
+  return withGraph((G) => M.renderReview(view, { esc, math, toast, download, entryById, ENTRIES, FIELDS, LEVELS, getBody, ensureBodies, G, abilities: knowledgeCache.abilities || [], linkStats: knowledgeCache.linkStats || {} }, arg));
+}
 // 探究ページに出す「このモデルについて」と、関係する概念・計算（labs.json）
 function labInfoHTML(id) {
   const G = graph();
@@ -388,20 +397,121 @@ function termConceptsHTML(tid) {
   const cs = G ? (G.conceptsOfTerm.get(tid) || []).filter(c => G.concepts.has(c)) : [];
   return cs.length ? `<div class="lab-links"><span class="muted small">この用語が出てくる概念</span>${cs.map(c => `<a class="chip tech" href="#atlas=${esc(c)}">${esc(G.concepts.get(c).name)}</a>`).join('')}</div>` : '';
 }
-// 完答できなかったときの案内：この問題・主な概念のよくある誤解と、確かめる探究・計算・知識の地図
-function reviewGuideHTML(e) {
+// ---------- 解答後の案内（v0.4）：問題に直接関係するものだけを、少しずつ ----------
+//   正解：この問題の概念・法則・次に学ぶ概念・発展問題・シミュレーション
+//   不正解：選んだ選択肢の誤解（断定しない）・ほかの誤解・前提の概念・補強問題・探究と計算
+const uniq = (a) => [...new Set(a.filter(Boolean))];
+// 選んだ誤答の選択肢（「選ぶ」欄と、選択式で選択肢にした欄）
+function wrongPicksOf(fields) {
+  const out = [];
+  for (const x of fields) {
+    if (x.mode === 'choice') { if (x.pick !== null && x.pick !== 0) out.push(String(x.opts[x.pick])); continue; }
+    if (x.f.kind === 'pick') for (const i of x.sel) if (!x.f.answer.includes(i)) out.push(String(x.f.options[i]));
+  }
+  return out;
+}
+// 選んだ誤答に結びついた誤概念：[{ id, certainty }]（likely：その誤解を表す選択肢、possible：その誤解でも選びうる）
+function pickedMisconceptions(b, picks) {
+  const plainOf = (t) => String(t).replace(/\$/g, '');
+  const out = new Map();
+  for (const [opt, mc, cert] of (b && b.dm) || []) {
+    if (!picks.some(pk => plainOf(pk).includes(plainOf(opt)))) continue;
+    if (!out.has(mc) || cert === 'likely') out.set(mc, cert);
+  }
+  return [...out].map(([id, certainty]) => ({ id, certainty }));
+}
+function mainConceptOf(e) {
+  const lk = (getBody(e.id) || {}).lk;
+  const m = lk && lk.c.find(x => x[1] === 'main');
+  return m ? m[0] : (e.c || [])[0];
+}
+// 同じ主概念で、難易度が上の・まだ解いていない問題（発展）／補強問題（誤概念の補強問題 → 同じ主概念の同じか易しい問題）
+function advancedProblem(e, main) {
+  const c = main && CON && CON.byId.get(main);
+  if (!c) return null;
+  const inS = new Set(session.steps.map(s => s.pid));
+  return c.main.map(id => entryById.get(id)).filter(x => x && x.lv > e.lv && !inS.has(x.id) && !state.problems[x.id])
+    .sort((x, y) => x.lv - y.lv)[0] || null;
+}
+function remedyProblem(e, mcIds, main) {
+  const G = graph();
+  const inS = new Set(session.steps.map(s => s.pid));
+  const ok = (x) => x && x.id !== e.id && !inS.has(x.id);
+  const fromMc = uniq(mcIds.flatMap(id => (G && G.misconception.get(id) || {}).remedy || [])).map(id => entryById.get(id)).filter(ok);
+  const pick = fromMc.find(x => !state.problems[x.id]) || fromMc[0];
+  if (pick) return { e: pick, why: '補強問題（誤解を確かめる）' };
+  const c = main && CON && CON.byId.get(main);
+  const same = c ? c.main.map(id => entryById.get(id)).filter(x => ok(x) && x.lv <= e.lv) : [];
+  const s2 = same.find(x => !state.problems[x.id]) || same[0];
+  return s2 ? { e: s2, why: `補強問題（同じ概念「${conName(main)}」）` } : null;
+}
+async function insertStep(pid, why, btn, doneLabel) {
+  btn.disabled = true;
+  try { await ensureBodies([pid]); } catch { btn.disabled = false; toast('問題を読み込めませんでした'); return; }
+  session.steps.splice(session.i + 1, 0, { kind: 'problem', pid, why });
+  saveSession();
+  btn.textContent = doneLabel;
+  const nx = $('#next'); if (nx) nx.textContent = '次へ（追加した問題）';
+}
+function guideHTML(e, sg, picked) {
   const G = graph();
   if (!G) return '';
-  const main = (e.c || [])[0];
-  const ms = [...new Set([...(e.m || []), ...(main ? G.miscOf.get(main) || [] : [])])].map(id => G.misconception.get(id)).filter(Boolean).slice(0, 3);
-  const labs = main ? (G.labsOf.get(main) || []).map(x => G.lab.get(x)).filter(Boolean).slice(0, 2) : [];
-  const calcs = main ? (G.calcsOf.get(main) || []).map(x => G.calc.get(x)).filter(Boolean).slice(0, 2) : [];
-  if (!ms.length && !labs.length && !calcs.length && !main) return '';
+  const b = getBody(e.id) || {};
+  const lk = b.lk || null;
   const ctx = atlasCtx();
-  return `<div class="review-guide fade-in"><div class="label">見直すとよいこと</div>
-    ${ms.length ? `<p class="small muted" style="margin:0 0 6px">次のような誤解がなかったか、確かめてください。</p>${ms.map(m => miscHTML(G, ctx, m)).join('')}` : ''}
-    <div class="link-cards">${labs.map(x => `<a class="link-card" href="#lab=${esc(x.id)}"><span class="lc-kind">${x.kind === 'sim' ? 'シミュレーション' : '探究'}</span><b>${esc(x.name)}</b></a>`).join('')}${calcs.map(x => `<a class="link-card calc" href="#calc=${esc(x.id)}"><span class="lc-kind">計算</span><b>${esc(x.name)}</b></a>`).join('')}${main && G.concepts.has(main) ? `<a class="link-card atlas" href="#atlas=${esc(main)}"><span class="lc-kind">知識の地図</span><b>${esc(G.concepts.get(main).name)}のつながり</b></a>` : ''}</div>
-  </div>`;
+  const main = mainConceptOf(e);
+  const cons = lk ? lk.c.filter(x => x[1] !== 'mention').map(x => x[0]) : (e.c || []);
+  const autoNote = lk && ![...lk.c, ...lk.m].some(x => x[x.length - 1] === 'human')
+    ? '<p class="muted small guide-note">この問題と概念・誤概念の対応は自動で推定したもので、まだ人が確かめていません。</p>' : '';
+  const card = (href, kind, title, cls = '') => `<a class="link-card ${cls}" href="${esc(href)}"><span class="lc-kind">${esc(kind)}</span><b>${esc(title)}</b></a>`;
+  const labs = uniq([...(lk ? lk.z.map(x => x[0]) : []), ...(main ? G.labsOf.get(main) || [] : [])]).map(x => G.lab.get(x)).filter(Boolean);
+  const calcs = uniq([...(lk ? lk.x.map(x => x[0]) : []), ...(main ? G.calcsOf.get(main) || [] : [])]).map(x => G.calc.get(x)).filter(Boolean);
+  const chip = (id) => G.concepts.has(id) ? `<a class="chip tech${id === main ? ' main' : ''}" href="#concept=${esc(id)}">${esc(G.concepts.get(id).name)}</a>` : '';
+  if (sg === 'full') {
+    const laws = (lk ? lk.l.map(x => x[0]) : e.l || []).map(x => G.law.get(x)).filter(Boolean).slice(0, 2);
+    const next = main ? (G.adj.get(main) || []).filter(x => x.e.type === 'requires' && x.out).map(x => x.other)
+      .sort((x, y) => (ctx.status(x) === 'mastered') - (ctx.status(y) === 'mastered')).slice(0, 2) : [];
+    const adv = advancedProblem(e, main);
+    return `<div class="guide g-ok fade-in"><div class="label">次に進む</div>
+      <div class="chips-row">${cons.map(chip).join('')}${laws.map(l => `<a class="chip plain" href="#law=${esc(l.id)}">${esc(l.name)}</a>`).join('')}</div>
+      ${next.length || labs.length ? `<div class="link-cards">${next.map(n => card(`#concept=${n}`, '次に学ぶ概念', G.concepts.get(n).name)).join('')}${labs[0] ? card(`#lab=${labs[0].id}`, labs[0].kind === 'sim' ? 'シミュレーション' : '探究', labs[0].name) : ''}</div>` : ''}
+      ${adv ? `<button class="btn" id="gadv" data-pid="${esc(adv.id)}">発展問題を1問追加（${esc(LEVELS[adv.lv])}）</button>` : ''}
+      ${autoNote}</div>`;
+  }
+  const pickIds = picked.map(x => x.id).filter(id => G.misconception.has(id));
+  const likely = picked.some(x => x.certainty === 'likely');
+  const others = uniq([...(lk ? lk.m.map(x => x[0]) : e.m || []), ...(main ? G.miscOf.get(main) || [] : [])])
+    .filter(id => !pickIds.includes(id)).map(id => G.misconception.get(id)).filter(Boolean).slice(0, pickIds.length ? 1 : 2);
+  const pre = main && G.concepts.has(main) ? (G.concepts.get(main).requires || []).filter(c => G.concepts.has(c) && ctx.status(c) !== 'mastered').slice(0, 2) : [];
+  const rem = remedyProblem(e, [...pickIds, ...others.map(m => m.id)], main);
+  return `<div class="guide g-ng fade-in"><div class="label">見直すとよいこと</div>
+    <p class="small muted" style="margin:0 0 6px">まず上の解説で、自分の考えがどこで分かれたかを確かめてください。</p>
+    ${pickIds.length ? `<div class="guide-pick"><p class="small"><b>${likely ? '選んだ選択肢は、次の誤解から選ばれることが多いものです（原因がこれとは限りません）。' : '選んだ選択肢は、次の誤解から選んだ可能性があります（ほかの理由も考えられます）。'}</b></p>${pickIds.map(id => miscHTML(G, ctx, G.misconception.get(id), { fixOpen: true })).join('')}</div>` : ''}
+    ${others.length ? `<p class="small muted" style="margin:8px 0 0">${pickIds.length ? 'ほかに、' : ''}次のような誤解がなかったか確かめてください。</p>${others.map(m => miscHTML(G, ctx, m)).join('')}` : ''}
+    ${pre.length ? `<h3>前提の概念を復習する</h3><div class="chips-row">${pre.map(chip).join('')}</div>` : ''}
+    ${labs.length || calcs.length || main ? `<div class="link-cards">${labs.slice(0, 1).map(x => card(`#lab=${x.id}`, x.kind === 'sim' ? 'シミュレーション' : '探究', x.name)).join('')}${calcs.slice(0, 1).map(x => card(`#calc=${x.id}`, '計算', x.name, 'calc')).join('')}${main && G.concepts.has(main) ? card(`#atlas=${main}`, '知識の地図', `${G.concepts.get(main).name}のつながり`, 'atlas') : ''}</div>` : ''}
+    ${rem ? `<button class="btn" id="grem" data-pid="${esc(rem.e.id)}" data-why="${esc(rem.why)}">補強問題を1問追加（${esc(LEVELS[rem.e.lv])}）</button>` : ''}
+    ${autoNote}</div>`;
+}
+function bindGuide(root) {
+  $('#gadv', root)?.addEventListener('click', (ev) => insertStep(ev.currentTarget.dataset.pid, '発展問題（同じ概念で難易度が上）', ev.currentTarget, '発展問題を追加しました'));
+  $('#grem', root)?.addEventListener('click', (ev) => insertStep(ev.currentTarget.dataset.pid, ev.currentTarget.dataset.why, ev.currentTarget, '補強問題を追加しました'));
+}
+
+// ---------- 能力ごとの理解（js/ability.js）。少ない問題では評価しない ----------
+function abilityHTML() {
+  const K = knowledgeCache;
+  if (!K || !K.abilities) return '';
+  const st = abilityStats(state, K.abilities, (pid) => { const e = entryById.get(pid); return e && e.ab ? { ids: e.ab, auto: !e.abh } : null; });
+  const any = st.some(x => x.np);
+  const pc = (x) => Math.round(x * 100);
+  return `<h2>能力ごとの理解（目安）</h2>
+    <p class="muted small" style="margin:-4px 0 8px">問題ごとに「測る能力」を登録し、解いた問題の最近の結果（1問につき最新3回の平均）を能力ごとにまとめています。${MIN_PROBLEMS}問より少ない能力は評価しません。能力の登録の多くは自動推定です。</p>
+    ${any ? `<div class="ab-list">${st.map(x => `<div class="ab-row ${x.status}">
+      <span class="ab-name">${esc(x.name)}</span>
+      ${x.status === 'insufficient' ? `<span class="ab-none">評価データ不足（${x.np}問）</span>` : `<span class="ab-bar" role="img" aria-label="${esc(x.name)}：${pc(x.rate)}%（幅 ${pc(x.range[0])}〜${pc(x.range[1])}%）"><i class="rng" style="left:${pc(x.range[0])}%;width:${Math.max(1, pc(x.range[1]) - pc(x.range[0]))}%"></i><i class="pt" style="left:${pc(x.rate)}%"></i></span><span class="ab-val">${pc(x.rate)}%<small>${x.np}問${x.status === 'tentative' ? '・暫定' : ''}</small></span>`}
+    </div>`).join('')}</div>
+    <p class="muted small">帯は、問題の数から見た不確かさの幅（95 %）。問題が少ないほど広くなります。</p>` : '<p class="muted small">まだ記録がありません。</p>'}`;
 }
 
 // 概念の問題から出題：選んだ難易度の中で、主な概念の問題を先に、未着手（やさしい順・頻出度の高い順）→ 久しぶりの順
@@ -1595,12 +1705,13 @@ function renderWritten(step, e) {
     a.prevStat = state.pstat[e.id];
     $$('#self button').forEach(x => { x.disabled = true; x.classList.toggle('on', x.dataset.g === selfSg); });
     play(sg === 'full' ? 'full' : sg === 'part' ? 'part' : 'wrong');
-    a.log = recordResult(e.id, gradeOf(sg), { h: a.hint ? 1 : 0, c: a.conf, ok: sg === 'full', sg, min: a.min, in: spec ? 1 : 0, md: choiceN ? 'choice' : spec ? 'input' : 'self', disp: a.disputes.length ? a.disputes.slice() : undefined });
+    const picked = sg === 'full' ? [] : pickedMisconceptions(b, wrongPicksOf(fields));
+    a.log = recordResult(e.id, gradeOf(sg), { h: a.hint ? 1 : 0, c: a.conf, ok: sg === 'full', sg, min: a.min, in: spec ? 1 : 0, md: choiceN ? 'choice' : spec ? 'input' : 'self', disp: a.disputes.length ? a.disputes.slice() : undefined, ...(picked.length ? { mc: picked.map(x => x.id) } : {}) });
     const after = $('#after');
     after.innerHTML = `
       <div class="verdict v-${sg} fade-in">${ICON[sg]}<b>${SELF.find(x => x.id === sg).label}</b></div>
       ${confNoteHTML(sg, a.conf, $('#solbox') ? '' : b.k)}
-      ${sg !== 'full' ? reviewGuideHTML(e) : ''}
+      ${guideHTML(e, sg, picked)}
       ${recallHTML(e.id)}
       ${$('#solbox') ? '' : solutionHTML()}
       <div class="label">手応え（任意）</div>
@@ -1613,6 +1724,7 @@ function renderWritten(step, e) {
       </div>`;
     math(after);
     $('#similar')?.addEventListener('click', (ev) => addSimilar(e.id, ev.currentTarget));
+    bindGuide(after);
     bindRecall(e.id, sg);
     mountFigures(after, b.figs, { allowAnswer: true, onDone: (box) => math(box) });
     if ($('#solbox', after)) labButton($('#solbox', after), b.zk);
@@ -1957,6 +2069,7 @@ function renderMap() {
       ${nextActionsHTML()}
       ${strengthHTML()}
       ${conStrengthHTML()}
+      ${abilityHTML()}
       <h2>自信と結果のズレ</h2>
       <div class="calib">
         <div class="stat"><b>${pct(over, high.length)}</b><span>「確実」で完答できず（過信）</span></div>
@@ -2144,6 +2257,8 @@ function renderSettings() {
         ${integrityHTML()}
         <button class="btn ghost block" id="reset" style="margin-top:10px;color:var(--bad)">記録をすべて消す</button>
       </div>
+      <h2>管理者向け</h2>
+      <div class="panel small"><a class="btn block" href="#review">問題と知識の対応を確かめる（自動推定 → 人間確認）</a><p class="muted" style="margin:8px 0 0">問題を作る人のための画面です。学習には影響しません。</p></div>
       <h2>設計の根拠</h2>
       <div class="panel">
         <ul class="refs" style="margin:0;padding-left:1.1em">
@@ -2263,7 +2378,7 @@ loadCatalog().then((meta) => {
 // アップロード漏れの検出：各ファイルの版が app.js と一致するか
 function staleFiles() {
   const cssV = getComputedStyle(document.documentElement).getPropertyValue('--gaia-version').replace(/['"\s]/g, '');
-  const list = { 'js/answer.js': M_ANS.FILE_VERSION, 'js/ui.js': M_UI.FILE_VERSION, 'js/catalog.js': M_CAT.FILE_VERSION, 'js/scheduler.js': M_SCHED.FILE_VERSION, 'js/parser.js': M_PARSER.FILE_VERSION, 'js/problem/figures.js': M_FIG.FILE_VERSION, 'js/store.js': M_STORE.FILE_VERSION, 'js/mastery.js': M_MAST.FILE_VERSION, 'js/knowledge/graph.js': M_GRAPH.FILE_VERSION, 'js/knowledge/atlas.js': M_ATLAS.FILE_VERSION, 'css/style.css': cssV };
+  const list = { 'js/answer.js': M_ANS.FILE_VERSION, 'js/ui.js': M_UI.FILE_VERSION, 'js/catalog.js': M_CAT.FILE_VERSION, 'js/scheduler.js': M_SCHED.FILE_VERSION, 'js/parser.js': M_PARSER.FILE_VERSION, 'js/problem/figures.js': M_FIG.FILE_VERSION, 'js/store.js': M_STORE.FILE_VERSION, 'js/mastery.js': M_MAST.FILE_VERSION, 'js/knowledge/graph.js': M_GRAPH.FILE_VERSION, 'js/ability.js': M_ABIL.FILE_VERSION, 'js/knowledge/atlas.js': M_ATLAS.FILE_VERSION, 'css/style.css': cssV };
   return Object.entries(list).filter(([, v]) => v !== VERSION).map(([k]) => k);
 }
 // 起動時の記録の読み込みで起きたこと（読めない・一部壊れていた・新しい版の記録）
