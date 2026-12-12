@@ -2,7 +2,7 @@
 //   計算は graph.js（画面に依存しない）。ここは表示だけ。
 import { REL, REL_ORDER, neighbors, relLabel, relShort, band, broaderOf, narrowerOf, fieldTiers, fieldLinks, searchAll, TYPE_NAME, norm } from './graph.js';
 
-export const FILE_VERSION = '0.4.3';
+export const FILE_VERSION = '0.4.4';
 
 const FIELD_ORDER = ['SOL', 'GEO', 'ATM', 'AST'];
 const FIELD_NAME = { SOL: '固体地球', GEO: '地層・岩石と地球の歴史', ATM: '大気と海洋', AST: '宇宙' };

@@ -24,7 +24,7 @@ import * as M_ATLAS from './knowledge/atlas.js';
 import { buildGraph, searchAll } from './knowledge/graph.js';
 import { renderAtlas, linksHTML, miscHTML, searchHitsHTML } from './knowledge/atlas.js';
 
-const VERSION = '0.4.3';
+const VERSION = '0.4.4';
 const KEY = M_STORE.KEY;   // gaia.v1（同じドメインの Lemma（lemma.v2）・ぶつりば・CELESTIA と混ざらない名前）
 let sync = null, syncApplying = false, syncStatus = null;   // アカウントと同期（initSync で用意）
 const $ = (sel, el = document) => el.querySelector(sel);
@@ -953,7 +953,8 @@ async function renderSearch(q) {
   box.innerHTML = `${xhtml}<div class="toolbar" style="margin:4px 0 10px"><p class="sub" style="margin:0">${sfilterKey() === 'all' ? `${res.length}問 見つかりました（未着手 ${fresh.length}問）` : `${found}問のうち「${SFILTERS[sfilterKey()]}」${res.length}問`}</p>
       ${tools}</div>
     <div class="btn-row" style="margin-top:0"><button class="btn primary" id="sgo">${pickIds.length}問 演習する</button><button class="btn ghost" id="sshare">リンクをコピー</button></div>
-    <div class="results">${res.slice(0, searchShown).map(e => resRow(e)).join('')}</div>
+    <div class="results">${res.slice(0, searchShown).map(e => resRow(e, M_CAT.isCandidateHit(e.id) ? 'AI未確認の概念で一致' : '')).join('')}</div>
+    ${res.some(e => M_CAT.isCandidateHit(e.id)) ? '<p class="muted small">「AI未確認の概念で一致」：AI が提案した、まだ人が確かめていない概念の名前で見つかった問題です。</p>' : ''}
     ${res.length > searchShown ? `<button class="btn ghost block" id="smore">さらに表示（残り ${res.length - searchShown}問）</button>` : ''}`;
   math(box);
   $('#sgo').addEventListener('click', () => startSession(pickIds.map(pid => ({ kind: 'problem', pid })), { ids: pickIds, size: pickIds.length }));

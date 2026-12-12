@@ -83,7 +83,7 @@ def plain(tex):
     return re.sub(r'[{}\\&]', ' ', t)
 
 
-BUILD_REV = 'build-0.4.3'   # v0.4.3：問題の概念（c）を確定した概念に、AI の提案を cc に分けた
+BUILD_REV = 'build-0.4.4'   # v0.4.3：問題の概念（c）を確定した概念に、AI の提案を cc に分けた。v0.4.4：search.json に AI 提案だけの概念名（3番目）
 
 
 def data_version(content, problem_dirs):
@@ -267,6 +267,8 @@ def build(content=CONTENT, out=ROOT / 'data'):
             drop = [[n, x['id']] for n in ('concepts', 'misconceptions', 'abilities') for x in lk[n] if x.get('drop')]
             if drop:
                 b['lkd'] = drop
+            if lk.get('verdict'):
+                b['vd'] = lk['verdict']['v']   # 人の判定（確認画面だけが使う）
             if lk.get('ai'):
                 b['rv'] = {**lk['ai'], **({'pri': 1} if review_meta.get(p['id']) else {})}
         if audit['problems'].get(p['id']):
@@ -282,10 +284,15 @@ def build(content=CONTENT, out=ROOT / 'data'):
             b['laws'] = p['laws']
         index.append(e)
         bodies.setdefault(p['unit'], {'_meta': {'dataVersion': version}})[p['id']] = b
-        words = [p.get('topic', ''), field_name[p['field']]] + tg + [concept_name.get(c, '') for c in dict.fromkeys(concepts_of(p) + proposal_of(p))] \
+        conf = concepts_of(p)
+        words = [p.get('topic', ''), field_name[p['field']]] + tg + [concept_name.get(c, '') for c in conf] \
             + [law_name.get(x, '') for x in p['laws']]
         text = ' '.join(blocks_html_text(p['statement']['blocks']))
-        search.append([p['id'], TG.norm(plain(' '.join(words)) + ' ' + plain(text))])
+        item = [p['id'], TG.norm(plain(' '.join(words)) + ' ' + plain(text))]
+        cand = [concept_name.get(c, '') for c in proposal_of(p) if c not in conf]
+        if cand:
+            item.append(TG.norm(plain(' '.join(cand))))   # AI 確認候補だけの概念名（この語で見つかった問題には「AI未確認」と付ける）
+        search.append(item)
 
     fields = [{'key': u['key'], 'subject': field_name[u['field']], 'fieldKey': u['field'], 'name': u['name']}
               for u in units if u['key'] in bodies]

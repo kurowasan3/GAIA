@@ -13,7 +13,8 @@ const { chromium } = require('playwright');
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css', '.json': 'application/json',
   '.png': 'image/png', '.webmanifest': 'application/manifest+json', '.woff2': 'font/woff2', '.svg': 'image/svg+xml' };
-let fakeDataVersion = null;
+let fakeDataVersion = null, fakeSwVersion = null;
+const failPaths = new Set();
 const mock = createMockSupabase({ key: 'sb_publishable_e2e' });   // 同期のテスト用（このサーバーの /mock/ で応える）   // Service Worker のテスト用：index.json の dataVersion を差し替える
 const server = http.createServer((req, res) => {
   let p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
@@ -33,6 +34,11 @@ const server = http.createServer((req, res) => {
 export const SUPABASE_URL = 'http://localhost:${server.address().port}/mock';
 export const SUPABASE_KEY = 'sb_publishable_e2e';`);
   }
+  if (fakeSwVersion && p === '/sw.js') {   // 更新のテスト用：Service Worker の版を差し替える（古い版のアプリに見せかける）
+    const t = fs.readFileSync(path.join(root, 'sw.js'), 'utf8').replace(/const VERSION = PREFIX \+ '[^']+';/, `const VERSION = PREFIX + '${fakeSwVersion}';`);
+    res.writeHead(200, { 'Content-Type': 'text/javascript' }); return res.end(t);
+  }
+  if (failPaths.has(p)) { res.writeHead(500); return res.end('error'); }   // 更新の失敗のテスト用
   if (fakeDataVersion && p === '/data/index.json') {
     const d = JSON.parse(fs.readFileSync(path.join(root, p), 'utf8')); d.dataVersion = fakeDataVersion;
     res.writeHead(200, { 'Content-Type': 'application/json' }); return res.end(JSON.stringify(d));
@@ -180,9 +186,9 @@ try {
     await page.locator('#trnet .tr-node').first().click(); await page.waitForTimeout(300);
     ok(await page.locator('#trback').count() === 1, 'つながった用語に移れる');
     await page.locator('#trmode button[data-t="path"]').click(); await page.waitForTimeout(300);
-    // 「おまかせ」は用語を無作為に選ぶので、まれにつながらない組になる。数回押して経路が出ることを確かめる
-    for (let i = 0; i < 5 && !(await page.locator('.tr-path li').count()); i++) { await page.click('#prand'); await page.waitForTimeout(400); }
-    ok(await page.locator('.tr-path li').count() >= 2, '経路さがし');
+    let pathAll = true;   // 「おまかせ」はつながった用語だけから選ぶので、何回押しても道すじが出る
+    for (let i = 0; i < 5; i++) { await page.click('#prand'); await page.waitForTimeout(300); if (await page.locator('.tr-path li').count() < 2) pathAll = false; }
+    ok(pathAll, '経路さがし（おまかせを5回押して毎回道すじが出る）');
     await page.locator('#trmode button[data-t="quiz"]').click(); await page.waitForTimeout(300);
     await page.locator('.lq-opts .opt').first().click(); await page.waitForTimeout(300);
     ok(await page.locator('.lq-verdict').count() === 1, '関係を当てる練習');
@@ -520,8 +526,16 @@ try {
     ok(await aic.locator('.rv-drop').count() >= 1 && (await aic.locator('.rv-st.st-candidate').count()) >= 2, 'AI の削除候補と AI確認候補の状態が出る');
     ok((await aic.locator('.rv-item').first().innerText()).includes('恒星の明るさ'), 'AI が提案した主概念が先頭に出る');
     ok((await aic.locator('.rv-dest').innerText()).includes('宇宙の膨張と誕生'), '習得度の集計先は確定（従来）の主概念で、AI の提案は確かめるまで移らないと表示する');
+    await aic.locator('.rv-vd').selectOption('adopt-ai'); await page.waitForTimeout(300);
+    const rv2 = await page.evaluate(() => JSON.parse(localStorage.getItem('gaia.review.v1')).edits['AST-GAL-017']);
+    ok(rv2.verdict.main.v === 'adopt-ai' && rv2.concepts['stellar-properties'].role === 'main' && rv2.concepts['stellar-properties'].st === 'human', '判定「AI の提案を採用」で、AI の主概念を人間確認済みの主概念にする変更も保存する');
     await page.goto(U + '#review=' + encodeURIComponent('s=pri')); await page.waitForTimeout(3500);
     ok((await page.locator('.review-page').innerText()).includes('46問') && await page.locator('.rv-card .rv-check').count() >= 1, '優先確認（銀河と宇宙・海洋）で 46問が並び、確認の観点が出る');
+    // 検索：AI 確認候補の概念名だけで見つかった問題には「AI未確認」を付ける
+    await page.goto(U + '#search=' + encodeURIComponent('海洋の層構造と塩分')); await page.waitForTimeout(2500);
+    const nAll = await page.locator('.results .res-row').count(), nCand = await page.locator('.results .res-row .note:has-text("AI未確認")').count();
+    ok(await page.locator('.res-row[data-pid="ATM-OCN-040"] .note:has-text("AI未確認")').count() === 1, 'AI 確認候補の概念名だけで見つかった問題に「AI未確認の概念で一致」と出す');
+    ok(nCand === 2 && nAll > nCand, `確定した概念・本文で見つかった問題には付けない（${nCand}/${nAll}）`);
     // 知識の地図：AI の提案は「未確認」として見せ、習熟の問題数には入れない
     await page.goto(U + '#concept=galaxy'); await page.waitForTimeout(2000);
     ok(await page.locator('.cand-box').count() === 1 && (await page.locator('.cand-box summary').innerText()).includes('未確認'), '概念のページに AI が主概念として提案している問題を「未確認」として出す');
@@ -572,7 +586,7 @@ try {
     await page.goto(U + '#lab=identify'); await page.waitForTimeout(1500);
     const v = JSON.parse(fs.readFileSync(path.join(root, 'data/index.json'), 'utf8')).dataVersion;
     const keys = await page.evaluate(async () => caches.keys());
-    ok(keys.includes('gaia-data-' + v) && keys.includes('gaia-v0.4.3'), `コード用とデータ用のキャッシュ ${keys}`);
+    ok(keys.includes('gaia-data-' + v) && keys.includes('gaia-v0.4.4'), `コード用とデータ用のキャッシュ ${keys}`);
     ok(keys.includes('lemma-v0.9.0') && keys.includes('celestia-v0.5.0'), '同じドメインの他のアプリのキャッシュを消さない');
     await page.context().setOffline(true);
     await page.goto(U + '#today'); await page.waitForTimeout(1200);
@@ -594,6 +608,48 @@ try {
     const keys2 = await page.evaluate(async () => caches.keys());
     ok(keys2.includes('gaia-data-e2enewversion') && !keys2.includes('gaia-data-' + v) && keys2.includes('lemma-v0.9.0'), `データの版が変わると自分の古いデータ用キャッシュだけを消す ${keys2}`);
     fakeDataVersion = null;
+  }
+  // 7''. 更新：古い版（v0.4.2 相当の Service Worker とデータの版）で記録がある端末を新しい版に更新しても、学習記録は消えない。
+  //       主概念が AI に提案された問題の記録は、人が確かめるまで従来の概念に数える。データの取得に失敗しても記録は残り、直れば続きから使える
+  {
+    fakeSwVersion = 'v0.4.2'; fakeDataVersion = 'e2eold042';
+    const page = await newPage({ state: fixture, sw: true });
+    await page.goto(U + '#today'); await page.waitForTimeout(1500);
+    await page.waitForFunction(() => navigator.serviceWorker.controller, null, { timeout: 15000 }).catch(() => {});
+    // 主概念の変更が提案されている問題（AST-GAL-017：従来は宇宙の膨張と誕生、AI の提案は恒星の明るさ・距離・温度）を解いた記録を足す
+    await page.evaluate(() => { const st = JSON.parse(localStorage.getItem('gaia.v1')); st.log.push({ p: 'AST-GAL-017', t: Date.now(), g: 3 }); st.problems['AST-GAL-017'] = { last: Date.now(), n: 1 }; localStorage.setItem('gaia.v1', JSON.stringify(st)); });
+    const before = await page.evaluate(() => localStorage.getItem('gaia.v1'));
+    const keysOld = await page.evaluate(async () => caches.keys());
+    ok(keysOld.includes('gaia-v0.4.2'), `古い版のキャッシュがある状態から始める ${keysOld}`);
+    // 新しい版を配る
+    fakeSwVersion = null; fakeDataVersion = null;
+    await page.evaluate(async () => { const r = await navigator.serviceWorker.getRegistration(); await r.update(); });
+    await page.waitForTimeout(2500);
+    await page.reload(); await page.waitForTimeout(2500);
+    const keysNew = await page.evaluate(async () => caches.keys());
+    ok(keysNew.includes('gaia-v0.4.4') && !keysNew.includes('gaia-v0.4.2'), `新しい版のキャッシュに入れかわる ${keysNew}`);
+    const after = await page.evaluate(() => localStorage.getItem('gaia.v1'));
+    ok(after === before, '更新しても学習記録（gaia.v1）はまったく変わらない');
+    const cids = new Set(JSON.parse(fs.readFileSync(path.join(root, 'content/concepts.json'), 'utf8')).concepts.map(c => c.id));
+    ok(JSON.parse(after).log.every(l => !Object.values(l).some(v => typeof v === 'string' && cids.has(v))), '学習記録に概念の ID は入っていない（概念の対応が変わっても記録は書きかえない）');
+    await page.goto(U + '#concept=cosmology'); await page.waitForTimeout(1800);
+    ok(await page.locator('.tech-lv .res-row[data-pid="AST-GAL-017"]').count() === 1, 'AST-GAL-017 の記録は、人が確かめるまで従来の主概念（宇宙の膨張と誕生）に数える');
+    await page.goto(U + '#concept=stellar-properties'); await page.waitForTimeout(1800);
+    ok(await page.locator('.tech-lv .res-row[data-pid="AST-GAL-017"]').count() === 0 && await page.locator('.cand-box .res-row[data-pid="AST-GAL-017"]').count() === 1,
+       'AI が提案した概念には「未確認」としてだけ出し、習熟には数えない');
+    // データの取得に失敗する更新
+    fakeDataVersion = 'e2efail'; failPaths.add('/data/f-AST-06.json');
+    await page.evaluate(async () => fetch('data/index.json', { cache: 'no-cache' })); await page.waitForTimeout(500);
+    await page.reload(); await page.waitForTimeout(2000);
+    await page.evaluate("__gaia.open(['AST-GAL-017'])"); await page.waitForTimeout(2000);
+    ok(await page.evaluate(() => localStorage.getItem('gaia.v1')) === before, 'データの取得に失敗しても学習記録は変わらない');
+    failPaths.clear();
+    await page.reload(); await page.waitForTimeout(2000);
+    await page.evaluate("__gaia.open(['AST-GAL-017'])"); await page.waitForTimeout(2500);
+    ok((await page.locator('body').innerText()).includes('暗黒星雲'), '取得できるようになれば、その問題を開ける');
+    ok(await page.evaluate(() => localStorage.getItem('gaia.v1')) === before, '復旧したあとも学習記録はそのまま');
+    fakeDataVersion = null;
+    await page.context().close();
   }
   // 7. アカウントと同期：2台の端末でログインすると記録が合わさる（にせ Supabase）
   {

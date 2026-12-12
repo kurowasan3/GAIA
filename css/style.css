@@ -1,5 +1,5 @@
 :root {
-  --gaia-version: '0.4.3';
+  --gaia-version: '0.4.4';
   --paper: #f6f4ee;
   --card: #ffffff;
   --ink: #1c1d21;
@@ -1163,3 +1163,5 @@ a.btn.block { display: flex; }
 .cand-box summary { cursor: pointer; font-weight: 600; }
 .rv-dest { font-size: 13.5px; margin: 6px 0; }
 .rv-check { margin: 4px 0 0; padding-left: 1.2em; font-size: 13px; color: var(--ink-2); }
+.rv-verdict { display: block; margin: 6px 0; }
+.rv-verdict select { max-width: 100%; }

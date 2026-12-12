@@ -1,7 +1,7 @@
 // 地学用語の関連付け：用語のネットワーク・関係を当てる練習・経路さがし・単元ごとの一覧
 import { C, Z, $, $$, e, f1, head, tabs, bindTabs, probButton, done, quiz, choicesFrom, shuffle } from './common.js';
 
-export const FILE_VERSION = '0.4.3';
+export const FILE_VERSION = '0.4.4';
 
 // 向きのある関係（A → B）。そのほかは向きなし（説明文で読む）
 const DIRECTED = { cause: '原因', form: 'できる', evidence: '証拠' };
@@ -137,6 +137,33 @@ function practice(box) {
 }
 
 // ---------------------------------------------------------------- 経路さがし
+// 「おまかせ」用：つながりのある用語だけから、必ず道すじのある2語を選ぶ（孤立した用語は選ばない）
+//   用語のつながりを連結成分に分け、3語以上の成分から（大きい成分ほど選ばれやすく）2語を選ぶ。
+//   道すじが 3〜6 段の組を優先し、見つからなければ同じ成分の任意の2語（つながりは保証される）。組がなければ null
+export function randomConnectedPair(terms, links, rnd = Math.random) {
+  const nb = new Map(terms.map(t => [t.id, []]));
+  for (const l of links) if (nb.has(l.a) && nb.has(l.b)) { nb.get(l.a).push(l.b); nb.get(l.b).push(l.a); }
+  const comp = new Map(), comps = [];
+  for (const t of terms) {
+    if (comp.has(t.id) || !nb.get(t.id).length) continue;
+    const c = [t.id]; comp.set(t.id, c);
+    for (let i = 0; i < c.length; i++) for (const x of nb.get(c[i])) if (!comp.has(x)) { comp.set(x, c); c.push(x); }
+    if (c.length >= 3) comps.push(c);
+  }
+  if (!comps.length) return null;
+  const total = comps.reduce((s, c) => s + c.length, 0);
+  let r = rnd() * total, c = comps[0];
+  for (const x of comps) { if (r < x.length) { c = x; break; } r -= x.length; }
+  const dist = (a) => { const d = new Map([[a, 0]]), q = [a]; for (let i = 0; i < q.length; i++) for (const x of nb.get(q[i])) if (!d.has(x)) { d.set(x, d.get(q[i]) + 1); q.push(x); } return d; };
+  const pick = () => c[Math.floor(rnd() * c.length) % c.length];
+  let best = null;
+  for (let i = 0; i < 30; i++) {
+    const a = pick(), d = dist(a), far = c.filter(x => d.get(x) >= 3 && d.get(x) <= 6);
+    if (far.length) return [a, far[Math.floor(rnd() * far.length) % far.length]];
+    if (!best) { const b = c.find(x => x !== a); if (b) best = [a, b]; }
+  }
+  return best;
+}
 export function findPath(a, b) {
   const prev = new Map([[a, null]]), q = [a];
   while (q.length) {
@@ -160,8 +187,9 @@ function path(box) {
   };
   $('#pgo').addEventListener('click', () => { const a = findTerm($('#pa').value), b = findTerm($('#pb').value); if (!a || !b) { C.toast('用語を2つ選んでください'); return; } run(a, b); });
   $('#prand').addEventListener('click', () => {
-    let a, b, p;
-    for (let i = 0; i < 40; i++) { [a, b] = shuffle(T.terms).slice(0, 2); p = findPath(a.id, b.id); if (p && p.length >= 3 && p.length <= 6) break; }
+    const pair = randomConnectedPair(T.terms, T.links);
+    if (!pair) { $('#pres').innerHTML = '<p class="muted">つながりのある用語の組がまだありません。用語を2つ選んで「つなぐ」を押してください。</p>'; return; }
+    const [a, b] = pair.map(id => by[id]);
     $('#pa').value = a.name; $('#pb').value = b.name; run(a, b);
   });
 }

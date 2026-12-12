@@ -474,6 +474,17 @@ def check_problem_links(K, probs, R, choices=None):
             R.err(w, f'主概念 {mains[0]["id"]} が problem.json の先頭 {p["concepts"][0]} と違います（人が確かめたか AI の確認候補のときだけ変えられる）')
         elif mains[0]['st'] == 'candidate' and not (e.get('ai') or {}).get('concepts'):
             R.err(w, 'AI の確認候補の主概念に、AI の判断の記録（ai.concepts）がありません')
+        vd = (e.get('verdict') or {}).get('v')
+        if vd:
+            hm = [x['id'] for x in e['concepts'] if x['role'] == 'main' and x['st'] == 'human']
+            aip = next((x['id'] for x in e['concepts'] if x.get('by') == 'ai-review' and x['role'] == 'main'), None)
+            legacy = p['concepts'][0] if p['concepts'] else None
+            if vd == 'adopt-ai' and not (hm and hm[0] == aip):
+                R.warn(w, '判定は「AI の提案を採用」なのに、AI の主概念が人間確認済みの主概念になっていません')
+            if vd == 'keep-legacy' and not (hm and hm[0] == legacy):
+                R.warn(w, '判定は「従来の主概念を維持」なのに、従来の主概念が人間確認済みの主概念になっていません')
+            if vd == 'other' and not (hm and hm[0] not in (aip, legacy)):
+                R.warn(w, '判定は「別の概念」なのに、AI・従来のどちらでもない人間確認済みの主概念がありません')
         for x in e['concepts']:
             if x.get('drop') and x['role'] == 'main':
                 R.err(w, f'削除候補の {x["id"]} が主概念のままです')

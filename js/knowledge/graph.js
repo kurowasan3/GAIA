@@ -2,7 +2,7 @@
 //   data/knowledge.json（概念・法則・誤概念・探究・計算・用語の要約）から、
 //   概念どうしのつながり・逆引きの索引・全体図の配置・横断検索を作る。
 //   同じ情報を機能ごとに持たないよう、つながりは concepts.json の側にだけ書き、ここで逆向きを作る。
-export const FILE_VERSION = '0.4.3';
+export const FILE_VERSION = '0.4.4';
 
 // 関係の種類。dir：向きがある（a → b）。from：a から見た b の呼び方、to：b から見た a の呼び方
 export const REL = {

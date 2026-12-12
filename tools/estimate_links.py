@@ -156,6 +156,8 @@ def merge(old, new):
     res['distractors'] = (old or {}).get('distractors', [])
     if (old or {}).get('ai'):
         res['ai'] = old['ai']   # AI の確認候補の記録（tools/ai_link_review.py）は残す
+    if (old or {}).get('verdict'):
+        res['verdict'] = old['verdict']   # 人の判定（確認画面）は残す
     # 選択肢から結びついた誤概念も、問題の誤概念に入れる（自動推定）
     have = {x['id'] for x in res['misconceptions']}
     for d in res['distractors']:

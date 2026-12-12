@@ -3,13 +3,15 @@
 //   主概念を変えたり、足したりする。結果はこの端末の gaia.review.v1 にだけ保存し（学習記録とは別。同期しない）、
 //   「確認結果を書き出す」で JSON にして、python3 tools/apply_review.py <ファイル> で content/problem_links.json に反映する。
 //   品質監査（tools/audit_problems.py）の指摘も問題ごとに見せる。指摘は人が確かめるべき候補で、対応の状態はここでは変えない。
-export const FILE_VERSION = '0.4.3';
+export const FILE_VERSION = '0.4.4';
 
 const KEY = 'gaia.review.v1';
 export const ST_NAME = { unreviewed: '未確認', auto: '自動推定', candidate: 'AI確認候補', human: '人間確認済み', 'needs-fix': '修正が必要', weak: '関連性が低い' };
 // 概念の役割（main＝primary・sub＝related。prerequisite・extension は v0.4.2 から）
 export const ROLE_NAME = { main: '主', sub: '関連', mention: '本文に出てくるだけ', prerequisite: '前提', extension: '発展' };
 const ACTION_NAME = { keep: '主概念はこのままでよい', change: '主概念の変更を提案', hold: '判断を保留' };
+// 人の判定（AI の提案の評価に使う。tools/ai_review_eval.py が数える）
+export const VERDICT_NAME = { 'adopt-ai': 'AI の提案を採用', 'keep-legacy': '従来の主概念を維持', other: '別の概念を選ぶ', hold: '主概念を決められない（保留）', 'problem-quality': '問題自体に修正が必要' };
 const LISTS = { concepts: '概念', misconceptions: '誤概念', abilities: '能力', laws: '法則', labs: '探究', calcs: '計算', distractors: '選択肢の誤概念' };
 
 export function loadEdits(ls = globalThis.localStorage) {
@@ -97,13 +99,16 @@ export async function renderReview(view, ctx, arg) {
     const dest = cProp.length && cProp[0] !== cNow[0]
       ? `<p class="rv-dest">習得度の集計先：いまは <b>${e(cName(cNow[0]))}</b>（確定・従来）。AI の提案 <b>${e(cName(cProp[0]))}</b> を「主概念にする」で確かめると、この問題はその概念の習得度に数えられます${nTry ? `（この端末の記録 ${nTry}回分が移ります）` : ''}。</p>` : '';
     const checklist = rv && rv.pri ? `<ol class="rv-check"><li>解くために本当に必要な知識が主概念か</li><li>主概念と関連の区別は適切か</li><li>主概念を1つに絞ってよいか（決めにくければ「弱い」「修正」にせず残す）</li><li>記録を移したとき習得度の変化は自然か</li></ol>` : '';
+    const vdNow = ((((R.edits[pid] || {}).verdict || {}).main) || {}).v || b.vd || '';
+    const aiMain = (lk.c.find(([, role, st]) => role === 'main' && st === 'candidate') || [])[0] || '';
+    const verdictSel = rv ? `<label class="rv-verdict small">判定：<select class="rv-vd" data-pid="${e(pid)}" data-ai="${e(aiMain)}" data-legacy="${e(cNow[0] || '')}" aria-label="判定"><option value="">（未判定）</option>${Object.entries(VERDICT_NAME).map(([k, v]) => `<option value="${k}" ${k === vdNow ? 'selected' : ''}>${v}</option>`).join('')}</select></label>` : '';
     const aiNote = rv ? `<div class="rv-ai"><b>AIの確認候補</b>（${e(rv.rev || '')}、人間確認済みではありません）${rv.pri ? '<span class="rv-st st-candidate">優先確認</span>' : ''}${dest}${checklist}${rv.concepts ? `<p class="small">${e(ACTION_NAME[rv.concepts.action] || '')}：${e(rv.concepts.why)}</p>` : ''}${rv.abilities ? `<p class="small">能力：${e(rv.abilities)}</p>` : ''}${rv.misconceptions ? `<p class="small">誤概念：${e(rv.misconceptions)}</p>` : ''}</div>` : '';
     const dmRows = (b.dm || []).map(([opt, mc, cert, st]) => `<div class="rv-item"><b>「${e(opt)}」</b><span class="muted small">→ ${e((G.misconception.get(mc) || {}).wrong || mc)}（${cert === 'likely' ? 'その誤解を表す' : 'その誤解でも選びうる'}）</span>${chipBtns(pid, 'distractors', `${opt}|${mc}`, stOf(pid, 'distractors', `${opt}|${mc}`, st))}</div>`).join('');
     const addSel = (list, opts) => `<select class="rv-add" data-pid="${e(pid)}" data-list="${list}" aria-label="${LISTS[list]}を足す"><option value="">＋ ${LISTS[list]}を足す</option>${opts.map(([v, l]) => `<option value="${e(v)}">${e(l)}</option>`).join('')}</select>`;
     return `<article class="rv-card panel" id="rv-${e(pid)}">
       <div class="rv-head"><b>${e(pid)}</b> <span class="muted small">${e(x ? x.th || '' : '')}・${e(x ? ctx.LEVELS[x.lv] : '')}・${e(x ? (x.fm || []).join('・') : '')}</span> <a class="linkbtn" href="#ids=${e(pid)}">解いてみる</a></div>
       <p class="small rv-q">${e(q)}…</p>
-      ${aiNote}
+      ${aiNote}${verdictSel}
       ${row('概念', conRows + addSel('concepts', [...G.concepts.values()].map(c => [c.id, c.name])))}
       ${row('誤概念', (mcRows || '<span class="muted small">なし</span>') + addSel('misconceptions', [...G.misconception.values()].map(m => [m.id, m.wrong])))}
       ${row('能力', abRows + addSel('abilities', ctx.abilities.map(a => [a.id, a.name])))}
@@ -123,9 +128,21 @@ export async function renderReview(view, ctx, arg) {
   }));
   view.querySelectorAll('.rv-add').forEach(sel => sel.addEventListener('change', () => {
     if (!sel.value) return;
-    setEdit(R, sel.dataset.pid, sel.dataset.list, sel.value, { st: 'human', add: true, ...(sel.dataset.list === 'concepts' ? { role: 'sub' } : {}) });
-    save(); ctx.toast(`${LISTS[sel.dataset.list]}を足しました（確認済みとして）`);
+    const other = ((((R.edits[sel.dataset.pid] || {}).verdict || {}).main) || {}).v === 'other';   // 判定が「別の概念」なら、足した概念を主概念にする
+    const asMain = other && sel.dataset.list === 'concepts';
+    setEdit(R, sel.dataset.pid, sel.dataset.list, sel.value, { st: 'human', add: true, ...(sel.dataset.list === 'concepts' ? { role: asMain ? 'main' : 'sub' } : {}) });
+    save(); ctx.toast(asMain ? '主概念として足しました（確認済みとして）' : `${LISTS[sel.dataset.list]}を足しました（確認済みとして）`);
     sel.selectedIndex = 0;
+  }));
+  view.querySelectorAll('.rv-vd').forEach(sel => sel.addEventListener('change', () => {
+    const { pid, ai, legacy } = sel.dataset, v = sel.value;
+    if (!v) return;
+    setEdit(R, pid, 'verdict', 'main', { v });
+    // 判定に合わせて主概念も人間確認済みにする（採用＝AI の主概念、維持＝従来の主概念）。別の概念は「主概念にする」で選ぶ
+    if (v === 'adopt-ai' && ai) setEdit(R, pid, 'concepts', ai, { role: 'main', st: 'human' });
+    if (v === 'keep-legacy' && legacy) setEdit(R, pid, 'concepts', legacy, { role: 'main', st: 'human' });
+    save();
+    ctx.toast(v === 'other' ? '判定を保存しました。主概念にする概念を「主概念にする」か「＋ 概念を足す」で選んでください' : `判定「${VERDICT_NAME[v]}」を保存しました`);
   }));
   const go = (o) => { location.hash = href({ p: '0', ...o }); };
   view.querySelector('#rvu').addEventListener('change', (ev) => go({ u: ev.target.value }));

@@ -7,6 +7,7 @@
 ・AI の削除候補（drop）に人が状態を付けたら drop は外す（human＝残す、weak／needs-fix＝使わない、を人が決めたことになる）。
 ・role: main（主概念にする）なら、その概念を主概念（人間確認済み）にし、それまでの主概念は副概念（自動推定のまま）に下げる。
 ・add（足した対応）は、st: human・by: review で足す。
+・verdict（人の判定）は問題ごとに1つ：adopt-ai（AI の提案を採用）・keep-legacy（従来の主概念を維持）・other（別の概念）・hold（決められない）・problem-quality（問題自体の修正候補）。
 ・選択肢と誤概念の対応（distractors）は「選択肢の文字列|誤概念ID」で指す。
 ・problem.json（問題の本文・解答）は書きかえない。反映したら python3 tools/estimate_links.py --check と node tests/run.mjs で確かめる。
 """
@@ -18,6 +19,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from estimate_links import OUT, dump  # noqa: E402
 
 STATES = {'human', 'needs-fix', 'weak', 'unreviewed'}
+VERDICTS = ('adopt-ai', 'keep-legacy', 'other', 'hold', 'problem-quality')
 
 
 def apply(links, review):
@@ -27,6 +29,13 @@ def apply(links, review):
             raise SystemExit(f'問題 {pid} が problem_links.json にありません')
         e = problems[pid]
         for lst, items in lists.items():
+            if lst == 'verdict':   # 人の判定（AI の提案の評価用）：adopt-ai・keep-legacy・other・hold・problem-quality
+                v = (items.get('main') or {}).get('v')
+                if v not in VERDICTS:
+                    raise SystemExit(f'{pid}：判定 {v} は使えません（{"・".join(VERDICTS)}）')
+                e['verdict'] = {'v': v, 'by': 'review', **({'note': items['main']['note']} if items['main'].get('note') else {})}
+                n += 1
+                continue
             if lst not in e:
                 raise SystemExit(f'{pid}：対応の種類 {lst} はありません')
             for key, val in items.items():

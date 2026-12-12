@@ -381,6 +381,31 @@
         "type": "string"
        }
       }
+     },
+     "verdict": {
+      "type": "object",
+      "description": "人の判定（確認画面で付ける。AI の提案の評価に使う）",
+      "required": [
+       "v"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "v": {
+        "enum": [
+         "adopt-ai",
+         "keep-legacy",
+         "other",
+         "hold",
+         "problem-quality"
+        ]
+       },
+       "by": {
+        "type": "string"
+       },
+       "note": {
+        "type": "string"
+       }
+      }
      }
     }
    }

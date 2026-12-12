@@ -2,7 +2,7 @@
 //   一覧 data/index.json、本文 data/f-<単元ID>.json、概念・法則・誤概念 data/knowledge.json、探究 data/lab.json
 import { retrievability, dueAt, TARGET_R } from './scheduler.js';
 
-export const FILE_VERSION = '0.4.3';
+export const FILE_VERSION = '0.4.4';
 
 // 難易度（data/index.json の levels で上書きされる）
 export let LEVELS = { 0: '基礎', 1: '標準', 2: '入試基礎', 3: '国公立2次', 4: '難関', 5: '最難関' };
@@ -329,20 +329,27 @@ export async function loadSearch() {
   }
   return searchIndex;
 }
+// AI 確認候補（未確認）の概念名を使って見つかった問題の ID（直前の検索の結果。結果の行に「AI未確認」と付ける）
+const candHits = new Set();
+export const isCandidateHit = (id) => candHits.has(id);
 // 空白で区切った語をすべて含む問題を返す。タグが語と一致 > テーマに含む > 本文に含む の順、同点は易しい順
+//   確定した概念・本文で一致しない語が、AI 確認候補の概念名（search.json の3番目）で一致すれば、その問題も返し isCandidateHit で区別する
 export async function searchProblems(query, { levels = null } = {}) {
   const terms = String(query || '').split(/[\s　]+/).map(normText).filter(Boolean);
   if (!terms.length) return [];
   const items = await loadSearch();
   const ls = levels && new Set(levels);
   const out = [];
-  for (const [id, text] of items) {
-    if (!terms.every(t => text.includes(t))) continue;
+  candHits.clear();
+  for (const [id, text, cand] of items) {
+    const sure = terms.every(t => text.includes(t));
+    if (!sure && !(cand && terms.every(t => text.includes(t) || cand.includes(t)))) continue;
     const e = entryById.get(id);
     if (!e || (ls && !ls.has(e.lv))) continue;
     const tags = (e.tg || []).map(normText), theme = normText((e.th || '').replace(/<[^>]+>|\$[^$]*\$/g, ''));
     let score = 0;
     for (const t of terms) score += tags.includes(t) ? 3 : theme.includes(t) ? 2 : tags.some(x => x.includes(t)) ? 1.5 : 1;
+    if (!sure) { candHits.add(id); score -= 0.5; }   // 未確認の提案だけで一致したものは、同点なら後ろに
     out.push({ e, score });
   }
   out.sort((a, b) => b.score - a.score || a.e.lv - b.e.lv || (a.e.id < b.e.id ? -1 : 1));

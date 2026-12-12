@@ -100,6 +100,40 @@ with tempfile.TemporaryDirectory() as tmp:
     ok(ix['AST-GAL-018']['c'][:2] == ['stellar-evolution', 'cosmology'], '人が旧主概念を残すと、旧主概念は関連として残る')
     ok(ix['AST-GAL-022']['c'][0] == 'cosmology', '人が確かめていない問題の集計先は変わらない')
 
+# 人の判定（5分類）と評価ツール：一致率・採用・維持・別の概念・保留・集計先の変化・移動した記録
+import ai_review_eval as EV  # noqa: E402
+import estimate_links as EL2  # noqa: E402
+with tempfile.TemporaryDirectory() as tmp:
+    c3 = Path(tmp) / 'content'
+    shutil.copytree(ROOT / 'content', c3)
+    lj = json.loads((c3 / 'problem_links.json').read_text(encoding='utf-8'))
+    AR.apply(lj, {'edits': {
+        'AST-GAL-017': {'verdict': {'main': {'v': 'adopt-ai'}}, 'concepts': {'stellar-properties': {'role': 'main', 'st': 'human'}}},
+        'AST-GAL-018': {'verdict': {'main': {'v': 'keep-legacy'}}, 'concepts': {'cosmology': {'role': 'main', 'st': 'human'}}},
+        'AST-GAL-020': {'verdict': {'main': {'v': 'other'}}, 'concepts': {'galaxy': {'role': 'main', 'st': 'human'}}},
+        'AST-GAL-021': {'verdict': {'main': {'v': 'hold'}}},
+        'AST-GAL-022': {'verdict': {'main': {'v': 'problem-quality', 'note': 'test'}}},
+        'AST-GAL-024': {'verdict': {'main': {'v': 'adopt-ai'}}}}})
+    ok(lj['problems']['AST-GAL-022']['verdict'] == {'v': 'problem-quality', 'by': 'review', 'note': 'test'}, '判定は problem_links.json の verdict に入る')
+    try:
+        AR.apply(copy.deepcopy(lj), {'edits': {'AST-GAL-017': {'verdict': {'main': {'v': 'maybe'}}}}})
+        ok(False, '定義にない判定は反映しない')
+    except SystemExit:
+        ok(True, '定義にない判定は反映しない')
+    ok(EL2.merge(lj['problems']['AST-GAL-021'], EL2.build(old=lj['problems'])['problems']['AST-GAL-021']).get('verdict', {}).get('v') == 'hold', '推定し直しても判定は残る')
+    (c3 / 'problem_links.json').write_text(json.dumps(lj, ensure_ascii=False), encoding='utf-8')
+    bk = Path(tmp) / 'backup.json'
+    bk.write_text(json.dumps({'format': 'gaia-backup', 'state': {'log': [{'p': 'AST-GAL-017', 't': 1, 'g': 3}] * 3 + [{'p': 'AST-GAL-020', 't': 2, 'g': 1}, {'p': 'AST-GAL-018', 't': 3, 'g': 3}]}}), encoding='utf-8')
+    o = EV.evaluate(c3, backup=bk)
+    S = EV.summary(o['rows'])
+    ok(S['judged'] == 6 and S['count']['adopt-ai'] == 2 and S['count']['keep-legacy'] == 1 and S['count']['other'] == 1 and S['count']['hold'] == 1 and S['count']['problem-quality'] == 1,
+       '判定を5分類で数える（採用・維持・別の概念・保留・問題品質）')
+    ok(S['agree'] == (1, 3), f'一致率は人が主概念を確かめた問題で数える（{S["agree"]}）')
+    ok(S['moved'] == 2 and S['log'] == 4, f'集計先が変わった問題 2・移動した記録 4（{S["moved"]}・{S["log"]}）')
+    iss = {r['pid']: r['issue'] for r in o['rows'] if r['issue']}
+    ok('AST-GAL-024' in iss and 'AST-GAL-017' not in iss, '採用なのに主概念を確かめていない問題を食い違いとして出す')
+    ok('移動した学習記録 | 4' in EV.report(o), '報告に 7 つの指標が出る')
+
 # 何度反映しても同じ
 links2 = copy.deepcopy(L)
 log2 = {'skipped': [], 'pid': None, 'base': log['base']}

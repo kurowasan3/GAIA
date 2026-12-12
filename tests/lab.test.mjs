@@ -9,6 +9,7 @@ import * as SP from '../js/lab/model/specimens.js';
 import * as CH from '../js/lab/model/charts.js';
 import { horizonVec, riseSet } from '../js/lab/sky.js';
 import { columnsHistory } from '../js/lab/strata.js';
+import { randomConnectedPair } from '../js/lab/terms.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const geo = (n) => JSON.parse(fs.readFileSync(path.join(root, 'content/geo', n + '.json'), 'utf8'));
@@ -109,6 +110,16 @@ for (const tpl of Object.keys(ST.TEMPLATES)) for (const seed of [1, 2, 3, 4, 5])
 {
   const T = geo('terms'), ids = new Set(T.terms.map(t => t.id));
   ok(T.links.every(l => ids.has(l.a) && ids.has(l.b) && l.a !== l.b), '用語のつながりはすべて存在する用語どうし');
+  // 「おまかせ」：どの乱数でも、つながっている2語を選ぶ（孤立した用語は選ばない）
+  const nb = new Map(T.terms.map(t => [t.id, new Set()]));
+  for (const l of T.links) { nb.get(l.a).add(l.b); nb.get(l.b).add(l.a); }
+  const hops = (a, b) => { const d = new Map([[a, 0]]), q = [a]; for (let i = 0; i < q.length; i++) for (const x of nb.get(q[i])) if (!d.has(x)) { d.set(x, d.get(q[i]) + 1); q.push(x); } return d.get(b); };
+  let seed = 1; const rnd = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+  let okAll = true, mid = 0;
+  for (let i = 0; i < 300; i++) { const p = randomConnectedPair(T.terms, T.links, rnd); const h = p && hops(p[0], p[1]); if (!p || p[0] === p[1] || !h) okAll = false; if (h >= 3 && h <= 6) mid++; }
+  ok(okAll, '「おまかせ」は 300回すべてで道すじのある2語を選ぶ');
+  ok(mid >= 270, `「おまかせ」は多くの場合 3〜6 段の組を選ぶ（${mid}/300）`);
+  ok(randomConnectedPair([{ id: 'a' }, { id: 'b' }], []) === null && randomConnectedPair([{ id: 'a' }, { id: 'b' }, { id: 'c' }], [{ a: 'a', b: 'b' }]) === null, 'つながった組がなければ null（画面では案内を出す）');
 }
 console.log(`lab.test: ${pass} 件 OK${fail ? `、${fail} 件失敗` : ''}`);
 process.exitCode = fail ? 1 : 0;
