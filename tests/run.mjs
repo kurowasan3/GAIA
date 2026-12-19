@@ -17,6 +17,8 @@ const steps = [
   ['正規データの整合（ID の台帳・図の参照と漏れ・SVG の安全性・探究のデータ・参照・単位）', py, ['tools/validate_content.py']],
   ['問題の図（作図仕様から作った SVG）が作り直したものと同じ', 'node', ['tools/geofig.mjs', '--check']],
   ['探究のモデル（地層・地図・天体）の単体テスト', 'node', ['tests/lab.test.mjs']],
+  ['グラフの共通部品（plot.js・graphs.js）と解説の図（目盛り・単位・文字の大きさ・作り直すと同じ）', 'node', ['tests/plot.test.mjs']],
+  ['解説の文章が v0.4.4 と完全一致（段落で分けて図を入れても）・既存の図が変わっていない', py, ['tests/solution_text.test.py']],
   ['content/ から data/ を作り直すと同じになる', py, ['-c', `
 import filecmp, sys
 from pathlib import Path

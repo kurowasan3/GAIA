@@ -586,7 +586,7 @@ try {
     await page.goto(U + '#lab=identify'); await page.waitForTimeout(1500);
     const v = JSON.parse(fs.readFileSync(path.join(root, 'data/index.json'), 'utf8')).dataVersion;
     const keys = await page.evaluate(async () => caches.keys());
-    ok(keys.includes('gaia-data-' + v) && keys.includes('gaia-v0.4.4'), `コード用とデータ用のキャッシュ ${keys}`);
+    ok(keys.includes('gaia-data-' + v) && keys.includes('gaia-v0.5.0'), `コード用とデータ用のキャッシュ ${keys}`);
     ok(keys.includes('lemma-v0.9.0') && keys.includes('celestia-v0.5.0'), '同じドメインの他のアプリのキャッシュを消さない');
     await page.context().setOffline(true);
     await page.goto(U + '#today'); await page.waitForTimeout(1200);
@@ -609,6 +609,69 @@ try {
     ok(keys2.includes('gaia-data-e2enewversion') && !keys2.includes('gaia-data-' + v) && keys2.includes('lemma-v0.9.0'), `データの版が変わると自分の古いデータ用キャッシュだけを消す ${keys2}`);
     fakeDataVersion = null;
   }
+  // 7'''. 解説の図（v0.5 Phase 1-C）：答え合わせまで読まない・解説の途中に出る・拡大表示（拡大・縮小・閉じる・スクロール位置・フォーカス）・390px・ダークモード
+  for (const scheme of ['light', 'dark']) {
+    const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, colorScheme: scheme, serviceWorkers: 'block' });
+    const page = await ctx.newPage();
+    const errs = []; page.on('pageerror', e => errs.push(String(e)));
+    const req = []; page.on('request', r => req.push(new URL(r.url()).pathname));
+    await page.goto(U + '#today'); await page.waitForTimeout(1200);
+    await page.evaluate("__gaia.open(['GEO-FOS-023'])"); await page.waitForTimeout(1500);
+    ok(!req.some(p => p.includes('GEO-FOS-023') && p.includes('a-graph')), `${scheme}：答え合わせ前は解説の図を読まない`);
+    await conf(page); await page.waitForTimeout(200);
+    // この問題は自己採点（記述）：「答え合わせ」で解答・解説が出る
+    const judge = page.locator('#judge, button:has-text("答え合わせ")');
+    await judge.first().click(); await page.waitForTimeout(600);
+    const reveal = page.locator('button:has-text("答えを見る")');
+    if (await reveal.count()) { await reveal.first().click(); await page.waitForTimeout(800); }
+    await page.waitForSelector('#solbox figure.pfig[data-fig="a-graph"] svg.gplot', { timeout: 8000 }).catch(() => {});
+    const fig = page.locator('#solbox figure.pfig[data-fig="a-graph"]');
+    ok(await fig.locator('svg.gplot').count() === 1, `${scheme}：答え合わせのあと、解説に図（plot.js のグラフ）が出る`);
+    const pos = await fig.evaluate(f => { const h = f.parentElement.innerHTML, i = h.indexOf('data-fig="a-graph"'); return [h.indexOf('(2)'), i, h.indexOf('(3)')]; });
+    ok(pos[0] >= 0 && pos[0] < pos[1] && pos[1] < pos[2], `${scheme}：図は解説の (2) と (3) の間に入る（${pos}）`);
+    ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `${scheme}：390px 幅で横にはみ出さない`);
+    // 実際の表示での文字の大きさ（本文 11px 以上・目盛り 10px 以上）
+    const fpx = await fig.evaluate(f => { const s = f.querySelector('svg.gplot'), k = s.getBoundingClientRect().width / s.viewBox.baseVal.width; const t = [...s.querySelectorAll('text')]; const sz = (q) => q.map(x => +x.getAttribute('font-size') * k); return { lbl: Math.min(...sz(t.filter(x => x.classList.contains('g-lbl')))), body: Math.min(...sz(t.filter(x => !x.classList.contains('g-lbl')))), w: s.getBoundingClientRect().width }; });
+    ok(fpx.body >= 11 && fpx.lbl >= 10, `${scheme}：390px 幅の解説の中で、図の文字は本文 ${fpx.body.toFixed(1)}px・目盛り ${fpx.lbl.toFixed(1)}px（図の幅 ${Math.round(fpx.w)}px）`);
+    if (scheme === 'dark') {
+      const st = await fig.evaluate(f => getComputedStyle(f.querySelector('.g-line.g-s1')).stroke);
+      ok(st === 'rgb(127, 168, 240)', `ダークモードでグラフの線の色が明るい色になる（${st}）`);
+    }
+    // 拡大表示
+    await fig.scrollIntoViewIfNeeded();
+    const y0 = await page.evaluate(() => scrollY);
+    await fig.locator('.fig-zoom').click(); await page.waitForTimeout(300);
+    const view = page.locator('.figview[role="dialog"]');
+    ok(await view.count() === 1 && await page.evaluate(() => document.activeElement.classList.contains('fv-close')), `${scheme}：拡大ボタンで全画面の拡大表示が開き、閉じるボタンにフォーカス`);
+    const w1 = await page.locator('.fv-canvas').evaluate(c => c.getBoundingClientRect().width);
+    ok(w1 > 300 && w1 <= 390, `${scheme}：はじめは画面の幅に合わせる（${Math.round(w1)}px）`);
+    await page.keyboard.press('+'); await page.keyboard.press('+'); await page.waitForTimeout(150);
+    const w2 = await page.locator('.fv-canvas').evaluate(c => c.getBoundingClientRect().width);
+    const svgW = await page.locator('.fv-canvas svg').evaluate(s => s.getBoundingClientRect().width);
+    ok(w2 > w1 * 2 && Math.abs(svgW - w2) < 2, `${scheme}：拡大すると SVG そのものが大きく描かれる（${Math.round(w1)} → ${Math.round(w2)}px、にじまない）`);
+    const sl0 = await page.locator('.fv-stage').evaluate(s => s.scrollLeft);
+    await page.locator('.fv-stage').focus(); await page.keyboard.press('ArrowRight'); await page.waitForTimeout(50);
+    const box = await page.locator('.fv-stage').boundingBox();
+    await page.mouse.move(box.x + 200, box.y + 300); await page.mouse.down(); await page.mouse.move(box.x + 120, box.y + 300, { steps: 4 }); await page.mouse.up();
+    const sl1 = await page.locator('.fv-stage').evaluate(s => s.scrollLeft);
+    ok(sl1 > sl0 + 60, `${scheme}：拡大した図を矢印キーとドラッグで動かせる（パン ${Math.round(sl0)} → ${Math.round(sl1)}）`);
+    await page.locator('button[data-z="fit"]').click(); await page.waitForTimeout(100);
+    ok(Math.abs(await page.locator('.fv-canvas').evaluate(c => c.getBoundingClientRect().width) - w1) < 2, `${scheme}：「等倍」で画面に合わせた大きさにもどる`);
+    await page.keyboard.press('Escape'); await page.waitForTimeout(200);
+    ok(await view.count() === 0 && Math.abs(await page.evaluate(() => scrollY) - y0) < 2, `${scheme}：Esc で閉じ、解説のスクロール位置がもどる`);
+    ok(await page.evaluate(() => document.activeElement.classList.contains('fig-zoom')), `${scheme}：閉じると拡大ボタンにフォーカスがもどる`);
+    await fig.locator('.fig-body').click(); await page.waitForTimeout(200);
+    ok(await view.count() === 1, `${scheme}：図をタップしても開く`);
+    await page.locator('.fv-close').click(); await page.waitForTimeout(200);
+    ok(await view.count() === 0, `${scheme}：閉じるボタンで閉じる`);
+    // 問題図（手描きの SVG）も拡大できる
+    await page.evaluate("__gaia.open(['GEO-STR-070'])"); await page.waitForTimeout(1500);
+    await page.locator('.question .pfig .fig-zoom').first().click(); await page.waitForTimeout(300);
+    ok(await page.locator('.figview .fv-canvas svg').count() === 1, `${scheme}：問題図も拡大表示できる`);
+    await page.keyboard.press('Escape');
+    ok(errs.length === 0, `${scheme}：解説の図と拡大表示でエラーなし ${errs.slice(0, 2)}`);
+    await ctx.close();
+  }
   // 7''. 更新：古い版（v0.4.2 相当の Service Worker とデータの版）で記録がある端末を新しい版に更新しても、学習記録は消えない。
   //       主概念が AI に提案された問題の記録は、人が確かめるまで従来の概念に数える。データの取得に失敗しても記録は残り、直れば続きから使える
   {
@@ -627,7 +690,7 @@ try {
     await page.waitForTimeout(2500);
     await page.reload(); await page.waitForTimeout(2500);
     const keysNew = await page.evaluate(async () => caches.keys());
-    ok(keysNew.includes('gaia-v0.4.4') && !keysNew.includes('gaia-v0.4.2'), `新しい版のキャッシュに入れかわる ${keysNew}`);
+    ok(keysNew.includes('gaia-v0.5.0') && !keysNew.includes('gaia-v0.4.2'), `新しい版のキャッシュに入れかわる ${keysNew}`);
     const after = await page.evaluate(() => localStorage.getItem('gaia.v1'));
     ok(after === before, '更新しても学習記録（gaia.v1）はまったく変わらない');
     const cids = new Set(JSON.parse(fs.readFileSync(path.join(root, 'content/concepts.json'), 'utf8')).concepts.map(c => c.id));

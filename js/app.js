@@ -24,7 +24,7 @@ import * as M_ATLAS from './knowledge/atlas.js';
 import { buildGraph, searchAll } from './knowledge/graph.js';
 import { renderAtlas, linksHTML, miscHTML, searchHitsHTML } from './knowledge/atlas.js';
 
-const VERSION = '0.4.4';
+const VERSION = '0.5.0';
 const KEY = M_STORE.KEY;   // gaia.v1（同じドメインの Lemma（lemma.v2）・ぶつりば・CELESTIA と混ざらない名前）
 let sync = null, syncApplying = false, syncStatus = null;   // アカウントと同期（initSync で用意）
 const $ = (sel, el = document) => el.querySelector(sel);

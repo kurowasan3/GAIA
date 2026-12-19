@@ -1,8 +1,9 @@
 // 地球現象のシミュレーション：地震波と震源決定・断熱変化とフェーン・ホットスポット・アイソスタシー・放射年代
 import { C, $, $$, e, f1, head, tabs, bindTabs, probButton, done, slider, bindSlider, animator } from './common.js';
 import { travelTimeSVG, omoriK } from './model/charts.js';
+import { decayChart, profileChart } from './model/graphs.js';
 
-export const FILE_VERSION = '0.4.4';
+export const FILE_VERSION = '0.5.0';
 
 const SIMS = [['seismic', '地震波'], ['adiabatic', '断熱変化'], ['hotspot', 'ホットスポット'], ['isostasy', 'アイソスタシー'], ['radiometric', '放射年代']];
 
@@ -162,21 +163,19 @@ function adiabatic(box) {
     g += `<circle cx="${f1(px)}" cy="${f1(py)}" r="9" fill="#f5b041" stroke="#a04000"/><text x="${f1(px)}" y="${f1(py - 14)}" font-size="11" text-anchor="middle" font-weight="700" fill="#a04000">${f1(Tnow)}℃</text>`;
     g += `<text x="8" y="${base + 20}" font-size="11" fill="#333">風上 ${T0}℃</text><text x="${W - 8}" y="${base + 20}" font-size="11" text-anchor="end" fill="#c0392b" font-weight="700">風下 ${f1(M.T1)}℃</text>`;
     $('#amtn').innerHTML = `<svg viewBox="0 0 ${W} ${H + 10}" role="img" aria-label="山を越える空気塊" font-family="sans-serif"><defs><marker id="aarr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c0392b"/></marker></defs>${g}</svg>`;
-    // 高度と気温のグラフ
-    const CW = 520, CH = 240, L = 46, B = 30;
-    const tl = Math.floor(Math.min(M.Ttop, Td - Hm / 500) - 2), th = Math.ceil(Math.max(M.T1, T0) + 2);
-    const X = (T) => L + (T - tl) / (th - tl) * (CW - L - 12), Y = (z) => CH - B - z / Hm * (CH - B - 14);
-    let c = '';
-    for (let T = Math.ceil(tl / 5) * 5; T <= th; T += 5) c += `<path d="M${f1(X(T))} 10V${CH - B}" stroke="#e6e3da"/><text x="${f1(X(T))}" y="${CH - B + 14}" font-size="10" text-anchor="middle" fill="#666">${T}</text>`;
-    for (let z = 0; z <= Hm; z += Hm > 1500 ? 500 : 200) c += `<path d="M${L} ${f1(Y(z))}H${CW - 12}" stroke="#e6e3da"/><text x="${L - 4}" y="${f1(Y(z) + 4)}" font-size="10" text-anchor="end" fill="#666">${z}</text>`;
+    // 高度と気温のグラフ（js/lab/model/graphs.js：解説の図と同じ部品）。凝結高度の名前は左端に書く（右は下降の線と重なる）
     const up = [], down = [], dew = [];
-    for (let i = 0; i <= 60; i++) { const z = Hm * i / 60; up.push([X(tempAt(M, z, true)), Y(z)]); down.push([X(tempAt(M, z, false)), Y(z)]); if (z <= M.zc || !M.cloud) dew.push([X(Td - (dewDrop ? 0.2 : 0) * z / 100), Y(z)]); }
-    const pl = (a) => 'M' + a.map(p => p.map(f1).join(' ')).join('L');
-    c += `<path d="${pl(up)}" fill="none" stroke="#1f5fbf" stroke-width="2.2"/><path d="${pl(down)}" fill="none" stroke="#c0392b" stroke-width="2.2"/><path d="${pl(dew)}" fill="none" stroke="#2e8b57" stroke-width="1.5" stroke-dasharray="4 3"/>`;
-    if (M.cloud) c += `<path d="M${L} ${f1(Y(M.zc))}H${CW - 12}" stroke="#7c8aa0" stroke-dasharray="5 4"/>`;
-    c += `<text x="${f1(up[30][0] - 6)}" y="${f1(up[30][1])}" font-size="11" text-anchor="end" fill="#1f5fbf" font-weight="700">上昇（風上）</text><text x="${f1(down[30][0] + 6)}" y="${f1(down[30][1])}" font-size="11" fill="#c0392b" font-weight="700">下降（風下）</text>`;
-    c += `<text x="${(L + CW) / 2}" y="${CH - 4}" font-size="11" text-anchor="middle" fill="#333">気温 [℃]　（緑の点線：露点）</text><text x="12" y="${(CH - B) / 2}" font-size="11" text-anchor="middle" fill="#333" transform="rotate(-90 12 ${(CH - B) / 2})">高さ [m]</text>`;
-    $('#achart').innerHTML = `<svg viewBox="0 0 ${CW} ${CH}" role="img" aria-label="高さと空気塊の温度" font-family="sans-serif"><rect width="${CW}" height="${CH}" fill="#fff"/>${c}</svg>`;
+    for (let k = 0; k <= 60; k++) { const z = Hm * k / 60; up.push([tempAt(M, z, true), z]); down.push([tempAt(M, z, false), z]); if (z <= M.zc || !M.cloud) dew.push([Td - (dewDrop ? 0.2 : 0) * z / 100, z]); }
+    const tmin = Math.floor(Math.min(...[...up, ...down, ...dew].map(p => p[0])) / 5) * 5 - 5;
+    $('#achart').innerHTML = profileChart({
+      w: 400, h: 260, zmax: Hm, tmin, alt: '高さと空気塊の温度',
+      lines: [
+        { pts: up, label: '上昇（風上）', s: 1, at: 18, dx: -6, anchor: 'end' },
+        { pts: down, label: '下降（風下）', s: 2, at: 48, dx: 6 },
+        { pts: dew, label: '露点', s: 3, dash: 'dash', width: 1.5, at: Math.max(1, dew.length - 1), dx: -4, dy: 14, anchor: 'end' },
+      ],
+      levels: M.cloud ? [{ z: M.zc, label: `凝結高度 ${Math.round(M.zc)} m`, x: tmin + 0.3, anchor: 'start', dy: -2 }] : [],
+    });
     $('#aread').innerHTML = `<div class="panel small">${M.cloud
       ? `凝結高度 <b>${Math.round(M.zc)} m</b>（= (${T0} − ${Td}) ÷ ${dewDrop ? '0.8' : '1.0'} × 100）。そこまでは乾燥断熱減率 1℃/100 m、山頂までは湿潤断熱減率 0.5℃/100 m で下がり、山頂で <b>${f1(M.Ttop)}℃</b>。雨を降らせて水蒸気を失った空気は、乾燥断熱減率で下りるので風下のふもとで <b>${f1(M.T1)}℃</b>（<b>+${f1(M.T1 - T0)}℃</b>：フェーン現象）。`
       : `凝結高度（${Math.round(M.zc)} m）が山より高いので雲ができない。上りも下りも乾燥断熱減率で、風下でも ${f1(M.T1)}℃（気温は変わらない）。`}</div>`;
@@ -312,16 +311,8 @@ function radiometric(box) {
     const decayed = new Set(order.slice(0, Math.round(D * 100)));
     for (let i = 0; i < 100; i++) { const x = 16 + (i % 10) * 24, y = 16 + Math.floor(i / 10) * 24; g += `<circle cx="${x}" cy="${y}" r="9" fill="${decayed.has(i) ? '#e9a23b' : '#3b74c4'}"/>`; }
     $('#rdots').innerHTML = `<svg viewBox="0 0 252 260" role="img" aria-label="親核種と娘核種の数" font-family="sans-serif">${g}<text x="6" y="256" font-size="11" fill="#3b74c4">● 親 ${Math.round(P * 100)}</text><text x="120" y="256" font-size="11" fill="#e9a23b">● 娘 ${Math.round(D * 100)}</text></svg>`;
-    const W = 300, H = 260, L = 34, B = 30;
-    const X = (t) => L + t / 5 * (W - L - 8), Y = (f) => H - B - f * (H - B - 12);
-    let c = '';
-    for (let k = 0; k <= 5; k++) c += `<path d="M${X(k)} 12V${H - B}" stroke="#eee"/><text x="${X(k)}" y="${H - B + 13}" font-size="10" text-anchor="middle" fill="#666">${k}</text>`;
-    for (const f of [0, 0.25, 0.5, 0.75, 1]) c += `<path d="M${L} ${Y(f)}H${W - 8}" stroke="#eee"/><text x="${L - 4}" y="${Y(f) + 4}" font-size="10" text-anchor="end" fill="#666">${f}</text>`;
-    let pp = '', dd = '';
-    for (let i = 0; i <= 100; i++) { const t = i / 20; pp += `${i ? 'L' : 'M'}${f1(X(t))} ${f1(Y(Math.pow(0.5, t)))}`; dd += `${i ? 'L' : 'M'}${f1(X(t))} ${f1(Y(1 - Math.pow(0.5, t)))}`; }
-    c += `<path d="${pp}" fill="none" stroke="#3b74c4" stroke-width="2"/><path d="${dd}" fill="none" stroke="#e9a23b" stroke-width="2"/><path d="M${f1(X(n))} 12V${H - B}" stroke="#c0392b" stroke-dasharray="4 3"/>`;
-    c += `<text x="${(L + W) / 2}" y="${H - 4}" font-size="11" text-anchor="middle" fill="#333">経過時間（半減期の何倍か）</text>`;
-    $('#rgraph').innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="親核種と娘核種の割合の変化" font-family="sans-serif"><rect width="${W}" height="${H}" fill="#fff"/>${c}</svg>`;
+    $('#rgraph').innerHTML = decayChart({ T: 1, tmax: 5, inHalfLives: true, parent: '親', daughter: '娘', labelAt: 10, daughterAt: 10, w: 320, h: 270, font: 13,
+      marks: [{ t: n, label: '' }], alt: '親核種と娘核種の割合の変化' });
     $('#rread').innerHTML = `<div class="panel small">${I.name}（半減期 ${fmt(I.T)}）：${e(I.use)}。<br>
       いま 親：娘 ＝ ${f1(P * 100, 0)}：${f1(D * 100, 0)}。親の割合 (1/2)<sup>t/T</sup> ＝ ${f1(P, 3)} なので、t ＝ ${f1(n, 2)} T ＝ <b>${fmt(n * I.T)}</b>。<br>
       娘核種の量 D と親核種の量 P から：t ＝ T × log₂(1 + D/P)（はじめに娘核種がなかったとき）。</div>`;

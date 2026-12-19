@@ -1,5 +1,5 @@
 :root {
-  --gaia-version: '0.4.4';
+  --gaia-version: '0.5.0';
   --paper: #f6f4ee;
   --card: #ffffff;
   --ink: #1c1d21;
@@ -572,11 +572,13 @@ body.immersive #mascot:not(.talk) { opacity: 0; }
   --fig-comp: #7a5bc7;       /* 成分 */
   --fig-cur: #b7791f;        /* 電流 */
   --fig-halo: #fff;          /* 図の文字の下に敷く白（ダークモードでは背景色にする） */
+  /* グラフ（js/lab/model/plot.js）の系列の色。色だけでなく線の種類・点の形でも区別する */
+  --fig-s1: #1f5fbf; --fig-s2: #c0392b; --fig-s3: #2e8b57; --fig-s4: #b9770e; --fig-s5: #7d3c98; --fig-s6: #5d6d7e;
 }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) { --fig-force: #f08572; --fig-vel: #8eaaf5; --fig-comp: #b9a3ef; --fig-cur: #e6b45c; --fig-halo: var(--paper); }
+  :root:not([data-theme="light"]) { --fig-force: #f08572; --fig-vel: #8eaaf5; --fig-comp: #b9a3ef; --fig-cur: #e6b45c; --fig-halo: var(--paper); --fig-s1: #7fa8f0; --fig-s2: #f08572; --fig-s3: #6cc79a; --fig-s4: #e6b45c; --fig-s5: #c39be6; --fig-s6: #a3adb9; }
 }
-:root[data-theme="dark"] { --fig-force: #f08572; --fig-vel: #8eaaf5; --fig-comp: #b9a3ef; --fig-cur: #e6b45c; --fig-halo: var(--paper); }
+:root[data-theme="dark"] { --fig-force: #f08572; --fig-vel: #8eaaf5; --fig-comp: #b9a3ef; --fig-cur: #e6b45c; --fig-halo: var(--paper); --fig-s1: #7fa8f0; --fig-s2: #f08572; --fig-s3: #6cc79a; --fig-s4: #e6b45c; --fig-s5: #c39be6; --fig-s6: #a3adb9; }
 /* 文字色が currentColor の図で、ラベルの下地として白で塗った図形は背景色に合わせる（ダークモードで白地に明るい文字になって読めなくなるのを防ぐ）。マスクの中は塗りの意味が違うので変えない */
 figure.pfig .fig-body:not(.paper) svg :is([fill="white"], [fill="#fff"], [fill="#ffffff"], [fill="#FFF"], [fill="#FFFFFF"]):not(mask *) { fill: var(--fig-halo); }
 /* 同じ図で黒を直接指定した文字・線は文字色に合わせる（ダークモードで暗い背景に黒になって見えなくなるのを防ぐ） */
@@ -1165,3 +1167,52 @@ a.btn.block { display: flex; }
 .rv-check { margin: 4px 0 0; padding-left: 1.2em; font-size: 13px; color: var(--ink-2); }
 .rv-verdict { display: block; margin: 6px 0; }
 .rv-verdict select { max-width: 100%; }
+
+/* グラフ（js/lab/model/plot.js が作る svg.gplot）。問題・解説の図、拡大表示、探究で共通。色は明暗の設定に合わせる */
+.gplot { color: var(--ink); }
+.gplot .g-grid { stroke: var(--g-major); }
+.gplot .g-axis { stroke: var(--g-axis); }
+.gplot .g-lbl { fill: var(--g-label); }
+.gplot .g-axis-t, .gplot .g-title, .gplot .g-ink { fill: var(--ink); }
+.gplot .g-s1 { --c: var(--fig-s1); } .gplot .g-s2 { --c: var(--fig-s2); } .gplot .g-s3 { --c: var(--fig-s3); }
+.gplot .g-s4 { --c: var(--fig-s4); } .gplot .g-s5 { --c: var(--fig-s5); } .gplot .g-s6 { --c: var(--fig-s6); }
+.gplot :is(.g-line, .g-ref, .g-mark-open) { stroke: var(--c); }
+.gplot :is(.g-mark, .g-note, .g-area, .g-band) { fill: var(--c); }
+.gplot .g-halo { paint-order: stroke; stroke: var(--fig-halo); stroke-width: 3.5px; stroke-linejoin: round; }
+.gplot .g-legend-bg { fill: var(--card); stroke: var(--line); }
+.pfig .gplot text, .figview .gplot text { font-family: system-ui, -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif; }
+
+/* 図の拡大ボタンと拡大表示（js/problem/figures.js の openFigureViewer） */
+figure.pfig { position: relative; }
+figure.pfig .fig-body.zoomable { cursor: zoom-in; }
+figure.pfig .fig-zoom { position: absolute; top: -12px; right: -6px; width: 32px; height: 32px; padding: 7px; border-radius: 50%; border: 1px solid var(--line); background: var(--card); color: var(--ink-2); opacity: .9; cursor: pointer; box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+figure.pfig .fig-zoom:hover, figure.pfig .fig-zoom:focus-visible { opacity: 1; color: var(--accent); }
+figure.pfig .fig-zoom::before { content: ""; display: block; width: 100%; height: 100%; background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M3 8V3h5M17 8V3h-5M3 12v5h5M17 12v5h-5' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M3 8V3h5M17 8V3h-5M3 12v5h5M17 12v5h-5' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat; }
+html.figview-open, html.figview-open body { overflow: hidden; }
+.figview { position: fixed; inset: 0; z-index: 1000; display: flex; flex-direction: column; background: var(--paper); color: var(--ink); }
+.figview .fv-bar { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: max(8px, env(safe-area-inset-top)) 10px 8px; border-bottom: 1px solid var(--line); background: var(--card); }
+.figview .fv-btns { display: flex; align-items: center; gap: 6px; }
+.figview .fv-bar button { min-width: 44px; height: 40px; padding: 0 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--paper); color: var(--ink); font-size: 16px; cursor: pointer; }
+.figview .fv-bar .fv-close { font-size: 15px; font-weight: 600; }
+.figview .fv-zoom { font-size: 13px; color: var(--ink-2); min-width: 3.5em; }
+.figview .fv-stage { flex: 1; min-height: 0; min-width: 0; overflow: auto; display: flex; padding: 12px; touch-action: none; overscroll-behavior: contain; outline: none; }
+.figview .fv-stage:focus-visible { box-shadow: inset 0 0 0 2px var(--accent); }
+.figview .fv-canvas { margin: auto; flex-shrink: 0; color: var(--ink); }
+.figview .fv-canvas.paper { background: #fff; color: #222; border-radius: 8px; }
+.figview .fv-canvas > svg, .figview .fv-canvas > img { width: 100%; height: 100%; display: block; overflow: visible; }
+.figview .fv-canvas > svg text { font-family: "Times New Roman", "Hiragino Mincho ProN", serif; }
+.figview .fv-canvas > svg.gplot text { font-family: system-ui, -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif; }
+.figview .fv-cap { padding: 8px 14px max(10px, env(safe-area-inset-bottom)); font-size: 13.5px; color: var(--ink-2); border-top: 1px solid var(--line); background: var(--card); max-height: 22vh; overflow: auto; }
+/* 拡大表示の中でも、本文中の図と同じダークモードの置きかえ（白の下地 → 背景色、黒 → 文字色）を効かせる */
+.figview .fv-canvas:not(.paper) svg :is([fill="white"], [fill="#fff"], [fill="#ffffff"], [fill="#FFF"], [fill="#FFFFFF"]):not(mask *) { fill: var(--fig-halo); }
+.figview .fv-canvas:not(.paper) svg :is([fill="black"], [fill="#000"], [fill="#000000"]):not(mask *) { fill: currentColor; }
+.figview .fv-canvas:not(.paper) svg :is([stroke="black"], [stroke="#000"], [stroke="#000000"]):not(mask *) { stroke: currentColor; }
+.figview .fv-canvas .f-force { color: var(--fig-force); } .figview .fv-canvas .f-vel { color: var(--fig-vel); }
+.figview .fv-canvas .f-comp { color: var(--fig-comp); } .figview .fv-canvas .f-cur { color: var(--fig-cur); }
+/* 解説の図の置き方（placement）。狭い画面ではどちらも1列 */
+@media (min-width: 600px) {
+  figure.pfig.pl-float-right { float: right; width: 45%; margin: 4px 0 10px 16px; }
+  figure.pfig.pl-side-by-side { display: inline-block; width: calc(50% - 10px); margin-right: 8px; vertical-align: top; }
+}

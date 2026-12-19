@@ -144,9 +144,11 @@ ok(AI.EL.build(old=links2)['problems'] == L, '反映し直しても同じ結果�
 h = hashlib.sha256()
 for d, p in content_lib.load_problems():
     h.update(p['id'].encode())
-    h.update(json.dumps([p['statement'], p['answer'], p['solutions']], ensure_ascii=False, sort_keys=True).encode())
+    # 解説は text ブロックをつないだ文字列で比べる（v0.5：段落で分けて図を入れても、文章が同じなら同じ値）
+    sol = [''.join(b['tex'] for b in s['blocks'] if b['type'] == 'text') for s in p['solutions']]
+    h.update(json.dumps([p['statement'], p['answer'], sol], ensure_ascii=False, sort_keys=True).encode())
 gold = (ROOT / 'tests/golden/problem-text.sha256')
-ok(gold.exists() and gold.read_text().strip() == h.hexdigest(), f'問題の本文・解答・解説が v0.4.1 から変わっていない（{h.hexdigest()[:12]}）')
+ok(gold.exists() and gold.read_text().strip() == h.hexdigest(), f'問題の本文・解答・解説の文章が v0.4.1 から変わっていない（{h.hexdigest()[:12]}）')
 
 print(f'ai_review.test: {n} 件中 {n - bad} 件 OK')
 sys.exit(1 if bad else 0)

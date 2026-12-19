@@ -10,6 +10,13 @@
 //   {"gen": "fossil", "id": "ammonite"}                               化石
 //   {"gen": "traveltime", "vp": 6, "vs": 3.5, "maxD": 300, "marks": [{"d": 120, "label": "A"}]}   走時曲線
 //   {"gen": "hr", "ids": ["sun", "sirius-b"], "label": {"sun": "X"}}  HR図
+// グラフ（js/lab/model/plot.js・graphs.js。色は class で指定し、ダークモードでは CSS が色を変える）
+//   {"gen": "decay", "T": 7.0e8, "tmax": 2.1e9, "div": 1e8, "unit": "億年", "marks": [{"t": 1.4e9, "label": "…"}]}   放射壊変
+//   {"gen": "profile", "lines": [{"pts": [[20, 0], [14, 600]], "label": "…"}], "levels": [{"z": 600, "label": "…"}]}   気温の高度分布
+//   {"gen": "ts", "rho": {"rho0": 1027, "T0": 5, "aT": 0.1, "S0": 34, "bS": 0.8}, "isopycnals": [1027.04], "points": […]}   T-S 図
+//   {"gen": "refraction", "v1": 6, "v2": 8, "t0": 8, "data": [{"x": 120, "t": 20}]}   直接波と屈折波の走時曲線
+//   {"gen": "plot", …plot.js の spec…}                                 そのほかのグラフ（数値を直接書く）
+// 解説用の図は "use": "solution" を書いておく（role: answer の図として problem.json に登録する）
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -18,6 +25,8 @@ import { weatherSVG, topoSVG } from '../js/lab/model/maps.js';
 import { rockSVG, fossilSVG } from '../js/lab/model/specimens.js';
 import { travelTimeSVG, hrSVG } from '../js/lab/model/charts.js';
 import { columnsHistory, columnsSVG } from '../js/lab/strata.js';
+import { plotSVG } from '../js/lab/model/plot.js';
+import { decayChart, profileChart, tsChart, refractionChart } from '../js/lab/model/graphs.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const geo = (n) => JSON.parse(fs.readFileSync(path.join(root, 'content/geo', n + '.json'), 'utf8'));
@@ -43,6 +52,14 @@ export function render(spec, idp) {
       const only = spec.only ? stars.filter(s => spec.only.includes(s.id)) : stars;
       return hrSVG(only, { ids: spec.ids || [], alt: spec.alt, regions: spec.regions !== false, radii: spec.radii !== false });
     }
+    case 'decay': return decayChart(spec);
+    case 'profile': return profileChart(spec);
+    case 'ts': {
+      const k = spec.rho;   // 密度の1次式 ρ = rho0 − aT (T − T0) + bS (S − S0)
+      return tsChart({ ...spec, rho: (T, S) => k.rho0 - k.aT * (T - k.T0) + k.bS * (S - k.S0) });
+    }
+    case 'refraction': return refractionChart(spec);
+    case 'plot': return plotSVG(spec);
     default: throw new Error('gen がありません：' + spec.gen);
   }
 }

@@ -3,7 +3,7 @@
 //   主概念を変えたり、足したりする。結果はこの端末の gaia.review.v1 にだけ保存し（学習記録とは別。同期しない）、
 //   「確認結果を書き出す」で JSON にして、python3 tools/apply_review.py <ファイル> で content/problem_links.json に反映する。
 //   品質監査（tools/audit_problems.py）の指摘も問題ごとに見せる。指摘は人が確かめるべき候補で、対応の状態はここでは変えない。
-export const FILE_VERSION = '0.4.4';
+export const FILE_VERSION = '0.5.0';
 
 const KEY = 'gaia.review.v1';
 export const ST_NAME = { unreviewed: '未確認', auto: '自動推定', candidate: 'AI確認候補', human: '人間確認済み', 'needs-fix': '修正が必要', weak: '関連性が低い' };
