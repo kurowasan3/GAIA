@@ -66,7 +66,7 @@ let hasPg = false;
 try { (await import('module')).createRequire(import.meta.url).resolve('@electric-sql/pglite'); hasPg = true; } catch { /* なし */ }
 if (hasPg) steps.push(['サーバー側の保全（guard.sql をトリガーつきの表で）', 'node', ['tests/server_guard.test.mjs']]);
 else console.log('（@electric-sql/pglite が無いので、guard.sql の検査は飛ばします）');
-if (process.argv.includes('--e2e')) steps.push(['ブラウザでの通し操作', 'node', ['tests/e2e.mjs']], ['配信用 dist を CSP つきで配信して動く・配信してはいけないものが無い', 'node', ['tests/e2e_dist.mjs']]);
+if (process.argv.includes('--e2e')) steps.push(['図の品質監査（ブラウザで測る：文字の大きさ・はみ出し・重なり・ダークモードのコントラスト）と再作図の分類', 'node', ['tests/figure_audit.test.mjs']], ['ブラウザでの通し操作', 'node', ['tests/e2e.mjs']], ['配信用 dist を CSP つきで配信して動く・配信してはいけないものが無い', 'node', ['tests/e2e_dist.mjs']]);
 
 let failed = 0;
 for (const [name, cmd, args] of steps) {

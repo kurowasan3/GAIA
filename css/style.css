@@ -584,6 +584,19 @@ figure.pfig .fig-body:not(.paper) svg :is([fill="white"], [fill="#fff"], [fill="
 /* 同じ図で黒を直接指定した文字・線は文字色に合わせる（ダークモードで暗い背景に黒になって見えなくなるのを防ぐ） */
 figure.pfig .fig-body:not(.paper) svg :is([fill="black"], [fill="#000"], [fill="#000000"]):not(mask *) { fill: currentColor; }
 figure.pfig .fig-body:not(.paper) svg :is([stroke="black"], [stroke="#000"], [stroke="#000000"]):not(mask *) { stroke: currentColor; }
+/* fill を書いていない文字・図形の既定の色（黒）を文字色にする（ダークモードで暗い背景に黒い文字になって読めなくなるのを防ぐ。Phase 1-D の監査で 58枚）。 */
+/* ダークモードのときだけ（ライトモードは純黒のまま、従来と同じ描画にする）。アプリでライトを明示したときは OS のダーク設定より優先する */
+:root[data-theme="dark"] :is(figure.pfig .fig-body, .figview .fv-canvas):not(.paper) > svg:not([fill]) { fill: currentColor; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) :is(figure.pfig .fig-body, .figview .fv-canvas):not(.paper) > svg:not([fill]) { fill: currentColor; }
+}
+/* 手描きの図でよく使う青・赤・緑の直接指定は、グラフと同じ系列の色（明暗で切りかわる）にする（ダークモードで暗い青が読めない。同 113枚） */
+:is(figure.pfig .fig-body, .figview .fv-canvas):not(.paper) svg [fill="#1f5fbf"]:not(mask *) { fill: var(--fig-s1); }
+:is(figure.pfig .fig-body, .figview .fv-canvas):not(.paper) svg [fill="#c0392b"]:not(mask *) { fill: var(--fig-s2); }
+:is(figure.pfig .fig-body, .figview .fv-canvas):not(.paper) svg [fill="#2e8b57"]:not(mask *) { fill: var(--fig-s3); }
+:is(figure.pfig .fig-body, .figview .fv-canvas):not(.paper) svg [stroke="#1f5fbf"]:not(mask *) { stroke: var(--fig-s1); }
+:is(figure.pfig .fig-body, .figview .fv-canvas):not(.paper) svg [stroke="#c0392b"]:not(mask *) { stroke: var(--fig-s2); }
+:is(figure.pfig .fig-body, .figview .fv-canvas):not(.paper) svg [stroke="#2e8b57"]:not(mask *) { stroke: var(--fig-s3); }
 
 /* 図（本文中の枠に figures.js が中身を入れる） */
 figure.pfig { margin: 14px 0; text-align: center; color: var(--ink); }

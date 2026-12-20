@@ -46,13 +46,15 @@ ok(inBox(svg), '文字・点が viewBox の中にある');
 // 文字の広がり（幅の目安）も viewBox の中にあるか
 import { textWidth } from '../js/lab/model/plot.js';
 const textInBox = (s) => {
-  const W = +/viewBox="0 0 ([\d.]+)/.exec(s)[1];
+  const W = +/viewBox="0 0 ([\d.]+)/.exec(s)[1], H = +/viewBox="0 0 [\d.]+ ([\d.]+)/.exec(s)[1];
   const bad = [];
-  for (const m of s.matchAll(/<text x="(-?[\d.]+)"[^>]*font-size="([\d.]+)"(?:[^>]*text-anchor="(\w+)")?[^>]*>([^<]*)</g)) {
+  for (const m of s.matchAll(/<text x="(-?[\d.]+)" y="(-?[\d.]+)"[^>]*font-size="([\d.]+)"(?:[^>]*text-anchor="(\w+)")?[^>]*>([^<]*)</g)) {
     if (/transform=/.test(m[0])) continue;
-    const x = +m[1], fs = +m[2], a = m[3] || 'start', w = textWidth(m[4].replace(/&[a-z]+;/g, '&'), fs);
+    const y = +m[2];
+    if (y - +m[3] * 0.85 < -1 || y + +m[3] * 0.25 > H + 1) { bad.push(m[5]); continue; }   // 上下のはみ出し
+    const x = +m[1], fs = +m[3], a = m[4] || 'start', w = textWidth(m[5].replace(/&[a-z]+;/g, '&'), fs);
     const [l, r] = a === 'end' ? [x - w, x] : a === 'middle' ? [x - w / 2, x + w / 2] : [x, x + w];
-    if (l < -1 || r > W + 1) bad.push(m[4]);
+    if (l < -1 || r > W + 1) bad.push(m[5]);
   }
   return bad;
 };
