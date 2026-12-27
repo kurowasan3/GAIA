@@ -1,5 +1,9 @@
 # テスト結果
 
+## v0.4.5＋問題 3問の訂正（サイクル 4）
+
+実行：`node tests/run.mjs`・`node tests/e2e_dist.mjs`（並行）、続けて `node tests/e2e.mjs`（2026-12-27）。`run.mjs` は 28 項目のうち 27 項目、dist 14件、e2e 226件が通過。残る `server_guard` は 2件失敗した。くり返すと 110件すべて通過する回と 2件失敗する回があり、単独の実行でも起きる。原因は、検査の中で「解答の記録」と「バックアップでの置き換え」が同じミリ秒になること（`docs/autonomous-improvement-progress.md` のサイクル 4）。検査の追加・変更はない。
+
 ## v0.4.5＋問題 1問の訂正（サイクル 3）
 
 実行：`node tests/run.mjs`・`node tests/e2e_dist.mjs`（並行）、続けて `node tests/e2e.mjs`（2026-12-27）。すべて通過（28 項目・14件・226件）。検査の追加はない。
