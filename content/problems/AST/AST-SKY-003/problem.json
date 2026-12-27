@@ -19,7 +19,18 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "子午線の面で見た天球。天の赤道は天頂から南へ 35° 傾き、夏至の太陽は天の赤道より 23.4° 北にあって、南の地平線からの高度は 78.4°",
+   "caption": "南北の断面で見た天球。天の赤道は天頂から緯度の分（35°）だけ南へ傾き、夏至の太陽はそれより 23.4° 高い。",
+   "width": 420
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -34,6 +45,11 @@
    "id": "main",
    "kind": "main",
    "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig",
+     "placement": "block"
+    },
     {
      "type": "text",
      "tex": "南中高度 $=90^\\circ-35.0^\\circ+23.4^\\circ=78.4^\\circ$。"

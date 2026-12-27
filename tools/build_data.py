@@ -83,7 +83,7 @@ def plain(tex):
     return re.sub(r'[{}\\&]', ' ', t)
 
 
-BUILD_REV = 'build-0.4.4'   # v0.4.3：問題の概念（c）を確定した概念に、AI の提案を cc に分けた。v0.4.4：search.json に AI 提案だけの概念名（3番目）
+BUILD_REV = 'build-0.4.5'   # v0.4.3：問題の概念（c）を確定した概念に、AI の提案を cc に分けた。v0.4.4：search.json に AI 提案だけの概念名（3番目）
 
 
 def data_version(content, problem_dirs):

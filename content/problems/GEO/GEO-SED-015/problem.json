@@ -15,7 +15,7 @@
   "blocks": [
    {
     "type": "text",
-    "tex": "カリ長石は、二酸化炭素をとかした水によって次のように風化し、粘土鉱物（カオリナイト）になる。$$2\\mathrm{KAlSi_3O_8}+2\\mathrm{CO_2}+a\\,\\mathrm{H_2O}\\rightarrow\\mathrm{Al_2Si_2O_5(OH)_4}+2\\mathrm{K^+}+b\\,\\mathrm{H_4SiO_4}+2\\mathrm{HCO_3^-}$$"
+    "tex": "カリ長石は、二酸化炭素をとかした水によって次のように風化し、粘土鉱物（カオリナイト）になる。\\[2\\mathrm{KAlSi_3O_8}+2\\mathrm{CO_2}+a\\,\\mathrm{H_2O}\\rightarrow\\mathrm{Al_2Si_2O_5(OH)_4}+2\\mathrm{K^+}+b\\,\\mathrm{H_4SiO_4}+2\\mathrm{HCO_3^-}\\]"
    },
    {
     "type": "parts",

@@ -82,6 +82,12 @@ def check_svg_file(path, R, where):
 def check_problem(d, p, K, R, ids_seen):
     pid = p['id']
     where = f'{pid}'
+    for at, t in problem_texts(p):
+        # 行内数式が隣り合うと $a$$b$ になる。行内数式を消しても残る $$ だけが表示数式のつもりのもの
+        if '$$' in re.sub(r'(?<!\$)\$(?!\$)[^$]+\$', '', t):
+            R.err(p['id'], f'{at} に $$ があります（表示数式は \\[ … \\] で書く。$$ は変換されず、表や反応式が崩れて出る）')
+    for at, around in control_chars(p):
+        R.err(p['id'], f'{at} に制御文字があります（数式の \\ が1つ足りない：{around}）')
     if pid in ids_seen:
         R.err(where, f'問題ID が重複しています（{ids_seen[pid]} と {d}）')
     ids_seen[pid] = d
@@ -177,6 +183,19 @@ def check_problem(d, p, K, R, ids_seen):
     q = p['quality']
     if q['status'] == 'published' and any(f.get('format') in ('png', 'webp') for f in p['figures']) and not q['checks'].get('human'):
         R.warn(where, '写真・画像の図は人の確認（checks.human）を付けてから公開してください')
+
+
+def control_chars(o, path=''):
+    """文字列に混じった制御文字（改行以外）。JSON で \\times を \times と書くとタブ＋imes になり、数式が崩れる"""
+    if isinstance(o, str):
+        for m in re.finditer(r'[\x00-\x09\x0b-\x1f\x7f]', o):
+            yield path, o[max(0, m.start() - 12):m.start()] + repr(m.group())[1:-1] + o[m.end():m.end() + 12]
+    elif isinstance(o, dict):
+        for k, v in o.items():
+            yield from control_chars(v, f'{path}/{k}')
+    elif isinstance(o, list):
+        for i, v in enumerate(o):
+            yield from control_chars(v, f'{path}/{i}')
 
 
 def problem_texts(p):

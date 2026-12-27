@@ -16,6 +16,7 @@ const steps = [
   ['正規データの Schema（問題・概念・法則・誤概念・問題セット）', py, ['tools/check_schema.py']],
   ['正規データの整合（ID の台帳・図の参照と漏れ・SVG の安全性・探究のデータ・参照・単位）', py, ['tools/validate_content.py']],
   ['問題の図（作図仕様から作った SVG）が作り直したものと同じ', 'node', ['tools/geofig.mjs', '--check']],
+  ['解説図（計算値と答えの一致・文字の大きさ・重なり・解答用の登録）', 'node', ['tests/figs.test.mjs']],
   ['探究のモデル（地層・地図・天体）の単体テスト', 'node', ['tests/lab.test.mjs']],
   ['content/ から data/ を作り直すと同じになる', py, ['-c', `
 import filecmp, sys

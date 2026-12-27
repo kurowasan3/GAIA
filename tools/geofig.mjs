@@ -9,6 +9,7 @@
 //   {"gen": "rock", "id": "granite", "seed": 2}                       岩石の組織
 //   {"gen": "fossil", "id": "ammonite"}                               化石
 //   {"gen": "traveltime", "vp": 6, "vs": 3.5, "maxD": 300, "marks": [{"d": 120, "label": "A"}]}   走時曲線
+//   解説図（lapse・decay・hypo・meridian・isostasy など）は tools/figs/explain.mjs（仕様は docs/data-spec.md）
 //   {"gen": "hr", "ids": ["sun", "sirius-b"], "label": {"sun": "X"}}  HR図
 import fs from 'fs';
 import path from 'path';
@@ -18,6 +19,7 @@ import { weatherSVG, topoSVG } from '../js/lab/model/maps.js';
 import { rockSVG, fossilSVG } from '../js/lab/model/specimens.js';
 import { travelTimeSVG, hrSVG } from '../js/lab/model/charts.js';
 import { columnsHistory, columnsSVG } from '../js/lab/strata.js';
+import { GENERATORS } from './figs/explain.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const geo = (n) => JSON.parse(fs.readFileSync(path.join(root, 'content/geo', n + '.json'), 'utf8'));
@@ -43,7 +45,9 @@ export function render(spec, idp) {
       const only = spec.only ? stars.filter(s => spec.only.includes(s.id)) : stars;
       return hrSVG(only, { ids: spec.ids || [], alt: spec.alt, regions: spec.regions !== false, radii: spec.radii !== false });
     }
-    default: throw new Error('gen がありません：' + spec.gen);
+    default:
+      if (Object.hasOwn(GENERATORS, spec.gen)) return GENERATORS[spec.gen](spec);
+      throw new Error('gen がありません：' + spec.gen);
   }
 }
 

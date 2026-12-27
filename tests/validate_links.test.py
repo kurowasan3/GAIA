@@ -98,5 +98,23 @@ expect('誤概念の存在しない用語', lambda d: d['misconceptions']['misco
 expect('誤概念の存在しない探究', lambda d: d['misconceptions']['misconceptions'][0].setdefault('labs', []).append('sky/nothing'), 'sky に nothing')
 expect('誤概念の存在しない概念', lambda d: d['misconceptions']['misconceptions'][0]['concepts'].append('no-concept'), '概念 no-concept')
 
+# 問題の文字列：制御文字（JSON のエスケープ漏れ）と $$（変換されない数式）
+def problem_errs(tex):
+    d, p = content_lib.load_problems()[0]
+    p = copy.deepcopy(p)
+    p['statement']['blocks'][0] = {'type': 'text', 'tex': tex}
+    R = V.Report()
+    V.check_problem(d, p, content_lib.load_knowledge(), R, {})
+    return R.errors
+
+
+for name, tex, needle in (('タブ＋imes', '光の速さ $3.0\times10^{8}$ m/s', '制御文字'), ('復帰＋ho', '$\rho$', '制御文字'),
+                          ('$$ の数式', '次の表。$$x$$', '$$'), ('隣り合う行内数式', '$a$$b$', None), ('正しい数式', '$3.0\\times10^{8}$\n\\[x\\]', None)):
+    n += 1
+    hit = [e for e in problem_errs(tex) if '制御文字' in e or '$$' in e]
+    if (needle is None and hit) or (needle and not any(needle in e for e in hit)):
+        bad += 1
+        print(f'  ✗ {name}：{hit}')
+
 print(f'validate_links.test: {n} 件中 {n - bad} 件 OK')
 sys.exit(1 if bad else 0)

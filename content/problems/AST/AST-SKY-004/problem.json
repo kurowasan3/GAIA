@@ -19,7 +19,18 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "子午線の面で見た天球。天の赤道は天頂から南へ 35° 傾き、冬至の太陽は天の赤道より 23.4° 南にあって、南の地平線からの高度は 31.6°",
+   "caption": "南北の断面で見た天球。冬至の太陽は天の赤道より 23.4° 低い。",
+   "width": 420
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -34,6 +45,11 @@
    "id": "main",
    "kind": "main",
    "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig",
+     "placement": "block"
+    },
     {
      "type": "text",
      "tex": "南中高度 $=90^\\circ-35.0^\\circ-23.4^\\circ=31.6^\\circ$。夏至との差は $46.8^\\circ$（$=2\\times23.4^\\circ$）。"

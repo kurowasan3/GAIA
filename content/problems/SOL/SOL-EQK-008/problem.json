@@ -32,7 +32,18 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "section",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "震源・震央・観測点を通る鉛直断面。震央距離 60 km、深さ 80 km、震源距離 100 km が直角三角形をつくる",
+   "caption": "震源・震央・観測点は直角三角形をつくる。震源距離が斜辺になる。",
+   "width": 420
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -52,6 +63,11 @@
    "id": "main",
    "kind": "main",
    "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig",
+     "placement": "block"
+    },
     {
      "type": "text",
      "tex": "(1) $D=8.0\\times12.5=100$ km。(2) 震源の深さ $h=\\sqrt{D^2-d^2}=\\sqrt{100^2-60^2}=80$ km。"

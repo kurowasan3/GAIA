@@ -76,7 +76,7 @@ def lab_id(lab, lab_ids):
 ABILITY_RULES = [
     ('knowledge', lambda p, s, a: bool({'qa', 'term'} & set(p['format'])) or (bool(re.search(r'語(句|を答え)|名称|何というか|用語', s)))),
     ('explain', lambda p, s, a: 'written' in p['format'] or bool(re.search(r'説明せよ|述べよ|理由を', s))),
-    ('figure', lambda p, s, a: 'figure' in p['format'] or bool(re.search(r'断面図|天気図|地形図|柱状図|地質図|図(は|の|から|を|で|に)|(次|下|上|右|左|この)の?表|表\s*\d|array', s))),
+    ('figure', lambda p, s, a: 'figure' in p['format'] or bool(re.search(r'断面図|天気図|地形図|柱状図|地質図|図(は|の|から|を|で|に)|(次|下|上|右|左|この)の?表|表\s*\d|表のとおり|array', s))),
     ('graph', lambda p, s, a: bool(re.search(r'グラフ|走時曲線|HR\s*図|曲線|縦軸|横軸', s))),
     ('calc', lambda p, s, a: 'calc' in p['format'] or bool(re.search(r'有効数字|求めよ|計算', s))),
     ('causal', lambda p, s, a: bool(re.search(r'なぜ|原因|理由|しくみ|のはなぜ', s))),
