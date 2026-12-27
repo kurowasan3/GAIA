@@ -19,7 +19,18 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "section",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "山のない所と山脈の下の柱を比べた断面。山脈の柱は上に 3.0 km の山、下に 13.5 km の山の根をもち、同じ深さの補償面で重さがつり合う",
+   "caption": "（ ）の中は密度 [g/cm³]。山の高さと根の深さは同じ縮尺、地殻の厚さ t は縮めてある。山の重さは、根が押しのけたマントルとの重さの差で支えられる。",
+   "width": 420
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -34,6 +45,11 @@
    "id": "main",
    "kind": "main",
    "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig",
+     "placement": "block"
+    },
     {
      "type": "text",
      "tex": "補償面での圧力のつり合いから $\\rho_c h=(\\rho_m-\\rho_c)r$。$r=\\dfrac{2.7\\times3.0}{3.3-2.7}=13.5$ km。山の高さの 4.5 倍。"

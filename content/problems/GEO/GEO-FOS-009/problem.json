@@ -19,7 +19,18 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "graph",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "横軸が経過時間（半減期の何倍か）、縦軸が親核種の割合のグラフ。割合は半減期ごとに 100%、50%、25% と半分になり、25% になるのは半減期の 2 倍のとき",
+   "caption": "半減期が1回たつごとに半分になる。25% まで減るのは半減期の 2 倍。",
+   "width": 420
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -34,6 +45,11 @@
    "id": "main",
    "kind": "main",
    "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig",
+     "placement": "block"
+    },
     {
      "type": "text",
      "tex": "25% $=\\left(\\dfrac12\\right)^2$ なので、半減期の 2 倍の時間がたった。$5730\\times2=11460\\fallingdotseq1.1\\times10^{4}$ 年。"

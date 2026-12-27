@@ -41,7 +41,18 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "graph",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "横軸が気温、縦軸が高さのグラフ。夏の空気塊は 28℃ から山頂 15.2℃ を経てふもとで 35.2℃、冬の空気塊は 8℃ から山頂 −7.8℃ を経てふもとで 12.2℃ になる",
+   "caption": "右の組が夏、左の組が冬。実線は上り、破線は下り。雲の中の減率が小さい夏のほうが、上りと下りの線が大きく離れる。",
+   "width": 420
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -67,6 +78,11 @@
    "id": "main",
    "kind": "main",
    "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig",
+     "placement": "block"
+    },
     {
      "type": "text",
      "tex": "(1) \\textbf{夏}　海面〜$800\\,\\mathrm{m}$：$28-8=20\\,^\\circ\\mathrm{C}$．$800\\sim2000\\,\\mathrm{m}$（$1200\\,\\mathrm{m}$）：$20-0.40\\times12=15.2\\,^\\circ\\mathrm{C}$（山頂）．風下では乾燥断熱で $2000\\,\\mathrm{m}$ 下りるので $15.2+20=\\boldsymbol{35.2\\,^\\circ\\mathrm{C}}$．\n\n\\textbf{冬}　$8-8=0\\,^\\circ\\mathrm{C}$（$800\\,\\mathrm{m}$），$0-0.65\\times12=-7.8\\,^\\circ\\mathrm{C}$（山頂），風下の海面で $-7.8+20=\\boldsymbol{12.2\\,^\\circ\\mathrm{C}}$．\n\n(2) 夏 $35.2-28=\\boldsymbol{7.2\\,^\\circ\\mathrm{C}}$，冬 $12.2-8=\\boldsymbol{4.2\\,^\\circ\\mathrm{C}}$．夏の方がフェーンによる昇温が大きい．\n\n(3) 凝結高度までと風下の下りの同じ高さの区間では，上りも下りも $\\Gamma_d$ で変化し打ち消し合う．差が出るのは雲の中の $h-z_c$ の区間だけで，上りは $\\Gamma_m$ で冷え，下りは $\\Gamma_d$ で暖まるから\n\\[ \\boldsymbol{\\Delta T=(\\Gamma_d-\\Gamma_m)(h-z_c)} \\]\n（夏：$(1.0-0.40)\\times12=7.2$，冬：$(1.0-0.65)\\times12=4.2$ で一致）．\n\n(4) 飽和水蒸気圧の曲線は高温ほど傾きが急である（例：$5\\sim10\\,^\\circ\\mathrm{C}$ では約 $0.7\\,\\mathrm{hPa/^\\circ C}$，$25\\sim30\\,^\\circ\\mathrm{C}$ では約 $2\\,\\mathrm{hPa/^\\circ C}$）．そのため，飽和した空気塊が $1\\,^\\circ\\mathrm{C}$ 冷えるときに凝結する水蒸気の量は高温ほど多く，放出される\\textbf{凝結熱（潜熱）が大きい}．その分だけ温度の下がり方がおさえられ，湿潤断熱減率は小さくなる．\\hfill$\\square$"

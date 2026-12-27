@@ -19,7 +19,18 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "子午線の面で見た天球。天の北極は北の地平線から 40° の高さにあり、そこから 40° 以内の範囲が沈まない。その端は天の赤道から 50° の所",
+   "caption": "南北の断面で見た天球。天の北極のまわり 40° 以内（色の範囲）は、北の地平線より下に行かない。",
+   "width": 420
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -34,6 +45,11 @@
    "id": "main",
    "kind": "main",
    "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig",
+     "placement": "block"
+    },
     {
      "type": "text",
      "tex": "天の北極は北の地平線から $40^\\circ$ の高さにあり、天の北極から $40^\\circ$ 以内（赤緯 $90^\\circ-40^\\circ=50^\\circ$ 以上）の星は、地平線の下に沈まない。"

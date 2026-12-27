@@ -40,7 +40,18 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "graph",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "大陸地域（地殻の厚さ 35 km）の走時曲線。原点を通る直接波の直線と、切片 約 7.7 秒の屈折波の直線が、震央距離 約 185 km で交わる",
+   "caption": "(2) の大陸地域（h = 35 km）の場合。h が小さいほど屈折波の切片が小さくなり、折れ曲がり点は震央に近づく。",
+   "width": 420
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -66,6 +77,11 @@
    "id": "main",
    "kind": "main",
    "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig",
+     "placement": "block"
+    },
     {
      "type": "text",
      "tex": "\\textbf{(1)}　$t_1=t_2$ とおくと\\[ x\\left(\\frac{1}{v_1}-\\frac{1}{v_2}\\right)=\\frac{2h\\sqrt{v_2^{\\,2}-v_1^{\\,2}}}{v_1v_2}\\quad\\Longrightarrow\\quad x\\,(v_2-v_1)=2h\\sqrt{(v_2-v_1)(v_2+v_1)} \\]よって $\\boldsymbol{x_c=2h\\sqrt{\\dfrac{v_2+v_1}{v_2-v_1}}}$．速さが決まっていれば，$x_c$ は地殻の厚さに比例する．\\textbf{(2)}　$\\sqrt{\\dfrac{14}{2}}=\\sqrt7=2.65$ より $x_c=2\\times35\\times2.65\\approx185$，\\textbf{約} $\\boldsymbol{1.9\\times10^{2}\\,\\mathrm{km}}$．\\textbf{(3)}　$x_c=2\\times7.0\\times2.65\\approx\\boldsymbol{37\\,\\mathrm{km}}$．海洋地殻は薄いので，震央のすぐ近くからマントルを通る波が先に届く．\\textbf{(4)}　$h=\\dfrac{120}{2\\times2.65}\\approx\\boldsymbol{23\\,\\mathrm{km}}$（大陸と海洋の中間で，島弧などの地殻にあたる）．\\hfill$\\square$"

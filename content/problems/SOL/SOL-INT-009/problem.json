@@ -32,7 +32,18 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "section",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "氷床のない所と氷床の下の柱を比べた断面。厚さ 2.0 km の氷がのった地殻は d だけ沈み、押しのけたマントル（厚さ d）と氷の重さがつり合う",
+   "caption": "（ ）の中は密度 [g/cm³]。氷の厚さと沈んだ深さ d は同じ縮尺、地殻の厚さ t は縮めてある。左右のちがいは「氷 2.0 km」と「マントル d」だけなので、この2つの重さが等しい。",
+   "width": 420
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -52,6 +63,11 @@
    "id": "main",
    "kind": "main",
    "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig",
+     "placement": "block"
+    },
     {
      "type": "text",
      "tex": "沈んだ深さを $d$ とすると、氷の柱の重さと押しのけたマントルの重さがつり合う：$0.90\\times2.0=3.3\\times d$、$d\\fallingdotseq0.55$ km $=5.5\\times10^{2}$ m。氷がとけると荷重がなくなり、アイソスタシーを回復するように隆起する（後氷期の隆起：スカンジナビア半島など）。"

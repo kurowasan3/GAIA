@@ -19,7 +19,18 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "graph",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "横軸が経過時間（半減期の何倍か）、縦軸がはじめの親核種に対する割合のグラフ。親核種は半減期の 3 倍で 12.5% に減り、娘核種は 87.5% に増える",
+   "caption": "親核種（実線）が減った分だけ娘核種（破線）が増える。12.5：87.5 ＝ 1：7 になるのは半減期の 3 倍。",
+   "width": 420
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -34,6 +45,11 @@
    "id": "main",
    "kind": "main",
    "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig",
+     "placement": "block"
+    },
     {
      "type": "text",
      "tex": "はじめの量を 8 とすると、いま親核種は 1 で $\\dfrac18=\\left(\\dfrac12\\right)^3$。半減期の 3 倍なので $13\\times3=39$ 億年。（$t=T\\log_2(1+D/P)=T\\log_2 8=3T$）"

@@ -19,7 +19,18 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "diagram",
+   "format": "svg",
+   "src": "a-fig.svg",
+   "alt": "太陽を中心とする金星の軌道（半径 0.72 天文単位）と地球の軌道（半径 1 天文単位）。地球から金星の軌道に引いた接線の接点に金星があり、そこで直角になる。地球での角は約 46°",
+   "caption": "北側から見た模式図。地球から金星の軌道に接線を引くと、太陽から最も離れて見える。接点では太陽―金星―地球の角が直角になる。",
+   "width": 420
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -34,6 +45,11 @@
    "id": "main",
    "kind": "main",
    "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-fig",
+     "placement": "block"
+    },
     {
      "type": "text",
      "tex": "最大離角のとき、地球から見た金星の方向は金星の軌道に接する。太陽−金星−地球が直角になるので $\\sin\\theta=\\dfrac{0.72}{1}$、$\\theta\\fallingdotseq46^\\circ$。"

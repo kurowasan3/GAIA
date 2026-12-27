@@ -575,6 +575,35 @@ try {
     await ctx.close();
     void before;
   }
+  // 6''. 解説図：答え合わせの前は読まない。スマートフォンの幅で読める大きさで出て、拡大表示を開閉できる。表示数式の表が崩れない
+  {
+    const page = await newPage();
+    await page.goto(U + '#today'); await page.waitForTimeout(1200);
+    await page.evaluate("__gaia.open(['ATM-CLD-006', 'ATM-CLD-015'])"); await page.waitForTimeout(1200);
+    const asked = () => page.requested.some(r => r.includes('/assets/ATM-CLD-006/a-fig'));
+    ok(!asked() && await page.locator('.fig-answer').count() === 0, '答え合わせの前は解説図を読まない・出さない');
+    await conf(page);
+    await page.locator('#inputs input').nth(0).fill('10'); await page.locator('#inputs input').nth(1).fill('30');
+    await page.click('#judge'); await page.waitForTimeout(1200);
+    const fig = page.locator('.fig-answer:visible');
+    ok(asked() && await fig.locator('.fig-body svg').count() >= 1, '答え合わせの後に解説図が出る');
+    const px = await fig.first().evaluate(f => { const s = f.querySelector('svg'), k = s.getBoundingClientRect().width / s.viewBox.baseVal.width; return Math.min(...[...s.querySelectorAll('text')].map(t => +t.getAttribute('font-size') * k)); });
+    ok(px >= 9.5, `390px 幅で図の文字が読める大きさ（最小 ${px.toFixed(1)}px）`);
+    await fig.first().locator('.fig-zoom').click(); await page.waitForTimeout(300);
+    ok(await page.locator('.fig-dialog[open] svg').count() === 1, '拡大表示が開く');
+    const w0 = (await page.locator('.fig-dialog svg').boundingBox()).width;
+    await page.locator('.fig-dialog [data-z="1"]').click(); await page.locator('.fig-dialog [data-z="1"]').click();
+    const w1 = (await page.locator('.fig-dialog svg').boundingBox()).width;
+    ok(w1 > w0 * 1.9 && await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1), `2倍に拡大しても画面そのものは横にはみ出さない（${Math.round(w0)} → ${Math.round(w1)}）`);
+    await page.keyboard.press('Escape'); await page.waitForTimeout(200);
+    ok(await page.locator('.fig-dialog').count() === 0, 'Esc で閉じる');
+    await fig.first().locator('.fig-zoom').click(); await page.locator('.fz-close').click(); await page.waitForTimeout(200);
+    ok(await page.locator('.fig-dialog').count() === 0, '「閉じる」で閉じる');
+    await next(page); await page.waitForTimeout(1200);
+    ok(await page.locator('.question .katex-display .mtable').count() >= 1 && !(await page.locator('.question').innerText()).includes('hline'), '飽和水蒸気圧の表が表として出る');
+    ok(page.errors.length === 0, `解説図でエラーなし ${page.errors.slice(0, 2)}`);
+    await page.context().close();
+  }
   // 7'. Service Worker：自分のキャッシュだけを管理し、同じドメインの他のアプリのキャッシュは消さない。オフラインでも問題・探究が使える
   {
     const page = await newPage({ sw: true });
@@ -586,7 +615,7 @@ try {
     await page.goto(U + '#lab=identify'); await page.waitForTimeout(1500);
     const v = JSON.parse(fs.readFileSync(path.join(root, 'data/index.json'), 'utf8')).dataVersion;
     const keys = await page.evaluate(async () => caches.keys());
-    ok(keys.includes('gaia-data-' + v) && keys.includes('gaia-v0.4.4'), `コード用とデータ用のキャッシュ ${keys}`);
+    ok(keys.includes('gaia-data-' + v) && keys.includes('gaia-v0.4.5'), `コード用とデータ用のキャッシュ ${keys}`);
     ok(keys.includes('lemma-v0.9.0') && keys.includes('celestia-v0.5.0'), '同じドメインの他のアプリのキャッシュを消さない');
     await page.context().setOffline(true);
     await page.goto(U + '#today'); await page.waitForTimeout(1200);
@@ -627,7 +656,7 @@ try {
     await page.waitForTimeout(2500);
     await page.reload(); await page.waitForTimeout(2500);
     const keysNew = await page.evaluate(async () => caches.keys());
-    ok(keysNew.includes('gaia-v0.4.4') && !keysNew.includes('gaia-v0.4.2'), `新しい版のキャッシュに入れかわる ${keysNew}`);
+    ok(keysNew.includes('gaia-v0.4.5') && !keysNew.includes('gaia-v0.4.2'), `新しい版のキャッシュに入れかわる ${keysNew}`);
     const after = await page.evaluate(() => localStorage.getItem('gaia.v1'));
     ok(after === before, '更新しても学習記録（gaia.v1）はまったく変わらない');
     const cids = new Set(JSON.parse(fs.readFileSync(path.join(root, 'content/concepts.json'), 'utf8')).concepts.map(c => c.id));

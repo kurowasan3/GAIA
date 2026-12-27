@@ -91,6 +91,17 @@ JSON Schema は `tools/schema/`、Schema で見られない関係の検査は `t
 | `rock` / `fossil` | 岩石の組織・化石 | `{"gen":"rock","id":"granite","seed":2}` |
 | `traveltime` | 走時曲線 | `{"gen":"traveltime","vp":6,"vs":3.5,"maxD":300,"marks":[{"d":120,"label":"X"}]}` |
 | `hr` | HR図 | `{"gen":"hr","ids":["sun"],"label":{"sun":"A"},"regions":false}` |
+| `lapse` | 空気塊・周囲の気温と高さ | `content/problems/ATM/ATM-CLD-005/a-fig.fig.json` |
+| `decay` | 放射性崩壊の曲線 | `…/GEO-FOS-009/a-fig.fig.json` |
+| `hypo` / `first-motion` | 震源距離の三角形・初動の押し引き | `…/SOL-EQK-008`・`…/SOL-EQK-015` |
+| `isostasy` | 柱の重さのつり合い | `…/SOL-INT-008` |
+| `refraction` | 直接波と屈折波の走時曲線 | `…/SOL-INT-014` |
+| `meridian` | 子午線の断面で見た天球 | `…/AST-SKY-003` |
+| `elongation` / `transfer` / `ellipse` | 最大離角・遷移軌道・楕円軌道 | `…/AST-PLN-007`・`012`・`014` |
+| `dip-layer` / `dip-tunnel` | 傾いた地層の厚さ・トンネルとの交わり | `…/GEO-STR-017`・`016` |
+| `typhoon` | 台風の通過と風向 | `…/ATM-JWX-014` |
+
+`lapse` から下は解説図用（`tools/figs/explain.mjs`）。値は問題の条件から計算し、つり合わない仕様はエラーになる。図は `role: "answer"` で登録し、答えと合うかを `tests/figs.test.mjs` に足す。
 
 ### 手描き・AI 生成の SVG の決まり
 
