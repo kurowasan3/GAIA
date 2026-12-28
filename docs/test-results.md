@@ -1,5 +1,9 @@
 # テスト結果
 
+## v0.4.5＋問題 4問の訂正（サイクル 10）
+
+実行：`node tests/run.mjs`・`node tests/e2e_dist.mjs`（並行）、続けて `node tests/e2e.mjs`（2026-12-29）。すべて通過（28 項目・14件・226件）。検査の追加・変更はない。
+
 ## v0.4.5＋問題 8問の訂正（サイクル 9）
 
 実行：`node tests/run.mjs`・`node tests/e2e_dist.mjs`（並行）、続けて `node tests/e2e.mjs`（2026-12-29）。すべて通過（28 項目・14件・226件）。検査の追加・変更はない。

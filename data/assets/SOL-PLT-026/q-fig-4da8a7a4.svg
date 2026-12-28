@@ -35,7 +35,8 @@
 <line x1="108.2" y1="70.0" x2="108.2" y2="350.0" stroke="currentColor" stroke-width="1" stroke-dasharray="5 4" opacity="0.5"/>
 <text x="320.0" y="394.0" font-size="14" text-anchor="middle" fill="currentColor" >海溝からの距離 [km]</text>
 <text x="30.0" y="210.0" font-size="14" text-anchor="middle" fill="currentColor" transform="rotate(-90 30 210.0)">深さ [km]</text>
-<text x="531.8" y="58.0" font-size="13" text-anchor="middle" fill="currentColor" >海溝 ▼</text>
+<text x="531.8" y="64.0" font-size="13" text-anchor="middle" fill="currentColor" >▼</text>
+<text x="522.0" y="60.0" font-size="13" text-anchor="end" fill="currentColor" >海溝</text>
 <text x="86.0" y="58.0" font-size="13" text-anchor="start" fill="currentColor" >← 日本海側</text>
 <text x="560.0" y="36.0" font-size="13" text-anchor="end" fill="currentColor" >太平洋側 →</text>
 <circle cx="475.3" cy="112.0" r="3.2" fill="currentColor"/>
