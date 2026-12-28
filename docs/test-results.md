@@ -1,5 +1,9 @@
 # テスト結果
 
+## v0.4.6＋`server_guard` の検査の訂正（サイクル 12）
+
+実行：`node tests/run.mjs`・`node tests/e2e_dist.mjs`・`node tests/e2e.mjs`（2026-12-29、並行して実行）。すべて通過（28 項目・14件・226件）。`server_guard` は単独で 18回くり返し、すべて 110件通過。まれに 2件失敗していたのは、検査が記録と置き換えを同じミリ秒に行うことがあったため。
+
 ## v0.4.6（サイクル 11：図 23問の訂正）
 
 実行：`node tests/run.mjs`・`node tests/e2e_dist.mjs`（並行）、続けて `node tests/e2e.mjs`（2026-12-29）。すべて通過（28 項目・14件・226件）。`tests/lab.test.mjs` に、天気図・地形図のモデルの検査を足した（194件）。
