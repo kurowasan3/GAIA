@@ -1,5 +1,9 @@
 # テスト結果
 
+## v0.4.6＋解説 11問の追記（サイクル 13）
+
+実行：`node tests/run.mjs`・`node tests/e2e_dist.mjs`・`node tests/e2e.mjs`（2026-12-29、並行して実行）。すべて通過（28 項目・14件・226件）。検査の追加・変更はない。
+
 ## v0.4.6＋`server_guard` の検査の訂正（サイクル 12）
 
 実行：`node tests/run.mjs`・`node tests/e2e_dist.mjs`・`node tests/e2e.mjs`（2026-12-29、並行して実行）。すべて通過（28 項目・14件・226件）。`server_guard` は単独で 18回くり返し、すべて 110件通過。まれに 2件失敗していたのは、検査が記録と置き換えを同じミリ秒に行うことがあったため。
