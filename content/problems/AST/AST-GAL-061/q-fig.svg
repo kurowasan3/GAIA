@@ -1,14 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 520" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
-<ellipse cx="280" cy="95" rx="201.6" ry="70" fill="currentColor" fill-opacity="0.12" stroke="currentColor"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -55 560 575" font-family="Noto Sans CJK JP, sans-serif" font-size="14">
+<g transform="translate(0 -20)">
+<ellipse cx="280" cy="95" rx="201.6" ry="121" fill="currentColor" fill-opacity="0.12" stroke="currentColor"/>
 <line x1="67.6" y1="95" x2="499.6" y2="95" stroke="currentColor" marker-end="url(#q-ar)"/>
 <defs><marker id="q-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="currentColor"/></marker></defs>
 <line x1="100" y1="91" x2="100" y2="99" stroke="currentColor"/><text x="100" y="115" text-anchor="middle" fill="currentColor" font-size="13">-5</text>
 <line x1="280" y1="91" x2="280" y2="99" stroke="currentColor"/><text x="280" y="115" text-anchor="middle" fill="currentColor" font-size="13">0</text>
 <line x1="460" y1="91" x2="460" y2="99" stroke="currentColor"/><text x="460" y="115" text-anchor="middle" fill="currentColor" font-size="13">5</text>
 <text x="506.79999999999995" y="100" fill="currentColor">長軸</text><text x="506.79999999999995" y="119" fill="currentColor" font-size="13">[万光年]</text>
-<text x="280" y="50" text-anchor="middle" fill="currentColor">遠い側</text>
-<text x="280" y="147" text-anchor="middle" fill="currentColor">近い側（観測者寄り）</text>
+<text x="280" y="30" text-anchor="middle" fill="currentColor">遠い側</text>
+<text x="280" y="170" text-anchor="middle" fill="currentColor">近い側（観測者寄り）</text>
 <text x="280" y="85" text-anchor="middle" fill="currentColor" font-size="13">銀河中心</text>
+</g>
 <rect x="110" y="230" width="360" height="210" fill="none" stroke="currentColor"/>
 <line x1="110" y1="440.0" x2="470" y2="440.0" stroke="currentColor" stroke-dasharray="3 3" opacity="0.5"/><text x="104" y="445.0" text-anchor="end" fill="currentColor" font-size="13">662.0</text>
 <line x1="110" y1="426.9" x2="115" y2="426.9" stroke="currentColor"/>

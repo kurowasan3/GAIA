@@ -10,13 +10,13 @@
 <text x="300" y="310" text-anchor="middle" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">リング（半径 r）の断面</text>
 <line x1="300" y1="250" x2="300" y2="55" stroke="currentColor" stroke-width="1.2" stroke-dasharray="6,4" opacity="0.5"/>
 <text x="306" y="55" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">N</text>
-<line x1="140" y1="250" x2="42.5" y2="110.7" stroke="#1f5fbf" stroke-width="1.6" marker-end="url(#q-ah)"/>
-<text x="38.5" y="104.7" text-anchor="middle" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">B</text>
-<line x1="300" y1="250" x2="202.5" y2="110.7" stroke="#1f5fbf" stroke-width="1.6" marker-end="url(#q-ah)"/>
-<text x="198.5" y="104.7" text-anchor="middle" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">A</text>
-<line x1="460" y1="250" x2="362.5" y2="110.7" stroke="#1f5fbf" stroke-width="1.6" marker-end="url(#q-ah)"/>
-<text x="358.5" y="104.7" text-anchor="middle" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">C</text>
-<path d="M300.0,190.0 A60,60 0 0 0 265.6,200.9" fill="none" stroke="currentColor"/>
-<text x="286" y="182" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" font-style="italic">θ</text>
+<line x1="140" y1="250" x2="21" y2="128.6" stroke="#1f5fbf" stroke-width="1.6" marker-end="url(#q-ah)"/>
+<text x="17" y="122.6" text-anchor="middle" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">B</text>
+<line x1="300" y1="250" x2="181" y2="128.6" stroke="#1f5fbf" stroke-width="1.6" marker-end="url(#q-ah)"/>
+<text x="177" y="122.6" text-anchor="middle" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">A</text>
+<line x1="460" y1="250" x2="341" y2="128.6" stroke="#1f5fbf" stroke-width="1.6" marker-end="url(#q-ah)"/>
+<text x="337" y="122.6" text-anchor="middle" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">C</text>
+<path d="M300.0,190.0 A60,60 0 0 0 258.0,207.2" fill="none" stroke="currentColor"/>
+<text x="268" y="184" font-size="15" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor" font-style="italic">θ</text>
 <text x="20" y="24" font-size="13" font-family="Noto Sans CJK JP, sans-serif" fill="currentColor">B・A・C：観測者（地球）への視線方向（互いに平行）</text>
 </svg>

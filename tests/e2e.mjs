@@ -615,7 +615,7 @@ try {
     await page.goto(U + '#lab=identify'); await page.waitForTimeout(1500);
     const v = JSON.parse(fs.readFileSync(path.join(root, 'data/index.json'), 'utf8')).dataVersion;
     const keys = await page.evaluate(async () => caches.keys());
-    ok(keys.includes('gaia-data-' + v) && keys.includes('gaia-v0.4.5'), `コード用とデータ用のキャッシュ ${keys}`);
+    ok(keys.includes('gaia-data-' + v) && keys.includes('gaia-v0.4.6'), `コード用とデータ用のキャッシュ ${keys}`);
     ok(keys.includes('lemma-v0.9.0') && keys.includes('celestia-v0.5.0'), '同じドメインの他のアプリのキャッシュを消さない');
     await page.context().setOffline(true);
     await page.goto(U + '#today'); await page.waitForTimeout(1200);
@@ -656,7 +656,7 @@ try {
     await page.waitForTimeout(2500);
     await page.reload(); await page.waitForTimeout(2500);
     const keysNew = await page.evaluate(async () => caches.keys());
-    ok(keysNew.includes('gaia-v0.4.5') && !keysNew.includes('gaia-v0.4.2'), `新しい版のキャッシュに入れかわる ${keysNew}`);
+    ok(keysNew.includes('gaia-v0.4.6') && !keysNew.includes('gaia-v0.4.2'), `新しい版のキャッシュに入れかわる ${keysNew}`);
     const after = await page.evaluate(() => localStorage.getItem('gaia.v1'));
     ok(after === before, '更新しても学習記録（gaia.v1）はまったく変わらない');
     const cids = new Set(JSON.parse(fs.readFileSync(path.join(root, 'content/concepts.json'), 'utf8')).concepts.map(c => c.id));

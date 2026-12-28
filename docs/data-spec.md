@@ -84,10 +84,10 @@ JSON Schema は `tools/schema/`、Schema で見られない関係の検査は `t
 
 | `gen` | 中身 | 例 |
 | --- | --- | --- |
-| `strata` | 地質断面図（地史の型と乱数） | `{"gen":"strata","template":"fault-unconf","seed":3}`（`upto` で途中まで、`labels:false`） |
+| `strata` | 地質断面図（地史の型と乱数） | `{"gen":"strata","template":"fault-unconf","seed":3}`（`upto` で途中まで、`labels:false`。`thick:[20]` で、1回目の堆積のいちばん上の層を 20 マス厚くする＝侵食面が低い側の地表まで届くようにする） |
 | `columns` | 3地点の柱状図 | `{"gen":"columns","seed":3,"link":false}` |
 | `weather` | 天気図 | `{"gen":"weather","key":"winter"}` |
-| `topo` | 地形図（等高線） | `{"gen":"topo","key":"fan"}` |
+| `topo` | 地形図（等高線） | `{"gen":"topo","key":"fan"}`（`scale:"2 km"` で縮尺棒の文字を変える） |
 | `rock` / `fossil` | 岩石の組織・化石 | `{"gen":"rock","id":"granite","seed":2}` |
 | `traveltime` | 走時曲線 | `{"gen":"traveltime","vp":6,"vs":3.5,"maxD":300,"marks":[{"d":120,"label":"X"}]}` |
 | `hr` | HR図 | `{"gen":"hr","ids":["sun"],"label":{"sun":"A"},"regions":false}` |

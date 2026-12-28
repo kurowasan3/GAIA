@@ -78,6 +78,17 @@ for (const tpl of Object.keys(ST.TEMPLATES)) for (const seed of [1, 2, 3, 4, 5])
   const gx = (MP.pressureField(W, 135, 38) - MP.pressureField(W, 140, 38)) / 5, gy = Math.abs(MP.pressureField(W, 137, 36) - MP.pressureField(W, 137, 41)) / 5;
   ok(gx > 2 * gy && gx > 0, '冬型：西が高く東が低い（等圧線は南北）');
   ok(MP.pressureField(MP.WEATHER.typhoon, 131, 28.5) < 960, '台風の中心は 960 hPa より低い');
+  for (const [k, w] of Object.entries(MP.WEATHER)) for (const c of w.centers) {
+    if (c.p) ok(near(MP.pressureField(w, c.lon, c.lat), c.p, 1.5), `天気図 ${k}：中心に書く気圧 ${c.p} が等圧線と合う`);
+  }
+  for (const [x, y] of MP.WEATHER.baiu.fronts[0].pts) {
+    const at = (d) => MP.pressureField(MP.WEATHER.baiu, x, y + d);
+    ok(at(0) < at(4) && at(0) < at(-4), `梅雨前線は気圧の谷を通る（東経 ${x}°）`);
+  }
+  for (const k of ['valley', 'terrace']) {
+    const T = MP.TOPO[k];
+    ok(T.river.every(([x, y]) => T.h(x, y) <= T.h(x - 0.02, y) && T.h(x, y) <= T.h(x + 0.02, y)), `地形図 ${k}：川は谷底を通る`);
+  }
   ok(Object.keys(MP.WEATHER).every(k => I.weather.includes(k)) && Object.keys(MP.TOPO).every(k => I.topo.includes(k)), 'identify.json の天気図・地形図の一覧がモデルと合う');
   for (const r of I.rocks) ok(SP.rockSVG(r, { idp: r.id }).length < 200000, `岩石 ${r.id}`);
   ok(I.fossils.every(f => SP.FOSSIL_KEYS.includes(f.id)), 'すべての化石に絵がある');

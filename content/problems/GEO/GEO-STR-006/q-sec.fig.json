@@ -1,1 +1,1 @@
-{"gen": "strata", "template": "dike-fault", "seed": 4}
+{"gen": "strata", "template": "dike-fault", "seed": 4, "thick": [25]}

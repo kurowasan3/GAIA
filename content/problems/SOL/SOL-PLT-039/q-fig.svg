@@ -58,9 +58,9 @@
 <text x="86" y="394" font-size="14" text-anchor="start" fill="currentColor" >← 西側</text>
 <text x="574" y="394" font-size="14" text-anchor="end" fill="currentColor" >東側 →</text>
 <text x="24" y="200.0" font-size="14" text-anchor="middle" fill="currentColor" transform="rotate(-90 24 200.0)">海洋底の年代（百万年前）</text>
-<rect x="88" y="56" width="150" height="50" fill="none" stroke="currentColor" stroke-width="1" opacity="0.6"/>
-<circle cx="100" cy="68" r="5" fill="currentColor"/>
-<text x="112" y="73" font-size="13" text-anchor="start" fill="currentColor" >西側の観測値</text>
-<rect x="95" y="85" width="10" height="10" fill="none" stroke="currentColor" stroke-width="2"/>
-<text x="112" y="95" font-size="13" text-anchor="start" fill="currentColor" >東側の観測値</text>
+<rect x="88" y="292" width="150" height="50" fill="none" stroke="currentColor" stroke-width="1" opacity="0.6"/>
+<circle cx="100" cy="304" r="5" fill="currentColor"/>
+<text x="112" y="309" font-size="13" text-anchor="start" fill="currentColor" >西側の観測値</text>
+<rect x="95" y="321" width="10" height="10" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="112" y="331" font-size="13" text-anchor="start" fill="currentColor" >東側の観測値</text>
 </svg>
