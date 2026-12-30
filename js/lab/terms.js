@@ -139,7 +139,7 @@ function practice(box) {
 // ---------------------------------------------------------------- 経路さがし
 // 「おまかせ」用：つながりのある用語だけから、必ず道すじのある2語を選ぶ（孤立した用語は選ばない）
 //   用語のつながりを連結成分に分け、3語以上の成分から（大きい成分ほど選ばれやすく）2語を選ぶ。
-//   道すじが 3〜6 段の組を優先し、見つからなければ同じ成分の任意の2語（つながりは保証される）。組がなければ null
+//   道すじが 3〜6 段の組を優先し、見つからなければ同じ成分でいちばん離れた2語（隣どうしだと道すじが1段で終わるため）。組がなければ null
 export function randomConnectedPair(terms, links, rnd = Math.random) {
   const nb = new Map(terms.map(t => [t.id, []]));
   for (const l of links) if (nb.has(l.a) && nb.has(l.b)) { nb.get(l.a).push(l.b); nb.get(l.b).push(l.a); }
@@ -156,11 +156,11 @@ export function randomConnectedPair(terms, links, rnd = Math.random) {
   for (const x of comps) { if (r < x.length) { c = x; break; } r -= x.length; }
   const dist = (a) => { const d = new Map([[a, 0]]), q = [a]; for (let i = 0; i < q.length; i++) for (const x of nb.get(q[i])) if (!d.has(x)) { d.set(x, d.get(q[i]) + 1); q.push(x); } return d; };
   const pick = () => c[Math.floor(rnd() * c.length) % c.length];
-  let best = null;
+  let best = null, bestD = 0;
   for (let i = 0; i < 30; i++) {
     const a = pick(), d = dist(a), far = c.filter(x => d.get(x) >= 3 && d.get(x) <= 6);
     if (far.length) return [a, far[Math.floor(rnd() * far.length) % far.length]];
-    if (!best) { const b = c.find(x => x !== a); if (b) best = [a, b]; }
+    for (const b of c) if (d.get(b) > bestD) { bestD = d.get(b); best = [a, b]; }
   }
   return best;
 }

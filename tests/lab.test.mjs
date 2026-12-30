@@ -126,9 +126,12 @@ for (const tpl of Object.keys(ST.TEMPLATES)) for (const seed of [1, 2, 3, 4, 5])
   for (const l of T.links) { nb.get(l.a).add(l.b); nb.get(l.b).add(l.a); }
   const hops = (a, b) => { const d = new Map([[a, 0]]), q = [a]; for (let i = 0; i < q.length; i++) for (const x of nb.get(q[i])) if (!d.has(x)) { d.set(x, d.get(q[i]) + 1); q.push(x); } return d.get(b); };
   let seed = 1; const rnd = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
-  let okAll = true, mid = 0;
-  for (let i = 0; i < 300; i++) { const p = randomConnectedPair(T.terms, T.links, rnd); const h = p && hops(p[0], p[1]); if (!p || p[0] === p[1] || !h) okAll = false; if (h >= 3 && h <= 6) mid++; }
+  let okAll = true, mid = 0, short = 0;
+  for (let i = 0; i < 300; i++) { const p = randomConnectedPair(T.terms, T.links, rnd); const h = p && hops(p[0], p[1]); if (!p || p[0] === p[1] || !h) okAll = false; if (h >= 3 && h <= 6) mid++; if (h < 2) short++; }
   ok(okAll, '「おまかせ」は 300回すべてで道すじのある2語を選ぶ');
+  ok(short === 0, `「おまかせ」は隣どうしの用語（1段）を選ばない（${short}/300）`);
+  const chain = [{ a: 'm', b: 'x' }, { a: 'm', b: 'y' }], three = ['m', 'x', 'y'].map(id => ({ id }));
+  ok(Array.from({ length: 100 }, () => randomConnectedPair(three, chain, rnd)).every(p => !p.includes('m')), '「おまかせ」：小さなつながりでは、いちばん離れた2語を選ぶ');
   ok(mid >= 270, `「おまかせ」は多くの場合 3〜6 段の組を選ぶ（${mid}/300）`);
   ok(randomConnectedPair([{ id: 'a' }, { id: 'b' }], []) === null && randomConnectedPair([{ id: 'a' }, { id: 'b' }, { id: 'c' }], [{ a: 'a', b: 'b' }]) === null, 'つながった組がなければ null（画面では案内を出す）');
 }
