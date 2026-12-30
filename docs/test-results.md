@@ -1,5 +1,9 @@
 # テスト結果
 
+## v0.4.6＋解説 10問の追記（サイクル 22）
+
+実行：`node tests/run.mjs`・`node tests/e2e_dist.mjs`・`node tests/e2e.mjs`（2026-12-30、並行して実行）。すべて通過（dist 14件・e2e 226件）。検査の追加・変更はない。
+
 ## v0.4.6＋解説 10問の追記（サイクル 21）
 
 実行：`node tests/run.mjs`・`node tests/e2e_dist.mjs`・`node tests/e2e.mjs`（2026-12-30、並行して実行）。すべて通過（dist 14件・e2e 226件）。検査の追加・変更はない。
