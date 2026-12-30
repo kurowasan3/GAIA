@@ -142,13 +142,13 @@ ok(AI.EL.build(old=links2)['problems'] == L, '反映し直しても同じ結果�
 
 # 問題の本文・解答・解説・ID を、知らないうちに変えない。
 # 誤りの訂正や解説図の追加で意図して変えたときだけ、変えた問題の一覧を
-# docs/autonomous-improvement-progress.md に書いたうえで golden を更新する（最後の更新は v0.4.5）
+# docs/autonomous-improvement-progress.md に書いたうえで golden を更新する（最後の更新はサイクル 2、2026-12-27）
 h = hashlib.sha256()
 for d, p in content_lib.load_problems():
     h.update(p['id'].encode())
     h.update(json.dumps([p['statement'], p['answer'], p['solutions']], ensure_ascii=False, sort_keys=True).encode())
 gold = (ROOT / 'tests/golden/problem-text.sha256')
-ok(gold.exists() and gold.read_text().strip() == h.hexdigest(), f'問題の本文・解答・解説が v0.4.5 から変わっていない（{h.hexdigest()[:12]}）')
+ok(gold.exists() and gold.read_text().strip() == h.hexdigest(), f'問題の本文・解答・解説が最後の golden から変わっていない（{h.hexdigest()[:12]}）')
 
 print(f'ai_review.test: {n} 件中 {n - bad} 件 OK')
 sys.exit(1 if bad else 0)

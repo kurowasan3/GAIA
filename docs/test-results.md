@@ -1,5 +1,93 @@
 # テスト結果
 
+## v0.4.6＋解説 13問の追記（サイクル 23）
+
+実行：`node tests/run.mjs`・`node tests/e2e_dist.mjs`・`node tests/e2e.mjs`（2026-12-30、並行して実行）。すべて通過（dist 14件・e2e 226件）。検査の追加・変更はない。
+
+## v0.4.6＋解説 10問の追記（サイクル 22）
+
+実行：`node tests/run.mjs`・`node tests/e2e_dist.mjs`・`node tests/e2e.mjs`（2026-12-30、並行して実行）。すべて通過（dist 14件・e2e 226件）。検査の追加・変更はない。
+
+## v0.4.6＋解説 10問の追記（サイクル 21）
+
+実行：`node tests/run.mjs`・`node tests/e2e_dist.mjs`・`node tests/e2e.mjs`（2026-12-30、並行して実行）。すべて通過（dist 14件・e2e 226件）。検査の追加・変更はない。
+
+## v0.4.6＋解説 10問の追記（サイクル 20）
+
+実行：`node tests/run.mjs`・`node tests/e2e_dist.mjs`・`node tests/e2e.mjs`（2026-12-30、並行して実行）。すべて通過（dist 14件・e2e 226件）。検査の追加・変更はない。
+
+## v0.4.6＋解説 9問の追記（サイクル 19）
+
+実行：`node tests/run.mjs`・`node tests/e2e_dist.mjs`・`node tests/e2e.mjs`（2026-12-30、並行して実行）。すべて通過（dist 14件・e2e 226件）。検査の追加・変更はない。
+
+## v0.4.6＋書き足した解説 7問の訂正（サイクル 18）
+
+実行：`node tests/run.mjs`・`node tests/e2e_dist.mjs`・`node tests/e2e.mjs`（2026-12-30、並行して実行）。すべて通過（dist 14件・e2e 226件）。検査の追加・変更はない。
+
+## v0.4.6＋解説 9問の追記（サイクル 17）
+
+実行：`node tests/run.mjs`・`node tests/e2e_dist.mjs`・`node tests/e2e.mjs`（2026-12-30、並行して実行）。すべて通過（dist 14件・e2e 226件）。検査の追加・変更はない。
+
+## v0.4.6＋「おまかせ」の訂正と解説 9問の追記（サイクル 16）
+
+実行：`node tests/run.mjs --e2e`・`node tests/e2e_dist.mjs`（2026-12-30、並行して実行）。すべて通過。`tests/lab.test.mjs` に「おまかせ」の検査を 2件足した（196件）。サイクル 15 のコミットでは、CI の e2e が 1件失敗していた（経路さがしの「おまかせ」が、まれに隣どうしの 2語を選ぶため）。
+
+## v0.4.6＋解説 10問の追記（サイクル 15）
+
+実行：`node tests/run.mjs`・`node tests/e2e_dist.mjs`・`node tests/e2e.mjs`（2026-12-30、並行して実行）。すべて通過（28 項目・14件・226件）。検査の追加・変更はない。
+
+## v0.4.6＋解説 9問の追記（サイクル 14）
+
+実行：`node tests/run.mjs`・`node tests/e2e_dist.mjs`・`node tests/e2e.mjs`（2026-12-30、並行して実行）。すべて通過（28 項目・14件・226件）。検査の追加・変更はない。
+
+## v0.4.6＋解説 11問の追記（サイクル 13）
+
+実行：`node tests/run.mjs`・`node tests/e2e_dist.mjs`・`node tests/e2e.mjs`（2026-12-29、並行して実行）。すべて通過（28 項目・14件・226件）。検査の追加・変更はない。
+
+## v0.4.6＋`server_guard` の検査の訂正（サイクル 12）
+
+実行：`node tests/run.mjs`・`node tests/e2e_dist.mjs`・`node tests/e2e.mjs`（2026-12-29、並行して実行）。すべて通過（28 項目・14件・226件）。`server_guard` は単独で 18回くり返し、すべて 110件通過。まれに 2件失敗していたのは、検査が記録と置き換えを同じミリ秒に行うことがあったため。
+
+## v0.4.6（サイクル 11：図 23問の訂正）
+
+実行：`node tests/run.mjs`・`node tests/e2e_dist.mjs`（並行）、続けて `node tests/e2e.mjs`（2026-12-29）。すべて通過（28 項目・14件・226件）。`tests/lab.test.mjs` に、天気図・地形図のモデルの検査を足した（194件）。
+
+## v0.4.5＋問題 4問の訂正（サイクル 10）
+
+実行：`node tests/run.mjs`・`node tests/e2e_dist.mjs`（並行）、続けて `node tests/e2e.mjs`（2026-12-29）。すべて通過（28 項目・14件・226件）。検査の追加・変更はない。
+
+## v0.4.5＋問題 8問の訂正（サイクル 9）
+
+実行：`node tests/run.mjs`・`node tests/e2e_dist.mjs`（並行）、続けて `node tests/e2e.mjs`（2026-12-29）。すべて通過（28 項目・14件・226件）。検査の追加・変更はない。
+
+## v0.4.5＋問題 2問の訂正（サイクル 8）
+
+実行：`node tests/run.mjs`・`node tests/e2e_dist.mjs`（並行）、続けて `node tests/e2e.mjs`（2026-12-28）。`run.mjs` は 28 項目のうち 27 項目、dist 14件、e2e 226件が通過。残る `server_guard` は 2件失敗した（サイクル 4 に書いた、記録と置き換えが同じミリ秒になる既知のもの）。単独で 3回やり直すと、2回は同じ 2件が失敗し、1回は 110件すべて通過した。検査の追加・変更はない。
+
+## v0.4.5＋問題 7問の訂正（サイクル 7）
+
+実行：`node tests/run.mjs`・`node tests/e2e_dist.mjs`（並行）、続けて `node tests/e2e.mjs`（2026-12-27）。`run.mjs` は 28 項目のうち 27 項目、dist 14件、e2e 226件が通過。残る `server_guard` は 2件失敗した（サイクル 4 に書いた、記録と置き換えが同じミリ秒になる既知のもの）。単独で 3回やり直すと、3回とも 110件すべて通過した。検査の追加・変更はない。
+
+## v0.4.5＋問題 1問の訂正（サイクル 6）
+
+実行：`node tests/run.mjs`・`node tests/e2e_dist.mjs`（並行）、続けて `node tests/e2e.mjs`（2026-12-27）。すべて通過（28 項目・14件・226件）。検査の追加・変更はない。
+
+## v0.4.5＋問題 2問の訂正（サイクル 5）
+
+実行：`node tests/run.mjs`・`node tests/e2e_dist.mjs`（並行）、続けて `node tests/e2e.mjs`（2026-12-27）。すべて通過（28 項目・14件・226件）。検査の追加・変更はない。
+
+## v0.4.5＋問題 3問の訂正（サイクル 4）
+
+実行：`node tests/run.mjs`・`node tests/e2e_dist.mjs`（並行）、続けて `node tests/e2e.mjs`（2026-12-27）。`run.mjs` は 28 項目のうち 27 項目、dist 14件、e2e 226件が通過。残る `server_guard` は 2件失敗した。くり返すと 110件すべて通過する回と 2件失敗する回があり、単独の実行でも起きる。原因は、検査の中で「解答の記録」と「バックアップでの置き換え」が同じミリ秒になること（`docs/autonomous-improvement-progress.md` のサイクル 4）。検査の追加・変更はない。
+
+## v0.4.5＋問題 1問の訂正（サイクル 3）
+
+実行：`node tests/run.mjs`・`node tests/e2e_dist.mjs`（並行）、続けて `node tests/e2e.mjs`（2026-12-27）。すべて通過（28 項目・14件・226件）。検査の追加はない。
+
+## v0.4.5＋問題 3問の訂正（サイクル 2）
+
+実行：`node tests/run.mjs`・`node tests/e2e_dist.mjs`（並行）、続けて `node tests/e2e.mjs`（2026-12-27）。すべて通過（28 項目・14件・226件）。検査の追加はない。
+
 ## v0.4.5
 
 実行：`node tests/run.mjs`・`node tests/e2e.mjs`・`node tests/e2e_dist.mjs`（2026-12-27、並行して実行）。並行実行では server_guard の 2件が失敗し、単独で実行すると 110件すべて通過。ほかはすべて通過。v0.4.5 で足した検査：

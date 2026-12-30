@@ -18,9 +18,9 @@
 </g>
 </g>
 <rect x="40" y="40" width="520" height="300" stroke="currentColor" stroke-width="1.8"/>
-<line x1="20.0" y1="215.0" x2="580.0" y2="215.0" stroke="#c0392b" stroke-width="2.2" stroke-dasharray="6 4"/>
-<text x="14.0" y="220.0" text-anchor="end" font-size="14" fill="currentColor" >W</text>
-<text x="586.0" y="220.0" text-anchor="start" font-size="14" fill="currentColor" >E</text>
+<line x1="20.0" y1="305.0" x2="580.0" y2="305.0" stroke="#c0392b" stroke-width="2.2" stroke-dasharray="6 4"/>
+<text x="14.0" y="310.0" text-anchor="end" font-size="14" fill="currentColor" >W</text>
+<text x="586.0" y="310.0" text-anchor="start" font-size="14" fill="currentColor" >E</text>
 <rect x="76.5" y="250" width="22" height="20" fill="none" stroke="currentColor" stroke-width="0.8"/>
 <text x="87.5" y="265.0" text-anchor="middle" font-size="15" fill="currentColor" font-weight="bold">K</text>
 <rect x="164.0" y="250" width="22" height="20" fill="none" stroke="currentColor" stroke-width="0.8"/>

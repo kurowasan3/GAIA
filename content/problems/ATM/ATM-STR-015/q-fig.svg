@@ -22,41 +22,41 @@
 <line x1="457.1" y1="30" x2="457.1" y2="390" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
 <line x1="520.0" y1="390" x2="520.0" y2="395" stroke="currentColor"/>
 <text x="520.0" y="411" text-anchor="middle" fill="currentColor">800</text>
-<line x1="75" y1="390.0" x2="80" y2="390.0" stroke="currentColor"/>
-<text x="72" y="395.0" text-anchor="end" fill="currentColor">10<tspan dy="-7" font-size="11">-3</tspan></text>
-<line x1="75" y1="345.0" x2="80" y2="345.0" stroke="currentColor"/>
-<text x="72" y="350.0" text-anchor="end" fill="currentColor">10<tspan dy="-7" font-size="11">-2</tspan></text>
-<line x1="80" y1="345.0" x2="520" y2="345.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
-<line x1="75" y1="300.0" x2="80" y2="300.0" stroke="currentColor"/>
-<text x="72" y="305.0" text-anchor="end" fill="currentColor">10<tspan dy="-7" font-size="11">-1</tspan></text>
-<line x1="80" y1="300.0" x2="520" y2="300.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
-<line x1="75" y1="255.0" x2="80" y2="255.0" stroke="currentColor"/>
-<text x="72" y="260.0" text-anchor="end" fill="currentColor">10<tspan dy="-7" font-size="11">0</tspan></text>
-<line x1="80" y1="255.0" x2="520" y2="255.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="75" y1="30.0" x2="80" y2="30.0" stroke="currentColor"/>
+<text x="72" y="35.0" text-anchor="end" fill="currentColor">10<tspan dy="-7" font-size="11">-3</tspan></text>
+<line x1="75" y1="75.0" x2="80" y2="75.0" stroke="currentColor"/>
+<text x="72" y="80.0" text-anchor="end" fill="currentColor">10<tspan dy="-7" font-size="11">-2</tspan></text>
+<line x1="80" y1="75.0" x2="520" y2="75.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="75" y1="120.0" x2="80" y2="120.0" stroke="currentColor"/>
+<text x="72" y="125.0" text-anchor="end" fill="currentColor">10<tspan dy="-7" font-size="11">-1</tspan></text>
+<line x1="80" y1="120.0" x2="520" y2="120.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="75" y1="165.0" x2="80" y2="165.0" stroke="currentColor"/>
+<text x="72" y="170.0" text-anchor="end" fill="currentColor">10<tspan dy="-7" font-size="11">0</tspan></text>
+<line x1="80" y1="165.0" x2="520" y2="165.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
 <line x1="75" y1="210.0" x2="80" y2="210.0" stroke="currentColor"/>
 <text x="72" y="215.0" text-anchor="end" fill="currentColor">10<tspan dy="-7" font-size="11">1</tspan></text>
 <line x1="80" y1="210.0" x2="520" y2="210.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
-<line x1="75" y1="165.0" x2="80" y2="165.0" stroke="currentColor"/>
-<text x="72" y="170.0" text-anchor="end" fill="currentColor">10<tspan dy="-7" font-size="11">2</tspan></text>
-<line x1="80" y1="165.0" x2="520" y2="165.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
-<line x1="75" y1="120.0" x2="80" y2="120.0" stroke="currentColor"/>
-<text x="72" y="125.0" text-anchor="end" fill="currentColor">10<tspan dy="-7" font-size="11">3</tspan></text>
-<line x1="80" y1="120.0" x2="520" y2="120.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
-<line x1="75" y1="75.0" x2="80" y2="75.0" stroke="currentColor"/>
-<text x="72" y="80.0" text-anchor="end" fill="currentColor">10<tspan dy="-7" font-size="11">4</tspan></text>
-<line x1="80" y1="75.0" x2="520" y2="75.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
-<line x1="75" y1="30.0" x2="80" y2="30.0" stroke="currentColor"/>
-<text x="72" y="35.0" text-anchor="end" fill="currentColor">10<tspan dy="-7" font-size="11">5</tspan></text>
+<line x1="75" y1="255.0" x2="80" y2="255.0" stroke="currentColor"/>
+<text x="72" y="260.0" text-anchor="end" fill="currentColor">10<tspan dy="-7" font-size="11">2</tspan></text>
+<line x1="80" y1="255.0" x2="520" y2="255.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="75" y1="300.0" x2="80" y2="300.0" stroke="currentColor"/>
+<text x="72" y="305.0" text-anchor="end" fill="currentColor">10<tspan dy="-7" font-size="11">3</tspan></text>
+<line x1="80" y1="300.0" x2="520" y2="300.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="75" y1="345.0" x2="80" y2="345.0" stroke="currentColor"/>
+<text x="72" y="350.0" text-anchor="end" fill="currentColor">10<tspan dy="-7" font-size="11">4</tspan></text>
+<line x1="80" y1="345.0" x2="520" y2="345.0" stroke="currentColor" stroke-dasharray="3 4" opacity="0.5"/>
+<line x1="75" y1="390.0" x2="80" y2="390.0" stroke="currentColor"/>
+<text x="72" y="395.0" text-anchor="end" fill="currentColor">10<tspan dy="-7" font-size="11">5</tspan></text>
 <text x="300.0" y="435" text-anchor="middle" fill="currentColor">気温（K）</text>
 <text x="24" y="210.0" text-anchor="middle" fill="currentColor" transform="rotate(-90 24 210.0)">気圧（hPa）　上ほど上空</text>
-<path d="M149.1,219.7 L142.9,237.1 L133.4,255.0 L124.0,272.9 L117.7,292.1 L111.4,331.5 L105.1,368.5 L103.9,386.4" fill="none" stroke="#2e8b57" stroke-width="2.4" stroke-dasharray="8 4"/>
-<circle cx="149.1" cy="219.7" r="5" fill="#2e8b57"/>
-<text x="130.3" y="224.7" fill="#2e8b57" font-size="16" font-weight="bold">ア</text>
-<path d="M480.4,31.6 L430.7,44.6 L377.3,59.2 L328.9,75.3 L279.3,95.5 L237.1,118.7 L182.5,148.2 L161.7,184.4 L141.0,224.3 L125.3,274.4 L127.1,325.6 L129.0,376.5" fill="none" stroke="#c0392b" stroke-width="2.4" stroke-dasharray="none"/>
-<circle cx="480.4" cy="31.6" r="5" fill="#c0392b"/>
-<text x="457.1" y="55.6" fill="#c0392b" font-size="16" font-weight="bold">イ</text>
-<path d="M198.2,119.7 L178.1,132.0 L157.3,146.0 L153.5,161.4 L153.5,176.7 L156.7,192.1 L161.1,212.7 L174.3,233.5 L187.5,253.1 L187.5,262.8 L171.1,286.5 L151.7,317.9 L136.6,355.0 L134.7,364.4 L139.7,382.1" fill="none" stroke="#1f5fbf" stroke-width="2.4" stroke-dasharray="2 3"/>
-<circle cx="198.2" cy="119.7" r="5" fill="#1f5fbf"/>
-<text x="205.7" y="124.7" fill="#1f5fbf" font-size="16" font-weight="bold">ウ</text>
-<text x="512" y="378" text-anchor="end" fill="currentColor" font-size="13">●：惑星表面</text>
+<path d="M149.1,200.3 L142.9,182.9 L133.4,165.0 L124.0,147.1 L117.7,127.9 L111.4,88.5 L105.1,51.5 L103.9,33.6" fill="none" stroke="#2e8b57" stroke-width="2.4" stroke-dasharray="8 4"/>
+<circle cx="149.1" cy="200.3" r="5" fill="#2e8b57"/>
+<text x="100.0" y="165.0" fill="#2e8b57" font-size="16" font-weight="bold">ア</text>
+<path d="M480.4,388.4 L430.7,375.4 L377.3,360.8 L328.9,344.7 L279.3,324.5 L237.1,301.3 L182.5,271.8 L161.7,235.6 L141.0,195.7 L125.3,145.6 L127.1,94.4 L129.0,43.5" fill="none" stroke="#c0392b" stroke-width="2.4" stroke-dasharray="none"/>
+<circle cx="480.4" cy="388.4" r="5" fill="#c0392b"/>
+<text x="457.1" y="374.4" fill="#c0392b" font-size="16" font-weight="bold">イ</text>
+<path d="M198.2,300.3 L178.1,288.0 L157.3,274.0 L153.5,258.6 L153.5,243.3 L156.7,227.9 L161.1,207.3 L174.3,186.5 L187.5,166.9 L187.5,157.2 L171.1,133.5 L151.7,102.1 L136.6,65.0 L134.7,55.6 L139.7,37.9" fill="none" stroke="#1f5fbf" stroke-width="2.4" stroke-dasharray="2 3"/>
+<circle cx="198.2" cy="300.3" r="5" fill="#1f5fbf"/>
+<text x="205.7" y="305.3" fill="#1f5fbf" font-size="16" font-weight="bold">ウ</text>
+<text x="512" y="50" text-anchor="end" fill="currentColor" font-size="13">●：惑星表面</text>
 </svg>

@@ -36,7 +36,7 @@
    "blocks": [
     {
      "type": "text",
-     "tex": "$2.51^3\\fallingdotseq15.8\\fallingdotseq16$ 倍。"
+     "tex": "$2.51^3\\fallingdotseq15.8\\fallingdotseq16$ 倍。等級が 1 等級ちがうごとに明るさは約 2.51 倍になるので、3 等級では 2.51 を 3 回かける。\n\n\\textbf{誤りやすい点}　$2.51\\times3\\fallingdotseq7.5$ 倍としない。等級の差は「たし算」、明るさの比は「かけ算」で考える。5 等級の差がちょうど 100 倍になる。また、等級の数字が小さい星ほど明るい。"
     }
    ]
   }

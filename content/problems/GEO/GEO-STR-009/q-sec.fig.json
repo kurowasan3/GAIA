@@ -1,1 +1,1 @@
-{"gen": "strata", "template": "fold-unconf-fault", "seed": 5}
+{"gen": "strata", "template": "fold-unconf-fault", "seed": 5, "thick": [30]}

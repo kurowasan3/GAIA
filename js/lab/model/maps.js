@@ -1,6 +1,6 @@
 // 地図のモデル：等値線（マーチングスクエア）、日本付近の地図、天気図、地形図（等高線）
 // 画面に依存しない（ブラウザでも Node でも動く）。地図は学習用の模式図（海岸線は単純化してある）。
-export const FILE_VERSION = '0.4.5';
+export const FILE_VERSION = '0.4.6';
 
 // ---------------------------------------------------------------- 等値線
 // f(i, j) の格子（nx × ny）で level の等値線を線分の列にして返す（格子座標）
@@ -103,41 +103,43 @@ function landMask(P) {
 }
 
 // ---------------------------------------------------------------- 天気図
-// 気圧場 = 基準 + Σ 高気圧・低気圧（ガウス型）。等圧線は 4 hPa ごと、20 hPa ごとに太線
+// 気圧場 = 基準 + Σ 高気圧・低気圧（ガウス型）。p は中心に書く気圧で、気圧場の中心の値に合わせる。等圧線は 4 hPa ごと、20 hPa ごとに太線
 export const WEATHER = {
   winter: {
     name: '西高東低（冬型の気圧配置）', season: '冬',
-    centers: [{ k: 'H', lon: 117, lat: 45, amp: 34, s: 13, p: 1052 }, { k: 'L', lon: 152, lat: 47, amp: -30, s: 7.5, p: 968 }, { k: 'L', lon: 146, lat: 40, amp: -8, s: 4 }],
+    centers: [{ k: 'H', lon: 117, lat: 45, amp: 34, s: 13, p: 1046 }, { k: 'L', lon: 152, lat: 47, amp: -30, s: 7.5, p: 986 }, { k: 'L', lon: 146, lat: 40, amp: -8, s: 4 }],
     fronts: [],
     desc: '大陸にシベリア高気圧、日本の東の海上に発達した低気圧。日本付近は等圧線が南北に混み合い、北西の季節風が強い。日本海側は雪、太平洋側は乾燥した晴れ。',
   },
   summer: {
     name: '南高北低（夏型の気圧配置）', season: '夏',
-    centers: [{ k: 'H', lon: 150, lat: 31, amp: 13, s: 16, p: 1024 }, { k: 'L', lon: 116, lat: 44, amp: -10, s: 12, p: 996 }],
+    centers: [{ k: 'H', lon: 150, lat: 31, amp: 13, s: 16, p: 1024 }, { k: 'L', lon: 116, lat: 44, amp: -10, s: 12, p: 1004 }],
     fronts: [],
     desc: '太平洋高気圧が日本を覆い、大陸に低気圧。等圧線の間隔は広く、南よりの弱い風。蒸し暑い晴天が続く。',
   },
   spring: {
     name: '移動性高気圧と温帯低気圧（春・秋）', season: '春・秋',
-    centers: [{ k: 'H', lon: 132, lat: 34, amp: 10, s: 5.5, p: 1022 }, { k: 'L', lon: 145, lat: 44, amp: -16, s: 5, p: 994 }, { k: 'L', lon: 116, lat: 39, amp: -8, s: 5, p: 1004 }, { k: 'H', lon: 105, lat: 47, amp: 8, s: 8 }],
+    centers: [{ k: 'H', lon: 132, lat: 34, amp: 10, s: 5.5, p: 1022 }, { k: 'L', lon: 145, lat: 44, amp: -16, s: 5, p: 996 }, { k: 'L', lon: 116, lat: 39, amp: -9, s: 5, p: 1006 }, { k: 'H', lon: 105, lat: 47, amp: 8, s: 8 }],
     fronts: [{ type: 'cold', pts: [[145, 44], [143, 41], [140, 38.5], [137, 36.5]] }, { type: 'warm', pts: [[145, 44], [149, 42], [152, 40.5]] }],
     desc: '高気圧と低気圧が交互に西から東へ移動する。天気は数日の周期で変わる（偏西風に流される）。',
   },
   baiu: {
     name: '梅雨（停滞前線）', season: '梅雨',
-    centers: [{ k: 'H', lon: 146, lat: 51, amp: 10, s: 6, p: 1020 }, { k: 'H', lon: 152, lat: 26, amp: 12, s: 12, p: 1020 }, { k: 'L', lon: 129, lat: 31.5, amp: -6, s: 3.5, p: 1002 }],
+    centers: [{ k: 'H', lon: 146, lat: 51, amp: 10, s: 6, p: 1022 }, { k: 'H', lon: 152, lat: 25, amp: 13, s: 9, p: 1024 }, { k: 'L', lon: 129, lat: 31.5, amp: -9, s: 3.5, p: 1002 },
+      // 前線にそった気圧の谷
+      { k: 'L', lon: 119, lat: 29, amp: -5, s: 4 }, { k: 'L', lon: 138, lat: 32.7, amp: -7, s: 4 }, { k: 'L', lon: 147, lat: 34, amp: -9, s: 4 }, { k: 'L', lon: 156, lat: 35, amp: -9, s: 4 }],
     fronts: [{ type: 'stat', pts: [[116, 29], [122, 30.5], [129, 31.5], [135, 32.5], [141, 34], [148, 35], [156, 36]] }],
     desc: 'オホーツク海高気圧と太平洋高気圧の間に、梅雨前線（停滞前線）が東西にのびる。前線の付近で雨が続く。',
   },
   typhoon: {
     name: '台風', season: '夏〜秋',
-    centers: [{ k: 'T', lon: 131, lat: 28.5, amp: -66, s: 2.6, p: 950 }, { k: 'H', lon: 152, lat: 32, amp: 12, s: 13, p: 1020 }],
+    centers: [{ k: 'T', lon: 131, lat: 28.5, amp: -66, s: 2.6, p: 950 }, { k: 'H', lon: 152, lat: 32, amp: 12, s: 13, p: 1024 }],
     fronts: [],
     desc: '熱帯低気圧が発達したもの（最大風速 17.2 m/s 以上）。等圧線はほぼ同心円で間隔が狭く、前線をともなわない。太平洋高気圧のふちに沿って北上し、偏西風に乗って北東に向きを変える。',
   },
   cyclone: {
     name: '温帯低気圧と前線', season: '春・秋',
-    centers: [{ k: 'L', lon: 136, lat: 41, amp: -20, s: 5.5, p: 992 }, { k: 'H', lon: 120, lat: 36, amp: 10, s: 7, p: 1022 }, { k: 'H', lon: 155, lat: 32, amp: 8, s: 9 }],
+    centers: [{ k: 'L', lon: 136, lat: 41, amp: -21, s: 5.5, p: 994 }, { k: 'H', lon: 120, lat: 36, amp: 10, s: 7, p: 1022 }, { k: 'H', lon: 155, lat: 32, amp: 8, s: 9 }],
     fronts: [{ type: 'warm', pts: [[136, 41], [139.5, 39.5], [143, 38.5]] }, { type: 'cold', pts: [[136, 41], [134, 38], [131.5, 35.5], [128.5, 33.5]] }],
     desc: '低気圧の中心から南東に温暖前線、南西に寒冷前線がのびる。寒冷前線の通過で強い雨と気温の低下、風向が南寄りから北寄りに変わる。',
   },
@@ -230,7 +232,7 @@ export const TOPO = {
     name: 'V字谷', interval: 10,
     desc: '川の侵食（下刻）で深くなった谷。等高線は上流（高い方）に向かって V 字にとがる。谷の両側の斜面は急で、等高線の間隔がせまい。',
     h: (x, y) => 120 + 260 * y + 520 * Math.abs(x - 0.5 - 0.05 * Math.sin(y * 7)) * (0.4 + y * 0.8),
-    river: [[0.5, 0], [0.52, 0.2], [0.48, 0.4], [0.53, 0.6], [0.5, 0.8], [0.47, 1]],
+    river: Array.from({ length: 21 }, (_, i) => [0.5 + 0.05 * Math.sin(i / 20 * 7), i / 20]),   // h の谷底の線
   },
   ridge: {
     name: '尾根と谷', interval: 10,
@@ -246,15 +248,15 @@ export const TOPO = {
     name: '河岸段丘', interval: 5,
     desc: '川に沿って階段状に並ぶ平坦面（段丘面）と急な崖（段丘崖）。等高線が段丘崖に集まり、段丘面ではまばらになる。土地の隆起や海面の低下で、川が再び下刻して作られる。',
     h: (x, y) => { const d = Math.abs(x - 0.5 - 0.04 * Math.sin(y * 5)); let z = 8 + 10 * y + 18 * d; z += 22 * sm(0.08, 0.12, d) + 22 * sm(0.22, 0.26, d) + 22 * sm(0.36, 0.40, d) + 160 * sm(0.45, 0.6, d); return z; },
-    river: [[0.5, 0], [0.54, 0.25], [0.5, 0.5], [0.46, 0.75], [0.5, 1]],
+    river: Array.from({ length: 21 }, (_, i) => [0.5 + 0.04 * Math.sin(i / 20 * 5), i / 20]),   // h の谷底の線
   },
   volcano: {
-    name: '成層火山', interval: 20,
+    name: '成層火山', interval: 20, scale: '2 km',
     desc: '溶岩と火山砕屑物が交互に積み重なった円錐形の火山。等高線は山頂を中心とする同心円で、山頂付近ほど間隔がせまい（傾斜が急）。山頂に火口。',
     h: (x, y) => { const r = Math.hypot(x - 0.5, y - 0.5); return 190 + 1500 * Math.pow(Math.max(0, 1 - r / 0.48), 1.6) - 40 * r - 80 * Math.exp(-((r) ** 2) / 0.0012); },
   },
   caldera: {
-    name: 'カルデラ', interval: 20,
+    name: 'カルデラ', interval: 20, scale: '2 km',
     desc: '大規模な噴火のあとに陥没してできた、直径数 km 以上の円形のくぼ地。等高線は外輪山の内側で急に下がる。内部に湖（カルデラ湖）や中央火口丘ができることがある。',
     h: (x, y) => { const r = Math.hypot(x - 0.5, y - 0.5); const cone = 170 * Math.exp(-((x - 0.6) ** 2 + (y - 0.45) ** 2) / 0.0018);
       return r < 0.3 ? 290 + 380 * sm(0.22, 0.3, r) + cone : Math.max(180, 670 - 1100 * (r - 0.3)); },
@@ -314,7 +316,7 @@ export function topoSVG(key, opts = {}) {
     water = `<path d="${d}" fill="#cfe4f5"/>` + water;
   }
   const river = T.river ? `<path d="${smoothPath(T.river.map(([x, y]) => [x * (n - 1), (1 - y) * (n - 1)]), tx)}" fill="none" stroke="#2f6fb0" stroke-width="1.8"/>` : '';
-  const scale = `<g font-family="sans-serif" font-size="10" fill="#555"><path d="M${w - 92} ${h - 12}h80" stroke="#555" stroke-width="2"/><text x="${w - 52}" y="${h - 16}" text-anchor="middle">${opts.scale || '500 m'}</text><path d="M${w - 18} 34V12M${w - 18} 12l-4 8M${w - 18} 12l4 8" stroke="#555" stroke-width="1.4" fill="none"/><text x="${w - 18}" y="46" text-anchor="middle">N</text></g>`;
+  const scale = `<g font-family="sans-serif" font-size="10" fill="#555"><path d="M${w - 92} ${h - 12}h80" stroke="#555" stroke-width="2"/><text x="${w - 52}" y="${h - 16}" text-anchor="middle">${opts.scale || T.scale || '500 m'}</text><path d="M${w - 18} 34V12M${w - 18} 12l-4 8M${w - 18} 12l4 8" stroke="#555" stroke-width="1.4" fill="none"/><text x="${w - 18}" y="46" text-anchor="middle">N</text></g>`;
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img" aria-label="${opts.alt || '地形図'}">
 <defs><clipPath id="tp-${key}"><rect width="${w}" height="${h}"/></clipPath></defs><g clip-path="url(#tp-${key})"><rect width="${w}" height="${h}" fill="#fffdf6"/>${water}${lines}${river}${labels}${scale}</g><rect width="${w}" height="${h}" fill="none" stroke="#777"/></svg>`;
 }

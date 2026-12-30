@@ -43,5 +43,5 @@
 <circle cx="587.1" cy="192.6" r="8.8" stroke="currentColor" stroke-width="1.6"/>
 <circle cx="606.2" cy="117.5" r="11.3" stroke="currentColor" stroke-width="1.6"/>
 <circle cx="531.7" cy="142.8" r="9.4" stroke="currentColor" stroke-width="1.6"/>
-<text x="352.0" y="250.0" text-anchor="middle" font-size="13" fill="currentColor" >どの正方形も1辺 100 km（同じ面積）。円は直径 10 km 以上のクレーター。</text>
+<text x="352.0" y="250.0" text-anchor="middle" font-size="13" fill="currentColor" >どの正方形も同じ面積。円は直径 10 km 以上のクレーター。</text>
 </svg>

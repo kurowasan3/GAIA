@@ -8,9 +8,9 @@
 <path d="M338.0,270.0 C294.0,261.2 260.6,252.4 250.0,257.7 A17.6,13.2 0 0 0 250.0,282.3 C260.6,287.6 294.0,278.8 338.0,270.0 Z" fill="currentColor" fill-opacity="0.25" stroke-width="1.4"/>
 <path d="M416.0,240.0 C388.0,234.4 366.7,228.8 360.0,232.2 A11.2,8.4 0 0 0 360.0,247.8 C366.7,251.2 388.0,245.6 416.0,240.0 Z" fill="currentColor" fill-opacity="0.25" stroke-width="1.4"/>
 <text x="250" y="380" text-anchor="middle" fill="currentColor" stroke="none" font-size="13">砂岩層の下面（底面）を下から見上げた図</text>
-<line x1="530" y1="200" x2="530" y2="120" stroke-width="2"/>
-<polygon points="530,110 524,125 536,125" fill="currentColor" stroke="none"/>
-<text x="530" y="102" text-anchor="middle" fill="currentColor" stroke="none">N</text>
+<line x1="530" y1="200" x2="530" y2="280" stroke-width="2"/>
+<polygon points="530,290 524,275 536,275" fill="currentColor" stroke="none"/>
+<text x="530" y="308" text-anchor="middle" fill="currentColor" stroke="none">N</text>
 <text x="490" y="205" text-anchor="middle" fill="currentColor" stroke="none" font-size="13">西</text>
 <text x="570" y="205" text-anchor="middle" fill="currentColor" stroke="none" font-size="13">東</text>
 <line x1="500" y1="200" x2="560" y2="200" stroke-width="1" stroke-dasharray="4 3" opacity="0.5"/>
