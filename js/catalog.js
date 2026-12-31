@@ -5,7 +5,7 @@ import { retrievability, dueAt, TARGET_R } from './scheduler.js';
 export const FILE_VERSION = '0.5.0';
 
 // 難易度（data/index.json の levels で上書きされる）
-export let LEVELS = { 0: '基礎', 1: '標準', 2: '入試基礎', 3: '国公立2次', 4: '難関', 5: '最難関' };
+export let LEVELS = { 0: '基礎', 1: '標準', 2: '入試基礎', 3: '入試標準' };   // 読み込み後は index.json の levels（問題のある難易度だけ）
 // 分野（力学・熱力学…）の並び。画面では「分野 → 単元」の2段で出す（FIELDS は単元）
 export let SUBJECT_ORDER = ['固体地球', '地層・岩石と地球の歴史', '大気と海洋', '宇宙'];
 // 出題形式（問題の format）。ホームの「形式ごとに演習」に並べる
@@ -84,7 +84,7 @@ export async function ensureBodies(ids) {
         // 本文ファイルの版が一覧（index.json）と違う＝一部のファイルだけ古い
         const v = d._meta && d._meta.dataVersion;
         if (META.dataVersion && v !== META.dataVersion) staleData.add(`data/f-${f}.json`);
-        for (const [id, b] of Object.entries(d)) if (id !== '_meta') bodies.set(id, b);
+        for (const [id, b] of Object.entries(d)) if (id !== '_meta') { bodies.set(id, b); bodyVer.set(id, v || null); }
       })
         .catch(e => { loaded.delete(f); throw e; }));
     }
@@ -92,6 +92,16 @@ export async function ensureBodies(ids) {
   }));
 }
 export const getBody = (id) => bodies.get(id);
+// 本文を読んだデータの版（本文ファイルの _meta.dataVersion）。図はこの版の本文の figs から読む（図の版は本文の版と同じ）
+const bodyVer = new Map();
+export const bodyVersion = (id) => bodyVer.get(id) || META.dataVersion || null;
+// 配信側の今のデータの版を確かめる（キャッシュを使わず、Service Worker にもキャッシュを切り替えさせない：?gaia-probe）。
+//   つながらなければ例外。図が読めなかったときに「更新による不整合」か「本当に無い」かを見分けるのに使う
+export async function probeDataVersion() {
+  const r = await fetch(`data/index.json?gaia-probe=${Date.now()}`, { cache: 'no-store' });
+  if (!r.ok) throw new Error(`data/index.json を読めません（${r.status}）`);
+  return (await r.json()).dataVersion || null;
+}
 
 // 一覧と版が合わなかった本文ファイル（ensureBodies のあとに見る）
 const staleData = new Set();

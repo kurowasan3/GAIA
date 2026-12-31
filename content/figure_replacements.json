@@ -1,0 +1,6 @@
+{
+ "schema": "gaia.figure-replacements/1",
+ "note": "図の置換の台帳（追記だけ。行を消す・書きかえる・入れかえることはしない）。各行の prev は前の行の SHA-256、head は最後の行の SHA-256（行が無いときは 0 が 64 個）。検査：python3 tools/figure_registry.py check。設計：docs/figure-id-replacement-design.md",
+ "head": "0000000000000000000000000000000000000000000000000000000000000000",
+ "entries": []
+}

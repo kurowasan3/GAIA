@@ -101,6 +101,10 @@ def check(out):
     for fld in {p['f'] for p in idx['problems']}:
         if not (out / 'data' / f'f-{fld}.json').exists():
             bad.append(f'data/f-{fld}.json が無い')
+    # 図：現行図だけが 1 対 1 で入っている（前の図・どこからも使われていない図のファイルが無い。Phase 1-G）
+    sys.path.insert(0, str(ROOT / 'tools'))
+    import figure_registry as FR
+    bad += FR.verify_output(out / 'data')
     for f in FORBIDDEN:
         if (out / f).exists():
             bad.append(f'配信してはいけない {f} が入っている')

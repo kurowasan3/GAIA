@@ -20,7 +20,7 @@ ok(classify({ ...base, overlaps: [['A', 'B']] }).cls === 3 && classify({ ...base
 ok(classify({ ...base, fonts: Array(10).fill(6.5), gen: 'decay' }).cls === 4 && classify({ ...base, fonts: Array(10).fill(6.5) }).cls === 2, '生成器のある図で文字がとても小さければ 4（再作図）、生成器もグラフでもなければ 2');
 ok(classify({ ...base, contentFlag: '図の記号' }).cls === 5 && classify({ ...base, alt: '' }).cls === 5, '図の記号の指摘・説明なしは 5（要確認）');
 const m4 = { ...base, fonts: Array(10).fill(6.5), gen: 'decay' };
-ok(priority({ ...m4, level: 3 }, classify(m4)) > priority({ ...m4, level: 0, role: 'answer' }, classify(m4)), '優先度：国公立2次の問題図は、基礎の解答図より高い');
+ok(priority({ ...m4, level: 3 }, classify(m4)) > priority({ ...m4, level: 0, role: 'answer' }, classify(m4)), '優先度：入試標準の問題図は、基礎の解答図より高い');
 ok(genFor('走時曲線の図') === 'traveltime・refraction' && genFor('HR図') === 'hr' && genFor('風景') === null, '生成器の候補を説明の語から選ぶ');
 
 // ---- ブラウザでの測定

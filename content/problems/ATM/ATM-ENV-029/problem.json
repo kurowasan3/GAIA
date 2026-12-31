@@ -3,35 +3,43 @@
  "schema": "gaia.problem/1",
  "field": "ATM",
  "unit": "ATM-07",
- "topic": "単位をそろえて自然現象の速さを桁で比べる",
+ "topic": "地球のさまざまな動きの速さから，地球をめぐる時間を見積もる",
  "course": "地学",
  "level": 1,
  "minutes": 8,
  "format": [
   "calc",
-  "order"
+  "written"
  ],
  "examStyle": "national-2nd",
  "statement": {
   "blocks": [
    {
     "type": "text",
-    "tex": "次の A〜E の速さについて答えよ。重力加速度の大きさを $9.8\\,\\mathrm{m/s^2}$，$1$ 年 $=3.2\\times10^{7}\\,\\mathrm{s}$ とする。\n\nA：水深 $4000\\,\\mathrm{m}$ の外洋を伝わる津波（速さは $\\sqrt{gh}$，$h$ は水深）\n\nB：太平洋プレートの移動（1 年に $8.0\\,\\mathrm{cm}$）\n\nC：台風の暴風域の目安となる風（$25\\,\\mathrm{m/s}$）\n\nD：黒潮の強い流れ（1 時間に $7.0\\,\\mathrm{km}$）\n\nE：なだらかな斜面を流れ下る玄武岩質の溶岩流（1 時間に $300\\,\\mathrm{m}$）"
+    "tex": "次の A〜D の現象について考える。地球の全周を $4.0\\times10^7$ m，地球の直径を $1.27\\times10^7$ m，1年を $3.16\\times10^7$ s とし，$\\cos40^\\circ=0.77$ とする。\nA：地球の内部を伝わる P 波（平均の速さ $10$ km/s）\nB：北緯 $40^\\circ$ 付近を西から東へ吹く偏西風のジェット気流（$50$ m/s）\nC：山岳氷河の流れ（1年に $100$ m）\nD：海洋の深層循環の流れ（$1$ mm/s）"
    },
    {
     "type": "parts",
     "items": [
      {
       "id": "1",
-      "tex": "A〜E の速さをそれぞれ m/s の単位で，有効数字 2 桁で求めよ。"
+      "tex": "A の P 波が地球の直径の距離を伝わるのに約何分かかるか。有効数字2桁で答えよ。"
      },
      {
       "id": "2",
-      "tex": "A〜E を速いものから順に並べよ。"
+      "tex": "B のジェット気流にのった空気が，北緯 $40^\\circ$ の緯線にそって地球を1周するのに約何日かかるか。有効数字2桁で答えよ。"
      },
      {
       "id": "3",
-      "tex": "最も速いものは最も遅いもののおよそ $10$ の何乗倍か。整数で答えよ。"
+      "tex": "C の氷河で，山頂近くに降った雪が氷になって $10$ km 下流の末端に達するまでに約何年かかるか。"
+     },
+     {
+      "id": "4",
+      "tex": "D の深層循環で，海水が $1.0\\times10^4$ km 運ばれるのに約何年かかるか。有効数字2桁で答えよ。また，B の速さは D の速さの何倍か。"
+     },
+     {
+      "id": "5",
+      "tex": "(2) と (4) の結果から，大気と海洋が熱を運ぶはたらきには，どのような違いがあると考えられるか。"
      }
     ]
    }
@@ -42,15 +50,23 @@
   "parts": [
    {
     "id": "1",
-    "tex": "A $2.0\\times10^{2}\\,\\mathrm{m/s}$，B $2.5\\times10^{-9}\\,\\mathrm{m/s}$，C $25\\,\\mathrm{m/s}$，D $1.9\\,\\mathrm{m/s}$，E $0.083\\,\\mathrm{m/s}$"
+    "tex": "約 $21$ 分"
    },
    {
     "id": "2",
-    "tex": "A→C→D→E→B"
+    "tex": "約 $7.1$ 日"
    },
    {
     "id": "3",
-    "tex": "$11$ 乗"
+    "tex": "約 $100$ 年"
+   },
+   {
+    "id": "4",
+    "tex": "約 $3.2\\times10^2$ 年，$5\\times10^4$ 倍"
+   },
+   {
+    "id": "5",
+    "tex": "大気は速く動くので熱を数日〜数週間で運び，天気の変化のように速く変化する。海洋の深層は非常にゆっくり動くので，熱を数百年〜千年かけて運び，気候の長い時間の変化に影響する。"
    }
   ]
  },
@@ -61,31 +77,33 @@
    "blocks": [
     {
      "type": "text",
-     "tex": "\\textbf{(1)} A：$\\sqrt{9.8\\times4000}=198\\,\\mathrm{m/s}\\to\\boldsymbol{2.0\\times10^{2}\\,\\mathrm{m/s}}$（ジェット機なみ）\n\nB：$\\dfrac{0.080\\,\\mathrm{m}}{3.2\\times10^{7}\\,\\mathrm{s}}=\\boldsymbol{2.5\\times10^{-9}\\,\\mathrm{m/s}}$（つめが伸びる程度）\n\nC：$\\boldsymbol{25\\,\\mathrm{m/s}}$\n\nD：$\\dfrac{7000\\,\\mathrm{m}}{3600\\,\\mathrm{s}}=1.94\\to\\boldsymbol{1.9\\,\\mathrm{m/s}}$\n\nE：$\\dfrac{300\\,\\mathrm{m}}{3600\\,\\mathrm{s}}=\\boldsymbol{0.083\\,\\mathrm{m/s}}$（人が歩くより遅い）\n\n\\textbf{(2)} $198>25>1.9>0.083>2.5\\times10^{-9}$ なので \\textbf{A→C→D→E→B}。外洋の津波は暴風よりも 1 けた速く，プレートは他より 8 けた以上遅い。\n\n\\textbf{(3)} $\\dfrac{198}{2.5\\times10^{-9}}=7.9\\times10^{10}\\fallingdotseq10^{11}$ より \\textbf{11 乗}倍。\\hfill$\\square$"
+     "tex": "\\textbf{(1)}　$\\dfrac{1.27\\times10^7}{1.0\\times10^4}=1.27\\times10^3$ s $\\fallingdotseq$ \\textbf{21 分}。\n\\textbf{(2)}　北緯 $40^\\circ$ の緯線の長さは $4.0\\times10^7\\times0.77=3.08\\times10^7$ m。$\\dfrac{3.08\\times10^7}{50}=6.2\\times10^5$ s $\\fallingdotseq$ \\textbf{7.1 日}。火山の噴煙が約1週間で地球を1周するのもこのためである。\n\\textbf{(3)}　$\\dfrac{1.0\\times10^4}{100}=\\textbf{100 年}$。\n\\textbf{(4)}　$\\dfrac{1.0\\times10^7}{1.0\\times10^{-3}}=1.0\\times10^{10}$ s $=\\dfrac{1.0\\times10^{10}}{3.16\\times10^7}\\fallingdotseq\\boldsymbol{3.2\\times10^2}$ 年。$\\dfrac{50}{1.0\\times10^{-3}}=\\boldsymbol{5\\times10^4}$ 倍。\n\\textbf{(5)}　大気は速く動くので，熱を数日〜数週間の時間で運び，その変化は天気として日々あらわれる。海洋の深層は非常にゆっくり動き，熱を数百年〜千年の時間をかけて運ぶので，長い時間の気候の変化（たとえば温暖化の進み方）に影響する。\\hfill$\\square$"
     }
    ]
   }
  ],
  "idea": {
-  "tex": "年・時・秒など単位のちがう速さを m/s にそろえ，指数で桁を比べると，外洋の津波（約 200 m/s）・風・海流・溶岩流・プレート運動（約 10^-9 m/s）の速さは十数けたにわたって異なることがわかる。津波の速さは水深から √(gh) で求める。"
+  "tex": "速さの桁がちがうと，同じ距離を動くのにかかる時間も桁でちがう。大気は日〜週，氷河は百年，深層循環は数百年〜千年の時間で動く。"
  },
  "concepts": [
   "environment",
-  "plate-boundaries",
-  "earthquake-types"
+  "seismic-waves",
+  "general-circulation",
+  "ocean-currents"
  ],
  "laws": [],
  "misconceptions": [],
  "tags": [
-  "速さの比較",
-  "単位換算",
-  "津波",
-  "プレートの速さ",
-  "黒潮"
+  "速さ",
+  "桁",
+  "P波",
+  "ジェット気流",
+  "氷河",
+  "深層循環"
  ],
  "provenance": {
-  "created": "2026-11-24",
-  "method": "AI生成（問題管理表から取り込み）"
+  "created": "2026-12-31",
+  "method": "AI生成（類題点検で「似すぎ」と判定された類題を作り直し）"
  },
  "quality": {
   "status": "published",
@@ -93,7 +111,7 @@
    "schema": true,
    "units": false,
    "figures": false,
-   "facts": true,
+   "facts": false,
    "human": false
   },
   "verified": false

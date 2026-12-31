@@ -37,6 +37,10 @@ def main():
     dirs = problem_dirs()
     for d in dirs:
         check(pv, read(d / 'problem.json'), f'{d.name}/problem.json', errs)
+    # 図の置換の台帳・図ごとの確認記録（Phase 1-G）
+    for name, file in (('figure-replacements', 'figure_replacements.json'), ('figure-reviews', 'figure_reviews.json')):
+        if (C / file).exists():
+            check(validator(name), read(C / file), file, errs)
     cv = validator('collection')
     for f in sorted((C / 'collections').glob('*.json')) if (C / 'collections').exists() else []:
         check(cv, read(f), f'collections/{f.name}', errs)

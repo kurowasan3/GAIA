@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "図ごとの確認記録（content/figure_reviews.json）",
+  "type": "object",
+  "required": ["schema", "reviews"],
+  "additionalProperties": false,
+  "$defs": {
+    "hex": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "result": { "enum": ["ok", "fix", "reject"] },
+    "judge": {
+      "type": "object", "required": ["at"], "additionalProperties": false,
+      "anyOf": [{ "required": ["content"] }, { "required": ["display"] }],
+      "properties": {
+        "at": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+        "by": { "type": "string", "description": "確認者（記録できる場合だけ）" },
+        "model": { "type": "string" },
+        "content": { "$ref": "#/$defs/result", "description": "中身：記号・数値・関係が問題文と合うか（SVG が同じなら有効）" },
+        "display": { "$ref": "#/$defs/result", "description": "見た目：読める・はみ出さない・明暗で見える（SVG・当たる CSS・描画処理が同じなら有効）" },
+        "note": { "type": "string" }
+      }
+    }
+  },
+  "properties": {
+    "schema": { "const": "gaia.figure-reviews/1" },
+    "note": { "type": "string" },
+    "reviews": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["pid", "fig", "sha256", "deps"],
+        "additionalProperties": false,
+        "anyOf": [{ "required": ["auto"] }, { "required": ["ai"] }, { "required": ["human"] }],
+        "properties": {
+          "pid": { "type": "string", "pattern": "^[A-Z]{3}-[A-Z]{3}-\\d{3}$" },
+          "fig": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" },
+          "sha256": { "$ref": "#/$defs/hex", "description": "確認した SVG の SHA-256" },
+          "deps": {
+            "type": "object", "required": ["display", "renderer"], "additionalProperties": false,
+            "properties": {
+              "spec": { "oneOf": [{ "$ref": "#/$defs/hex" }, { "type": "null" }], "description": "作図仕様 .fig.json の SHA-256" },
+              "gen": { "oneOf": [{ "type": "null" }, { "type": "object", "required": ["name", "ver"], "additionalProperties": false,
+                "properties": { "name": { "type": "string" }, "ver": { "$ref": "#/$defs/hex" } } }], "description": "生成器と、その版（使うファイルのハッシュ）" },
+              "display": { "$ref": "#/$defs/hex", "description": "この図に当たりうる共通 CSS の規則と変数のハッシュ" },
+              "renderer": { "$ref": "#/$defs/hex", "description": "js/problem/figures.js のハッシュ（FILE_VERSION の行を除く）" },
+              "audit": { "$ref": "#/$defs/hex", "description": "tools/audit_figures.mjs のハッシュ" }
+            }
+          },
+          "auto": {
+            "type": "object", "required": ["at", "cls"], "additionalProperties": false,
+            "properties": { "at": { "type": "string" }, "tool": { "type": "string" }, "cls": { "type": "integer", "minimum": 1, "maximum": 5 },
+              "issues": { "type": "array", "items": { "type": "string" } } }
+          },
+          "ai": { "$ref": "#/$defs/judge" },
+          "human": { "$ref": "#/$defs/judge" }
+        }
+      }
+    }
+  }
+}

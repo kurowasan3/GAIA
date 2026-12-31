@@ -29,7 +29,7 @@ import { fileURLToPath } from 'url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const DISPLAY = { question: 350, answer: 278 };
 export const LIMITS = { small: 9, tiny: 8, median: 10, redrawMedian: 8, redrawTinyCount: 8, contrast: 3, overlap: 0.3, altMin: 8 };
-const LEVEL = { 0: '基礎', 1: '標準', 2: '入試基礎', 3: '国公立2次' };
+const LEVEL = { 0: '基礎', 1: '標準', 2: '入試基礎', 3: '入試標準' };
 
 // 作図仕様の生成器の候補（図の説明・問題のテーマの語から）
 const GENS = [
@@ -180,6 +180,10 @@ function loadFigures(only) {
         if (f.format !== 'svg') continue;
         const svg = fs.readFileSync(path.join(dir, f.src), 'utf8');
         let timing = '';
+        // 前の図（置換済み）は測って残すが、表示のタイミングの点検と集計からは外す（設計 12 章）
+        if (f.supersededBy) { list.push({ key: `${pid}/${f.id}`, pid, fig: f.id, src: `${fld}/${pid}/${f.src}`, role: f.role, kind: f.kind, level: p.level, topic: p.topic, alt: f.alt || '',
+          altDup: false, timing: '', contentFlag: '', generated: fs.existsSync(path.join(dir, f.src.replace(/\.svg$/, '.fig.json'))), svg, paper: !svg.includes('currentColor'),
+          gen: genFor(`${f.alt} ${p.topic}`), supersededBy: f.supersededBy }); continue; }
         if (f.role === 'answer' && st.includes(`"${f.id}"`)) timing = '解答図を問題文が参照している（答え合わせ前に出る）';
         if (f.role === 'answer' && !solRefs.includes(f.id)) timing = '解答図が解説で使われていない';
         list.push({
@@ -195,7 +199,8 @@ function loadFigures(only) {
   return list;
 }
 
-function report(rows) {
+function report(all) {
+  const rows = all.filter(r => !r.supersededBy);
   const n = rows.length, by = (c) => rows.filter(r => r.cls === c);
   const name = { 1: '問題なし', 2: '拡大表示で十分', 3: '一部修正', 4: '再作図', 5: '要確認（内容）' };
   const iss = {};
@@ -234,7 +239,7 @@ async function main() {
       vbW: Math.round(M[f.key].vbW), nText: M[f.key].nText, graphLike: m.graphLike, unit: M[f.key].unit,
       contrast: { light: M[f.key].contrast.light && +M[f.key].contrast.light.toFixed(2), dark: M[f.key].contrast.dark && +M[f.key].contrast.dark.toFixed(2) },
       overflow: M[f.key].overflow, overlaps: M[f.key].overlaps, cls: c.cls, fontMin: c.fontMin && +c.fontMin.toFixed(2), fontMed: c.fontMed && +c.fontMed.toFixed(2), tiny: c.tiny,
-      issues: c.issues, pri: priority(m, c), contentFlag: f.contentFlag, timing: f.timing, alt: f.alt };
+      issues: c.issues, pri: priority(m, c), contentFlag: f.contentFlag, timing: f.timing, alt: f.alt, ...(f.supersededBy ? { supersededBy: f.supersededBy } : {}) };
   });
   const sec = ((Date.now() - t0) / 1000).toFixed(1);
   if (only) { for (const r of rows) console.log(JSON.stringify(r)); return; }
@@ -242,8 +247,9 @@ async function main() {
     display: DISPLAY, limits: LIMITS, figures: Object.fromEntries(rows.map(r => [r.key, { ...r, key: undefined }])) };
   fs.writeFileSync(path.join(root, 'content/figure_audit.json'), JSON.stringify(out, null, 1) + '\n');
   fs.writeFileSync(path.join(root, 'docs/figure-audit.md'), report(rows));
-  const cnt = [1, 2, 3, 4, 5].map(c => rows.filter(r => r.cls === c).length);
-  console.log(`図 ${rows.length}枚を ${sec} 秒で測りました：問題なし ${cnt[0]}・拡大表示で十分 ${cnt[1]}・一部修正 ${cnt[2]}・再作図 ${cnt[3]}・要確認 ${cnt[4]}`);
+  const cur = rows.filter(r => !r.supersededBy), nOld = rows.length - cur.length;
+  const cnt = [1, 2, 3, 4, 5].map(c => cur.filter(r => r.cls === c).length);
+  console.log(`図 ${cur.length}枚${nOld ? `（ほかに前の図 ${nOld}枚：測るが集計から外す）` : ''}を ${sec} 秒で測りました：問題なし ${cnt[0]}・拡大表示で十分 ${cnt[1]}・一部修正 ${cnt[2]}・再作図 ${cnt[3]}・要確認 ${cnt[4]}`);
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main().catch(e => { console.error(e); process.exit(1); });

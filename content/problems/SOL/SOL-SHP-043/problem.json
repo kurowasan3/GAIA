@@ -3,83 +3,62 @@
  "schema": "gaia.problem/1",
  "field": "SOL",
  "unit": "SOL-01",
- "topic": "地殻熱流量からリソスフェアの厚さと海底の沈下量を求める",
+ "topic": "海底の深さと地殻熱流量の経験則から，海洋底の年代と拡大の速さを求める",
  "course": "地学",
  "level": 3,
  "minutes": 18,
  "format": [
-  "calc"
+  "calc",
+  "written"
  ],
  "examStyle": "national-2nd",
  "statement": {
   "blocks": [
    {
     "type": "text",
-    "tex": "海嶺でつくられた海洋プレートは，海嶺から離れるにつれて海底面から熱を失って冷え，厚くなる．次のモデルで，海底の深さと地殻熱流量の関係を考える（図）．\n・海嶺 R の直下では，海底面のすぐ下から温度 $T_\\mathrm{m}=1350\\,^\\circ\\mathrm{C}$，密度 $\\rho_0=3.30\\times10^{3}\\,\\mathrm{kg/m^3}$ のマントルがある．\n・海嶺から離れた海域では，冷えた層（リソスフェア，厚さ $L$）の中で温度が海底面の $0\\,^\\circ\\mathrm{C}$ から下面の $T_\\mathrm{m}$ まで深さに比例して上がり，その下は R の直下と同じマントルである．\n・岩石は温度が $\\Delta T$ だけ低いと，密度が $\\rho_0\\alpha\\Delta T$ だけ大きい（$\\alpha=3.2\\times10^{-5}\\,/\\mathrm{K}$）．リソスフェアの熱伝導率は $3.2\\,\\mathrm{W/(m\\cdot K)}$ である．\n・海底面を薄くおおう堆積物（熱伝導率 $1.2\\,\\mathrm{W/(m\\cdot K)}$）の中で地下増温率を測ると，海域 C で $0.060\\,\\mathrm{K/m}$，海域 D で $0.030\\,\\mathrm{K/m}$ であった．堆積物の厚さは深さの計算では無視する．\n・熱は鉛直方向の熱伝導だけで一定の割合で流れ，海水の密度は $1.0\\times10^{3}\\,\\mathrm{kg/m^3}$ とする．"
-   },
-   {
-    "type": "figure",
-    "ref": "q-fig"
+    "tex": "海洋底では，年代 $t$〔百万年〕と，水深 $d$〔m〕・地殻熱流量 $q$〔mW/m$^2$〕の間に，次の経験的な関係があることが知られている。\n\\[d=2500+350\\sqrt{t},\\qquad q=\\frac{500}{\\sqrt{t}}\\]\nある海嶺から，海嶺に直角な方向に測線をとって調べた。"
    },
    {
     "type": "parts",
     "items": [
      {
       "id": "1",
-      "tex": "海域 C，D の地殻熱流量を有効数字2桁で求めよ．"
+      "tex": "海嶺から $500$ km の地点の水深は $4250$ m であった。この地点の海洋底の年代と，この間の平均の拡大の速さ（片側，cm/年）を求めよ。"
      },
      {
       "id": "2",
-      "tex": "海域 C，D のリソスフェアの厚さ $L$ を有効数字2桁で求めよ．また，堆積物の中の地下増温率をそのままリソスフェアの温度勾配として使うと，$L$ をどう見誤るか答えよ．"
+      "tex": "(1) の地点の地殻熱流量はいくらと予想されるか。"
      },
      {
       "id": "3",
-      "tex": "リソスフェアの平均密度 $\\rho_\\mathrm{m}$ を有効数字3桁で求めよ．"
+      "tex": "同じ測線上で地殻熱流量が $71$ mW/m$^2$ の地点の年代と水深を，有効数字2桁で求めよ。また，拡大の速さが一定なら，その地点は海嶺から何 km 離れているか。"
      },
      {
       "id": "4",
-      "tex": "リソスフェアの下面の深さで，その海域と海嶺 R の直下の圧力が等しい（アイソスタシーが成り立つ）とする．海域の海底が R の海底より深い量 $h$ を $L$，$\\rho_0$，$\\alpha$，$T_\\mathrm{m}$ と海水の密度 $\\rho_\\mathrm{w}$ で表し，海域 C，D について有効数字2桁（$\\mathrm{km}$）で求めよ．"
-     },
-     {
-      "id": "5",
-      "tex": "R の海底の深さは $2.5\\,\\mathrm{km}$ である．海底の深さが $4.0\\,\\mathrm{km}$ の海域 E の地殻熱流量を，このモデルから有効数字2桁で予想せよ．"
+      "tex": "水深と地殻熱流量が，いずれも年代の平方根で変化することから，海洋プレートについてどのようなことがいえるか。"
      }
     ]
    }
   ]
  },
- "figures": [
-  {
-   "id": "q-fig",
-   "role": "question",
-   "kind": "diagram",
-   "format": "svg",
-   "src": "q-fig.svg",
-   "alt": "問題図：地殻熱流量からリソスフェアの厚さと海底の沈下量を求める",
-   "caption": ""
-  }
- ],
+ "figures": [],
  "answer": {
   "parts": [
    {
     "id": "1",
-    "tex": "C：$7.2\\times10^{-2}\\,\\mathrm{W/m^2}$，D：$3.6\\times10^{-2}\\,\\mathrm{W/m^2}$"
+    "tex": "$25$ 百万年，$2.0$ cm/年"
    },
    {
     "id": "2",
-    "tex": "C：$60\\,\\mathrm{km}$，D：$1.2\\times10^{2}\\,\\mathrm{km}$．堆積物は熱を伝えにくく温度勾配が大きいので，その値を使うと温度勾配を過大に見積もり，$L$ を実際の $1.2/3.2$ 倍（約 $0.38$ 倍）に薄く見誤る．"
+    "tex": "$100$ mW/m$^2$"
    },
    {
     "id": "3",
-    "tex": "$3.37\\times10^{3}\\,\\mathrm{kg/m^3}$"
+    "tex": "約 $50$ 百万年，約 $5.0\\times10^3$ m，約 $1.0\\times10^3$ km"
    },
    {
     "id": "4",
-    "tex": "$h=\\dfrac{\\rho_0\\alpha T_\\mathrm{m}L}{2(\\rho_0-\\rho_\\mathrm{w})}$，C：$1.9\\,\\mathrm{km}$，D：$3.7\\,\\mathrm{km}$"
-   },
-   {
-    "id": "5",
-    "tex": "$8.9\\times10^{-2}\\,\\mathrm{W/m^2}$"
+    "tex": "海洋プレートは海嶺でできたあと，表面から熱を失ってしだいに冷え，厚くなる。若いころほど速く冷えて沈み，熱流量も大きいが，古くなるにつれて変化はゆるやかになる。水深と熱流量の両方が，同じ「プレートの冷却」で説明できる。"
    }
   ]
  },
@@ -90,32 +69,30 @@
    "blocks": [
     {
      "type": "text",
-     "tex": "\\textbf{(1)} 熱伝導で流れる熱流量は（熱伝導率）×（温度勾配）．\nC：$1.2\\times0.060=\\boldsymbol{7.2\\times10^{-2}\\,\\mathrm{W/m^2}}$，D：$1.2\\times0.030=\\boldsymbol{3.6\\times10^{-2}\\,\\mathrm{W/m^2}}$．\n\n\\textbf{(2)} 熱は一定の割合で流れるので，堆積物とリソスフェアで熱流量 $q$ は等しい．リソスフェア内の温度勾配は $q/k$（$k=3.2$）で，$T_\\mathrm{m}$ に達する深さが $L$ なので\n\\[ L=\\frac{kT_\\mathrm{m}}{q}. \\]\nC：$L=\\dfrac{3.2\\times1350}{0.072}=6.0\\times10^{4}\\,\\mathrm{m}=\\boldsymbol{60\\,\\mathrm{km}}$，D：$\\dfrac{3.2\\times1350}{0.036}=\\boldsymbol{1.2\\times10^{2}\\,\\mathrm{km}}$．\n熱流量が半分なら $L$ は2倍になる．堆積物の勾配（C で $0.060\\,\\mathrm{K/m}$）をそのまま使うと $L=1350/0.060=22.5\\,\\mathrm{km}$ となり，熱伝導率の比 $1.2/3.2$ 倍に\\textbf{薄く見誤る}．\n\n\\textbf{(3)} 温度は深さに比例して $0\\to T_\\mathrm{m}$ と変わるので，$T_\\mathrm{m}$ からの温度の低下 $\\Delta T$ は $T_\\mathrm{m}\\to0$ と直線的に変わり，密度も直線的に $\\rho_0(1+\\alpha T_\\mathrm{m})\\to\\rho_0$ と変わる．直線的に変わる量の平均は両端の平均なので\n\\[ \\rho_\\mathrm{m}=\\rho_0\\left(1+\\frac{\\alpha T_\\mathrm{m}}{2}\\right)=3300\\times(1+0.0216)=\\boldsymbol{3.37\\times10^{3}\\,\\mathrm{kg/m^3}}. \\]\n\n\\textbf{(4)} R の海底の深さを $d_\\mathrm{R}$，海域の海底の深さを $d=d_\\mathrm{R}+h$ とする．深さ $d+L$ での圧力は\n・海域：$\\rho_\\mathrm{w}gd+\\rho_\\mathrm{m}gL$\n・R の直下：$\\rho_\\mathrm{w}gd_\\mathrm{R}+\\rho_0g(d+L-d_\\mathrm{R})$\nこれらが等しいとおくと $(\\rho_0-\\rho_\\mathrm{w})h=(\\rho_\\mathrm{m}-\\rho_0)L=\\dfrac{\\rho_0\\alpha T_\\mathrm{m}}{2}L$ より\n\\[ h=\\frac{\\rho_0\\alpha T_\\mathrm{m}L}{2(\\rho_0-\\rho_\\mathrm{w})}=\\frac{71.3}{2300}L\\approx0.031L. \\]\nC：$0.031\\times60\\,\\mathrm{km}\\approx\\boldsymbol{1.9\\,\\mathrm{km}}$，D：$\\boldsymbol{3.7\\,\\mathrm{km}}$．冷えて重くなったリソスフェアが厚いほど深く沈む．$h\\propto L\\propto1/q$ なので，\\textbf{熱流量が半分の海域は海嶺からの沈下量が2倍}になる．\n\n\\textbf{(5)} E の $h=4.0-2.5=1.5\\,\\mathrm{km}$．(4) より $L=\\dfrac{2(\\rho_0-\\rho_\\mathrm{w})h}{\\rho_0\\alpha T_\\mathrm{m}}=\\dfrac{2300\\times1500}{71.3}\\approx4.8\\times10^{4}\\,\\mathrm{m}$，\n\\[ q=\\frac{kT_\\mathrm{m}}{L}=\\frac{3.2\\times1350}{4.84\\times10^{4}}\\approx\\boldsymbol{8.9\\times10^{-2}\\,\\mathrm{W/m^2}}. \\]\nE は C より浅い（沈下量が小さい）ので，C より若く熱いプレートで，熱流量も C より大きいと予想される．\\hfill$\\square$"
+     "tex": "\\textbf{(1)}　$4250=2500+350\\sqrt{t}$ より $\\sqrt{t}=5$，$t=\\textbf{25 百万年}$。$500\\text{ km}/25\\text{ 百万年}=20$ km/百万年 $=\\textbf{2.0 cm/年}$。\n\\textbf{(2)}　$q=\\dfrac{500}{\\sqrt{25}}=\\textbf{100 mW/m$^2$}$。\n\\textbf{(3)}　$\\sqrt{t}=\\dfrac{500}{71}\\fallingdotseq7.0$，$t\\fallingdotseq\\textbf{50 百万年}$。$d=2500+350\\times7.0\\fallingdotseq\\boldsymbol{5.0\\times10^3}$ m。拡大の速さ 20 km/百万年 なら，$20\\times50=\\boldsymbol{1.0\\times10^3}$ km。\n\\textbf{(4)}　海嶺でできた高温のプレートは，海底面から熱を失いながら冷えていく。冷えた部分が下へ広がってプレートは厚く重くなり，アイソスタシーで沈むので水深が深くなる。また，冷えた層が厚くなるほど地下からの熱が伝わりにくくなり，熱流量は小さくなる。どちらも冷却の進み方（年代の平方根に比例）で決まるので，同じ形の式で表される。\\hfill$\\square$"
     }
    ]
   }
  ],
  "idea": {
-  "tex": "熱伝導で一定の熱が流れるとき，堆積物とリソスフェアで熱流量は等しいので，熱伝導率で割り直した温度勾配からリソスフェアの厚さ（∝1/熱流量）が求まる。冷えて熱収縮した層の平均密度の増加とアイソスタシーから海嶺に対する沈下量は厚さに比例するので，海底の深さと熱流量を互いに推定できる。"
+  "tex": "海洋底の水深と熱流量は，どちらもプレートの冷却で決まり，年代の平方根で変化する。測った水深や熱流量から年代がわかり，海嶺からの距離と合わせると拡大の速さが求まる。"
  },
  "concepts": [
-  "earth-shape",
-  "isostasy",
-  "plate-boundaries"
+  "seafloor-spreading",
+  "earth-interior"
  ],
  "laws": [],
  "misconceptions": [],
  "tags": [
+  "海洋底の年代",
   "地殻熱流量",
-  "熱伝導率",
-  "リソスフェア",
-  "熱収縮",
-  "アイソスタシー",
-  "海洋底の深さ"
+  "拡大速度",
+  "水深",
+  "経験則"
  ],
  "provenance": {
-  "created": "2026-12-12",
-  "method": "AI生成（問題管理表から取り込み）"
+  "created": "2026-12-31",
+  "method": "AI生成（類題点検で「似すぎ」と判定された類題を作り直し）"
  },
  "quality": {
   "status": "published",
@@ -123,7 +100,7 @@
    "schema": true,
    "units": false,
    "figures": false,
-   "facts": true,
+   "facts": false,
    "human": false
   },
   "verified": false

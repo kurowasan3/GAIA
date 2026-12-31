@@ -23,6 +23,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from content_lib import CONTENT, ROOT, figure_refs, load_geo, load_knowledge, load_problems, part_ids, read  # noqa: E402
+import figure_registry as FR  # noqa: E402
 
 GOLDEN = ROOT / 'tests' / 'golden' / 'ids.txt'
 SVGNS = '{http://www.w3.org/2000/svg}'
@@ -110,6 +111,8 @@ def check_problem(d, p, K, R, ids_seen):
         if r in figs and figs[r]['role'] == 'answer':
             R.err(where, f'問題文が解答用の図 {r} を参照しています（答え合わせ前に見えてしまう）')
     for fid, fg in figs.items():
+        if 'supersededBy' in fg:
+            continue   # 前の図（置換済み）は参照しない。置換関係の規則は figure_registry.py（R1〜R8）で見る
         if fid not in q_refs and fid not in s_refs:
             R.err(where, f'図 {fid} がどこからも参照されていません')
         if fg['role'] == 'question' and fid not in q_refs:
@@ -526,6 +529,9 @@ def main():
     ch = read(CONTENT / 'choices.json')['choices'] if (CONTENT / 'choices.json').exists() else {}
     check_problem_links(K, probs, R, {pid: [o for f in v for o in (f if isinstance(f, list) else [])] for pid, v in ch.items()} if isinstance(ch, dict) else {})
     check_geo_data(R)
+    # 図の置換関係・台帳・確認記録（重複キー・循環・置換先・役割と形式・8 段・前の図への参照）
+    for rule, msg in FR.check_all(CONTENT):
+        R.err('図の置換', f'[{rule}] {msg}')
     ids = sorted(ids_seen)
     if '--write-golden' in sys.argv:
         GOLDEN.parent.mkdir(parents=True, exist_ok=True)

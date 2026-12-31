@@ -3,76 +3,62 @@
  "schema": "gaia.problem/1",
  "field": "SOL",
  "unit": "SOL-04",
- "topic": "震源と一直線上の2観測点の記録から地震波の速さと震源距離を求める",
+ "topic": "3つの観測点の P 波の到着時刻と初期微動継続時間の表から，速さの比と発震時・震源距離を求める",
  "course": "地学",
  "level": 1,
  "minutes": 10,
  "format": [
-  "figure",
-  "calc"
+  "calc",
+  "written"
  ],
  "examStyle": "national-2nd",
  "statement": {
   "blocks": [
    {
     "type": "text",
-    "tex": "図は，ごく浅い所で起きたある地震を，2つの観測点 A，B で記録した地震計の記録である．横軸は 10 時 15 分 0 秒からの時間で，矢印は P 波と S 波の到着時刻を示す．震源（ほぼ地表）と A，B は東西方向の一直線上にあり，A と B は震源から見て同じ側にあって，A と B の間の距離は $42\\,\\mathrm{km}$ である．地下の地震波の速さは一様とする．"
-   },
-   {
-    "type": "figure",
-    "ref": "q-fig"
+    "tex": "ごく浅いところで起こった地震を，3つの観測点 A，B，C で記録した。\n\\[\\begin{array}{c|ccc} \\text{観測点} & \\text{A} & \\text{B} & \\text{C} \\\\ \\hline \\text{P 波の到着} & 10\\text{時}15\\text{分}07.0\\text{秒} & 10\\text{時}15\\text{分}10.5\\text{秒} & 10\\text{時}15\\text{分}14.0\\text{秒} \\\\ \\text{初期微動継続時間 [s]} & 5.0 & 7.5 & 10.0 \\\\ \\end{array}\\]\nP 波の速さは $6.0$ km/s で一定とする。"
    },
    {
     "type": "parts",
     "items": [
      {
       "id": "1",
-      "tex": "A，B それぞれの初期微動継続時間を読み取れ．また，A と B のどちらが震源に近いか．到着時刻が早いこと以外の根拠を記録から2つ挙げて答えよ．"
+      "tex": "P 波の到着が $3.5$ 秒おそくなるごとに，初期微動継続時間は何秒長くなっているか。これから，S 波が届くまでの時間は P 波が届くまでの時間の何倍か，有効数字3桁で求めよ。"
      },
      {
       "id": "2",
-      "tex": "A と B の P 波・S 波の到着時刻の差から，P 波と S 波の速さを有効数字2桁で求めよ．"
+      "tex": "地震の発生時刻（発震時）を求めよ。"
      },
      {
       "id": "3",
-      "tex": "震源から A までの距離と，地震の発生時刻を求めよ．"
+      "tex": "A，B，C の震源距離と，S 波の速さを求めよ（S 波の速さは有効数字2桁）。"
      },
      {
       "id": "4",
-      "tex": "同じ直線上で，震源と A の間にあり A から $21\\,\\mathrm{km}$ の所に観測点 C がある．C に P 波が届く時刻と，C の初期微動継続時間を求めよ．"
+      "tex": "大森公式 $R=kT$ の比例定数 $k$ を有効数字2桁で求めよ。また，別の観測点 D で初期微動継続時間が $3.0$ 秒だったとき，D の震源距離と P 波の到着時刻を求めよ。"
      }
     ]
    }
   ]
  },
- "figures": [
-  {
-   "id": "q-fig",
-   "role": "question",
-   "kind": "diagram",
-   "format": "svg",
-   "src": "q-fig.svg",
-   "alt": "問題図：震源と一直線上の2観測点の記録から地震波の速さと震源距離を求める",
-   "caption": ""
-  }
- ],
+ "figures": [],
  "answer": {
   "parts": [
    {
     "id": "1",
-    "tex": "A：$5.0\\,\\mathrm{s}$，B：$10.0\\,\\mathrm{s}$．A のほうが近い（初期微動継続時間が短い，ゆれの振幅が大きい）"
+    "tex": "$2.5$ 秒。約 $1.71$ 倍"
    },
    {
     "id": "2",
-    "tex": "P 波：$6.0\\,\\mathrm{km/s}$，S 波：$3.5\\,\\mathrm{km/s}$"
+    "tex": "10時15分00.0秒"
    },
    {
     "id": "3",
-    "tex": "$42\\,\\mathrm{km}$，10 時 15 分 0 秒"
+    "tex": "A：$42$ km，B：$63$ km，C：$84$ km。S 波 約 $3.5$ km/s"
    },
    {
     "id": "4",
-    "tex": "10 時 15 分 3.5 秒，$2.5\\,\\mathrm{s}$"
+    "tex": "$k\\fallingdotseq8.4$ km/s。D：約 $25$ km，10時15分04.2秒"
    }
   ]
  },
@@ -83,31 +69,31 @@
    "blocks": [
     {
      "type": "text",
-     "tex": "\\textbf{(1)} A は P 波 $7.0\\,\\mathrm{s}$，S 波 $12.0\\,\\mathrm{s}$ なので初期微動継続時間は $\\boldsymbol{5.0\\,\\mathrm{s}}$．B は P 波 $14.0\\,\\mathrm{s}$，S 波 $24.0\\,\\mathrm{s}$ なので $\\boldsymbol{10.0\\,\\mathrm{s}}$．初期微動継続時間は震源距離に比例するので，短い A のほうが近い．また，地震波は遠くへ伝わるほど弱まるので，ゆれの振幅が大きい A のほうが近い．\n\n\\textbf{(2)} A と B は震源から見て同じ側の一直線上にあるので，震源から B までの距離は A までの距離より AB 間の $42\\,\\mathrm{km}$ だけ長い．この $42\\,\\mathrm{km}$ を余分に進むのにかかった時間が到着時刻の差である．\n\\[ V_\\mathrm{P}=\\frac{42\\,\\mathrm{km}}{14.0\\,\\mathrm{s}-7.0\\,\\mathrm{s}}=\\boldsymbol{6.0\\,\\mathrm{km/s}},\\qquad V_\\mathrm{S}=\\frac{42\\,\\mathrm{km}}{24.0\\,\\mathrm{s}-12.0\\,\\mathrm{s}}=\\boldsymbol{3.5\\,\\mathrm{km/s}} \\]\n（A，B が震源をはさんで反対側にあると，到着時刻の差は距離の差を表すが，その距離の差は $42\\,\\mathrm{km}$ にならないので，この方法は使えない．）\n\n\\textbf{(3)} 震源距離を $D$ とすると，初期微動継続時間 $T$ は\n\\[ T=\\frac{D}{V_\\mathrm{S}}-\\frac{D}{V_\\mathrm{P}}\\quad\\Rightarrow\\quad D=\\frac{T}{\\dfrac{1}{3.5}-\\dfrac{1}{6.0}}=\\frac{5.0}{0.1190\\ldots}=\\boldsymbol{42\\,\\mathrm{km}} \\]\nP 波が A まで $42/6.0=7.0\\,\\mathrm{s}$ かかったので，発生時刻は 7.0 秒前の \\textbf{10 時 15 分 0 秒}．（B についても $D=84\\,\\mathrm{km}$，$84/6.0=14.0\\,\\mathrm{s}$ で同じ時刻になり，矛盾しない．）\n\n\\textbf{(4)} C の震源距離は $42-21=21\\,\\mathrm{km}$．P 波は $21/6.0=3.5\\,\\mathrm{s}$ で届くので \\textbf{10 時 15 分 3.5 秒}．S 波は $21/3.5=6.0\\,\\mathrm{s}$ なので，初期微動継続時間は $6.0-3.5=\\boldsymbol{2.5\\,\\mathrm{s}}$（震源距離が A の半分なので A の半分になる）．\n\\hfill$\\square$"
+     "tex": "\\textbf{(1)}　$7.5-5.0=10.0-7.5=\\textbf{2.5 秒}$。P 波が届くまでの時間を $t$ とすると，初期微動継続時間は $\\left(\\dfrac{V_\\mathrm{P}}{V_\\mathrm{S}}-1\\right)t$ で，$t$ が $3.5$ s 増えるごとに $2.5$ s 増えるので $\\dfrac{V_\\mathrm{P}}{V_\\mathrm{S}}-1=\\dfrac{2.5}{3.5}=0.714$。S 波が届くまでの時間は P 波の $\\textbf{1.71}$ 倍。\n\\textbf{(2)}　A では $5.0=0.714t$ より $t=7.0$ s。発震時は 10時15分07.0秒 の7.0秒前で \\textbf{10時15分00.0秒}。\n\\textbf{(3)}　A：$6.0\\times7.0=\\textbf{42 km}$，B：$6.0\\times10.5=\\textbf{63 km}$，C：$6.0\\times14.0=\\textbf{84 km}$。$V_\\mathrm{S}=6.0/1.714\\fallingdotseq\\textbf{3.5 km/s}$。\n\\textbf{(4)}　$k=R/T=42/5.0=\\textbf{8.4 km/s}$（B，C でも同じ）。D：$R=8.4\\times3.0\\fallingdotseq\\textbf{25 km}$，P 波の走時 $25.2/6.0=4.2$ s なので \\textbf{10時15分04.2秒}。\\hfill$\\square$"
     }
    ]
   }
  ],
  "idea": {
-  "tex": "震源と同じ側の一直線上に並ぶ2観測点では，震源距離の差が観測点間の距離に等しいので，P波・S波それぞれの到着時刻の差から速さが求まる。求めた速さを使えば初期微動継続時間から震源距離と発生時刻が決まり，別の地点の到着時刻も予測できる。"
+  "tex": "P 波の到着時刻と初期微動継続時間は比例する。その比から $V_\\mathrm{P}/V_\\mathrm{S}$ と発震時がわかり，P 波の速さを使うと震源距離と大森公式の定数が求まる。"
  },
  "concepts": [
-  "seismic-waves",
   "hypocenter-location",
-  "earthquake-types"
+  "seismic-waves"
  ],
  "laws": [],
  "misconceptions": [],
  "tags": [
   "初期微動継続時間",
+  "発震時",
   "大森公式",
-  "地震波の速さ",
-  "震源距離",
-  "地震記録"
+  "P波",
+  "S波",
+  "速度比"
  ],
  "provenance": {
-  "created": "2026-12-12",
-  "method": "AI生成（問題管理表から取り込み）"
+  "created": "2026-12-31",
+  "method": "AI生成（類題点検で「似すぎ」と判定された類題を作り直し）"
  },
  "quality": {
   "status": "published",
@@ -115,7 +101,7 @@
    "schema": true,
    "units": false,
    "figures": false,
-   "facts": true,
+   "facts": false,
    "human": false
   },
   "verified": false

@@ -3,38 +3,39 @@
  "schema": "gaia.problem/1",
  "field": "ATM",
  "unit": "ATM-06",
- "topic": "黒潮の流速・流量と熱の放出",
+ "topic": "南極周極流の海面の傾きと流量，冬の混合層の冷え方",
  "course": "地学",
  "level": 3,
  "minutes": 15,
  "format": [
-  "calc"
+  "calc",
+  "written"
  ],
  "examStyle": "national-2nd",
  "statement": {
   "blocks": [
    {
     "type": "text",
-    "tex": "黒潮は圧力傾度力とコリオリ力がつり合った地衡流で，流れの幅を $L$，沖側と岸側の海面高度の差を $\\Delta h$ とすると，平均流速 $v$ は\n\\[ v=\\frac{g\\,\\Delta h}{fL} \\]\nで表される．$f=2\\omega\\sin\\varphi$（$\\omega$ は地球の自転角速度，$\\varphi$ は緯度）である．$g=9.8\\,\\mathrm{m/s^2}$，$\\omega=7.3\\times10^{-5}\\,\\mathrm{s^{-1}}$，$\\sin33^\\circ=0.545$，$\\sin40^\\circ=0.643$ とし，答えは有効数字2桁で求めよ．"
+    "tex": "南極大陸のまわりを西から東へ流れる南極周極流は，海面の傾きによる圧力傾度力と転向力がつり合う地衡流と考えられる。地衡流の速さは $v=\\dfrac{g\\Delta h}{fL}$（$\\Delta h$：流れを横切る海面の高さの差，$L$：流れの幅）で，$f=2\\omega\\sin\\varphi$ である。$g=9.8$ m/s$^2$，$\\omega=7.3\\times10^{-5}$ /s，$\\sin55^\\circ=0.82$ とし，答えは有効数字2桁で求めよ。"
    },
    {
     "type": "parts",
     "items": [
      {
       "id": "1",
-      "tex": "北緯 $33^\\circ$ の断面 A で，$\\Delta h=0.90\\,\\mathrm{m}$，$L=80\\,\\mathrm{km}$ であった．平均流速 $v$ を求めよ．"
+      "tex": "南緯 $55^\\circ$ で，流れの幅 $500$ km の間に海面の高さが $1.0$ m ちがっていた。流れの北側と南側では，どちらの海面が高いか。理由とともに答えよ。"
      },
      {
       "id": "2",
-      "tex": "断面 A で，流れの厚さを $400\\,\\mathrm{m}$（その中で流速は一様）として，黒潮の体積流量 [$\\mathrm{m^3/s}$] を求めよ．"
+      "tex": "この流れの平均の速さを求めよ。"
      },
      {
       "id": "3",
-      "tex": "下流の北緯 $40^\\circ$ の断面 B で，流速と幅が断面 A と同じだとすると，$\\Delta h$ は何 m か．"
+      "tex": "この速さで深さ $1500$ m までの層が一様に流れているとすると，体積流量は何 m$^3$/s か。また，それは世界中の河川の流量の合計（約 $1.2\\times10^6$ m$^3$/s）の約何倍か。"
      },
      {
       "id": "4",
-      "tex": "断面 A から B までの間に，黒潮の運ぶ海水の平均水温が $2.0\\,\\mathrm{K}$ 下がっていた．体積流量は (2) の値（有効数字2桁に丸めた値）で一定とし，海水の密度を $1.0\\times10^3\\,\\mathrm{kg/m^3}$，比熱を $4.0\\times10^3\\,\\mathrm{J/(kg\\cdot K)}$ とする．流れと直角方向の熱のやりとりは無視できるとして，A と B の間の海面から大気へ放出された熱は何 W か．また，この海域の面積を $1.0\\times10^{12}\\,\\mathrm{m^2}$ として，海面 $1\\,\\mathrm{m^2}$ あたりの放出量 [$\\mathrm{W/m^2}$] を求めよ．"
+      "tex": "冬に，この海域の厚さ $50$ m の混合層が，海面から平均 $100$ W/m$^2$ の熱を30日間失い続けた。混合層の水温は何 K 下がるか。海水の密度を $1025$ kg/m$^3$，比熱を $4.0\\times10^3$ J/(kg·K) とし，ほかとの熱のやりとりは考えない。"
      }
     ]
    }
@@ -45,19 +46,19 @@
   "parts": [
    {
     "id": "1",
-    "tex": "$1.4\\,\\mathrm{m/s}$"
+    "tex": "北側。南半球では転向力は流れの左向き（東向きの流れでは北向き）にはたらくので，つり合う圧力傾度力は南向きで，海面は北側が高い。"
    },
    {
     "id": "2",
-    "tex": "$4.4\\times10^{7}\\,\\mathrm{m^3/s}$"
+    "tex": "約 $0.16$ m/s"
    },
    {
     "id": "3",
-    "tex": "$1.1\\,\\mathrm{m}$"
+    "tex": "約 $1.2\\times10^8$ m$^3$/s，約 $100$ 倍"
    },
    {
     "id": "4",
-    "tex": "$3.5\\times10^{14}\\,\\mathrm{W}$，$3.5\\times10^{2}\\,\\mathrm{W/m^2}$"
+    "tex": "約 $1.3$ K"
    }
   ]
  },
@@ -68,29 +69,31 @@
    "blocks": [
     {
      "type": "text",
-     "tex": "(1) $f=2\\times7.3\\times10^{-5}\\times0.545=7.96\\times10^{-5}\\,\\mathrm{s^{-1}}$．\n\\[ v=\\frac{9.8\\times0.90}{7.96\\times10^{-5}\\times8.0\\times10^{4}}=1.38\\cdots \\]\nより $\\boldsymbol{1.4\\,\\mathrm{m/s}}$．\n(2) $vLH=1.386\\times8.0\\times10^{4}\\times400=4.43\\times10^{7}$ より $\\boldsymbol{4.4\\times10^{7}\\,\\mathrm{m^3/s}}$．\n(3) $v$ と $L$ が同じなら $\\Delta h\\propto f\\propto\\sin\\varphi$：$0.90\\times\\dfrac{0.643}{0.545}=1.06\\cdots$ より $\\boldsymbol{1.1\\,\\mathrm{m}}$．高緯度ほどコリオリ力が強いので，同じ流れを支えるのに大きな海面の傾きが必要．\n(4) 1 秒あたりに運ばれる海水の質量は $1.0\\times10^{3}\\times4.4\\times10^{7}=4.4\\times10^{10}\\,\\mathrm{kg/s}$．これが $2.0\\,\\mathrm{K}$ 冷えるので，失った熱（＝大気への放出）は\n\\[ 4.4\\times10^{10}\\times4.0\\times10^{3}\\times2.0=3.52\\times10^{14}\\,\\mathrm{W} \\]\nより $\\boldsymbol{3.5\\times10^{14}\\,\\mathrm{W}}$．$1\\,\\mathrm{m^2}$ あたり $3.52\\times10^{14}\\div1.0\\times10^{12}=\\boldsymbol{3.5\\times10^{2}\\,\\mathrm{W/m^2}}$．地球全体で平均した太陽放射の吸収量（約 $240\\,\\mathrm{W/m^2}$）より大きく，黒潮域は大気を強く暖める熱源になっている．\\hfill$\\square$"
+     "tex": "\\textbf{(1)}　\\textbf{北側}が高い。南半球では転向力は流れの\\textbf{左向き}にはたらき，東向きの流れでは北向きになる。これとつり合う圧力傾度力は南向きなので，海面は北側が高く南側が低い。\n\\textbf{(2)}　$f=2\\times7.3\\times10^{-5}\\times0.82=1.2\\times10^{-4}$ /s。$v=\\dfrac{9.8\\times1.0}{1.2\\times10^{-4}\\times5.0\\times10^5}\\fallingdotseq\\textbf{0.16 m/s}$。\n\\textbf{(3)}　$0.16\\times1500\\times5.0\\times10^5\\fallingdotseq\\boldsymbol{1.2\\times10^8}$ m$^3$/s。河川の合計の約 \\textbf{100 倍}。流れは遅いが，厚く幅が広いので，世界最大の流量をもつ海流になる。\n\\textbf{(4)}　失う熱は $100\\times30\\times86400=2.6\\times10^8$ J/m$^2$。混合層の熱容量は $1025\\times4.0\\times10^3\\times50=2.05\\times10^8$ J/(m$^2$·K)。水温の低下は $2.6\\times10^8/2.05\\times10^8\\fallingdotseq\\textbf{1.3 K}$。冬に冷やされて重くなった表層水は沈みこみ，中層水の形成にかかわる。\\hfill$\\square$"
     }
    ]
   }
  ],
  "idea": {
-  "tex": "地衡流の式から流速・流量を求め，同じ流れを支える海面高度差が sin（緯度）に比例すること，さらに水温低下と流量の積から海から大気への放熱量を逆算する。"
+  "tex": "南半球では地衡流の左側の海面が高い。地衡流の速さに流れの断面積をかけると体積流量になる。混合層の水温変化は，出入りする熱を混合層の熱容量で割って求める。"
  },
  "concepts": [
-  "ocean-currents"
+  "ocean-currents",
+  "ocean-structure"
  ],
  "laws": [],
  "misconceptions": [],
  "tags": [
-  "黒潮",
+  "南極周極流",
   "地衡流",
+  "海面高度",
   "体積流量",
-  "熱輸送",
-  "コリオリ力"
+  "混合層",
+  "南半球"
  ],
  "provenance": {
-  "created": "2026-11-24",
-  "method": "AI生成（問題管理表から取り込み）"
+  "created": "2026-12-31",
+  "method": "AI生成（類題点検で「似すぎ」と判定された類題を作り直し）"
  },
  "quality": {
   "status": "published",
@@ -98,7 +101,7 @@
    "schema": true,
    "units": false,
    "figures": false,
-   "facts": true,
+   "facts": false,
    "human": false
   },
   "verified": false

@@ -16,70 +16,6 @@
   "altMin": 8
  },
  "figures": {
-  "AST-GAL-019/q-fig": {
-   "src": "AST/AST-GAL-019/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 1,
-   "generated": false,
-   "gen": "plot",
-   "vbW": 640,
-   "nText": 19,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 7.11,
-   "fontMed": 7.11,
-   "tiny": 19,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.1px・中央値 7.1px、8px 未満 19個）"
-    ]
-   ],
-   "pri": 31.77,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：宇宙の大きさのグラフから光の出た時期と膨張の歴史を読む"
-  },
-  "AST-GAL-025/q-fig": {
-   "src": "AST/AST-GAL-025/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 650,
-   "nText": 4,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 7.54,
-   "fontMed": 8.08,
-   "tiny": 2,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.5px・中央値 8.1px、8px 未満 2個）"
-    ]
-   ],
-   "pri": 20.34,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：銀河系中心のブラックホールをまわる星"
-  },
   "AST-GAL-028/q-fig": {
    "src": "AST/AST-GAL-028/q-fig.svg",
    "role": "question",
@@ -212,38 +148,6 @@
    "timing": "",
    "alt": "問題図：恒星の数え上げと分布の広がり"
   },
-  "AST-GAL-043/q-fig": {
-   "src": "AST/AST-GAL-043/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 560,
-   "nText": 21,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 8.75,
-   "fontMed": 8.75,
-   "tiny": 0,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 8.8px・中央値 8.8px、8px 未満 0個）"
-    ]
-   ],
-   "pri": 14.63,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：セファイドの周期光度関係と星の種族"
-  },
   "AST-GAL-045/q-fig": {
    "src": "AST/AST-GAL-045/q-fig.svg",
    "role": "question",
@@ -308,102 +212,6 @@
    "timing": "",
    "alt": "問題図：中性水素の吸収の端から遠方銀河の赤方偏移を推定"
   },
-  "AST-GAL-050/q-fig": {
-   "src": "AST/AST-GAL-050/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 680,
-   "nText": 8,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 6.69,
-   "fontMed": 7.72,
-   "tiny": 5,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.7px・中央値 7.7px、8px 未満 5個）"
-    ]
-   ],
-   "pri": 26.01,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：星間のちりの層がつくる光のこだまのリングと見かけの超光速の広がり"
-  },
-  "AST-GAL-051/q-fig": {
-   "src": "AST/AST-GAL-051/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 640,
-   "nText": 18,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 7.11,
-   "fontMed": 7.11,
-   "tiny": 18,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.1px・中央値 7.1px、8px 未満 18個）"
-    ]
-   ],
-   "pri": 46.3,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：渦巻腕の巻き込みの問題と密度波の回転の速さ"
-  },
-  "AST-GAL-053/q-fig": {
-   "src": "AST/AST-GAL-053/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 780,
-   "nText": 34,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 19.09,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 5.83,
-   "fontMed": 5.83,
-   "tiny": 34,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 5.8px・中央値 5.8px、8px 未満 34個）"
-    ]
-   ],
-   "pri": 73.66,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：差動回転がつくる近くの星の視線速度"
-  },
   "AST-GAL-055/q-fig": {
    "src": "AST/AST-GAL-055/q-fig.svg",
    "role": "question",
@@ -436,38 +244,6 @@
    "timing": "",
    "alt": "問題図：ケフェイドの光度曲線から周期を読み銀河までの距離を求める"
   },
-  "AST-GAL-057/q-fig": {
-   "src": "AST/AST-GAL-057/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 800,
-   "nText": 10,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 6.13,
-   "fontMed": 6.13,
-   "tiny": 10,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.1px・中央値 6.1px、8px 未満 10個）"
-    ]
-   ],
-   "pri": 39.92,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：仮定した光度で変わる距離と速さ—脱出速度で星の種類を判別"
-  },
   "AST-GAL-058/q-fig": {
    "src": "AST/AST-GAL-058/q-fig.svg",
    "role": "question",
@@ -494,97 +270,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "問題図：後退速度には現れない横向きの運動と宇宙の等方性"
-  },
-  "AST-GAL-059/q-fig": {
-   "src": "AST/AST-GAL-059/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 440,
-   "nText": 9,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 4.94,
-    "dark": 7.08
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 1,
-   "fontMin": 10.34,
-   "fontMed": 11.14,
-   "tiny": 0,
-   "issues": [],
-   "pri": 4.5,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：曲がった空間ではハッブルの法則が比例関係からずれる"
-  },
-  "AST-GAL-060/q-fig": {
-   "src": "AST/AST-GAL-060/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 540,
-   "nText": 23,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 8.43,
-   "fontMed": 9.07,
-   "tiny": 0,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 8.4px・中央値 9.1px、8px 未満 0個）"
-    ]
-   ],
-   "pri": 13.18,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：不安定帯の幅とセファイドの距離の不確かさ"
-  },
-  "AST-GAL-061/q-fig": {
-   "src": "AST/AST-GAL-061/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 560,
-   "nText": 17,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 8.13,
-   "fontMed": 8.13,
-   "tiny": 0,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 8.1px・中央値 8.1px、8px 未満 0個）"
-    ]
-   ],
-   "pri": 17.41,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：長軸に沿ったHα線の波長から後退速度・回転速度・質量"
   },
   "AST-GAL-062/q-fig": {
    "src": "AST/AST-GAL-062/q-fig.svg",
@@ -846,38 +531,6 @@
    "timing": "",
    "alt": "問題図：水星の最大離角の変化から軌道の離心率を求める"
   },
-  "AST-PLN-021/q-fig": {
-   "src": "AST/AST-PLN-021/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 520,
-   "nText": 9,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 8.75,
-   "fontMed": 9.42,
-   "tiny": 0,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 8.8px・中央値 9.4px、8px 未満 0個）"
-    ]
-   ],
-   "pri": 11.61,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：通過時間の差から離心率を求める"
-  },
   "AST-PLN-022/q-fig": {
    "src": "AST/AST-PLN-022/q-fig.svg",
    "role": "question",
@@ -1074,70 +727,6 @@
    "timing": "",
    "alt": "問題図：小惑星との通信にかかる時間の変化"
   },
-  "AST-PLN-035/a-fig": {
-   "src": "AST/AST-PLN-035/a-fig.svg",
-   "role": "answer",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": "plot",
-   "vbW": 600,
-   "nText": 8,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 4.94,
-    "dark": 7.08
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 6.02,
-   "fontMed": 6.02,
-   "tiny": 8,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.0px・中央値 6.0px、8px 未満 8個）"
-    ]
-   ],
-   "pri": 25.14,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "解答図：木星の明るさと視直径の変化から軌道の離心率を求める"
-  },
-  "AST-PLN-037/a-fig": {
-   "src": "AST/AST-PLN-037/a-fig.svg",
-   "role": "answer",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 560,
-   "nText": 9,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 4.94,
-    "dark": 7.08
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 6.95,
-   "fontMed": 6.95,
-   "tiny": 9,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.0px・中央値 7.0px、8px 未満 9個）"
-    ]
-   ],
-   "pri": 23.25,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "解答図：恒星の急な質量放出で円軌道の惑星がとる楕円軌道"
-  },
   "AST-PLN-040/a-fig": {
    "src": "AST/AST-PLN-040/a-fig.svg",
    "role": "answer",
@@ -1169,134 +758,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "解答図：静止衛星と同じ周期の楕円軌道の衛星の地上からの見え方"
-  },
-  "AST-PLN-041/q-fig": {
-   "src": "AST/AST-PLN-041/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 560,
-   "nText": 6,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 8.13,
-   "fontMed": 8.75,
-   "tiny": 0,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 8.1px・中央値 8.8px、8px 未満 0個）"
-    ]
-   ],
-   "pri": 14.63,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：衝と合の視直径から火星と地球の軌道半径を決める"
-  },
-  "AST-PLN-042/q-fig": {
-   "src": "AST/AST-PLN-042/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 600,
-   "nText": 5,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 7.58,
-   "fontMed": 8.75,
-   "tiny": 1,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.6px・中央値 8.8px、8px 未満 1個）"
-    ]
-   ],
-   "pri": 15.97,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：最大離角でのドップラー効果から外合をはさむ間隔を求める"
-  },
-  "AST-PLN-042/a-fig": {
-   "src": "AST/AST-PLN-042/a-fig.svg",
-   "role": "answer",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 600,
-   "nText": 13,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 4.94,
-    "dark": 7.08
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 6.02,
-   "fontMed": 6.02,
-   "tiny": 13,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.0px・中央値 6.0px、8px 未満 13個）"
-    ]
-   ],
-   "pri": 29.64,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "解答図：最大離角でのドップラー効果から外合をはさむ間隔を求める"
-  },
-  "AST-PLN-043/q-fig": {
-   "src": "AST/AST-PLN-043/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 700,
-   "nText": 10,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 7,
-   "fontMed": 7.5,
-   "tiny": 8,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.0px・中央値 7.5px、8px 未満 8個）"
-    ]
-   ],
-   "pri": 31.05,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：金星の太陽面通過を2地点で観測して太陽までの距離を求める"
   },
   "AST-PLN-044/q-fig": {
    "src": "AST/AST-PLN-044/q-fig.svg",
@@ -1538,38 +999,6 @@
    "timing": "",
    "alt": "解答図：恒星の南中の観測で船の位置を決め，推測位置とのずれから海流を読む"
   },
-  "AST-SKY-030/a-fig": {
-   "src": "AST/AST-SKY-030/a-fig.svg",
-   "role": "answer",
-   "kind": "diagram",
-   "level": 1,
-   "generated": false,
-   "gen": null,
-   "vbW": 600,
-   "nText": 17,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 5.54,
-    "dark": 7.47
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 6.02,
-   "fontMed": 6.02,
-   "tiny": 17,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.0px・中央値 6.0px、8px 未満 17個）"
-    ]
-   ],
-   "pri": 22.16,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "解答図：赤経の表から春分の夜の惑星・恒星の見え方を判断する"
-  },
   "AST-SKY-032/a-fig": {
    "src": "AST/AST-SKY-032/a-fig.svg",
    "role": "answer",
@@ -1633,38 +1062,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "問題図：黄道と地平線の角度で変わる月の出の遅れ（中秋の満月）"
-  },
-  "AST-SKY-036/a-fig": {
-   "src": "AST/AST-SKY-036/a-fig.svg",
-   "role": "answer",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 640,
-   "nText": 8,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 4.94,
-    "dark": 7.08
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 6.08,
-   "fontMed": 6.08,
-   "tiny": 8,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.1px・中央値 6.1px、8px 未満 8個）"
-    ]
-   ],
-   "pri": 24.96,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "解答図：大気差と視半径による春分の日の昼の延長と緯度による違い"
   },
   "AST-SKY-037/q-fig": {
    "src": "AST/AST-SKY-037/q-fig.svg",
@@ -1733,12 +1130,12 @@
   "AST-SSY-028/q-fig": {
    "src": "AST/AST-SSY-028/q-fig.svg",
    "role": "question",
-   "kind": "diagram",
+   "kind": "graph",
    "level": 1,
    "generated": false,
-   "gen": "plot",
-   "vbW": 760,
-   "nText": 43,
+   "gen": null,
+   "vbW": 560,
+   "nText": 18,
    "graphLike": true,
    "unit": true,
    "contrast": {
@@ -1748,19 +1145,19 @@
    "overflow": [],
    "overlaps": [],
    "cls": 4,
-   "fontMin": 5.99,
-   "fontMed": 5.99,
-   "tiny": 43,
+   "fontMin": 7.5,
+   "fontMed": 7.5,
+   "tiny": 15,
    "issues": [
     [
      "small",
-     "文字が小さい（最小 6.0px・中央値 6.0px、8px 未満 43個）"
+     "文字が小さい（最小 7.5px・中央値 7.5px、8px 未満 15個）"
     ]
    ],
-   "pri": 56.73,
+   "pri": 27,
    "contentFlag": "",
    "timing": "",
-   "alt": "問題図：高さの分布曲線で地球・金星・火星の地形を見分ける"
+   "alt": "地球の表面の高さの分布。高さ0〜1 kmが約21%、−5〜−4 kmが約23%で、2つの山がある"
   },
   "AST-SSY-029/q-fig": {
    "src": "AST/AST-SSY-029/q-fig.svg",
@@ -1985,42 +1382,6 @@
    "timing": "",
    "alt": "問題図：月の形と季節から決まる月の南中高度"
   },
-  "AST-SSY-042/q-fig": {
-   "src": "AST/AST-SSY-042/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": "decay",
-   "vbW": 740,
-   "nText": 21,
-   "graphLike": true,
-   "unit": false,
-   "contrast": {
-    "light": 19.09,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 6.62,
-   "fontMed": 6.62,
-   "tiny": 21,
-   "issues": [
-    [
-     "unit",
-     "グラフらしい図だが、軸の単位（[ ] か（ ））が見つからない"
-    ],
-    [
-     "small",
-     "文字が小さい（最小 6.6px・中央値 6.6px、8px 未満 21個）"
-    ]
-   ],
-   "pri": 52.56,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：水蒸気の分圧と放射平衡の温度から雪線の位置を求める"
-  },
   "AST-SSY-043/q-fig": {
    "src": "AST/AST-SSY-043/q-fig.svg",
    "role": "question",
@@ -2084,38 +1445,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "問題図：クレーター数密度の年代曲線から月の海のでき方を読む"
-  },
-  "AST-SSY-047/q-fig": {
-   "src": "AST/AST-SSY-047/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 680,
-   "nText": 8,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 6.69,
-   "fontMed": 7.21,
-   "tiny": 8,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.7px・中央値 7.2px、8px 未満 8個）"
-    ]
-   ],
-   "pri": 32.35,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：すい星のガス放出量と面積速度一定の法則"
   },
   "AST-SSY-048/q-fig": {
    "src": "AST/AST-SSY-048/q-fig.svg",
@@ -2328,12 +1657,12 @@
   "AST-STR-028/q-fig": {
    "src": "AST/AST-STR-028/q-fig.svg",
    "role": "question",
-   "kind": "diagram",
+   "kind": "graph",
    "level": 1,
    "generated": false,
    "gen": "hr",
-   "vbW": 660,
-   "nText": 32,
+   "vbW": 600,
+   "nText": 20,
    "graphLike": true,
    "unit": false,
    "contrast": {
@@ -2343,9 +1672,9 @@
    "overflow": [],
    "overlaps": [],
    "cls": 4,
-   "fontMin": 6.89,
-   "fontMed": 6.89,
-   "tiny": 32,
+   "fontMin": 7,
+   "fontMed": 7,
+   "tiny": 20,
    "issues": [
     [
      "unit",
@@ -2353,77 +1682,13 @@
     ],
     [
      "small",
-     "文字が小さい（最小 6.9px・中央値 6.9px、8px 未満 32個）"
+     "文字が小さい（最小 7.0px・中央値 7.0px、8px 未満 20個）"
     ]
    ],
-   "pri": 44.13,
+   "pri": 33,
    "contentFlag": "",
    "timing": "",
-   "alt": "問題図：明るい星だけのHR図から星団の種類と年齢を見分ける"
-  },
-  "AST-STR-036/q-fig": {
-   "src": "AST/AST-STR-036/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": "plot",
-   "vbW": 600,
-   "nText": 21,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 7,
-   "fontMed": 7.58,
-   "tiny": 15,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.0px・中央値 7.6px、8px 未満 15個）"
-    ]
-   ],
-   "pri": 40.14,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：脈動変光星の視線速度曲線"
-  },
-  "AST-STR-039/q-fig": {
-   "src": "AST/AST-STR-039/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 670,
-   "nText": 29,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 6.79,
-   "fontMed": 6.79,
-   "tiny": 29,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.8px・中央値 6.8px、8px 未満 29個）"
-    ]
-   ],
-   "pri": 62.59,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：星団の転向点と年齢・白色わい星"
+   "alt": "星団Pと星団QのHR図。Pの主系列はB5付近から、QはG0付近で主系列から折れ曲がり赤色巨星の枝が右上にのびる"
   },
   "AST-STR-042/q-fig": {
    "src": "AST/AST-STR-042/q-fig.svg",
@@ -2456,6 +1721,38 @@
    "contentFlag": "",
    "timing": "",
    "alt": "問題図：年周視差が描く楕円"
+  },
+  "AST-STR-044/q-fig": {
+   "src": "AST/AST-STR-044/q-fig.svg",
+   "role": "question",
+   "kind": "graph",
+   "level": 3,
+   "generated": false,
+   "gen": "plot",
+   "vbW": 620,
+   "nText": 15,
+   "graphLike": true,
+   "unit": true,
+   "contrast": {
+    "light": 15.31,
+    "dark": 15
+   },
+   "overflow": [],
+   "overlaps": [],
+   "cls": 4,
+   "fontMin": 6.77,
+   "fontMed": 6.77,
+   "tiny": 15,
+   "issues": [
+    [
+     "small",
+     "文字が小さい（最小 6.8px・中央値 6.8px、8px 未満 15個）"
+    ]
+   ],
+   "pri": 43.79,
+   "contentFlag": "",
+   "timing": "",
+   "alt": "恒星Qの明るさの時間変化。1.6日、4.6日、7.6日に明るさが0.990まで下がる"
   },
   "AST-STR-045/q-fig": {
    "src": "AST/AST-STR-045/q-fig.svg",
@@ -2496,12 +1793,44 @@
   "AST-STR-047/q-fig": {
    "src": "AST/AST-STR-047/q-fig.svg",
    "role": "question",
-   "kind": "diagram",
+   "kind": "graph",
    "level": 1,
    "generated": false,
+   "gen": "plot",
+   "vbW": 600,
+   "nText": 22,
+   "graphLike": true,
+   "unit": true,
+   "contrast": {
+    "light": 15.31,
+    "dark": 15
+   },
+   "overflow": [],
+   "overlaps": [],
+   "cls": 4,
+   "fontMin": 7,
+   "fontMed": 7,
+   "tiny": 22,
+   "issues": [
+    [
+     "small",
+     "文字が小さい（最小 7.0px・中央値 7.0px、8px 未満 22個）"
+    ]
+   ],
+   "pri": 34.8,
+   "contentFlag": "",
+   "timing": "",
+   "alt": "星Aと星Bの視線速度の時間変化。周期4日、Aの振幅50 km/s、Bの振幅150 km/sで逆向きに変化する"
+  },
+  "AST-STR-053/q-fig": {
+   "src": "AST/AST-STR-053/q-fig.svg",
+   "role": "question",
+   "kind": "diagram",
+   "level": 3,
+   "generated": false,
    "gen": null,
-   "vbW": 700,
-   "nText": 13,
+   "vbW": 460,
+   "nText": 11,
    "graphLike": false,
    "unit": false,
    "contrast": {
@@ -2511,93 +1840,29 @@
    "overflow": [],
    "overlaps": [],
    "cls": 2,
-   "fontMin": 6.5,
-   "fontMed": 6.5,
-   "tiny": 9,
+   "fontMin": 9.13,
+   "fontMed": 9.13,
+   "tiny": 0,
    "issues": [
     [
      "small",
-     "文字が小さい（最小 6.5px・中央値 6.5px、8px 未満 9個）"
+     "文字が小さい（最小 9.1px・中央値 9.1px、8px 未満 0個）"
     ]
    ],
-   "pri": 24.6,
+   "pri": 12.91,
    "contentFlag": "",
    "timing": "",
-   "alt": "問題図：食連星と分光連星の位置関係"
-  },
-  "AST-STR-049/q-fig": {
-   "src": "AST/AST-STR-049/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": "plot",
-   "vbW": 600,
-   "nText": 26,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 7.58,
-   "fontMed": 7.58,
-   "tiny": 24,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.6px・中央値 7.6px、8px 未満 24個）"
-    ]
-   ],
-   "pri": 52.29,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：視線速度曲線から連星の質量"
-  },
-  "AST-STR-053/q-fig": {
-   "src": "AST/AST-STR-053/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 600,
-   "nText": 16,
-   "graphLike": false,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 7.58,
-   "fontMed": 7.58,
-   "tiny": 14,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.6px・中央値 7.6px、8px 未満 14個）"
-    ]
-   ],
-   "pri": 38.79,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：位置のふらつきから見えない伴星の質量"
+   "alt": "主星Aを中心に、伴星Bが半径2.0秒角の円を描き、2000年から5年ごとに45度ずつ進む"
   },
   "AST-STR-062/q-fig": {
    "src": "AST/AST-STR-062/q-fig.svg",
    "role": "question",
-   "kind": "diagram",
+   "kind": "graph",
    "level": 3,
    "generated": false,
    "gen": "plot",
-   "vbW": 560,
-   "nText": 17,
+   "vbW": 620,
+   "nText": 13,
    "graphLike": true,
    "unit": true,
    "contrast": {
@@ -2607,19 +1872,19 @@
    "overflow": [],
    "overlaps": [],
    "cls": 4,
-   "fontMin": 7.5,
-   "fontMed": 7.5,
-   "tiny": 15,
+   "fontMin": 6.77,
+   "fontMed": 6.77,
+   "tiny": 13,
    "issues": [
     [
      "small",
-     "文字が小さい（最小 7.5px・中央値 7.5px、8px 未満 15個）"
+     "文字が小さい（最小 6.8px・中央値 6.8px、8px 未満 13個）"
     ]
    ],
-   "pri": 40.5,
+   "pri": 41.09,
    "contentFlag": "",
    "timing": "",
-   "alt": "問題図：光度曲線から恒星の黒点の大きさを求める"
+   "alt": "恒星の明るさの変化。3日、13日、23日に明るさが下がり、深さは0.010、0.016、0.023としだいに大きくなる"
   },
   "AST-STR-067/q-fig": {
    "src": "AST/AST-STR-067/q-fig.svg",
@@ -2656,11 +1921,11 @@
   "AST-STR-068/q-fig": {
    "src": "AST/AST-STR-068/q-fig.svg",
    "role": "question",
-   "kind": "diagram",
+   "kind": "graph",
    "level": 3,
    "generated": false,
    "gen": "plot",
-   "vbW": 580,
+   "vbW": 620,
    "nText": 20,
    "graphLike": true,
    "unit": true,
@@ -2670,52 +1935,20 @@
    },
    "overflow": [],
    "overlaps": [],
-   "cls": 2,
-   "fontMin": 7.84,
-   "fontMed": 8.45,
-   "tiny": 3,
+   "cls": 4,
+   "fontMin": 6.77,
+   "fontMed": 6.77,
+   "tiny": 20,
    "issues": [
     [
      "small",
-     "文字が小さい（最小 7.8px・中央値 8.4px、8px 未満 3個）"
+     "文字が小さい（最小 6.8px・中央値 6.8px、8px 未満 20個）"
     ]
    ],
-   "pri": 20.03,
+   "pri": 50.54,
    "contentFlag": "",
    "timing": "",
-   "alt": "問題図：食連星の光度曲線から2星の明るさを分ける"
-  },
-  "AST-STR-076/q-fig": {
-   "src": "AST/AST-STR-076/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 600,
-   "nText": 10,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 7.58,
-   "fontMed": 8.17,
-   "tiny": 2,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.6px・中央値 8.2px、8px 未満 2個）"
-    ]
-   ],
-   "pri": 19.93,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：皆既食と通過食の深さから食連星の半径比と温度比を求める"
+   "alt": "食連星の明るさの変化。2日と7日に0.64まで下がる食P、4.5日と9.5日に0.91まで下がる食Sがある"
   },
   "AST-STR-077/q-fig": {
    "src": "AST/AST-STR-077/q-fig.svg",
@@ -2752,170 +1985,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "問題図：超新星の光度曲線の直線的な減光と見える期間"
-  },
-  "AST-STR-079/a-fig": {
-   "src": "AST/AST-STR-079/a-fig.svg",
-   "role": "answer",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 640,
-   "nText": 10,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 4.94,
-    "dark": 7.08
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 5.65,
-   "fontMed": 5.65,
-   "tiny": 10,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 5.7px・中央値 5.7px、8px 未満 10個）"
-    ]
-   ],
-   "pri": 28.05,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "解答図：固有運動と視線速度から恒星の最接近の距離と時期を求める"
-  },
-  "AST-STR-080/q-fig": {
-   "src": "AST/AST-STR-080/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 580,
-   "nText": 18,
-   "graphLike": true,
-   "unit": false,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 7.84,
-   "fontMed": 7.84,
-   "tiny": 13,
-   "issues": [
-    [
-     "unit",
-     "グラフらしい図だが、軸の単位（[ ] か（ ））が見つからない"
-    ],
-    [
-     "small",
-     "文字が小さい（最小 7.8px・中央値 7.8px、8px 未満 13個）"
-    ]
-   ],
-   "pri": 36.27,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：恒星風の輝線と吸収線の組（はくちょう座P型）から流れの向きと速さを読む"
-  },
-  "AST-STR-080/a-fig": {
-   "src": "AST/AST-STR-080/a-fig.svg",
-   "role": "answer",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 640,
-   "nText": 11,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 4.94,
-    "dark": 7.08
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 5.65,
-   "fontMed": 5.65,
-   "tiny": 11,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 5.7px・中央値 5.7px、8px 未満 11個）"
-    ]
-   ],
-   "pri": 28.95,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "解答図：恒星風の輝線と吸収線の組（はくちょう座P型）から流れの向きと速さを読む"
-  },
-  "AST-STR-083/q-fig": {
-   "src": "AST/AST-STR-083/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 560,
-   "nText": 10,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 8.13,
-   "fontMed": 9.38,
-   "tiny": 0,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 8.1px・中央値 9.4px、8px 未満 0個）"
-    ]
-   ],
-   "pri": 11.79,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：超新星のまわりのリングの光の遅れから距離を求める"
-  },
-  "AST-STR-084/q-fig": {
-   "src": "AST/AST-STR-084/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 560,
-   "nText": 9,
-   "graphLike": false,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 8.13,
-   "fontMed": 8.13,
-   "tiny": 0,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 8.1px・中央値 8.1px、8px 未満 0個）"
-    ]
-   ],
-   "pri": 17.41,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：恒星面通過中の吸収線のドップラー効果から惑星の速度を求める"
   },
   "AST-STR-085/q-fig": {
    "src": "AST/AST-STR-085/q-fig.svg",
@@ -2980,38 +2049,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "問題図：恒星の見かけの大きさから決まる惑星の温度"
-  },
-  "AST-STR-088/q-fig": {
-   "src": "AST/AST-STR-088/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 1,
-   "generated": false,
-   "gen": "decay",
-   "vbW": 640,
-   "nText": 22,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 6.56,
-   "fontMed": 7.11,
-   "tiny": 22,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.6px・中央値 7.1px、8px 未満 22個）"
-    ]
-   ],
-   "pri": 34.47,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：黒体放射の曲線から星の色・黒点の明るさ・コロナのX線を読む"
   },
   "AST-STR-091/q-fig": {
    "src": "AST/AST-STR-091/q-fig.svg",
@@ -3281,38 +2318,6 @@
    "timing": "",
    "alt": "解答図：明るくなる太陽とハビタブルゾーンの移動"
   },
-  "AST-SUN-015/q-fig": {
-   "src": "AST/AST-SUN-015/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 600,
-   "nText": 19,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 6.42,
-   "fontMed": 7.58,
-   "tiny": 17,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.4px・中央値 7.6px、8px 未満 17個）"
-    ]
-   ],
-   "pri": 42.84,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：ドップラー効果で太陽の自転を測る"
-  },
   "AST-SUN-020/q-fig": {
    "src": "AST/AST-SUN-020/q-fig.svg",
    "role": "question",
@@ -3344,102 +2349,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "問題図：周辺減光のしくみ"
-  },
-  "AST-SUN-024/q-fig": {
-   "src": "AST/AST-SUN-024/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 640,
-   "nText": 6,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 5.54,
-    "dark": 7.47
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 7.66,
-   "fontMed": 7.66,
-   "tiny": 6,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.7px・中央値 7.7px、8px 未満 6個）"
-    ]
-   ],
-   "pri": 27.63,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：彗星のイオンの尾の傾きから太陽風の速さを求める"
-  },
-  "AST-SUN-024/a-fig": {
-   "src": "AST/AST-SUN-024/a-fig.svg",
-   "role": "answer",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 640,
-   "nText": 11,
-   "graphLike": false,
-   "unit": true,
-   "contrast": {
-    "light": 4.94,
-    "dark": 7.08
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 5.65,
-   "fontMed": 6.08,
-   "tiny": 11,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 5.7px・中央値 6.1px、8px 未満 11個）"
-    ]
-   ],
-   "pri": 27.66,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "解答図：彗星のイオンの尾の傾きから太陽風の速さを求める"
-  },
-  "ATM-CIR-021/a-fig": {
-   "src": "ATM/ATM-CIR-021/a-fig.svg",
-   "role": "answer",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 800,
-   "nText": 25,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 3.86,
-    "dark": 7.08
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 4.17,
-   "fontMed": 4.52,
-   "tiny": 25,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 4.2px・中央値 4.5px、8px 未満 25個）"
-    ]
-   ],
-   "pri": 44.94,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "解答図：夏の極で冷える中間圏界面"
   },
   "ATM-CIR-022/q-fig": {
    "src": "ATM/ATM-CIR-022/q-fig.svg",
@@ -3569,38 +2478,6 @@
    "timing": "",
    "alt": "問題図：南半球の低気圧のまわりの風"
   },
-  "ATM-CIR-027/q-fig": {
-   "src": "ATM/ATM-CIR-027/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 1,
-   "generated": false,
-   "gen": null,
-   "vbW": 520,
-   "nText": 7,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 8.75,
-   "fontMed": 10.77,
-   "tiny": 0,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 8.8px・中央値 10.8px、8px 未満 0個）"
-    ]
-   ],
-   "pri": 3.69,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：海陸風の循環と気圧の大小"
-  },
   "ATM-CIR-033/q-fig": {
    "src": "ATM/ATM-CIR-033/q-fig.svg",
    "role": "question",
@@ -3697,38 +2574,6 @@
    "timing": "",
    "alt": "解答図：赤道を越えるモンスーンの風向の折れ曲がり"
   },
-  "ATM-CIR-037/q-fig": {
-   "src": "ATM/ATM-CIR-037/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 630,
-   "nText": 13,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 4.94,
-    "dark": 7.08
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 7.22,
-   "fontMed": 7.22,
-   "tiny": 13,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.2px・中央値 7.2px、8px 未満 13個）"
-    ]
-   ],
-   "pri": 39.06,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：西に傾く気圧の谷と偏西風波動の熱輸送"
-  },
   "ATM-CIR-038/a-fig": {
    "src": "ATM/ATM-CIR-038/a-fig.svg",
    "role": "answer",
@@ -3824,38 +2669,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "問題図：衛星雲画像のうずの形と巻き方から低気圧の種類と半球を判断する"
-  },
-  "ATM-CIR-041/q-fig": {
-   "src": "ATM/ATM-CIR-041/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 1,
-   "generated": false,
-   "gen": null,
-   "vbW": 720,
-   "nText": 14,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 6.32,
-   "fontMed": 6.81,
-   "tiny": 14,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.3px・中央値 6.8px、8px 未満 14個）"
-    ]
-   ],
-   "pri": 28.17,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：自転と摩擦の有無で変わる低気圧・高気圧のまわりの風向"
   },
   "ATM-CIR-044/q-fig": {
    "src": "ATM/ATM-CIR-044/q-fig.svg",
@@ -4147,38 +2960,6 @@
    "timing": "",
    "alt": "解答図：2つの空気塊の温度が逆転する高さ"
   },
-  "ATM-CLD-020/q-fig": {
-   "src": "ATM/ATM-CLD-020/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 600,
-   "nText": 19,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 7.58,
-   "fontMed": 7.58,
-   "tiny": 17,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.6px・中央値 7.6px、8px 未満 17個）"
-    ]
-   ],
-   "pri": 42.84,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：湿った日と乾いた日の自由対流高度"
-  },
   "ATM-CLD-024/q-fig": {
    "src": "ATM/ATM-CLD-024/q-fig.svg",
    "role": "question",
@@ -4274,38 +3055,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "問題図：飽和水蒸気圧曲線から凝結高度を読む"
-  },
-  "ATM-CLD-028/q-fig": {
-   "src": "ATM/ATM-CLD-028/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 660,
-   "nText": 7,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 5.54,
-    "dark": 7.47
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 6.89,
-   "fontMed": 7.42,
-   "tiny": 7,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.9px・中央値 7.4px、8px 未満 7個）"
-    ]
-   ],
-   "pri": 30.06,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：斜面を上る空気が降らせる雨の強さ"
   },
   "ATM-CLD-030/q-fig": {
    "src": "ATM/ATM-CLD-030/q-fig.svg",
@@ -4435,38 +3184,6 @@
    "timing": "",
    "alt": "問題図：地上気温が0℃より高くても雪が降る条件（湿度と昇華による冷却）"
   },
-  "ATM-CLD-041/q-fig": {
-   "src": "ATM/ATM-CLD-041/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 640,
-   "nText": 29,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 7.11,
-   "fontMed": 7.66,
-   "tiny": 27,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.1px・中央値 7.7px、8px 未満 27個）"
-    ]
-   ],
-   "pri": 55.98,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：等飽和混合比線の図から読む雲底と地上からの赤外撮影"
-  },
   "ATM-CLD-045/q-fig": {
    "src": "ATM/ATM-CLD-045/q-fig.svg",
    "role": "question",
@@ -4539,70 +3256,6 @@
    "timing": "",
    "alt": "解答図：上空の寒気の流入で不安定になる大気"
   },
-  "ATM-ENV-015/q-fig": {
-   "src": "ATM/ATM-ENV-015/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 1,
-   "generated": false,
-   "gen": null,
-   "vbW": 560,
-   "nText": 13,
-   "graphLike": false,
-   "unit": true,
-   "contrast": {
-    "light": 5.54,
-    "dark": 7.47
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 7.5,
-   "fontMed": 8.13,
-   "tiny": 1,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.5px・中央値 8.1px、8px 未満 1個）"
-    ]
-   ],
-   "pri": 12.51,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：水循環の収支と滞留時間"
-  },
-  "ATM-ENV-018/q-fig": {
-   "src": "ATM/ATM-ENV-018/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 670,
-   "nText": 20,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 6.79,
-   "fontMed": 7.31,
-   "tiny": 20,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.8px・中央値 7.3px、8px 未満 20個）"
-    ]
-   ],
-   "pri": 48.11,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：炭素循環のボックスと滞留時間"
-  },
   "ATM-ENV-022/q-fig": {
    "src": "ATM/ATM-ENV-022/q-fig.svg",
    "role": "question",
@@ -4634,70 +3287,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "問題図：時間の目盛りのちがう二酸化炭素の記録を読む"
-  },
-  "ATM-ENV-023/q-fig": {
-   "src": "ATM/ATM-ENV-023/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 540,
-   "nText": 21,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 4.94,
-    "dark": 7.08
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 8.43,
-   "fontMed": 8.43,
-   "tiny": 0,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 8.4px・中央値 8.4px、8px 未満 0個）"
-    ]
-   ],
-   "pri": 16.07,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：酸素と二酸化炭素の同時観測で炭素の吸収先を分ける"
-  },
-  "ATM-ENV-023/a-fig": {
-   "src": "ATM/ATM-ENV-023/a-fig.svg",
-   "role": "answer",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 540,
-   "nText": 21,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 3.86,
-    "dark": 7.47
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 6.69,
-   "fontMed": 6.69,
-   "tiny": 21,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.7px・中央値 6.7px、8px 未満 21個）"
-    ]
-   ],
-   "pri": 34.83,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "解答図：酸素と二酸化炭素の同時観測で炭素の吸収先を分ける"
   },
   "ATM-ENV-024/q-fig": {
    "src": "ATM/ATM-ENV-024/q-fig.svg",
@@ -5439,38 +4028,6 @@
    "timing": "",
    "alt": "問題図：蒸発量と降水量から表層の塩分を読む"
   },
-  "ATM-OCN-023/q-fig": {
-   "src": "ATM/ATM-OCN-023/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 660,
-   "nText": 16,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 6.89,
-   "fontMed": 6.89,
-   "tiny": 16,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.9px・中央値 6.9px、8px 未満 16個）"
-    ]
-   ],
-   "pri": 44.59,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：2層の海の海面の傾きと地衡流"
-  },
   "ATM-OCN-024/q-fig": {
    "src": "ATM/ATM-OCN-024/q-fig.svg",
    "role": "question",
@@ -5502,70 +4059,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "問題図：南半球の亜熱帯循環ができるまで"
-  },
-  "ATM-OCN-026/q-fig": {
-   "src": "ATM/ATM-OCN-026/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": "ts・plot",
-   "vbW": 520,
-   "nText": 7,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 5.54,
-    "dark": 7.47
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 8.75,
-   "fontMed": 10.1,
-   "tiny": 0,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 8.8px・中央値 10.1px、8px 未満 0個）"
-    ]
-   ],
-   "pri": 8.55,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：黒潮の大蛇行と海面高度・水温"
-  },
-  "ATM-OCN-028/q-fig": {
-   "src": "ATM/ATM-OCN-028/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": "ts・plot",
-   "vbW": 540,
-   "nText": 19,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 5.54,
-    "dark": 7.47
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 8.43,
-   "fontMed": 8.43,
-   "tiny": 0,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 8.4px・中央値 8.4px、8px 未満 0個）"
-    ]
-   ],
-   "pri": 16.07,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：塩分による結氷温度と密度最大温度の逆転"
   },
   "ATM-OCN-030/q-fig": {
    "src": "ATM/ATM-OCN-030/q-fig.svg",
@@ -5785,38 +4278,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "解答図：水温と塩分から密度を求めて中層の塩分極小層の起源を推定する"
-  },
-  "ATM-OCN-041/q-fig": {
-   "src": "ATM/ATM-OCN-041/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 610,
-   "nText": 15,
-   "graphLike": false,
-   "unit": true,
-   "contrast": {
-    "light": 4.94,
-    "dark": 7.08
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 7.46,
-   "fontMed": 8.03,
-   "tiny": 6,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.5px・中央値 8.0px、8px 未満 6個）"
-    ]
-   ],
-   "pri": 25.97,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：地上風の帯とエクマン輸送から外洋の湧昇域を推定"
   },
   "ATM-OCN-042/q-fig": {
    "src": "ATM/ATM-OCN-042/q-fig.svg",
@@ -6138,38 +4599,6 @@
    "timing": "",
    "alt": "問題図：水温の鉛直分布から海域と季節を見分ける"
   },
-  "ATM-OCN-059/q-fig": {
-   "src": "ATM/ATM-OCN-059/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 1,
-   "generated": false,
-   "gen": "plot",
-   "vbW": 760,
-   "nText": 28,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 6.45,
-   "fontMed": 6.45,
-   "tiny": 28,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.5px・中央値 6.5px、8px 未満 28個）"
-    ]
-   ],
-   "pri": 41.85,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：海水の熱容量と海洋性・大陸性気候の年変化の遅れ"
-  },
   "ATM-OCN-063/q-fig": {
    "src": "ATM/ATM-OCN-063/q-fig.svg",
    "role": "question",
@@ -6201,38 +4630,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "問題図：季節風が反転する海域の沿岸湧昇と二酸化炭素の放出の季節変化"
-  },
-  "ATM-OCN-065/q-fig": {
-   "src": "ATM/ATM-OCN-065/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": "plot",
-   "vbW": 1000,
-   "nText": 23,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 4.94,
-    "dark": 7.08
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 4.55,
-   "fontMed": 4.55,
-   "tiny": 23,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 4.5px・中央値 4.5px、8px 未満 23個）"
-    ]
-   ],
-   "pri": 64.58,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：2つの検潮所の海面の高さの差で海流の経路の変化をとらえる"
   },
   "ATM-OCN-066/q-fig": {
    "src": "ATM/ATM-OCN-066/q-fig.svg",
@@ -6269,38 +4666,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "問題図：海面水温の等温線の傾きから環流の向きと熱輸送を読む"
-  },
-  "ATM-OCN-067/q-fig": {
-   "src": "ATM/ATM-OCN-067/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": "ts・plot",
-   "vbW": 680,
-   "nText": 23,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 7.21,
-   "fontMed": 7.21,
-   "tiny": 23,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.2px・中央値 7.2px、8px 未満 23個）"
-    ]
-   ],
-   "pri": 52.6,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：冷水渦の水温断面から海面の高さと流れを求める"
   },
   "ATM-OCN-068/q-fig": {
    "src": "ATM/ATM-OCN-068/q-fig.svg",
@@ -6498,38 +4863,6 @@
    "timing": "",
    "alt": "問題図：海洋の熱輸送曲線から海面での熱の出入りを読む"
   },
-  "ATM-RAD-028/a-fig": {
-   "src": "ATM/ATM-RAD-028/a-fig.svg",
-   "role": "answer",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 720,
-   "nText": 10,
-   "graphLike": false,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 5.02,
-   "fontMed": 5.02,
-   "tiny": 10,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 5.0px・中央値 5.0px、8px 未満 10個）"
-    ]
-   ],
-   "pri": 29.94,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "解答図：砂漠と畑の地表の熱収支（顕熱と潜熱の配分）"
-  },
   "ATM-RAD-032/q-fig": {
    "src": "ATM/ATM-RAD-032/q-fig.svg",
    "role": "question",
@@ -6634,38 +4967,6 @@
    "timing": "",
    "alt": "問題図：大気と海洋の南北熱輸送の分担を図から読む"
   },
-  "ATM-RAD-035/q-fig": {
-   "src": "ATM/ATM-RAD-035/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 600,
-   "nText": 9,
-   "graphLike": false,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 7.58,
-   "fontMed": 7.58,
-   "tiny": 7,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.6px・中央値 7.6px、8px 未満 7個）"
-    ]
-   ],
-   "pri": 29.34,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：ある領域の水と水蒸気の収支から潜熱の水平輸送を求める"
-  },
   "ATM-STR-013/q-fig": {
    "src": "ATM/ATM-STR-013/q-fig.svg",
    "role": "question",
@@ -6730,38 +5031,6 @@
    "timing": "",
    "alt": "問題図：金星・地球・火星の大気の気温の鉛直分布"
   },
-  "ATM-STR-021/q-fig": {
-   "src": "ATM/ATM-STR-021/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 520,
-   "nText": 9,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 8.75,
-   "fontMed": 9.42,
-   "tiny": 0,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 8.8px・中央値 9.4px、8px 未満 0個）"
-    ]
-   ],
-   "pri": 11.61,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：空気を閉じこめた水の気圧計（ストームグラス）のしくみと誤差"
-  },
   "ATM-STR-025/q-fig": {
    "src": "ATM/ATM-STR-025/q-fig.svg",
    "role": "question",
@@ -6793,38 +5062,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "問題図：成層圏の CO₂ から空気の「年齢」を読む"
-  },
-  "ATM-STR-028/q-fig": {
-   "src": "ATM/ATM-STR-028/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 1,
-   "generated": false,
-   "gen": "plot",
-   "vbW": 660,
-   "nText": 29,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 6.89,
-   "fontMed": 6.89,
-   "tiny": 29,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.9px・中央値 6.9px、8px 未満 29個）"
-    ]
-   ],
-   "pri": 41.43,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：晴れた日の大気境界層の気温分布の日変化と煙の広がり"
   },
   "ATM-STR-031/q-fig": {
    "src": "ATM/ATM-STR-031/q-fig.svg",
@@ -6861,38 +5098,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "問題図：ラジオゾンデの鉛直分布の形から気温・気圧・風速・水蒸気量を見分ける"
-  },
-  "ATM-STR-032/q-fig": {
-   "src": "ATM/ATM-STR-032/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 1,
-   "generated": false,
-   "gen": null,
-   "vbW": 640,
-   "nText": 28,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 7.11,
-   "fontMed": 7.11,
-   "tiny": 25,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.1px・中央値 7.1px、8px 未満 25個）"
-    ]
-   ],
-   "pri": 37.17,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：気圧・水蒸気量・風速の鉛直分布の冬と夏の違い"
   },
   "ATM-STR-033/q-fig": {
    "src": "ATM/ATM-STR-033/q-fig.svg",
@@ -7038,70 +5243,6 @@
    "timing": "",
    "alt": "両端がとがった紡錘形で、内部にうずまき状の層が見える化石"
   },
-  "GEO-FOS-015/q-fig": {
-   "src": "GEO/GEO-FOS-015/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 1,
-   "generated": false,
-   "gen": null,
-   "vbW": 760,
-   "nText": 39,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 19.09,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 5.99,
-   "fontMed": 6.45,
-   "tiny": 39,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.0px・中央値 6.5px、8px 未満 39個）"
-    ]
-   ],
-   "pri": 51.75,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：化石帯の抜けから不整合で失われた時代を読む"
-  },
-  "GEO-FOS-016/q-fig": {
-   "src": "GEO/GEO-FOS-016/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 1,
-   "generated": false,
-   "gen": null,
-   "vbW": 760,
-   "nText": 33,
-   "graphLike": false,
-   "unit": true,
-   "contrast": {
-    "light": 19.09,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 5.53,
-   "fontMed": 5.99,
-   "tiny": 33,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 5.5px・中央値 6.0px、8px 未満 33個）"
-    ]
-   ],
-   "pri": 47.73,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：鍵層の時間面で化石を試す"
-  },
   "GEO-FOS-018/q-fig": {
    "src": "GEO/GEO-FOS-018/q-fig.svg",
    "role": "question",
@@ -7220,38 +5361,6 @@
    "timing": "",
    "alt": "問題図：生存期間と分布の図から示準化石と示相化石を選ぶ"
   },
-  "GEO-FOS-025/q-fig": {
-   "src": "GEO/GEO-FOS-025/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 690,
-   "nText": 20,
-   "graphLike": false,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 6.09,
-   "fontMed": 7.1,
-   "tiny": 20,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.1px・中央値 7.1px、8px 未満 20個）"
-    ]
-   ],
-   "pri": 49.05,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：埋もれた谷の地層と後氷期の海面上昇"
-  },
   "GEO-FOS-027/q-fig": {
    "src": "GEO/GEO-FOS-027/q-fig.svg",
    "role": "question",
@@ -7283,38 +5392,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "問題図：花こう岩・凝灰岩・岩脈と砕屑性ジルコンの年代で地層の年代をはさむ"
-  },
-  "GEO-FOS-028/q-fig": {
-   "src": "GEO/GEO-FOS-028/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": "decay",
-   "vbW": 640,
-   "nText": 5,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 7.11,
-   "fontMed": 8.75,
-   "tiny": 1,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.1px・中央値 8.8px、8px 未満 1個）"
-    ]
-   ],
-   "pri": 15.97,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：化石と放射年代で褶曲・傾動の時期をはさむ"
   },
   "GEO-FOS-030/q-fig": {
    "src": "GEO/GEO-FOS-030/q-fig.svg",
@@ -7511,38 +5588,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "問題図：のこぎり歯形の海水準変動と陸橋の時期"
-  },
-  "GEO-HIS-033/q-fig": {
-   "src": "GEO/GEO-HIS-033/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 640,
-   "nText": 21,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 3.86,
-    "dark": 7.47
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 7.11,
-   "fontMed": 7.11,
-   "tiny": 21,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.1px・中央値 7.1px、8px 未満 21個）"
-    ]
-   ],
-   "pri": 50.35,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：海退と浅い海の生息域"
   },
   "GEO-HIS-035/q-fig": {
    "src": "GEO/GEO-HIS-035/q-fig.svg",
@@ -7839,38 +5884,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "問題図：帯を区切る断層と帯を断ち切る断層：中央構造線と糸魚川－静岡構造線"
-  },
-  "GEO-JPN-015/q-fig": {
-   "src": "GEO/GEO-JPN-015/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": "columns",
-   "vbW": 600,
-   "nText": 19,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 7.58,
-   "fontMed": 8.17,
-   "tiny": 5,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.6px・中央値 8.2px、8px 未満 5個）"
-    ]
-   ],
-   "pri": 23.98,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：付加体の柱状図から沈み込むプレートの年齢と埋没の深さを求める"
   },
   "GEO-JPN-017/q-fig": {
    "src": "GEO/GEO-JPN-017/q-fig.svg",
@@ -8250,47 +6263,6 @@
    "timing": "",
    "alt": "問題図：変成岩中のダイヤモンドが示す深さ"
   },
-  "GEO-MET-019/q-fig": {
-   "src": "GEO/GEO-MET-019/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 720,
-   "nText": 27,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 4.94,
-    "dark": 7.08
-   },
-   "overflow": [],
-   "overlaps": [
-    [
-     "ヒスイ輝石＋石英",
-     "曹長石"
-    ]
-   ],
-   "cls": 4,
-   "fontMin": 6.32,
-   "fontMed": 6.32,
-   "tiny": 27,
-   "issues": [
-    [
-     "overlap",
-     "重なる文字 1組（ヒスイ輝石＋石英／曹長石）"
-    ],
-    [
-     "small",
-     "文字が小さい（最小 6.3px・中央値 6.3px、8px 未満 27個）"
-    ]
-   ],
-   "pri": 68.76,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：相図と化学量から鉱物の組み合わせを決める"
-  },
   "GEO-MET-022/q-fig": {
    "src": "GEO/GEO-MET-022/q-fig.svg",
    "role": "question",
@@ -8354,106 +6326,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "問題図：同じ鉱物からなる岩石を組織と産状で三大別する"
-  },
-  "GEO-MET-024/q-fig": {
-   "src": "GEO/GEO-MET-024/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": "plot",
-   "vbW": 600,
-   "nText": 15,
-   "graphLike": true,
-   "unit": false,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 7.58,
-   "fontMed": 7.58,
-   "tiny": 10,
-   "issues": [
-    [
-     "unit",
-     "グラフらしい図だが、軸の単位（[ ] か（ ））が見つからない"
-    ],
-    [
-     "small",
-     "文字が小さい（最小 7.6px・中央値 7.6px、8px 未満 10個）"
-    ]
-   ],
-   "pri": 33.39,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：坑井の鉱物の変化の深さから地下増温率を求める"
-  },
-  "GEO-MET-025/q-fig": {
-   "src": "GEO/GEO-MET-025/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 620,
-   "nText": 25,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 7.9,
-   "fontMed": 7.9,
-   "tiny": 20,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.9px・中央値 7.9px、8px 未満 20個）"
-    ]
-   ],
-   "pri": 45.45,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：SiO2 の高圧鉱物が示す圧力と隕石衝突の証拠"
-  },
-  "GEO-MET-026/q-fig": {
-   "src": "GEO/GEO-MET-026/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 800,
-   "nText": 26,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 19.09,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 5.69,
-   "fontMed": 6.13,
-   "tiny": 26,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 5.7px・中央値 6.1px、8px 未満 26個）"
-    ]
-   ],
-   "pri": 61.52,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：変成鉱物の境界が示す深さの食い違いから隠れた断層を推定する"
   },
   "GEO-MET-027/q-fig": {
    "src": "GEO/GEO-MET-027/q-fig.svg",
@@ -8889,38 +6761,6 @@
    "timing": "",
    "alt": "問題図：河川の縦断面図から勾配と堆積物を読む"
   },
-  "GEO-SED-024/q-fig": {
-   "src": "GEO/GEO-SED-024/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 1,
-   "generated": false,
-   "gen": null,
-   "vbW": 760,
-   "nText": 6,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 5.54,
-    "dark": 7.47
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 6.45,
-   "fontMed": 6.91,
-   "tiny": 6,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.5px・中央値 6.9px、8px 未満 6個）"
-    ]
-   ],
-   "pri": 20.67,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：ノジュールの中の葉理から泥岩の圧密前の厚さを求める"
-  },
   "GEO-SED-026/q-fig": {
    "src": "GEO/GEO-SED-026/q-fig.svg",
    "role": "question",
@@ -9016,70 +6856,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "問題図：タービダイトの内部構造と化石から堆積環境を決める"
-  },
-  "GEO-SED-031/a-fig": {
-   "src": "GEO/GEO-SED-031/a-fig.svg",
-   "role": "answer",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 600,
-   "nText": 17,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 3.86,
-    "dark": 7.08
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 6.02,
-   "fontMed": 6.02,
-   "tiny": 17,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.0px・中央値 6.0px、8px 未満 17個）"
-    ]
-   ],
-   "pri": 33.24,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "解答図：粒径による沈降のしかたの違い"
-  },
-  "GEO-SED-032/q-fig": {
-   "src": "GEO/GEO-SED-032/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 520,
-   "nText": 17,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 4.94,
-    "dark": 7.08
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 8.75,
-   "fontMed": 8.75,
-   "tiny": 0,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 8.8px・中央値 8.8px、8px 未満 0個）"
-    ]
-   ],
-   "pri": 14.63,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：圧密で絞り出される水の量"
   },
   "GEO-SED-041/q-fig": {
    "src": "GEO/GEO-SED-041/q-fig.svg",
@@ -9766,38 +7542,6 @@
    "timing": "",
    "alt": "問題図：級化層理の砂岩をのぞいて堆積速度を求める"
   },
-  "GEO-STR-026/q-fig": {
-   "src": "GEO/GEO-STR-026/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 1,
-   "generated": false,
-   "gen": null,
-   "vbW": 640,
-   "nText": 11,
-   "graphLike": false,
-   "unit": true,
-   "contrast": {
-    "light": 5.54,
-    "dark": 7.47
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 7.11,
-   "fontMed": 7.11,
-   "tiny": 11,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.1px・中央値 7.1px、8px 未満 11個）"
-    ]
-   ],
-   "pri": 24.57,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：谷を切る・谷をおおう堆積物から侵食の時期を決める"
-  },
   "GEO-STR-027/q-fig": {
    "src": "GEO/GEO-STR-027/q-fig.svg",
    "role": "question",
@@ -9829,70 +7573,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "問題図：横ずれ断層の両側で傾いた地層の深さがちがう"
-  },
-  "GEO-STR-028/q-fig": {
-   "src": "GEO/GEO-STR-028/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 1,
-   "generated": false,
-   "gen": null,
-   "vbW": 600,
-   "nText": 18,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 7.58,
-   "fontMed": 8.17,
-   "tiny": 5,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.6px・中央値 8.2px、8px 未満 5個）"
-    ]
-   ],
-   "pri": 15.99,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：凝灰岩の鉱物の組合せで地層を対比する"
-  },
-  "GEO-STR-029/q-fig": {
-   "src": "GEO/GEO-STR-029/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 1,
-   "generated": false,
-   "gen": null,
-   "vbW": 610,
-   "nText": 14,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 7.46,
-   "fontMed": 7.46,
-   "tiny": 9,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.5px・中央値 7.5px、8px 未満 9個）"
-    ]
-   ],
-   "pri": 21.72,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：平坦な地域の地質図で走向・傾斜から褶曲を読む"
   },
   "GEO-STR-030/q-fig": {
    "src": "GEO/GEO-STR-030/q-fig.svg",
@@ -9926,70 +7606,6 @@
    "timing": "",
    "alt": "問題図：化石から褶曲の形を読む地質図"
   },
-  "GEO-STR-031/q-fig": {
-   "src": "GEO/GEO-STR-031/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 600,
-   "nText": 17,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 7.58,
-   "fontMed": 7.58,
-   "tiny": 15,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.6px・中央値 7.6px、8px 未満 15個）"
-    ]
-   ],
-   "pri": 40.14,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：サンゴ礁の石灰岩から基盤の沈降を復元する"
-  },
-  "GEO-STR-031/a-fig": {
-   "src": "GEO/GEO-STR-031/a-fig.svg",
-   "role": "answer",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 600,
-   "nText": 20,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 4.94,
-    "dark": 7.08
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 6.02,
-   "fontMed": 6.02,
-   "tiny": 20,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.0px・中央値 6.0px、8px 未満 20個）"
-    ]
-   ],
-   "pri": 35.94,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "解答図：サンゴ礁の石灰岩から基盤の沈降を復元する"
-  },
   "GEO-STR-032/q-fig": {
    "src": "GEO/GEO-STR-032/q-fig.svg",
    "role": "question",
@@ -10021,38 +7637,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "問題図：傾斜の向きと化石から地層の逆転を見破る"
-  },
-  "GEO-STR-033/q-fig": {
-   "src": "GEO/GEO-STR-033/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 600,
-   "nText": 5,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 7.58,
-   "fontMed": 8.17,
-   "tiny": 1,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.6px・中央値 8.2px、8px 未満 1個）"
-    ]
-   ],
-   "pri": 18.59,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：級化層理で地層の逆転を見破る"
   },
   "GEO-STR-034/q-fig": {
    "src": "GEO/GEO-STR-034/q-fig.svg",
@@ -10186,38 +7770,6 @@
    "timing": "",
    "alt": "問題図：斜交葉理で地層の上下と流れの向きを読む"
   },
-  "GEO-STR-037/q-fig": {
-   "src": "GEO/GEO-STR-037/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 600,
-   "nText": 22,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 7,
-   "fontMed": 7.58,
-   "tiny": 17,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.0px・中央値 7.6px、8px 未満 17個）"
-    ]
-   ],
-   "pri": 42.84,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：正断層の水平の伸びと岩脈の見かけのずれ"
-  },
   "GEO-STR-038/q-fig": {
    "src": "GEO/GEO-STR-038/q-fig.svg",
    "role": "question",
@@ -10249,70 +7801,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "問題図：横ずれ断層の屈曲部にできる盆地と高まり"
-  },
-  "GEO-STR-039/q-fig": {
-   "src": "GEO/GEO-STR-039/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 540,
-   "nText": 14,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 7.78,
-   "fontMed": 8.43,
-   "tiny": 2,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.8px・中央値 8.4px、8px 未満 2個）"
-    ]
-   ],
-   "pri": 18.77,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：直交する2つの崖での見かけの傾斜から走向・傾斜を求める"
-  },
-  "GEO-STR-040/q-fig": {
-   "src": "GEO/GEO-STR-040/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 1,
-   "generated": false,
-   "gen": null,
-   "vbW": 620,
-   "nText": 11,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 7.34,
-   "fontMed": 9.03,
-   "tiny": 4,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.3px・中央値 9.0px、8px 未満 4個）"
-    ]
-   ],
-   "pri": 12.51,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：2つの接触関係から花こう岩の新旧を決める"
   },
   "GEO-STR-041/q-fig": {
    "src": "GEO/GEO-STR-041/q-fig.svg",
@@ -10473,42 +7961,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "問題図：リプルマークの形から波と流れを見分ける"
-  },
-  "GEO-STR-046/q-fig": {
-   "src": "GEO/GEO-STR-046/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 630,
-   "nText": 13,
-   "graphLike": true,
-   "unit": false,
-   "contrast": {
-    "light": 4.94,
-    "dark": 7.08
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 3,
-   "fontMin": 7.78,
-   "fontMed": 8.33,
-   "tiny": 3,
-   "issues": [
-    [
-     "unit",
-     "グラフらしい図だが、軸の単位（[ ] か（ ））が見つからない"
-    ],
-    [
-     "small",
-     "文字が小さい（最小 7.8px・中央値 8.3px、8px 未満 3個）"
-    ]
-   ],
-   "pri": 20.57,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：地質図で読む傾いた軸の背斜と横ずれ断層"
   },
   "GEO-STR-047/q-fig": {
    "src": "GEO/GEO-STR-047/q-fig.svg",
@@ -10766,134 +8218,6 @@
    "timing": "",
    "alt": "問題図：鍵層を時間面として岩相の境界の時期のずれを読む"
   },
-  "GEO-STR-055/q-fig": {
-   "src": "GEO/GEO-STR-055/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 560,
-   "nText": 15,
-   "graphLike": false,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 8.13,
-   "fontMed": 8.75,
-   "tiny": 0,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 8.1px・中央値 8.8px、8px 未満 0個）"
-    ]
-   ],
-   "pri": 14.63,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：走向・傾斜から断層の落差を求める"
-  },
-  "GEO-STR-055/a-fig": {
-   "src": "GEO/GEO-STR-055/a-fig.svg",
-   "role": "answer",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 560,
-   "nText": 22,
-   "graphLike": false,
-   "unit": true,
-   "contrast": {
-    "light": 4.94,
-    "dark": 7.08
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 6.45,
-   "fontMed": 6.95,
-   "tiny": 22,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.5px・中央値 7.0px、8px 未満 22個）"
-    ]
-   ],
-   "pri": 34.95,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "解答図：走向・傾斜から断層の落差を求める"
-  },
-  "GEO-STR-057/q-fig": {
-   "src": "GEO/GEO-STR-057/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 600,
-   "nText": 6,
-   "graphLike": false,
-   "unit": true,
-   "contrast": {
-    "light": 5.54,
-    "dark": 7.47
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 7.58,
-   "fontMed": 8.17,
-   "tiny": 3,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.6px・中央値 8.2px、8px 未満 3個）"
-    ]
-   ],
-   "pri": 21.29,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：屈曲した川から横ずれの向きと平均変位速度を読む"
-  },
-  "GEO-STR-057/a-fig": {
-   "src": "GEO/GEO-STR-057/a-fig.svg",
-   "role": "answer",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 600,
-   "nText": 10,
-   "graphLike": false,
-   "unit": true,
-   "contrast": {
-    "light": 4.94,
-    "dark": 7.08
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 6.02,
-   "fontMed": 6.02,
-   "tiny": 10,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.0px・中央値 6.0px、8px 未満 10個）"
-    ]
-   ],
-   "pri": 26.94,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "解答図：屈曲した川から横ずれの向きと平均変位速度を読む"
-  },
   "GEO-STR-058/q-fig": {
    "src": "GEO/GEO-STR-058/q-fig.svg",
    "role": "question",
@@ -11054,70 +8378,6 @@
    "timing": "",
    "alt": "問題図：断面図の2つの不整合と海進・溶岩・花こう岩の時代"
   },
-  "GEO-STR-064/q-fig": {
-   "src": "GEO/GEO-STR-064/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 1,
-   "generated": false,
-   "gen": null,
-   "vbW": 800,
-   "nText": 27,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 5.54,
-    "dark": 7.47
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 5.69,
-   "fontMed": 5.69,
-   "tiny": 27,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 5.7px・中央値 5.7px、8px 未満 27個）"
-    ]
-   ],
-   "pri": 43.23,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：地層と埋もれた谷から地殻の上下運動を読む"
-  },
-  "GEO-STR-066/q-fig": {
-   "src": "GEO/GEO-STR-066/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 700,
-   "nText": 25,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 6.5,
-   "fontMed": 6.5,
-   "tiny": 25,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.5px・中央値 6.5px、8px 未満 25個）"
-    ]
-   ],
-   "pri": 58.5,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：深海掘削の年代–深さ図から堆積速度・堆積の中断・沈降を読む"
-  },
   "GEO-STR-067/q-fig": {
    "src": "GEO/GEO-STR-067/q-fig.svg",
    "role": "question",
@@ -11181,70 +8441,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "問題図：広域に降った火山灰層で離れた遺跡の石器層の新旧を決める"
-  },
-  "GEO-STR-069/q-fig": {
-   "src": "GEO/GEO-STR-069/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": "traveltime・refraction",
-   "vbW": 660,
-   "nText": 33,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 6.89,
-   "fontMed": 6.89,
-   "tiny": 33,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.9px・中央値 6.9px、8px 未満 33個）"
-    ]
-   ],
-   "pri": 67.55,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：音波探査の往復走時断面を深さに直して地層の厚さと不整合を読む"
-  },
-  "GEO-STR-070/q-fig": {
-   "src": "GEO/GEO-STR-070/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": "section",
-   "vbW": 720,
-   "nText": 20,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 4.94,
-    "dark": 7.08
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 6.32,
-   "fontMed": 6.81,
-   "tiny": 20,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.3px・中央値 6.8px、8px 未満 20個）"
-    ]
-   ],
-   "pri": 50.36,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：断層・不整合・同時異相の見分け方（露頭スケッチ）"
   },
   "GEO-STR-071/q-fig": {
    "src": "GEO/GEO-STR-071/q-fig.svg",
@@ -11373,206 +8569,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "解答図：地層と平行な断層：くり返し・欠如で縦ずれを読み，横ずれは読めない"
-  },
-  "GEO-STR-073/q-fig": {
-   "src": "GEO/GEO-STR-073/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 660,
-   "nText": 30,
-   "graphLike": true,
-   "unit": false,
-   "contrast": {
-    "light": 5.54,
-    "dark": 7.47
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 6.89,
-   "fontMed": 6.89,
-   "tiny": 30,
-   "issues": [
-    [
-     "unit",
-     "グラフらしい図だが、軸の単位（[ ] か（ ））が見つからない"
-    ],
-    [
-     "small",
-     "文字が小さい（最小 6.9px・中央値 6.9px、8px 未満 30個）"
-    ]
-   ],
-   "pri": 63.49,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：鉛直に立った岩床のかんらん石の集積から地層の上下を決める"
-  },
-  "GEO-STR-074/q-fig": {
-   "src": "GEO/GEO-STR-074/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 700,
-   "nText": 31,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 6.5,
-   "fontMed": 6.5,
-   "tiny": 26,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.5px・中央値 6.5px、8px 未満 26個）"
-    ]
-   ],
-   "pri": 59.85,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：水平な不整合面の下の傾いた地層を掘削で貫く深さ"
-  },
-  "GEO-STR-074/a-fig": {
-   "src": "GEO/GEO-STR-074/a-fig.svg",
-   "role": "answer",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 700,
-   "nText": 35,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 4.94,
-    "dark": 7.08
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 5.16,
-   "fontMed": 5.16,
-   "tiny": 35,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 5.2px・中央値 5.2px、8px 未満 35個）"
-    ]
-   ],
-   "pri": 52.02,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "解答図：水平な不整合面の下の傾いた地層を掘削で貫く深さ"
-  },
-  "GEO-STR-075/q-fig": {
-   "src": "GEO/GEO-STR-075/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 760,
-   "nText": 34,
-   "graphLike": true,
-   "unit": false,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 5.99,
-   "fontMed": 5.99,
-   "tiny": 34,
-   "issues": [
-    [
-     "unit",
-     "グラフらしい図だが、軸の単位（[ ] か（ ））が見つからない"
-    ],
-    [
-     "small",
-     "文字が小さい（最小 6.0px・中央値 6.0px、8px 未満 34個）"
-    ]
-   ],
-   "pri": 72.95,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：地質図から読む傾斜と褶曲の水平短縮ひずみ"
-  },
-  "GEO-STR-075/a-fig": {
-   "src": "GEO/GEO-STR-075/a-fig.svg",
-   "role": "answer",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 760,
-   "nText": 22,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 4.94,
-    "dark": 7.08
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 4.39,
-   "fontMed": 4.76,
-   "tiny": 22,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 4.4px・中央値 4.8px、8px 未満 22個）"
-    ]
-   ],
-   "pri": 41.52,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "解答図：地質図から読む傾斜と褶曲の水平短縮ひずみ"
-  },
-  "GEO-STR-076/q-fig": {
-   "src": "GEO/GEO-STR-076/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 870,
-   "nText": 25,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 4.94,
-    "dark": 7.08
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 5.23,
-   "fontMed": 5.23,
-   "tiny": 25,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 5.2px・中央値 5.2px、8px 未満 25個）"
-    ]
-   ],
-   "pri": 64.22,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：水平な地層と傾いた断層の地質図から水平トンネルで出会う岩石を予測する"
   },
   "SOL-EQK-005/q-tt": {
    "src": "SOL/SOL-EQK-005/q-tt.svg",
@@ -12126,170 +9122,6 @@
    "timing": "",
    "alt": "問題図：海底の上下変動と津波の第1波"
   },
-  "SOL-EQK-038/q-fig": {
-   "src": "SOL/SOL-EQK-038/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 540,
-   "nText": 19,
-   "graphLike": true,
-   "unit": false,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 3,
-   "fontMin": 8.43,
-   "fontMed": 8.43,
-   "tiny": 0,
-   "issues": [
-    [
-     "unit",
-     "グラフらしい図だが、軸の単位（[ ] か（ ））が見つからない"
-    ],
-    [
-     "small",
-     "文字が小さい（最小 8.4px・中央値 8.4px、8px 未満 0個）"
-    ]
-   ],
-   "pri": 16.07,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：ひずみエネルギーと海岸の沈降から見積もる地震の周期"
-  },
-  "SOL-EQK-039/q-fig": {
-   "src": "SOL/SOL-EQK-039/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 600,
-   "nText": 10,
-   "graphLike": false,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 7.58,
-   "fontMed": 8.17,
-   "tiny": 5,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.6px・中央値 8.2px、8px 未満 5個）"
-    ]
-   ],
-   "pri": 23.98,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：断層の破壊の伝わり方と津波の到達時間"
-  },
-  "SOL-EQK-040/q-fig": {
-   "src": "SOL/SOL-EQK-040/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 620,
-   "nText": 22,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 7.34,
-   "fontMed": 7.34,
-   "tiny": 22,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.3px・中央値 7.3px、8px 未満 22個）"
-    ]
-   ],
-   "pri": 50.67,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：和達ダイアグラムで発震時と速さの比を求める"
-  },
-  "SOL-EQK-041/q-fig": {
-   "src": "SOL/SOL-EQK-041/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 660,
-   "nText": 15,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 6.89,
-   "fontMed": 7.95,
-   "tiny": 15,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.9px・中央値 8.0px、8px 未満 15個）"
-    ]
-   ],
-   "pri": 38.48,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：地形のずれの累積から活断層の活動の回数・向きの逆転・間隔を読む"
-  },
-  "SOL-EQK-042/q-fig": {
-   "src": "SOL/SOL-EQK-042/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 1,
-   "generated": false,
-   "gen": null,
-   "vbW": 760,
-   "nText": 8,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 4.94,
-    "dark": 7.08
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 5.99,
-   "fontMed": 6.91,
-   "tiny": 8,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.0px・中央値 6.9px、8px 未満 8個）"
-    ]
-   ],
-   "pri": 22.47,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：海溝付近の2種類の地震のくり返し：間隔から固着の割合を推定し，曲げによる地震がまれな理由を考える"
-  },
   "SOL-EQK-043/q-fig": {
    "src": "SOL/SOL-EQK-043/q-fig.svg",
    "role": "question",
@@ -12422,74 +9254,6 @@
    "timing": "",
    "alt": "解答図：断層の露頭の地層の食い違いから過去の地震の時期と次の地震を推定する"
   },
-  "SOL-EQK-046/q-fig": {
-   "src": "SOL/SOL-EQK-046/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 520,
-   "nText": 22,
-   "graphLike": true,
-   "unit": false,
-   "contrast": {
-    "light": 19.09,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 3,
-   "fontMin": 8.75,
-   "fontMed": 8.75,
-   "tiny": 0,
-   "issues": [
-    [
-     "unit",
-     "グラフらしい図だが、軸の単位（[ ] か（ ））が見つからない"
-    ],
-    [
-     "small",
-     "文字が小さい（最小 8.8px・中央値 8.8px、8px 未満 0個）"
-    ]
-   ],
-   "pri": 14.63,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：2つの観測点と初動の向きから隕石の衝突地点を決める"
-  },
-  "SOL-EQK-046/a-fig": {
-   "src": "SOL/SOL-EQK-046/a-fig.svg",
-   "role": "answer",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 600,
-   "nText": 11,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 3.86,
-    "dark": 7.08
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 6.02,
-   "fontMed": 6.49,
-   "tiny": 11,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.0px・中央値 6.5px、8px 未満 11個）"
-    ]
-   ],
-   "pri": 26.43,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "解答図：2つの観測点と初動の向きから隕石の衝突地点を決める"
-  },
   "SOL-EQK-047/q-fig": {
    "src": "SOL/SOL-EQK-047/q-fig.svg",
    "role": "question",
@@ -12554,70 +9318,6 @@
    "timing": "",
    "alt": "解答図：地熱地帯の温度分布と地震が起こる深さの下限"
   },
-  "SOL-EQK-048/q-fig": {
-   "src": "SOL/SOL-EQK-048/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 620,
-   "nText": 57,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 7.34,
-   "fontMed": 7.34,
-   "tiny": 57,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.3px・中央値 7.3px、8px 未満 57個）"
-    ]
-   ],
-   "pri": 97.92,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：発震時刻が不明なときのP波到着時刻の差による震源決定"
-  },
-  "SOL-EQK-049/q-fig": {
-   "src": "SOL/SOL-EQK-049/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 640,
-   "nText": 10,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 7.11,
-   "fontMed": 7.66,
-   "tiny": 10,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.1px・中央値 7.7px、8px 未満 10個）"
-    ]
-   ],
-   "pri": 33.03,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：2観測点の P 波の到着時刻の差から上昇するマグマの深さを追う"
-  },
   "SOL-EQK-050/q-fig": {
    "src": "SOL/SOL-EQK-050/q-fig.svg",
    "role": "question",
@@ -12649,42 +9349,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "問題図：破壊の進む向きとゆれの継続時間（方向による違い）"
-  },
-  "SOL-EQK-051/q-fig": {
-   "src": "SOL/SOL-EQK-051/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 1,
-   "generated": false,
-   "gen": null,
-   "vbW": 660,
-   "nText": 14,
-   "graphLike": true,
-   "unit": false,
-   "contrast": {
-    "light": 4.94,
-    "dark": 7.08
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 6.89,
-   "fontMed": 6.89,
-   "tiny": 14,
-   "issues": [
-    [
-     "unit",
-     "グラフらしい図だが、軸の単位（[ ] か（ ））が見つからない"
-    ],
-    [
-     "small",
-     "文字が小さい（最小 6.9px・中央値 6.9px、8px 未満 14個）"
-    ]
-   ],
-   "pri": 27.93,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：震源と一直線上の2観測点の記録から地震波の速さと震源距離を求める"
   },
   "SOL-EQK-053/q-fig": {
    "src": "SOL/SOL-EQK-053/q-fig.svg",
@@ -12994,38 +9658,6 @@
    "timing": "",
    "alt": "問題図：深成岩の化学組成の変化図を読む"
   },
-  "SOL-IGN-023/q-fig": {
-   "src": "SOL/SOL-IGN-023/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 640,
-   "nText": 21,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 7.11,
-   "fontMed": 7.11,
-   "tiny": 17,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.1px・中央値 7.1px、8px 未満 17個）"
-    ]
-   ],
-   "pri": 44.95,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：厚い岩床の中で沈んだかんらん石"
-  },
   "SOL-IGN-024/q-fig": {
    "src": "SOL/SOL-IGN-024/q-fig.svg",
    "role": "question",
@@ -13222,38 +9854,6 @@
    "timing": "",
    "alt": "問題図：面角一定の法則と複屈折を原子配列から説明する"
   },
-  "SOL-IGN-046/q-fig": {
-   "src": "SOL/SOL-IGN-046/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 1,
-   "generated": false,
-   "gen": null,
-   "vbW": 640,
-   "nText": 9,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 7.11,
-   "fontMed": 7.66,
-   "tiny": 5,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.1px・中央値 7.7px、8px 未満 5個）"
-    ]
-   ],
-   "pri": 17.52,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：層状の斑れい岩体の鉱物の沈積から形成時の上下を読む"
-  },
   "SOL-IGN-049/q-fig": {
    "src": "SOL/SOL-IGN-049/q-fig.svg",
    "role": "question",
@@ -13409,38 +10009,6 @@
    "timing": "",
    "alt": "問題図：地球内部の温度分布から熱の運び方を読む"
   },
-  "SOL-INT-021/q-fig": {
-   "src": "SOL/SOL-INT-021/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": "decay",
-   "vbW": 620,
-   "nText": 16,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 7.9,
-   "fontMed": 7.9,
-   "tiny": 14,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.9px・中央値 7.9px、8px 未満 14個）"
-    ]
-   ],
-   "pri": 37.35,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：2つの放射性同位体の発熱量の変化を比べる"
-  },
   "SOL-INT-022/q-fig": {
    "src": "SOL/SOL-INT-022/q-fig.svg",
    "role": "question",
@@ -13576,38 +10144,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "問題図：内核の成長にかかった時間"
-  },
-  "SOL-INT-026/q-fig": {
-   "src": "SOL/SOL-INT-026/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 640,
-   "nText": 40,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 6.02,
-   "fontMed": 6.02,
-   "tiny": 36,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.0px・中央値 6.0px、8px 未満 36個）"
-    ]
-   ],
-   "pri": 75.51,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：地震波の速さ・密度・圧力の深さ分布"
   },
   "SOL-INT-028/q-fig": {
    "src": "SOL/SOL-INT-028/q-fig.svg",
@@ -13828,74 +10364,6 @@
    "timing": "",
    "alt": "問題図：沈み込み帯の地殻熱流量の分布と地温勾配"
   },
-  "SOL-INT-041/q-fig": {
-   "src": "SOL/SOL-INT-041/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 1,
-   "generated": false,
-   "gen": "plot",
-   "vbW": 620,
-   "nText": 14,
-   "graphLike": true,
-   "unit": false,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 3,
-   "fontMin": 7.34,
-   "fontMed": 8.47,
-   "tiny": 6,
-   "issues": [
-    [
-     "unit",
-     "グラフらしい図だが、軸の単位（[ ] か（ ））が見つからない"
-    ],
-    [
-     "small",
-     "文字が小さい（最小 7.3px・中央値 8.5px、8px 未満 6個）"
-    ]
-   ],
-   "pri": 15.99,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：交差する地震波線から速い領域の位置をしぼりこむ（トモグラフィーの原理）"
-  },
-  "SOL-INT-044/q-fig": {
-   "src": "SOL/SOL-INT-044/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": "plot",
-   "vbW": 740,
-   "nText": 21,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 4.94,
-    "dark": 7.08
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 6.15,
-   "fontMed": 6.15,
-   "tiny": 21,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.2px・中央値 6.2px、8px 未満 21個）"
-    ]
-   ],
-   "pri": 54.67,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：地下増温率の外挿の矛盾と融点曲線による核–マントル境界の温度"
-  },
   "SOL-INT-046/q-fig": {
    "src": "SOL/SOL-INT-046/q-fig.svg",
    "role": "question",
@@ -13927,102 +10395,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "問題図：かんらん石の相転移の深さと沈み込むプレートでの境界のずれ"
-  },
-  "SOL-INT-049/q-fig": {
-   "src": "SOL/SOL-INT-049/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 620,
-   "nText": 15,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 7.9,
-   "fontMed": 7.9,
-   "tiny": 15,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.9px・中央値 7.9px、8px 未満 15個）"
-    ]
-   ],
-   "pri": 38.7,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：メタンハイドレートの BSR を温度計にして地殻熱流量を求める"
-  },
-  "SOL-INT-050/q-fig": {
-   "src": "SOL/SOL-INT-050/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 640,
-   "nText": 4,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 7.66,
-   "fontMed": 7.66,
-   "tiny": 4,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.7px・中央値 7.7px、8px 未満 4個）"
-    ]
-   ],
-   "pri": 24.93,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：高圧でシリカの配位数が増える相転移と密度の増加"
-  },
-  "SOL-INT-050/a-fig": {
-   "src": "SOL/SOL-INT-050/a-fig.svg",
-   "role": "answer",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 640,
-   "nText": 10,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 6.08,
-   "fontMed": 6.08,
-   "tiny": 10,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.1px・中央値 6.1px、8px 未満 10個）"
-    ]
-   ],
-   "pri": 26.76,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "解答図：高圧でシリカの配位数が増える相転移と密度の増加"
   },
   "SOL-INT-051/q-fig": {
    "src": "SOL/SOL-INT-051/q-fig.svg",
@@ -14316,70 +10688,6 @@
    "timing": "",
    "alt": "解答図：屈折波の走時の切片から地殻内の震源の深さを求める"
   },
-  "SOL-INT-057/q-fig": {
-   "src": "SOL/SOL-INT-057/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 580,
-   "nText": 17,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 7.84,
-   "fontMed": 7.84,
-   "tiny": 15,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.8px・中央値 7.8px、8px 未満 15個）"
-    ]
-   ],
-   "pri": 38.97,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：岩石試料の室内実験から地殻・マントルの構造と熱流量を推定する"
-  },
-  "SOL-INT-057/a-fig": {
-   "src": "SOL/SOL-INT-057/a-fig.svg",
-   "role": "answer",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 580,
-   "nText": 20,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 4.94,
-    "dark": 7.08
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 6.23,
-   "fontMed": 6.23,
-   "tiny": 20,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.2px・中央値 6.2px、8px 未満 20個）"
-    ]
-   ],
-   "pri": 35.31,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "解答図：岩石試料の室内実験から地殻・マントルの構造と熱流量を推定する"
-  },
   "SOL-INT-058/q-fig": {
    "src": "SOL/SOL-INT-058/q-fig.svg",
    "role": "question",
@@ -14447,38 +10755,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "問題図：水平分力の永年変化から全磁力・鉛直分力の変化を求める"
-  },
-  "SOL-MAG-015/q-fig": {
-   "src": "SOL/SOL-MAG-015/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 560,
-   "nText": 19,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 8.13,
-   "fontMed": 8.13,
-   "tiny": 0,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 8.1px・中央値 8.1px、8px 未満 0個）"
-    ]
-   ],
-   "pri": 17.41,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：深海底堆積物の古地磁気から年代と堆積速度を求める"
   },
   "SOL-MAG-018/q-fig": {
    "src": "SOL/SOL-MAG-018/q-fig.svg",
@@ -14775,102 +11051,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "問題図：トランスフォーム断層でずれた海嶺と海洋底の年代"
-  },
-  "SOL-PLT-022/q-fig": {
-   "src": "SOL/SOL-PLT-022/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 1,
-   "generated": false,
-   "gen": null,
-   "vbW": 560,
-   "nText": 29,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 19.09,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 8.13,
-   "fontMed": 8.13,
-   "tiny": 0,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 8.1px・中央値 8.1px、8px 未満 0個）"
-    ]
-   ],
-   "pri": 11.61,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：高度分布の2つの山と海洋底の年代"
-  },
-  "SOL-PLT-023/q-fig": {
-   "src": "SOL/SOL-PLT-023/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 1,
-   "generated": false,
-   "gen": null,
-   "vbW": 600,
-   "nText": 21,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 7.58,
-   "fontMed": 7.58,
-   "tiny": 17,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.6px・中央値 7.6px、8px 未満 17個）"
-    ]
-   ],
-   "pri": 28.56,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：拡大速度の違う2つの海嶺で同じ距離の海洋底の年代と水深を比べる"
-  },
-  "SOL-PLT-024/q-fig": {
-   "src": "SOL/SOL-PLT-024/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 640,
-   "nText": 17,
-   "graphLike": false,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 7.11,
-   "fontMed": 7.11,
-   "tiny": 17,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.1px・中央値 7.1px、8px 未満 17個）"
-    ]
-   ],
-   "pri": 44.95,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：ホットスポットの海山列と海山の古地磁気の伏角"
   },
   "SOL-PLT-025/q-fig": {
    "src": "SOL/SOL-PLT-025/q-fig.svg",
@@ -15615,70 +11795,6 @@
    "timing": "",
    "alt": "解答図：遠心力による鉛直線のずれ"
   },
-  "SOL-SHP-015/q-fig": {
-   "src": "SOL/SOL-SHP-015/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": "plot",
-   "vbW": 640,
-   "nText": 8,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 7.11,
-   "fontMed": 8.2,
-   "tiny": 4,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.1px・中央値 8.2px、8px 未満 4個）"
-    ]
-   ],
-   "pri": 22.5,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：火道を上昇するマグマによる重力の変化"
-  },
-  "SOL-SHP-018/q-fig": {
-   "src": "SOL/SOL-SHP-018/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 560,
-   "nText": 5,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 8.75,
-   "fontMed": 8.75,
-   "tiny": 0,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 8.8px・中央値 8.8px、8px 未満 0個）"
-    ]
-   ],
-   "pri": 14.63,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：海上・氷河上の重力補正と埋もれた谷のブーゲー異常"
-  },
   "SOL-SHP-023/q-fig": {
    "src": "SOL/SOL-SHP-023/q-fig.svg",
    "role": "question",
@@ -15779,74 +11895,6 @@
    "timing": "",
    "alt": "解答図：地下の重い物体がつくる重力異常の幅から深さを推定"
   },
-  "SOL-SHP-029/q-fig": {
-   "src": "SOL/SOL-SHP-029/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 600,
-   "nText": 19,
-   "graphLike": true,
-   "unit": false,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 7.58,
-   "fontMed": 7.58,
-   "tiny": 14,
-   "issues": [
-    [
-     "unit",
-     "グラフらしい図だが、軸の単位（[ ] か（ ））が見つからない"
-    ],
-    [
-     "small",
-     "文字が小さい（最小 7.6px・中央値 7.6px、8px 未満 14個）"
-    ]
-   ],
-   "pri": 38.79,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：ブーゲー異常の段差から埋もれた断層の落差を求める"
-  },
-  "SOL-SHP-031/q-fig": {
-   "src": "SOL/SOL-SHP-031/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 560,
-   "nText": 14,
-   "graphLike": false,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 8.13,
-   "fontMed": 8.75,
-   "tiny": 0,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 8.1px・中央値 8.8px、8px 未満 0個）"
-    ]
-   ],
-   "pri": 14.63,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：厚くなる海洋プレートと水深"
-  },
   "SOL-SHP-032/a-fig": {
    "src": "SOL/SOL-SHP-032/a-fig.svg",
    "role": "answer",
@@ -15910,38 +11958,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "問題図：人工衛星が2地点の天頂を通る時刻差から地球の大きさと質量を求める"
-  },
-  "SOL-SHP-036/q-fig": {
-   "src": "SOL/SOL-SHP-036/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 1,
-   "generated": false,
-   "gen": null,
-   "vbW": 1150,
-   "nText": 37,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 3.65,
-   "fontMed": 3.65,
-   "tiny": 37,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 3.6px・中央値 3.6px、8px 未満 37個）"
-    ]
-   ],
-   "pri": 58.35,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：等重力異常線の形から火山灰に埋もれた地下構造を見分ける"
   },
   "SOL-SHP-037/q-fig": {
    "src": "SOL/SOL-SHP-037/q-fig.svg",
@@ -16234,38 +12250,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "解答図：地下の重い球がつくる重力の変化を鉛直成分と水平成分に分ける"
-  },
-  "SOL-SHP-043/q-fig": {
-   "src": "SOL/SOL-SHP-043/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 760,
-   "nText": 14,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 5.99,
-   "fontMed": 6.45,
-   "tiny": 14,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.0px・中央値 6.5px、8px 未満 14個）"
-    ]
-   ],
-   "pri": 43.88,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：地殻熱流量からリソスフェアの厚さと海底の沈下量を求める"
   },
   "SOL-SHP-044/q-fig": {
    "src": "SOL/SOL-SHP-044/q-fig.svg",
@@ -16622,70 +12606,6 @@
    "timing": "",
    "alt": "問題図：沈み込むスラブの含水鉱物が水を放出する深さ"
   },
-  "SOL-VOL-019/q-fig": {
-   "src": "SOL/SOL-VOL-019/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 600,
-   "nText": 21,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 3.86,
-    "dark": 7.08
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 7.58,
-   "fontMed": 7.58,
-   "tiny": 16,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.6px・中央値 7.6px、8px 未満 16個）"
-    ]
-   ],
-   "pri": 41.49,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：沈み込み帯でマグマができる深さ"
-  },
-  "SOL-VOL-019/a-fig": {
-   "src": "SOL/SOL-VOL-019/a-fig.svg",
-   "role": "answer",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 600,
-   "nText": 22,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 3.86,
-    "dark": 7.08
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 6.02,
-   "fontMed": 6.02,
-   "tiny": 22,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.0px・中央値 6.0px、8px 未満 22個）"
-    ]
-   ],
-   "pri": 37.74,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "解答図：沈み込み帯でマグマができる深さ"
-  },
   "SOL-VOL-022/q-fig": {
    "src": "SOL/SOL-VOL-022/q-fig.svg",
    "role": "question",
@@ -16781,166 +12701,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "問題図：等層厚線図から上空の風と降灰の厚さを読む"
-  },
-  "SOL-VOL-025/q-fig": {
-   "src": "SOL/SOL-VOL-025/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 620,
-   "nText": 10,
-   "graphLike": false,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 7.34,
-   "fontMed": 7.9,
-   "tiny": 7,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.3px・中央値 7.9px、8px 未満 7個）"
-    ]
-   ],
-   "pri": 27.9,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：月の海の溶岩はどんな盆地にだけ噴出できるか"
-  },
-  "SOL-VOL-027/q-fig": {
-   "src": "SOL/SOL-VOL-027/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 620,
-   "nText": 17,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 5.54,
-    "dark": 7.47
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 7.34,
-   "fontMed": 7.34,
-   "tiny": 15,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.3px・中央値 7.3px、8px 未満 15個）"
-    ]
-   ],
-   "pri": 41.22,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：階段ダイヤグラムで次の噴火を予測する"
-  },
-  "SOL-VOL-028/q-fig": {
-   "src": "SOL/SOL-VOL-028/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 560,
-   "nText": 20,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 8.13,
-   "fontMed": 8.13,
-   "tiny": 0,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 8.1px・中央値 8.1px、8px 未満 0個）"
-    ]
-   ],
-   "pri": 17.41,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：減圧によるマグマの発泡"
-  },
-  "SOL-VOL-029/q-fig": {
-   "src": "SOL/SOL-VOL-029/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 520,
-   "nText": 7,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 9.42,
-   "fontMed": 9.42,
-   "tiny": 0,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 9.4px・中央値 9.4px、8px 未満 0個）"
-    ]
-   ],
-   "pri": 11.61,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：上空の風と地上の風による降灰分布"
-  },
-  "SOL-VOL-029/a-fig": {
-   "src": "SOL/SOL-VOL-029/a-fig.svg",
-   "role": "answer",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 520,
-   "nText": 12,
-   "graphLike": false,
-   "unit": false,
-   "contrast": {
-    "light": 4.94,
-    "dark": 7.08
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 2,
-   "fontMin": 6.95,
-   "fontMed": 7.48,
-   "tiny": 12,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 7.0px・中央値 7.5px、8px 未満 12個）"
-    ]
-   ],
-   "pri": 24.36,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "解答図：上空の風と地上の風による降灰分布"
   },
   "SOL-VOL-030/q-fig": {
    "src": "SOL/SOL-VOL-030/q-fig.svg",
@@ -17077,38 +12837,6 @@
    "contentFlag": "",
    "timing": "",
    "alt": "問題図：密度のつり合いで決まるマグマだまりの深さ"
-  },
-  "SOL-VOL-036/q-fig": {
-   "src": "SOL/SOL-VOL-036/q-fig.svg",
-   "role": "question",
-   "kind": "diagram",
-   "level": 3,
-   "generated": false,
-   "gen": null,
-   "vbW": 720,
-   "nText": 20,
-   "graphLike": true,
-   "unit": true,
-   "contrast": {
-    "light": 15.31,
-    "dark": 15
-   },
-   "overflow": [],
-   "overlaps": [],
-   "cls": 4,
-   "fontMin": 6.81,
-   "fontMed": 6.81,
-   "tiny": 20,
-   "issues": [
-    [
-     "small",
-     "文字が小さい（最小 6.8px・中央値 6.8px、8px 未満 20個）"
-    ]
-   ],
-   "pri": 50.36,
-   "contentFlag": "",
-   "timing": "",
-   "alt": "問題図：噴出率と噴気の熱放出から火山の熱と地下に残ったマグマの量を見積もる"
   },
   "SOL-VOL-039/q-fig": {
    "src": "SOL/SOL-VOL-039/q-fig.svg",

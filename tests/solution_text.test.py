@@ -63,7 +63,7 @@ ok(all(figrole.get(r) == 'answer' for r in sol_refs), f'解説の図ブロック
 # 既存の図
 lines = [ln.split('  ', 1) for ln in (ROOT / 'tests/golden/figures-v0.4.4.txt').read_text(encoding='utf-8').splitlines() if ln and not ln.startswith('#')]
 changed = [rel for hh, rel in lines if not (ROOT / rel).exists() or hashlib.sha256((ROOT / rel).read_bytes()).hexdigest()[:16] != hh]
-ok(len(lines) == 528 and not changed, f'v0.4.4 の図 {len(lines)}枚は1枚も変わっていない（{changed[:3]}）')
+ok(len(lines) == 389 and not changed, f'v0.4.4 の図（類題点検で作り直した問題を除く） {len(lines)}枚は1枚も変わっていない（{changed[:3]}）')
 old_ids = {(rel.split('/')[-2], rel.split('/')[-1].rsplit('.', 1)[0]) for _, rel in lines}
 now_ids = {(p['id'], f['id']) for _, p in probs for f in p['figures']}
 ok(old_ids <= now_ids, '既存の図ID はすべて残っている')

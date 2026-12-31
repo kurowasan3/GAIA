@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "図の置換の台帳（content/figure_replacements.json）",
+  "type": "object",
+  "required": ["schema", "head", "entries"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": { "const": "gaia.figure-replacements/1" },
+    "note": { "type": "string" },
+    "head": { "type": "string", "pattern": "^[0-9a-f]{64}$", "description": "最後の行の SHA-256（行が無いときは 0 が 64 個）" },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["seq", "prev", "pid", "old", "new", "role", "action", "at", "files"],
+        "additionalProperties": false,
+        "properties": {
+          "seq": { "type": "integer", "minimum": 1 },
+          "prev": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+          "pid": { "type": "string", "pattern": "^[A-Z]{3}-[A-Z]{3}-\\d{3}$" },
+          "old": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" },
+          "new": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" },
+          "role": { "enum": ["question", "answer", "both"] },
+          "action": { "enum": ["replace", "revert"] },
+          "at": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "wave": { "type": "integer", "minimum": 1 },
+          "reason": { "type": "object", "description": "置換したときの監査の分類・指摘など（記録として残すもの。確認の結果は書かない）" },
+          "files": {
+            "type": "object", "required": ["old", "new"], "additionalProperties": false,
+            "properties": { "old": { "type": "string", "pattern": "^[0-9a-f]{64}$" }, "new": { "type": "string", "pattern": "^[0-9a-f]{64}$" } }
+          },
+          "note": { "type": "string" }
+        }
+      }
+    }
+  }
+}

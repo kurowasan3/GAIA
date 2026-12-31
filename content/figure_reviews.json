@@ -1,0 +1,5 @@
+{
+ "schema": "gaia.figure-reviews/1",
+ "note": "図ごとの確認記録（自動検査・AI・人を分けて持つ）。確認は sha256 の中身に結びつき、図が変われば引き継がない。問題ごとの quality（人の確認）とは別で、ここから問題の確認状態を変えない。deps の値は python3 tools/figure_registry.py deps <問題ID> <図ID> で作る",
+ "reviews": []
+}

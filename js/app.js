@@ -1,4 +1,4 @@
-import { mountFigures, setFigureEsc } from './problem/figures.js';
+import { mountFigures, setFigureEsc, setFigureFailureHandler } from './problem/figures.js';
 // 版の確認用（古いファイルに FILE_VERSION が無くても読み込みが止まらないよう名前空間で取り込む）
 import * as M_FIG from './problem/figures.js';
 import * as M_SCHED from './scheduler.js';
@@ -782,12 +782,6 @@ function renderToday() {
         <input type="search" id="sq" placeholder="問題を探す（例：フェーン現象、示準化石、HR図）" enterkeyhint="search" autocomplete="off">
         <button class="btn" type="submit">検索</button>
       </form>
-      <div id="sets"></div>
-      <h2>形式ごとに演習</h2>
-      <div class="fmt-grid">${FORMATS.map(fm => {
-        const list = pool({ formats: [fm.id], levels: pr.levels });
-        return `<button class="fmt-card" data-fm="${fm.id}" ${list.length ? '' : 'disabled'}><b>${esc(fm.name)}</b><span>${esc(fm.desc)}</span><i>${solved(list)} / ${list.length}</i></button>`;
-      }).join('')}</div>
       <h2>単元ごとに演習</h2>
       ${subjectsWithFields().map(sub => {
         const subAll = pool({ fields: sub.fields.map(f => f.key), levels: pr.levels });
@@ -808,6 +802,12 @@ function renderToday() {
         <a class="btn ghost" href="#concepts">概念から選ぶ</a>
         <button class="btn ghost" id="pick">複数の単元を組み合わせて選ぶ</button>
       </div>
+      <div id="sets"></div>
+      <h2>形式ごとに演習</h2>
+      <div class="fmt-grid">${FORMATS.map(fm => {
+        const list = pool({ formats: [fm.id], levels: pr.levels });
+        return `<button class="fmt-card" data-fm="${fm.id}" ${list.length ? '' : 'disabled'}><b>${esc(fm.name)}</b><span>${esc(fm.desc)}</span><i>${solved(list)} / ${list.length}</i></button>`;
+      }).join('')}</div>
       <details class="howto">
         <summary>このアプリの学び方</summary>
         <ol style="margin:0;padding-left:1.2em">
@@ -1326,7 +1326,7 @@ function renderWritten(step, e) {
       <div class="pid muted">${esc(e.id)}</div>
     </div>`;
   math($('.question'));
-  mountFigures($('.question'), b.figs, { onDone: (box) => math(box) });
+  mountFigures($('.question'), b.figs, { onDone: (box) => math(box), version: M_CAT.bodyVersion(e.id) });
   bindQuit();
   const clock = $('#clock');
   const tick = () => {
@@ -1602,7 +1602,7 @@ function renderWritten(step, e) {
         <div class="segment self" id="self">${SELF.map(x => `<button data-g="${x.id}">${ICON[x.icon]}<span>${x.label}</span></button>`).join('')}</div>` : ''}
       <div id="after"></div>`;
     math(fb);
-    mountFigures(fb, b.figs, { allowAnswer: true, onDone: (box) => math(box) });
+    mountFigures(fb, b.figs, { allowAnswer: true, onDone: (box) => math(box), version: M_CAT.bodyVersion(e.id) });
     if ($('#solbox')) labButton($('#solbox'), b.zk);
     addDisputeButtons();
     $$('#self button').forEach(btn => btn.addEventListener('click', () => grade(btn.dataset.g)));
@@ -1727,7 +1727,7 @@ function renderWritten(step, e) {
     $('#similar')?.addEventListener('click', (ev) => addSimilar(e.id, ev.currentTarget));
     bindGuide(after);
     bindRecall(e.id, sg);
-    mountFigures(after, b.figs, { allowAnswer: true, onDone: (box) => math(box) });
+    mountFigures(after, b.figs, { allowAnswer: true, onDone: (box) => math(box), version: M_CAT.bodyVersion(e.id) });
     if ($('#solbox', after)) labButton($('#solbox', after), b.zk);
     $$('#feel button').forEach(btn => btn.addEventListener('click', () => {
       a.feel = +btn.dataset.k;
@@ -1744,6 +1744,15 @@ function renderWritten(step, e) {
 
   drawInputs();
   actions();
+  // 更新の案内から再読み込みしたとき：答えている途中の状態（自信度・入力・ヒント・答え合わせ）を戻す（記録はまだ付けていない状態だけ）
+  draftOf = () => ({ pid: e.id, conf: a.conf, hint: a.hint, revealed: a.revealed && !a.log, inputs: $$('#inputs input').map(x => x.value) });
+  const dr = takeDraft(e.id);
+  if (dr) {
+    $$('#inputs input').forEach((inp, k) => { const v = dr.inputs && dr.inputs[k]; if (v) { inp.value = v; inp.dispatchEvent(new Event('input')); } });
+    if (dr.conf) $(`#conf button[data-c="${dr.conf}"]`)?.click();
+    if (dr.hint) $('#hint')?.click();
+    if (dr.revealed) reveal();
+  }
 }
 
 // 自信度と結果のずれへの一言：正解だが自信なし → 早めに復習／確実なのに解けず → 思い込みの確認
@@ -2267,7 +2276,7 @@ function renderSettings() {
           <li><strong>交互練習</strong>：中学1年787人の無作為化試験で、1か月後のテストが 61% 対 38%。<a href="https://www.structural-learning.com/research-briefings/mix-it-up" target="_blank" rel="noopener">Rohrer ほか 2020</a></li>
           <li><strong>答えを出さないヒント</strong>：制限なしのAIで練習した生徒は、AIなしの試験で成績が下がった。<a href="https://papers.ssrn.com/abstract=4895486" target="_blank" rel="noopener">Bastani ほか 2025</a></li>
         </ul>
-        <p class="muted" style="margin:10px 0 0">復習間隔は FSRS の考え方を簡略化したモデルで推定しています。難関・最難関レベルでの効果は未検証です。</p>
+        <p class="muted" style="margin:10px 0 0">復習間隔は FSRS の考え方を簡略化したモデルで推定しています。入試標準より難しいレベルでの効果は未検証です。</p>
       </div>
     </div>`;
   drawAccount();
@@ -2362,6 +2371,57 @@ function renderSettings() {
 window.__gaia = { open: (ids) => startSession(ids.map(pid => ({ kind: 'problem', pid })), { size: ids.length }) };
 
 // ---------- 起動 ----------
+// ---------- 更新の途中に図が読めないとき（Phase 1-G-4b） ----------
+// 開いたままのページで配信側のデータが新しくなると、古い本文が指す図（ファイル名に中身のハッシュ）は配信側から消えている。
+// 図が読めなかったら配信側の版を確かめ（キャッシュを使わない）、本文の版と違えば「更新された」と案内して再読み込みを勧める。
+// 古い本文に新しい図を当てはめることはしない（本文と図の版を混ぜない）。再読み込みでは、解答の記録・ブックマークに加えて、
+// 答えている途中の状態（自信度・入力・ヒント・答え合わせ）を残し、同じ問題に戻る。
+const DRAFT_KEY = 'gaia.draft.v1', RESUME_KEY = 'gaia.update-resume.v1';
+let draftOf = null;
+function takeDraft(pid) {
+  try {
+    const d = JSON.parse(sessionStorage.getItem(DRAFT_KEY) || 'null');
+    if (!d || d.pid !== pid) return null;
+    sessionStorage.removeItem(DRAFT_KEY);
+    return Date.now() - d.t < 6 * 3600e3 ? d : null;
+  } catch { return null; }
+}
+function reloadForUpdate() {
+  try {
+    const cur = session && session.steps[session.i];
+    const d = draftOf && draftOf();
+    if (d && cur && cur.pid === d.pid && (d.conf || d.hint || d.revealed || d.inputs.some(Boolean))) sessionStorage.setItem(DRAFT_KEY, JSON.stringify({ ...d, t: Date.now() }));
+    if (session && cur) { saveSession(); sessionStorage.setItem(RESUME_KEY, '1'); }
+  } catch { /* 保存できない環境では、途中の状態を戻せないだけ */ }
+  save();
+  location.reload();
+}
+let updateShown = false;
+function updateNotice() {
+  if (updateShown) return;
+  updateShown = true;
+  showBanner('<b>問題データが新しい版に更新されました</b>再読み込みすると、新しい版の問題と図に切り替わります。解答の記録・ブックマーク・答えている途中の入力は残ります。'
+    + '<button class="btn primary" id="update-reload" type="button">再読み込み</button>');
+  $('#update-reload')?.addEventListener('click', reloadForUpdate);
+}
+setFigureFailureHandler(async ({ box, error, version }) => {
+  const body = box.querySelector('.fig-body');
+  if (!body) return;
+  let server;
+  try { server = await M_CAT.probeDataVersion(); } catch {
+    body.innerHTML = '<div class="fig-missing fig-offline">図を読めません（オフラインか、配信側につながりません）。つながってから開き直すと表示されます。</div>';
+    return;
+  }
+  if (server && version && server !== version) {
+    body.innerHTML = '<div class="fig-missing fig-update" role="status"><b>問題データが新しい版に更新されました</b>この図は新しい版で変わっています。再読み込みすると、新しい版の問題と図が表示されます。'
+      + '<button class="btn primary fig-reload" type="button">再読み込み</button></div>';
+    body.querySelector('.fig-reload').addEventListener('click', reloadForUpdate);
+    updateNotice();
+    return;
+  }
+  body.innerHTML = `<div class="fig-missing">${esc(error.message)}（問題データの版は最新です。図のファイルが足りない可能性があります）</div>`;
+});
+
 applyTheme(state.settings.theme || 'auto');
 setSound(state.settings.sound !== false);
 window.matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', () => applyTheme(state.settings.theme || 'auto'));
@@ -2374,6 +2434,10 @@ loadCatalog().then((meta) => {
   route();
   initSync();
   if (meta.ok) dataWarn();
+  // 更新の案内から再読み込みした：中断していた演習に、そのまま戻る
+  let again = false;
+  try { again = sessionStorage.getItem(RESUME_KEY) === '1'; sessionStorage.removeItem(RESUME_KEY); } catch { /* なし */ }
+  if (meta.ok && again && !session) { const d = savedSession(); if (d) resumeSession(d); }
   if (!meta.ok) showBanner(`<b>問題データを読み込めませんでした</b>${esc(meta.error || '')}。リポジトリに data フォルダがアップロードされているか確認してください。`);
 });
 // アップロード漏れの検出：各ファイルの版が app.js と一致するか
@@ -2410,7 +2474,10 @@ function dataWarn() {
   const files = M_CAT.staleDataFiles ? M_CAT.staleDataFiles() : [];
   const msgs = [...(META.warnings || [])];
   if (files.length) msgs.push(`${files.map(esc).join('、')} が data/index.json と違う版です。data フォルダをすべて上書きアップロードしてください。`);
-  if (msgs.length) showBanner(`<b>問題データの版が揃っていません</b>${msgs.join('<br>')}`);
+  if (msgs.length) {
+    showBanner(`<b>問題データの版が揃っていません</b>${msgs.join('<br>')}${files.length ? '<button class="btn" id="stale-reload" type="button">再読み込み</button>' : ''}`);
+    $('#stale-reload')?.addEventListener('click', reloadForUpdate);
+  }
 }
 setTimeout(() => {
   const stale = staleFiles();

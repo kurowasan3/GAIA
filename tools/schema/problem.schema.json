@@ -186,7 +186,7 @@
    "type": "integer",
    "minimum": 0,
    "maximum": 5,
-   "description": "0=基礎 1=標準 2=入試基礎 3=国公立2次 4=難関 5=最難関"
+   "description": "0=基礎 1=標準 2=入試基礎 3=入試標準 4=入試発展 5=地学探究"
   },
   "minutes": {
    "type": "integer",
@@ -294,6 +294,11 @@
       "type": "integer",
       "minimum": 80,
       "maximum": 1200
+     },
+     "supersededBy": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]*$",
+      "description": "この図を置きかえた図の ID（同じ問題の図）。付いた図は「前の図」で、問題データから参照しない。配布物には入らない。docs/figure-id-replacement-design.md の 9 章"
      }
     },
     "allOf": [

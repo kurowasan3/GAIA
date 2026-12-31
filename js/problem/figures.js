@@ -12,11 +12,15 @@ export function setFigureEsc(fn) { esc = fn; }
 const svgCache = new Map();
 async function loadSVG(src) {
   if (!svgCache.has(src)) {
-    svgCache.set(src, fetch(src).then(r => { if (!r.ok) throw new Error(`${src} を読めません（${r.status}）`); return r.text(); })
+    svgCache.set(src, fetch(src).then(r => { if (!r.ok) { const e = new Error(`${src} を読めません（${r.status}）`); e.status = r.status; throw e; } return r.text(); })
       .catch(e => { svgCache.delete(src); throw e; }));
   }
   return svgCache.get(src);
 }
+// 図が読めなかったときの処理（app.js が登録する）：更新による不整合（本文の版と配信側の版が違う）か、本当に無いか、オフラインかを見分けて表示する。
+//   ({ box, info, error, version }) を受け取る。登録が無ければ「読めません」とだけ出す
+let failureHandler = null;
+export function setFigureFailureHandler(fn) { failureHandler = fn; }
 
 // 念のための無害化（データは tools/validate_content.py で検査済みだが、表示側でも script・イベント属性・外部参照を落とす）
 export function sanitizeSVG(text) {
@@ -39,7 +43,8 @@ function captionHTML(info) {
 }
 
 // container の中の空の図の枠に中身を入れる。描画が終わったら onDone(figure要素) を呼ぶ（数式の描画用）
-export function mountFigures(container, figs, { allowAnswer = false, onDone = () => {} } = {}) {
+//   version：この図を参照する本文のデータの版（図が読めなかったときに、配信側の版と比べる）
+export function mountFigures(container, figs, { allowAnswer = false, onDone = () => {}, version = null } = {}) {
   const jobs = [];
   for (const box of container.querySelectorAll('figure.pfig[data-fig]')) {
     if (box.dataset.mounted) continue;
@@ -64,7 +69,12 @@ export function mountFigures(container, figs, { allowAnswer = false, onDone = ()
         body.appendChild(document.importNode(svg, true));
         addZoom(box, info);
         onDone(box);
-      }).catch(e => { box.querySelector('.fig-body').innerHTML = `<div class="fig-missing">${esc(e.message)}</div>`; }));
+      }).catch(e => {
+        const body = box.querySelector('.fig-body');
+        body.classList.remove('loading');
+        body.innerHTML = `<div class="fig-missing">${esc(e.message)}</div>`;
+        if (failureHandler) return Promise.resolve(failureHandler({ box, info, error: e, version })).catch(() => {});
+      }));
     } else if (info.format === 'png' || info.format === 'webp') {
       box.innerHTML = `<div class="fig-body"><img src="${esc(info.src)}" alt="${esc(info.alt)}" loading="lazy" decoding="async"></div>${captionHTML(info)}`;
       addZoom(box, info);

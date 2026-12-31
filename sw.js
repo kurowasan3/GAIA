@@ -112,7 +112,12 @@ self.addEventListener('activate', (e) => {
 
 async function fromNetwork(req, url) {
   const res = await fetch(req, { cache: 'no-cache' });
-  if (!res.ok) return res;
+  if (!res.ok) {
+    // 配信側の不具合（500 など）や更新の失敗で問題データが取れないときは、手元にある同じ URL のデータを使う（使っている版を保つ）。
+    //   図のファイル名には中身のハッシュが付いているので、同じ URL なら中身も同じ（版は混ざらない）
+    if (isData(url)) { const c = await caches.match(req); if (c) return c; }
+    return res;
+  }
   const copy = res.clone();
   if (!isData(url)) {
     (await caches.open(VERSION)).put(req, copy);
@@ -130,5 +135,7 @@ async function fromNetwork(req, url) {
 self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET' || url.origin !== location.origin) return;
+  // 配信側の今の版を確かめる問い合わせ（?gaia-probe）：キャッシュを使わず、キャッシュの切り替えもしない（使っている版を消さない）
+  if (url.searchParams.has('gaia-probe')) return;
   e.respondWith(fromNetwork(e.request, url).catch(() => caches.match(e.request).then((r) => r || (isData(url) ? Response.error() : caches.match('./')))));
 });

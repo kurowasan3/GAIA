@@ -27,9 +27,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from content_lib import CONTENT, ROOT, load_geo, load_knowledge, load_problems, read  # noqa: E402
 from latex_html import WARN, render  # noqa: E402
 import tags as TG  # noqa: E402
+import figure_registry as FR  # noqa: E402
 
 FORMAT = 'gaia.data/1'
-LEVELS = {0: '基礎', 1: '標準', 2: '入試基礎', 3: '国公立2次', 4: '難関', 5: '最難関'}
+# 難易度の名前（Lemma に合わせる）。アプリに出すのは、問題が1問以上ある難易度だけ（used_levels）
+LEVELS = {0: '基礎', 1: '標準', 2: '入試基礎', 3: '入試標準', 4: '入試発展', 5: '地学探究'}
 
 
 def esc(s):
@@ -102,8 +104,16 @@ def data_version(content, problem_dirs):
     return h.hexdigest()[:12]
 
 
+class BuildError(RuntimeError):
+    pass
+
+
 def build(content=CONTENT, out=ROOT / 'data'):
     content, out = Path(content), Path(out)
+    # 図の置換関係・台帳・確認記録を必ず検査し、誤りがあれば data/ に触る前に止める（Phase 1-G。設計 9 章）
+    errs = FR.check_all(content)
+    if errs:
+        raise BuildError('図の置換関係に誤りがあるので、data/ を作りません：\n' + '\n'.join(f'  [{r}] {m}' for r, m in errs[:40]))
     K = load_knowledge(content)
     tax = K['taxonomy']
     probs = load_problems(content)
@@ -227,6 +237,8 @@ def build(content=CONTENT, out=ROOT / 'data'):
         # 図：ファイルを data/assets/<ID>/ に写し、本文からは ID で引く
         figs = {}
         for fg in p['figures']:
+            if 'supersededBy' in fg:
+                continue   # 前の図（置換済み）は配布物に入れない。現行図だけ（設計 12 章）
             info = {k: fg[k] for k in ('role', 'kind', 'format', 'alt') if k in fg}
             if fg.get('caption'):
                 info['cap'] = render(fg['caption'], ctx)
@@ -297,7 +309,7 @@ def build(content=CONTENT, out=ROOT / 'data'):
     fields = [{'key': u['key'], 'subject': field_name[u['field']], 'fieldKey': u['field'], 'name': u['name']}
               for u in units if u['key'] in bodies]
     idx = {'format': FORMAT, 'dataVersion': version, 'generated': read(content / 'meta.json')['generated'],
-           'source': 'content/', 'count': len(index), 'levels': LEVELS,
+           'source': 'content/', 'count': len(index), 'levels': {k: v for k, v in LEVELS.items() if any(e['lv'] == k for e in index)},
            'subjects': [f['name'] for f in sorted(tax['fields'], key=lambda f: f['order'])],
            'fields': fields, 'problems': index}
     dump(out / 'index.json', idx)
@@ -333,6 +345,10 @@ def build(content=CONTENT, out=ROOT / 'data'):
             cols.append({k: v for k, v in {**c, 'items': items}.items() if k != 'schema'})
     cols.sort(key=lambda c: (c.get('order', 10 ** 6), c['id']))
     dump(out / 'collections.json', {'dataVersion': version, 'collections': cols})
+    # 書き出した data/ に現行図だけが 1 対 1 で入っているか（本文の参照・figs・ファイル）
+    bad = FR.verify_output(out, content)
+    if bad:
+        raise BuildError('書き出した data/ の図が正しくありません：\n' + '\n'.join('  ' + m for m in bad[:40]))
     return {'count': len(index), 'fields': len(fields), 'hidden': hidden, 'auto': sum(1 for e in index if e.get('in')),
             'figures': sum(len(b.get('figs', {})) for v in bodies.values() for k, b in v.items() if k != '_meta'),
             'dataVersion': version, 'unknown': sorted(unknown), 'warn': list(WARN)}
@@ -385,7 +401,11 @@ def dump(path, obj):
 
 def main():
     args = sys.argv[1:]
-    r = build(args[0] if args else CONTENT, args[1] if len(args) > 1 else ROOT / 'data')
+    try:
+        r = build(args[0] if args else CONTENT, args[1] if len(args) > 1 else ROOT / 'data')
+    except BuildError as e:
+        print(e, file=sys.stderr)
+        sys.exit(1)
     print(f"{r['count']}問を書き出しました（{r['fields']}単元、図 {r['figures']}枚、入力して採点できる問題 {r['auto']}問、"
           f"非公開 {r['hidden']}問、dataVersion {r['dataVersion']}）")
     if r['unknown']:

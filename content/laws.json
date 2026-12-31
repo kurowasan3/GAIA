@@ -15,7 +15,7 @@
   {
    "id": "cross-cutting",
    "name": "切断の法則",
-   "tex": "\\text{切っているもの}\\ \\text{は}\\ \\text{切られているもの}\\ \\text{より新しい}",
+   "tex": "\\text{切っているもの}\\ \\text{は}\\ \\allowbreak\\text{切られているもの}\\ \\allowbreak\\text{より新しい}",
    "conditions": "断層・岩脈・貫入岩体・不整合面が、地層や岩体を切っているとき",
    "concepts": [
     "stratigraphy",
@@ -203,7 +203,7 @@
   {
    "id": "kepler-third",
    "name": "ケプラーの第3法則",
-   "tex": "\\dfrac{P^2}{a^3}=\\text{一定}\\quad(P\\,[\\text{年}],\\ a\\,[\\text{天文単位}]\\ \\text{なら}\\ 1)",
+   "tex": "\\dfrac{P^2}{a^3}=\\text{一定}\\quad\\allowbreak(P\\,[\\text{年}],\\ a\\,[\\text{天文単位}]\\ \\text{なら}\\ 1)",
    "conditions": "同じ天体（太陽）のまわりを回る天体どうしで比べるとき",
    "concepts": [
     "kepler"

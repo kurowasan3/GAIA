@@ -137,7 +137,8 @@ def audit(content=CONTENT):
         st = text_of(p['statement']['blocks'])
         ans = ' '.join(x.get('tex', '') for x in p['answer']['parts'])
         sol = ' '.join(text_of(s['blocks']) for s in p.get('solutions', []))
-        qfigs = [f for f in p['figures'] if f['role'] == 'question' and f['src'].endswith('.svg')]
+        cur = [f for f in p['figures'] if 'supersededBy' not in f]   # 前の図（置換済み）は点検しない（設計 12 章）
+        qfigs = [f for f in cur if f['role'] == 'question' and f['src'].endswith('.svg')]
         # 図の記号
         if qfigs:
             stl = re.sub(r'_\{?\\(?:mathrm|text)\{[^}]*\}\}?|_\{[^}]*\}|_[A-Za-z0-9]', '', st)   # 添字は記号ではない
@@ -153,7 +154,7 @@ def audit(content=CONTENT):
             weak = sorted(weak - toks - set(strong) - UNIT_LIKE)
             if weak:
                 flags[pid].append(['fig-label-weak', '図の文字にない記号：' + '・'.join(weak)])
-        for f in p['figures']:
+        for f in cur:
             if f['src'].endswith('.svg'):
                 iss = dark_issues(d / f['src'])
                 if iss:

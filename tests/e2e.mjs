@@ -80,7 +80,8 @@ try {
     await page.goto(U + '#today'); await page.waitForTimeout(1200);
     const tabs = await page.locator('.tabbar a span').allInnerTexts();
     ok(tabs.join() === '今日,探究,概念,定着度,設定', `タブの構成 ${tabs}`);
-    ok(await page.locator('#lv button').count() === 6, '難易度ボタンが6つ');
+    const lvs = await page.locator('#lv button').allInnerTexts();
+    ok(lvs.join() === '基礎,標準,入試基礎,入試標準', `難易度ボタンは問題のある4つで、Lemma の名前（${lvs}）`);
     ok(await page.locator('.fmt-card').count() === 6 && await page.locator('.fmt-card:disabled').count() === 0, '「形式ごとに演習」に6つの形式があり、すべて問題がある');
     ok(await page.locator('.banner').count() === 0, '起動時に警告が出ない');
     await page.evaluate("__gaia.open(['SOL-INT-001', 'SOL-IGN-007', 'SOL-INT-004', 'SOL-EQK-008', 'GEO-STR-003'])"); await page.waitForTimeout(1200);
@@ -530,12 +531,13 @@ try {
     const rv2 = await page.evaluate(() => JSON.parse(localStorage.getItem('gaia.review.v1')).edits['AST-GAL-017']);
     ok(rv2.verdict.main.v === 'adopt-ai' && rv2.concepts['stellar-properties'].role === 'main' && rv2.concepts['stellar-properties'].st === 'human', '判定「AI の提案を採用」で、AI の主概念を人間確認済みの主概念にする変更も保存する');
     await page.goto(U + '#review=' + encodeURIComponent('s=pri')); await page.waitForTimeout(3500);
-    ok((await page.locator('.review-page').innerText()).includes('46問') && await page.locator('.rv-card .rv-check').count() >= 1, '優先確認（銀河と宇宙・海洋）で 46問が並び、確認の観点が出る');
+    ok((await page.locator('.review-page').innerText()).includes('34問') && await page.locator('.rv-card .rv-check').count() >= 1, '優先確認（銀河と宇宙・海洋）で 34問が並び、確認の観点が出る');
     // 検索：AI 確認候補の概念名だけで見つかった問題には「AI未確認」を付ける
     await page.goto(U + '#search=' + encodeURIComponent('海洋の層構造と塩分')); await page.waitForTimeout(2500);
+    while (await page.locator('#smore').count()) { await page.locator('#smore').click(); await page.waitForTimeout(300); }   // 未確認の一致は同点なら後ろに並ぶので、全件を出してから数える
     const nAll = await page.locator('.results .res-row').count(), nCand = await page.locator('.results .res-row .note:has-text("AI未確認")').count();
     ok(await page.locator('.res-row[data-pid="ATM-OCN-040"] .note:has-text("AI未確認")').count() === 1, 'AI 確認候補の概念名だけで見つかった問題に「AI未確認の概念で一致」と出す');
-    ok(nCand === 2 && nAll > nCand, `確定した概念・本文で見つかった問題には付けない（${nCand}/${nAll}）`);
+    ok(nCand === 1 && nAll > nCand, `確定した概念・本文で見つかった問題には付けない（${nCand}/${nAll}）`);
     // 知識の地図：AI の提案は「未確認」として見せ、習熟の問題数には入れない
     await page.goto(U + '#concept=galaxy'); await page.waitForTimeout(2000);
     ok(await page.locator('.cand-box').count() === 1 && (await page.locator('.cand-box summary').innerText()).includes('未確認'), '概念のページに AI が主概念として提案している問題を「未確認」として出す');
@@ -563,13 +565,14 @@ try {
     ok(/rgb\((1\d|2\d|3\d),/.test(bg), `ダークモードの背景（${bg}）`);
     const ink = await pc.evaluate(() => getComputedStyle(document.querySelector('h1')).color);
     ok(ink !== bg && /rgb\((2[0-5]\d|1[5-9]\d)/.test(ink), `ダークモードの文字は明るい（${ink}）`);
-    // ダークモードの図：ラベルの白い下地は背景色に、黒い文字は文字色になる（SOL-VOL-022 は白い下地、GEO-STR-070 は黒い文字の図）
+    // ダークモードの図：ラベルの白い下地は背景色に、黒い文字は文字色になる（SOL-VOL-022 は白い下地、GEO-STR-018 に黒い文字を足して確かめる）
     await pc.goto(U + '#today'); await pc.waitForTimeout(1200);
     await pc.evaluate("__gaia.open(['SOL-VOL-022'])"); await pc.waitForTimeout(1800);
     const halo = await pc.evaluate(() => { const r = document.querySelector('.pfig .fig-body svg rect[fill="white"], .pfig .fig-body svg rect[fill="#ffffff"]'); return r ? getComputedStyle(r).fill : 'none'; });
     ok(/rgb\((1\d|2\d|3\d),/.test(halo), `ダークモードでラベルの下地が暗くなる（${halo}）`);
-    await pc.evaluate("__gaia.open(['GEO-STR-070'])"); await pc.waitForTimeout(1800);
-    const blk = await pc.evaluate(() => { const t = document.querySelector('.pfig .fig-body svg text[fill="black"]'); return t ? getComputedStyle(t).fill : 'none'; });
+    await pc.evaluate("__gaia.open(['GEO-STR-018'])"); await pc.waitForTimeout(1800);
+    // 黒い文字を直接指定した図は類題の作り直しで無くなったので、表示中の図に黒い文字を1つ足して確かめる
+    const blk = await pc.evaluate(() => { const svg = document.querySelector('.pfig .fig-body svg'); if (!svg) return 'none'; const t = document.createElementNS('http://www.w3.org/2000/svg', 'text'); t.setAttribute('fill', 'black'); t.setAttribute('x', '10'); t.setAttribute('y', '20'); t.textContent = 'A'; svg.appendChild(t); return getComputedStyle(t).fill; });
     ok(/rgb\((2[0-5]\d|1[5-9]\d)/.test(blk), `ダークモードで黒と指定した文字が明るくなる（${blk}）`);
     ok(errs.length === 0, `PC・ダークでエラーなし ${errs.slice(0, 2)}`);
     await ctx.close();
@@ -665,7 +668,7 @@ try {
     await page.locator('.fv-close').click(); await page.waitForTimeout(200);
     ok(await view.count() === 0, `${scheme}：閉じるボタンで閉じる`);
     // 問題図（手描きの SVG）も拡大できる
-    await page.evaluate("__gaia.open(['GEO-STR-070'])"); await page.waitForTimeout(1500);
+    await page.evaluate("__gaia.open(['GEO-STR-071'])"); await page.waitForTimeout(1500);
     await page.locator('.question .pfig .fig-zoom').first().click(); await page.waitForTimeout(300);
     ok(await page.locator('.figview .fv-canvas svg').count() === 1, `${scheme}：問題図も拡大表示できる`);
     await page.keyboard.press('Escape');

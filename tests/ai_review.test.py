@@ -61,7 +61,7 @@ ok(all(idx[p]['c'][0] == (probs[p]['concepts'] or [None])[0] for p in probs if n
    'data/ の主概念（習得度の集計先）は、人が確かめるまで従来の主概念のまま（AI確認候補を使わない）')
 ok(all(idx[p].get('cc', idx[p]['c'])[0] == d['P'] for p, d in REV['concepts'].items() if not d.get('hold')), 'AI の提案は data/ の cc（未確認の提案）に入る')
 pri = REV.get('priority', {}).get('ids', [])
-ok(len(pri) == 46 and all(L[p]['ai']['concepts']['action'] == 'change' and p[:7] in ('AST-GAL', 'ATM-OCN') for p in pri), '優先確認は銀河と宇宙・海洋で主概念の変更を提案した 46問')
+ok(len(pri) == 34 and all(L[p]['ai']['concepts']['action'] == 'change' and p[:7] in ('AST-GAL', 'ATM-OCN') for p in pri), '優先確認は銀河と宇宙・海洋で主概念の変更を提案した 34問（類題点検で作り直した12問は AI の確認候補から外した）')
 ab_drop = [(p, x['id']) for p, e in L.items() for x in e['abilities'] if x.get('drop')]
 ok(ab_drop and all(a not in idx[p].get('ab', []) for p, a in ab_drop), '削除候補の能力は data/ の能力に入らない')
 nochg = [p for p in probs if p not in REV['concepts'] and not any(x.get('by') == 'ai-review' for x in L[p]['concepts'])]
@@ -110,8 +110,8 @@ with tempfile.TemporaryDirectory() as tmp:
     AR.apply(lj, {'edits': {
         'AST-GAL-017': {'verdict': {'main': {'v': 'adopt-ai'}}, 'concepts': {'stellar-properties': {'role': 'main', 'st': 'human'}}},
         'AST-GAL-018': {'verdict': {'main': {'v': 'keep-legacy'}}, 'concepts': {'cosmology': {'role': 'main', 'st': 'human'}}},
-        'AST-GAL-020': {'verdict': {'main': {'v': 'other'}}, 'concepts': {'galaxy': {'role': 'main', 'st': 'human'}}},
-        'AST-GAL-021': {'verdict': {'main': {'v': 'hold'}}},
+        'AST-GAL-030': {'verdict': {'main': {'v': 'other'}}, 'concepts': {'galaxy': {'role': 'main', 'st': 'human'}}},
+        'AST-GAL-031': {'verdict': {'main': {'v': 'hold'}}},
         'AST-GAL-022': {'verdict': {'main': {'v': 'problem-quality', 'note': 'test'}}},
         'AST-GAL-024': {'verdict': {'main': {'v': 'adopt-ai'}}}}})
     ok(lj['problems']['AST-GAL-022']['verdict'] == {'v': 'problem-quality', 'by': 'review', 'note': 'test'}, '判定は problem_links.json の verdict に入る')
@@ -120,10 +120,10 @@ with tempfile.TemporaryDirectory() as tmp:
         ok(False, '定義にない判定は反映しない')
     except SystemExit:
         ok(True, '定義にない判定は反映しない')
-    ok(EL2.merge(lj['problems']['AST-GAL-021'], EL2.build(old=lj['problems'])['problems']['AST-GAL-021']).get('verdict', {}).get('v') == 'hold', '推定し直しても判定は残る')
+    ok(EL2.merge(lj['problems']['AST-GAL-031'], EL2.build(old=lj['problems'])['problems']['AST-GAL-031']).get('verdict', {}).get('v') == 'hold', '推定し直しても判定は残る')
     (c3 / 'problem_links.json').write_text(json.dumps(lj, ensure_ascii=False), encoding='utf-8')
     bk = Path(tmp) / 'backup.json'
-    bk.write_text(json.dumps({'format': 'gaia-backup', 'state': {'log': [{'p': 'AST-GAL-017', 't': 1, 'g': 3}] * 3 + [{'p': 'AST-GAL-020', 't': 2, 'g': 1}, {'p': 'AST-GAL-018', 't': 3, 'g': 3}]}}), encoding='utf-8')
+    bk.write_text(json.dumps({'format': 'gaia-backup', 'state': {'log': [{'p': 'AST-GAL-017', 't': 1, 'g': 3}] * 3 + [{'p': 'AST-GAL-030', 't': 2, 'g': 1}, {'p': 'AST-GAL-018', 't': 3, 'g': 3}]}}), encoding='utf-8')
     o = EV.evaluate(c3, backup=bk)
     S = EV.summary(o['rows'])
     ok(S['judged'] == 6 and S['count']['adopt-ai'] == 2 and S['count']['keep-legacy'] == 1 and S['count']['other'] == 1 and S['count']['hold'] == 1 and S['count']['problem-quality'] == 1,
@@ -141,14 +141,12 @@ AI.apply(links2, REV, log2)
 ok(AI.EL.build(old=links2)['problems'] == L, '反映し直しても同じ結果（冪等）')
 
 # 問題の本文・解答・解説・ID は変えない（v0.4.1 と同じ）
-h = hashlib.sha256()
-for d, p in content_lib.load_problems():
-    h.update(p['id'].encode())
-    # 解説は text ブロックをつないだ文字列で比べる（v0.5：段落で分けて図を入れても、文章が同じなら同じ値）
-    sol = [''.join(b['tex'] for b in s['blocks'] if b['type'] == 'text') for s in p['solutions']]
-    h.update(json.dumps([p['statement'], p['answer'], sol], ensure_ascii=False, sort_keys=True).encode())
+#   計算は tools/figure_registry.py の compat_text_hash（v0.4.1 からの計算のまま）。図の置換の台帳にある置換だけ、
+#   参照名を元の図 ID に読みかえてから計算する（台帳に無い参照名の変更・文章・段落の順の変更は、今までどおり一致しなくなる）
+import figure_registry as FR  # noqa: E402
+hx = FR.compat_text_hash([p for _, p in content_lib.load_problems()], FR.read_ledger())
 gold = (ROOT / 'tests/golden/problem-text.sha256')
-ok(gold.exists() and gold.read_text().strip() == h.hexdigest(), f'問題の本文・解答・解説の文章が v0.4.1 から変わっていない（{h.hexdigest()[:12]}）')
+ok(gold.exists() and gold.read_text().strip() == hx, f'問題の本文・解答・解説の文章が v0.4.1 から変わっていない（{hx[:12]}）')
 
 print(f'ai_review.test: {n} 件中 {n - bad} 件 OK')
 sys.exit(1 if bad else 0)
