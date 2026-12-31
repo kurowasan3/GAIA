@@ -1,5 +1,5 @@
 // アイコン・効果音・テーマ・マスコットのモグラ「ライエル」
-export const FILE_VERSION = '0.5.0';
+export const FILE_VERSION = '0.5.1';
 
 // ---------------------------------------------------------------- アイコン（線画、currentColor）
 const S = (body, extra = '') => `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" ${extra}>${body}</svg>`;
@@ -141,4 +141,43 @@ export function mascotMessage(kind, ctxInfo = {}) {
   if (r < 0.3) return pick(HEALTH);
   if (r < 0.65) return pick(ADVICE);
   const q = pick(QUOTES); return `「${q[0]}」\n― ${q[1]}`;
+}
+
+// ---------------------------------------------------------------- ホーム画面アプリのはね返りを止める（v0.5.1。Lemma v0.70.10）
+// iOS のホーム画面アプリでは CSS の overscroll-behavior が効かず、ページの端でさらに引っぱると
+// ページ全体がはね返って、固定した上部バーと下のタブも一緒に動く。
+// ページが端にあるのにさらに端の方向へ引っぱる指の動きだけを止める（中のスクロールする枠・横の動き・2本指・キーボード表示中はそのまま）
+export function edgePull(dy, page, inner) {
+  // dy > 0：指を下へ（上の端を越えて引っぱる向き）。inner：指の下にあるスクロールする枠（なければ null）
+  if (inner && (dy > 0 ? inner.top > 0 : inner.top + inner.client < inner.height - 1)) return false;
+  if (dy > 0) return page.top <= 0;
+  if (dy < 0) return page.top + page.client >= page.height - 1;
+  return false;
+}
+export function stopPageBounce(win = window) {
+  const nav = win.navigator;
+  const standalone = nav.standalone === true || (win.matchMedia && win.matchMedia('(display-mode: standalone)').matches);
+  if (!standalone || win.__gaiaNoBounce) return false;
+  win.__gaiaNoBounce = true;
+  let lx = 0, ly = 0;
+  win.addEventListener('touchstart', (e) => { if (e.touches.length === 1) { lx = e.touches[0].clientX; ly = e.touches[0].clientY; } }, { passive: true });
+  win.addEventListener('touchmove', (e) => {
+    if (e.touches.length !== 1 || !e.cancelable) return;
+    const x = e.touches[0].clientX, y = e.touches[0].clientY;
+    const dx = x - lx, dy = y - ly; lx = x; ly = y;
+    if (Math.abs(dy) <= Math.abs(dx)) return;                                  // 横の動き（スライダー・横スクロール）はそのまま
+    const vv = win.visualViewport;
+    if (vv && vv.height < win.innerHeight - 40) return;                        // キーボードが出ているときは止めない
+    const doc = win.document, root = doc.scrollingElement || doc.documentElement;
+    let inner = null;
+    for (let el = e.target; el && el.nodeType === 1 && el !== doc.body && el !== root; el = el.parentElement) {
+      if (el.scrollHeight > el.clientHeight + 1) {
+        const oy = win.getComputedStyle(el).overflowY;
+        if (oy === 'auto' || oy === 'scroll') { inner = { top: el.scrollTop, client: el.clientHeight, height: el.scrollHeight }; break; }
+      }
+    }
+    const page = { top: root.scrollTop, client: win.innerHeight, height: root.scrollHeight };
+    if (edgePull(dy, page, inner)) e.preventDefault();
+  }, { passive: false });
+  return true;
 }

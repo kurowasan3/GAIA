@@ -2,7 +2,7 @@
 //   一覧 data/index.json、本文 data/f-<単元ID>.json、概念・法則・誤概念 data/knowledge.json、探究 data/lab.json
 import { retrievability, dueAt, TARGET_R } from './scheduler.js';
 
-export const FILE_VERSION = '0.5.0';
+export const FILE_VERSION = '0.5.1';
 
 // 難易度（data/index.json の levels で上書きされる）
 export let LEVELS = { 0: '基礎', 1: '標準', 2: '入試基礎', 3: '入試標準' };   // 読み込み後は index.json の levels（問題のある難易度だけ）

@@ -1,5 +1,5 @@
 :root {
-  --gaia-version: '0.5.0';
+  --gaia-version: '0.5.1';
   --paper: #f6f4ee;
   --card: #ffffff;
   --ink: #1c1d21;
@@ -105,7 +105,9 @@
 :root[data-theme="light"] { color-scheme: light; }
 
 * { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
+/* ページ全体の引っぱり（iOS のホーム画面アプリでのはね返り）を止める。止めないと、固定した上部バーと下のタブも一緒に動く。
+   はね返りはページ全体（html）のスクロールで起きるので、body だけでなく html に指定する（v0.5.1。Lemma v0.70.9） */
+html { -webkit-text-size-adjust: 100%; overscroll-behavior: none; }
 body {
   margin: 0;
   background: var(--paper);
@@ -114,7 +116,7 @@ body {
   font-size: 16px;
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
-  overscroll-behavior-y: none;
+  overscroll-behavior: none;
 }
 button, input, textarea, select { font: inherit; color: inherit; }
 button { cursor: pointer; -webkit-tap-highlight-color: transparent; }
@@ -1234,3 +1236,4 @@ html.figview-open, html.figview-open body { overflow: hidden; }
   figure.pfig.pl-float-right { float: right; width: 45%; margin: 4px 0 10px 16px; }
   figure.pfig.pl-side-by-side { display: inline-block; width: calc(50% - 10px); margin-right: 8px; vertical-align: top; }
 }
+.archived-note { margin: 6px 2px 8px; padding: 6px 10px; border-left: 3px solid var(--accent, #c80); font-size: .9em; }

@@ -17,6 +17,7 @@
 quality.status が "published" 以外の問題は出さない。
 """
 import hashlib
+from datetime import datetime
 import json
 import re
 import shutil
@@ -85,13 +86,13 @@ def plain(tex):
     return re.sub(r'[{}\\&]', ' ', t)
 
 
-BUILD_REV = 'build-0.4.4'   # v0.4.3：問題の概念（c）を確定した概念に、AI の提案を cc に分けた。v0.4.4：search.json に AI 提案だけの概念名（3番目）
+BUILD_REV = 'build-0.5.1'   # v0.5.1：改題した問題に版 ep と公開時刻 rs（content/revisions.json）。v0.4.3：問題の概念（c）を確定した概念に、AI の提案を cc に分けた。v0.4.4：search.json に AI 提案だけの概念名（3番目）
 
 
 def data_version(content, problem_dirs):
     h = hashlib.sha256()
     h.update(BUILD_REV.encode())   # data/ の作り方を変えたら上げる（同じ content/ でも data/ が変わるので、端末のキャッシュを捨てさせる）
-    files = [content / n for n in ('taxonomy.json', 'concepts.json', 'laws.json', 'misconceptions.json', 'tags.json', 'choices.json', 'labs.json', 'calcs.json', 'abilities.json', 'problem_links.json', 'audit.json')]
+    files = [content / n for n in ('taxonomy.json', 'concepts.json', 'laws.json', 'misconceptions.json', 'tags.json', 'choices.json', 'labs.json', 'calcs.json', 'abilities.json', 'problem_links.json', 'audit.json', 'revisions.json')]
     files += sorted((content / 'geo').rglob('*.json'))
     files += sorted((content / 'collections').glob('*.json')) if (content / 'collections').exists() else []
     files += sorted((content / 'link_review').glob('*.json')) if (content / 'link_review').exists() else []
@@ -191,6 +192,9 @@ def build(content=CONTENT, out=ROOT / 'data'):
     for f in sorted((content / 'link_review').glob('ai-*.json')) if (content / 'link_review').exists() else []:
         for pid in read(f).get('priority', {}).get('ids', []):
             review_meta[pid] = 1   # 人が最初に確かめる問題（確認画面の「優先確認」）
+    # 内容の版の台帳（v0.5.1。tools/check_revisions.py）：本質的に改題した問題に版 ep と時刻 rs（ミリ秒）を付ける。
+    #   アプリは ep の版より前の学習記録を「旧版の記録」として残し、習熟度・復習・統計には使わない（js/revisions.js）
+    revs = read(content / 'revisions.json').get('problems', {}) if (content / 'revisions.json').exists() else {}
     mc_problems = {}
     for d, p in probs:
         if p['quality']['status'] != 'published':
@@ -198,6 +202,10 @@ def build(content=CONTENT, out=ROOT / 'data'):
             continue
         ctx = {'id': p['id'], 'unknown': unknown}
         e = {'id': p['id'], 'f': p['unit'], 'lv': p['level'], 'fm': p['format']}
+        rv = revs.get(p['id'])
+        if rv and rv.get('epoch', 1) > 1:
+            e['ep'] = rv['epoch']
+            e['rs'] = int(datetime.fromisoformat(rv['since'].replace('Z', '+00:00')).timestamp() * 1000)
         if p.get('minutes'):
             e['t'] = p['minutes']
         if p.get('topic'):

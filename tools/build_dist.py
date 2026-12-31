@@ -29,11 +29,11 @@ def supabase_origin():
     return re.match(r'https://[^/]+', url).group(0) if url else ''
 
 
-def headers_text():
+def csp_parts(meta=False):
     supa = supabase_origin()
     # script-src の 'unsafe-eval'：js/parser.js の compile() が new Function で式を関数にするため（数値の採点）。
     # style-src の 'unsafe-inline'：画面の HTML と KaTeX が style 属性を使うため。
-    csp = '; '.join([
+    parts = [
         "default-src 'self'",
         "script-src 'self' 'unsafe-eval'",
         "style-src 'self' 'unsafe-inline'",
@@ -46,7 +46,26 @@ def headers_text():
         "base-uri 'self'",
         "form-action 'self'",
         "object-src 'none'",
-    ])
+    ]
+    # meta では frame-ancestors が効かない（ブラウザが警告を出す）ので外す。ほかは同じ（v0.5.1。Lemma v0.70.11）
+    return [x for x in parts if not (meta and x.startswith('frame-ancestors'))]
+
+
+META_CSP = '<meta http-equiv="Content-Security-Policy" content="{}">'
+
+
+def add_meta_csp(path):
+    """HTML の <meta charset> の直後に CSP を書く（GitHub Pages はヘッダーを付けられないので、CSP は HTML の中にも書く）。"""
+    html = path.read_text(encoding='utf-8')
+    tag = META_CSP.format('; '.join(csp_parts(meta=True)))
+    m = re.search(r'<meta charset="utf-8">\n?', html, re.I)
+    if not m:
+        raise SystemExit(f'{path.name} に <meta charset="utf-8"> が無い')
+    path.write_text(html[:m.end()] + '  ' + tag + '\n' + html[m.end():], encoding='utf-8')
+
+
+def headers_text():
+    csp = '; '.join(csp_parts())
     return f"""/*
   Content-Security-Policy: {csp}
   X-Content-Type-Options: nosniff
@@ -77,6 +96,8 @@ def build(out):
     out.mkdir(parents=True)
     for f in PAGES:
         shutil.copy2(ROOT / f, out / f)
+        if f.endswith('.html'):
+            add_meta_csp(out / f)
     for d in DIRS:
         shutil.copytree(ROOT / d, out / d, ignore=shutil.ignore_patterns('.*', '__pycache__'))
     (out / 'data').mkdir()
@@ -111,6 +132,9 @@ def check(out):
     for p in out.rglob('*'):
         if p.suffix in ('.xlsx', '.py', '.pyc', '.mjs', '.cjs', '.sql', '.md') or p.name.endswith('.fig.json'):
             bad.append(f'配信してはいけない種類のファイル {p.relative_to(out)}')
+    for f in PAGES:
+        if f.endswith('.html') and 'http-equiv="Content-Security-Policy"' not in (out / f).read_text(encoding='utf-8'):
+            bad.append(f'{f} の meta に CSP が無い（GitHub Pages ではヘッダーを付けられない）')
     if 'Content-Security-Policy' not in (out / '_headers').read_text(encoding='utf-8'):
         bad.append('_headers に CSP が無い')
     n = sum(1 for p in out.rglob('*') if p.is_file())

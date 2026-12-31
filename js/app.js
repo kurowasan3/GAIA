@@ -10,7 +10,7 @@ import * as M_STORE from './store.js';
 import * as M_MAST from './mastery.js';
 import { freshState, createStore, audit, makeBackup, readBackup, restoreState, counts, mergeState, BROKEN_PREFIX } from './store.js';
 import { parseSpec, checkField, fieldHint, fieldUnit, fieldTeX, condTeX, exprTeX, fieldAnswerHTML, ceFix, CHEM_KINDS } from './answer.js';
-import { ICON, play, setSound, applyTheme, MASCOT_SVG, MASCOT_NAME, mascotMessage } from './ui.js';
+import { ICON, play, setSound, applyTheme, stopPageBounce, MASCOT_SVG, MASCOT_NAME, mascotMessage } from './ui.js';
 import { review, retrievability, dayKey } from './scheduler.js';
 import {
   LEVELS, SUBJECT_ORDER, FIELDS, ENTRIES, META, FORMATS, VALUES, fieldByKey, entryById, loadCatalog, ensureBodies, getBody,
@@ -20,11 +20,13 @@ import { techMastery, techCandidates, masterChecklist, makeCtx, transferTargets,
 import * as M_GRAPH from './knowledge/graph.js';
 import * as M_ABIL from './ability.js';
 import { abilityStats, MIN_PROBLEMS } from './ability.js';
+import * as M_REV from './revisions.js';
+import { currentView, archivedOf, logTag, statTag, currentStat } from './revisions.js';
 import * as M_ATLAS from './knowledge/atlas.js';
 import { buildGraph, searchAll } from './knowledge/graph.js';
 import { renderAtlas, linksHTML, miscHTML, searchHitsHTML } from './knowledge/atlas.js';
 
-const VERSION = '0.5.0';
+const VERSION = '0.5.1';
 const KEY = M_STORE.KEY;   // gaia.v1（同じドメインの Lemma（lemma.v2）・ぶつりば・CELESTIA と混ざらない名前）
 let sync = null, syncApplying = false, syncStatus = null;   // アカウントと同期（initSync で用意）
 const $ = (sel, el = document) => el.querySelector(sel);
@@ -40,6 +42,7 @@ try { LS = window.localStorage; if (!LS) throw new Error('no localStorage'); } c
   LS = { getItem: k => (m.has(k) ? m.get(k) : null), setItem: (k, v) => m.set(k, String(v)), removeItem: k => m.delete(k), key: i => [...m.keys()][i] ?? null, get length() { return m.size; } };
 }
 const store = createStore(LS, { app: VERSION });
+stopPageBounce();
 const boot = store.load();
 let state = boot.state;
 // 設定・選んだ分野などが変わった時刻（端末どうしで食い違ったら新しい方を採る）
@@ -62,7 +65,18 @@ const SAVE_MSG = {
 const BIG = 3e6;   // 保存している記録がこの文字数を超えたら1回知らせる（localStorage は多くのブラウザで約500万文字）
 let bigWarned = false;
 const lwwOf = (st) => JSON.stringify([st.settings, st.practice, st.labPrefs]);
+// 今の版の記録（v0.5.1。js/revisions.js）：本質的に改題した問題の、改題前の記録を除いた見かけの記録。
+//   読む（集計・推薦・習熟度・復習の選び方）ときは cur()、書くときは state 本体。保存はしない。
+//   state を書きかえたら save() が viewRev を進めるので、次の cur() で作り直す。
+let viewRev = 0, viewMemo = null;
+function cur() {
+  if (viewMemo && viewMemo.st === state && viewMemo.rev === viewRev && viewMemo.n === state.log.length && viewMemo.size === entryById.size) return viewMemo.v;
+  const v = currentView(state, entryById);
+  viewMemo = { st: state, rev: viewRev, n: state.log.length, size: entryById.size, v };
+  return v;
+}
 function save() {
+  viewRev++;
   const sig = lwwOf(state);
   if (lwwSig !== null && sig !== lwwSig) state.settingsAt = Date.now();
   lwwSig = sig;
@@ -328,8 +342,8 @@ const STATUS_CLS = { none: 'st-none', learning: 'st-learning', review: 'st-revie
 const statusChip = (m) => `<span class="chip st ${STATUS_CLS[m.status]}">${STATUS[m.status]}</span>`;
 const CTX = new Map();
 function ctxFor(c) { if (!CTX.has(c.id)) CTX.set(c.id, makeCtx(c, entryById, CON.byProblem)); return CTX.get(c.id); }
-function conM(c) { return techMastery(state, c, entryById, Date.now(), ctxFor(c)); }
-function candidates() { return techCandidates(state, CON.list, entryById, Date.now(), ctxFor); }
+function conM(c) { return techMastery(cur(), c, entryById, Date.now(), ctxFor(c)); }
+function candidates() { return techCandidates(cur(), CON.list, entryById, Date.now(), ctxFor); }
 function conChipsHTML(pid) {
   const cs = CON && CON.byProblem.get(pid);
   if (!cs || !cs.length) return '';
@@ -374,7 +388,7 @@ async function renderReviewTab(arg) {
   let M;
   try { M = await import('./review/view.js'); } catch (e) { view.innerHTML = `<p class="muted">確認の画面を読み込めませんでした（${esc(e.message)}）。</p>`; return; }
   if (M.FILE_VERSION !== VERSION) showBanner(`<b>古いファイルが混ざっています（v${VERSION}）</b>js/review/view.js が更新されていません。`);
-  return withGraph((G) => M.renderReview(view, { esc, math, toast, download, entryById, ENTRIES, FIELDS, LEVELS, getBody, ensureBodies, G, abilities: knowledgeCache.abilities || [], linkStats: knowledgeCache.linkStats || {}, auditChecks: knowledgeCache.auditChecks || {}, attemptsOf: (pid) => state.log.filter(l => l.p === pid).length }, arg));
+  return withGraph((G) => M.renderReview(view, { esc, math, toast, download, entryById, ENTRIES, FIELDS, LEVELS, getBody, ensureBodies, G, abilities: knowledgeCache.abilities || [], linkStats: knowledgeCache.linkStats || {}, auditChecks: knowledgeCache.auditChecks || {}, attemptsOf: (pid) => cur().log.filter(l => l.p === pid).length }, arg));
 }
 // 探究ページに出す「このモデルについて」と、関係する概念・計算（labs.json）
 function labInfoHTML(id) {
@@ -428,7 +442,7 @@ function advancedProblem(e, main) {
   const c = main && CON && CON.byId.get(main);
   if (!c) return null;
   const inS = new Set(session.steps.map(s => s.pid));
-  return c.main.map(id => entryById.get(id)).filter(x => x && x.lv > e.lv && !inS.has(x.id) && !state.problems[x.id])
+  return c.main.map(id => entryById.get(id)).filter(x => x && x.lv > e.lv && !inS.has(x.id) && !cur().problems[x.id])
     .sort((x, y) => x.lv - y.lv)[0] || null;
 }
 function remedyProblem(e, mcIds, main) {
@@ -436,11 +450,11 @@ function remedyProblem(e, mcIds, main) {
   const inS = new Set(session.steps.map(s => s.pid));
   const ok = (x) => x && x.id !== e.id && !inS.has(x.id);
   const fromMc = uniq(mcIds.flatMap(id => (G && G.misconception.get(id) || {}).remedy || [])).map(id => entryById.get(id)).filter(ok);
-  const pick = fromMc.find(x => !state.problems[x.id]) || fromMc[0];
+  const pick = fromMc.find(x => !cur().problems[x.id]) || fromMc[0];
   if (pick) return { e: pick, why: '補強問題（誤解を確かめる）' };
   const c = main && CON && CON.byId.get(main);
   const same = c ? c.main.map(id => entryById.get(id)).filter(x => ok(x) && x.lv <= e.lv) : [];
-  const s2 = same.find(x => !state.problems[x.id]) || same[0];
+  const s2 = same.find(x => !cur().problems[x.id]) || same[0];
   return s2 ? { e: s2, why: `補強問題（同じ概念「${conName(main)}」）` } : null;
 }
 async function insertStep(pid, why, btn, doneLabel) {
@@ -501,7 +515,7 @@ function bindGuide(root) {
 function abilityHTML() {
   const K = knowledgeCache;
   if (!K || !K.abilities) return '';
-  const st = abilityStats(state, K.abilities, (pid) => { const e = entryById.get(pid); return e && e.ab ? { ids: e.ab, auto: !e.abh } : null; });
+  const st = abilityStats(cur(), K.abilities, (pid) => { const e = entryById.get(pid); return e && e.ab ? { ids: e.ab, auto: !e.abh } : null; });
   const any = st.some(x => x.np);
   const pc = (x) => Math.round(x * 100);
   return `<h2>能力ごとの理解（目安）</h2>
@@ -518,7 +532,7 @@ function pickFromIds(ids, { levels = null, size = 8, main = null, pred = null } 
   const ls = levels && new Set(levels);
   const ms = main ? new Set(main) : null;
   return ids.map(id => entryById.get(id)).filter(e => e && (!ls || ls.has(e.lv)) && (!pred || pred(e)))
-    .map(e => { const rec = state.problems[e.id]; return { e, key: [rec ? 1 : 0, ms && !ms.has(e.id) ? 1 : 0, rec ? rec.last : e.lv, -(e.v || 2)] }; })
+    .map(e => { const rec = cur().problems[e.id]; return { e, key: [rec ? 1 : 0, ms && !ms.has(e.id) ? 1 : 0, rec ? rec.last : e.lv, -(e.v || 2)] }; })
     .sort((a, b) => a.key[0] - b.key[0] || a.key[1] - b.key[1] || a.key[2] - b.key[2] || a.key[3] - b.key[3])
     .slice(0, size).map(x => ({ kind: 'problem', pid: x.e.id }));
 }
@@ -543,9 +557,9 @@ function renderConcept(id) {
   const kc = K && K.concept[c.id];
   const cx = ctxFor(c);
   const inLv = pickFromIds(c.ids, { levels: pr.levels, size: pr.size, main: c.main });
-  const tSet = new Set(transferTargets(state, c, cx, m));
+  const tSet = new Set(transferTargets(cur(), c, cx, m));
   const transfer = m.transfer.stage === 'none' ? pickFromIds([...tSet], { levels: pr.levels, size: pr.size }) : [];
-  const due = new Set(dueEntries(state).map(e => e.id));
+  const due = new Set(dueEntries(cur()).map(e => e.id));
   const dueHere = c.ids.filter(x => due.has(x));
   const checks = masterChecklist(m);
   const group = (CON.groups.find(g => g.id === c.field) || {}).name || '';
@@ -580,7 +594,7 @@ function renderConcept(id) {
       <p class="muted small" style="margin:-4px 0 6px">主に使う ${c.main.length}問・補助的に使う ${c.ids.length - c.main.length}問。</p>
       ${Object.keys(byLv).length ? Object.keys(byLv).map(Number).sort((a, b) => a - b).map(lv => {
         const es = byLv[lv];
-        const solvedN = es.filter(e => state.problems[e.id]).length;
+        const solvedN = es.filter(e => cur().problems[e.id]).length;
         return `<details class="tech-lv">
           <summary><span class="chip lv${lv}">${LEVELS[lv]}</span> ${es.length}問<span class="muted small">（解いた ${solvedN}）</span><button class="btn small" data-lv="${lv}">解く</button></summary>
           <div class="results">${es.slice(0, 60).map(e => resRow(e, mainSet.has(e.id) ? '' : '補助')).join('')}</div>
@@ -628,17 +642,17 @@ function transferHTML(m) {
 let NEXT_ACTS = [];
 function nextActions() {
   const acts = [];
-  const n = state.log.length;
+  const n = cur().log.length;
   if (n < 10) return [{ text: `まだ判定に使える記録が少ないため（${n}回）、得意・苦手や概念の習熟は保留しています。あと${10 - n}問ほど解くと判定が始まります。`, label: '今日の演習へ', href: '#today' }];
   const now = Date.now(), cut = now - 14 * 86400000;
-  const recent = state.log.filter(l => l.t >= cut), before = state.log.filter(l => l.t < cut);
+  const recent = cur().log.filter(l => l.t >= cut), before = cur().log.filter(l => l.t < cut);
   const rate = (ls) => ls.filter(l => l.g >= 3).length / ls.length;
-  const lastOf = new Map(); for (const l of state.log) lastOf.set(l.p, l);
+  const lastOf = new Map(); for (const l of cur().log) lastOf.set(l.p, l);
   if (recent.length >= 10 && before.length >= 10 && rate(recent) - rate(before) <= -0.15) {
     const ids = [...lastOf.values()].filter(l => l.t >= cut && l.g < 3 && entryById.has(l.p)).map(l => l.p).slice(-8);
     if (ids.length) acts.push({ text: `直近2週間の完答率（${Math.round(rate(recent) * 100)}%）が、それ以前（${Math.round(rate(before) * 100)}%）より下がっています。`, label: `最近完答できなかった問題を解き直す ${ids.length}問`, steps: ids.map(pid => ({ kind: 'problem', pid, why: '最近完答できなかった問題の解き直し' })) });
   }
-  const due = dueEntries(state).length;
+  const due = dueEntries(cur()).length;
   if (due > 2 * state.practice.size) acts.push({ text: `復習の時期が来た問題が ${due}問たまっています。今日の演習では新しい問題の枠を残すため、一部しか出しません。`, label: '復習だけ解く', review: true });
   if (CON) {
     const cand = candidates();
@@ -669,7 +683,7 @@ document.addEventListener('click', (ev) => {
   if (!b) return;
   const a = NEXT_ACTS[+b.dataset.act];
   if (!a) return;
-  if (a.review) { const steps = pickReview(state, { size: state.practice.size }); if (steps.length) startSession(steps, { review: true, size: state.practice.size }); return; }
+  if (a.review) { const steps = pickReview(cur(), { size: state.practice.size }); if (steps.length) startSession(steps, { review: true, size: state.practice.size }); return; }
   if (a.steps && a.steps.length) startSession(a.steps, a.concept ? { concept: a.concept, size: a.steps.length } : { size: a.steps.length });
 });
 
@@ -724,7 +738,7 @@ function levelToolbar(pr, onChange) {
 // 今日の演習：復習（scheduler）＋概念の習熟（mastery.js）＋苦手な単元＋新しい問題。概念のデータを読む前は概念の部分なし
 function todayPlan(pr, weak) {
   const tech = CON ? { ...candidates(), name: conName, transferWhy: (id, pid) => transferWhy(ctxFor(CON.byId.get(id)), pid, conName(id)) } : null;
-  return pickToday(state, { levels: pr.levels.slice(), size: pr.size, weak: weak ? weak.f.key : null, weakName: weak ? weak.f.name : '', tech });
+  return pickToday(cur(), { levels: pr.levels.slice(), size: pr.size, weak: weak ? weak.f.key : null, weakName: weak ? weak.f.name : '', tech });
 }
 function planSummary(plan) {
   const c = plan.count;
@@ -734,9 +748,9 @@ function planSummary(plan) {
 }
 function renderToday() {
   const pr = state.practice;
-  const solved = (list) => list.filter(e => state.problems[e.id]).length;
+  const solved = (list) => list.filter(e => cur().problems[e.id]).length;
   const all = pool({ levels: pr.levels });
-  const due = dueEntries(state).length;
+  const due = dueEntries(cur()).length;
   const marked = markedIds();
   const bar = levelToolbar(pr, renderToday);
   const today = dayKey();
@@ -823,7 +837,7 @@ function renderToday() {
   if (!greeted) { greeted = true; setTimeout(() => mascotSay(mascotMessage('greet'), { sound: false }), 700); }
   const go = (fields, formats = null) => {
     const cfg = { fields, formats, levels: pr.levels.slice(), size: pr.size };
-    const st = pickPractice(state, cfg);
+    const st = pickPractice(cur(), cfg);
     if (st.length) startSession(st, cfg); else toast('この条件の問題はありません');
   };
   $('#random').addEventListener('click', () => go(null));
@@ -832,7 +846,7 @@ function renderToday() {
   });
   $('#resume')?.addEventListener('click', () => resumeSession(resume));
   $('#firstgo')?.addEventListener('click', () => {
-    const steps = pickPractice(state, { levels: [0, 1, 2], size: 8 }).map(st => ({ ...st, why: 'はじめての演習（基礎〜入試基礎）' }));
+    const steps = pickPractice(cur(), { levels: [0, 1, 2], size: 8 }).map(st => ({ ...st, why: 'はじめての演習（基礎〜入試基礎）' }));
     if (steps.length) startSession(steps, { levels: [0, 1, 2], size: 8 });
   });
   $('#dropresume')?.addEventListener('click', () => { if (confirm('中断した演習の続きを破棄しますか？（解いた記録は残ります）')) { clearSavedSession(); renderToday(); } });
@@ -844,7 +858,7 @@ function renderToday() {
   $('#sform').addEventListener('submit', (ev) => { ev.preventDefault(); const q = $('#sq').value.trim(); if (q) location.hash = '#search=' + encodeURIComponent(q); });
   drawSets();
   $('#review')?.addEventListener('click', () => {
-    const st = pickReview(state, { size: pr.size });
+    const st = pickReview(cur(), { size: pr.size });
     if (st.length) startSession(st, { review: true, size: pr.size });
   });
   // ブックマーク：混ぜて最大30問（交互練習になるように、付けた順ではなく混ぜる）
@@ -863,7 +877,7 @@ async function drawSets() {
   const cols = await M_CAT.loadCollections();
   if (!cols.length || !document.body.contains(box)) return;
   box.innerHTML = `<h2>問題セット</h2>${cols.map(c => {
-    const done = M_CAT.collectionProgress(state, c), n = c.items.length;
+    const done = M_CAT.collectionProgress(cur(), c), n = c.items.length;
     return `<div class="set-card">
       <button class="set-main" data-set="${esc(c.id)}">
         <span class="set-head"><b>${esc(c.title)}</b><span class="ct">${done} / ${n}問</span></span>
@@ -880,7 +894,7 @@ async function drawSets() {
 async function openCollection(id) {
   const col = (await M_CAT.loadCollections()).find(c => c.id === id);
   if (!col) { toast('この問題セットは見つかりません'); route(); return; }
-  const steps = M_CAT.pickCollection(state, col, state.practice.size);
+  const steps = M_CAT.pickCollection(cur(), col, state.practice.size);
   startSession(steps, { collection: id, size: state.practice.size });
 }
 function openIds(ids) {
@@ -892,7 +906,7 @@ function resRow(e, note = '') {
   const f = fieldByKey[e.f] || {};
   return `<button class="res-row" data-pid="${esc(e.id)}">
         <span class="nm">${e.th || esc(e.id)}${note ? `<span class="muted small note">${esc(note)}</span>` : ''}</span>
-        <span class="muted small">${esc(f.subject || '')}・${esc(f.name || '')}　<span class="chip lv${e.lv}">${LEVELS[e.lv]}</span>${valueChip(e)}${state.problems[e.id] ? '　✓ 解いた' : ''}${isMarked(e.id) ? '　★' : ''}${(e.tg || []).length ? '　' + e.tg.slice(0, 3).map(esc).join('・') : ''}</span>
+        <span class="muted small">${esc(f.subject || '')}・${esc(f.name || '')}　<span class="chip lv${e.lv}">${LEVELS[e.lv]}</span>${valueChip(e)}${cur().problems[e.id] ? '　✓ 解いた' : ''}${isMarked(e.id) ? '　★' : ''}${(e.tg || []).length ? '　' + e.tg.slice(0, 3).map(esc).join('・') : ''}</span>
       </button>`;
 }
 let searchShown = 30;
@@ -905,10 +919,10 @@ const sfilterKey = () => (SFILTERS[state.practice.sfilter] ? state.practice.sfil
 function filterResults(res) {
   const k = sfilterKey();
   if (k === 'all') return res;
-  if (k === 'fresh') return res.filter(e => !state.problems[e.id]);
+  if (k === 'fresh') return res.filter(e => !cur().problems[e.id]);
   if (k === 'marked') return res.filter(e => isMarked(e.id));
-  if (k === 'due') { const d = new Set(dueEntries(state).map(e => e.id)); return res.filter(e => d.has(e.id)); }
-  const last = new Map(); for (const l of state.log) last.set(l.p, l);
+  if (k === 'due') { const d = new Set(dueEntries(cur()).map(e => e.id)); return res.filter(e => d.has(e.id)); }
+  const last = new Map(); for (const l of cur().log) last.set(l.p, l);
   return res.filter(e => { const l = last.get(e.id); return l && l.g < 3; });
 }
 function sortResults(res) {
@@ -948,8 +962,8 @@ async function renderSearch(q) {
   };
   if (!found) { box.innerHTML = `${xhtml}<p class="muted">${hits.length ? '問題は' : ''}見つかりませんでした。言葉を短くするか、難易度の選択を広げてみてください。</p>`; return; }
   if (!res.length) { box.innerHTML = `${xhtml}<div class="toolbar" style="margin:4px 0 10px"><p class="sub" style="margin:0">${found}問のうち「${SFILTERS[sfilterKey()]}」の問題はありません</p>${tools}</div>`; bindTools(); return; }
-  const fresh = res.filter(e => !state.problems[e.id]);
-  const pickIds = [...fresh, ...res.filter(e => state.problems[e.id])].slice(0, pr.size).map(e => e.id);
+  const fresh = res.filter(e => !cur().problems[e.id]);
+  const pickIds = [...fresh, ...res.filter(e => cur().problems[e.id])].slice(0, pr.size).map(e => e.id);
   box.innerHTML = `${xhtml}<div class="toolbar" style="margin:4px 0 10px"><p class="sub" style="margin:0">${sfilterKey() === 'all' ? `${res.length}問 見つかりました（未着手 ${fresh.length}問）` : `${found}問のうち「${SFILTERS[sfilterKey()]}」${res.length}問`}</p>
       ${tools}</div>
     <div class="btn-row" style="margin-top:0"><button class="btn primary" id="sgo">${pickIds.length}問 演習する</button><button class="btn ghost" id="sshare">リンクをコピー</button></div>
@@ -1211,14 +1225,25 @@ function gradingLabel(e, p) {
   return '入力して採点';
 }
 
+// 改題した問題の注記（v0.5.1）：作り直す前の問題を解いた記録があるときだけ出す。記録は消していない
+function archivedNote(e) {
+  const ar = archivedOf(state, e);
+  if (!ar) return '';
+  const d = new Date(ar.since).toLocaleDateString('ja-JP');
+  return `<p class="muted pen archived-note">この問題は ${esc(d)} に内容を作り直しました。それより前に解いた ${ar.count}回の記録は旧版の記録として残し、正答率・復習・概念の習熟度には使っていません。</p>`;
+}
 function recordResult(pid, grade, extra) {
   // 初めて解いたとき：ブラウザに「この記録を勝手に消さないで」と頼む（対応していない環境では何もしない）
   if (!persistAsked) { persistAsked = true; try { navigator.storage?.persist?.(); } catch { /* なし */ } }
   const now = Date.now();
-  state.pstat[pid] = review(state.pstat[pid], grade, now);
-  state.problems[pid] = { last: now, n: ((state.problems[pid] || {}).n || 0) + 1 };
+  // v0.5.1：改題した問題で旧版の復習状態しか無ければ、新しい問題として復習を始める（旧版の状態は続けない）。
+  //   解いた回数 n は保存上は減らせない（同期サーバーが拒む）ので足していくが、画面では今の版の記録の数を出す（cur()）。
+  //   解答の記録には問題の版 v を付ける（改題した問題では復習状態・解いた回数にも）
+  const ent = entryById.get(pid);
+  state.pstat[pid] = { ...review(currentStat(state.pstat[pid], ent), grade, now), ...statTag(ent) };
+  state.problems[pid] = { last: now, n: ((state.problems[pid] || {}).n || 0) + 1, ...statTag(ent) };
   // 概念のページから始めた演習（概念を知らされて解いた）は k:'t' を付ける。概念の習得判定で区別する
-  state.log.push({ p: pid, t: now, g: grade, ...extra, ...(session && session.cfg && session.cfg.concept ? { k: 't' } : {}) });
+  state.log.push({ p: pid, t: now, g: grade, ...extra, ...(session && session.cfg && session.cfg.concept ? { k: 't' } : {}), ...logTag(ent) });
   // 5000件での切り捨てはしない（古い記録が消えていた）。保存できなくなったら save() が知らせる
   const today = dayKey(now);
   if (state.streak.last !== today) {
@@ -1315,6 +1340,7 @@ function renderWritten(step, e) {
         <span class="count">${session.i + 1} / ${session.steps.length}</span>
       </div>
       ${whyHTML()}
+      ${archivedNote(e)}
       <div class="question qhtml">${bigOps(b.q)}</div>
 
       ${spec ? inputNote + '<div id="inputs" class="inputs"></div>' : '<p class="muted pen">この問題は答えを考えて（必要なら紙に書いて）から、答え合わせで自己採点します。</p>'}
@@ -1686,7 +1712,7 @@ function renderWritten(step, e) {
     if (a.log) {
       a.log.sg = sg; a.log.ok = sg === 'full';
       a.log.g = gradeOf(sg);
-      state.pstat[e.id] = review(a.prevStat, a.log.g, a.log.t);
+      state.pstat[e.id] = { ...review(a.prevStat, a.log.g, a.log.t), ...statTag(e) };
       const r = [...session.results].reverse().find(x => x.pid === e.id);
       if (r) r.grade = a.log.g;
       save();
@@ -1703,7 +1729,7 @@ function renderWritten(step, e) {
     selfChoice = selfSg;
     const sg = combine(selfSg);
     a.sg = sg;
-    a.prevStat = state.pstat[e.id];
+    a.prevStat = currentStat(state.pstat[e.id], e);
     $$('#self button').forEach(x => { x.disabled = true; x.classList.toggle('on', x.dataset.g === selfSg); });
     play(sg === 'full' ? 'full' : sg === 'part' ? 'part' : 'wrong');
     const picked = sg === 'full' ? [] : pickedMisconceptions(b, wrongPicksOf(fields));
@@ -1720,7 +1746,7 @@ function renderWritten(step, e) {
       <div class="label">${sg === 'full' ? 'この問題で最初に気づくべきことを1行で（任意）' : 'どこで詰まった？（任意）'}</div>
       <textarea class="explain" id="explain" placeholder="${sg === 'full' ? '例：古い地層を切る断層は、その地層より新しい' : '例：(2) で偏西風の向きを逆にしていた'}"></textarea>
       <div class="btn-row">
-        ${similarTo(state, e.id, session.steps.map(st => st.pid), CON && CON.byProblem) ? `<button class="btn" id="similar">類題を1問追加</button>` : ''}
+        ${similarTo(cur(), e.id, session.steps.map(st => st.pid), CON && CON.byProblem) ? `<button class="btn" id="similar">類題を1問追加</button>` : ''}
         <button class="btn primary" id="next">${session.i + 1 < session.steps.length ? '次へ' : '結果を見る'}</button>
       </div>`;
     math(after);
@@ -1736,7 +1762,7 @@ function renderWritten(step, e) {
     $('#next').addEventListener('click', () => {
       const t = $('#explain').value.trim();
       if (a.log) { if (t) a.log.note = t; if (a.feel) a.log.feel = a.feel; if (a.disputes.length) a.log.disp = a.disputes.slice(); }
-      if (t) state.explains[e.id] = [...(state.explains[e.id] || []), { t: Date.now(), text: t }].slice(-5);
+      if (t) state.explains[e.id] = [...(state.explains[e.id] || []), { t: Date.now(), text: t, ...logTag(e) }].slice(-5);
       save();
       nextStep();
     });
@@ -1780,7 +1806,7 @@ function bindRecall(pid, sg) {
   if (!t) return;
   $$('#recall [data-r]').forEach(b => b.addEventListener('click', () => {
     const v = +b.dataset.r;
-    const l = [...state.log].reverse().find(x => x.p === pid);
+    const l = [...cur().log].reverse().find(x => x.p === pid);
     if (!l) return;
     l.r = v; save();
     $$('#recall [data-r]').forEach(x => x.classList.toggle('on', x === b));
@@ -1794,7 +1820,7 @@ function bindRecall(pid, sg) {
 
 // 類題を今の問題の次に差し込む
 async function addSimilar(pid, btn) {
-  const sim = similarTo(state, pid, session.steps.map(st => st.pid), CON && CON.byProblem);
+  const sim = similarTo(cur(), pid, session.steps.map(st => st.pid), CON && CON.byProblem);
   if (!sim) { btn.disabled = true; btn.textContent = '類題が見つかりません'; return; }
   btn.disabled = true; btn.textContent = '読み込んでいます…';
   try { await ensureBodies([sim.id]); } catch (err) { btn.disabled = false; btn.textContent = '類題を1問追加'; toast('類題を読み込めませんでした'); return; }
@@ -1810,7 +1836,7 @@ function renderSummary() {
   const solo = r.filter(x => x.grade >= 3).length;
   const withHint = r.filter(x => x.grade === 2).length;
   const missed = r.filter(x => x.grade === 1).length;
-  const next = nextReviewTime(state);
+  const next = nextReviewTime(cur());
   const today = dayKey();
   const doneN = state.log.filter(l => dayKey(l.t) === today).length, goal = state.practice.size;
   const first = state.log.length === r.length;
@@ -1844,7 +1870,7 @@ function renderSummary() {
     const cfg = session.cfg || { size: 8 };
     if (cfg.collection) { openCollection(cfg.collection); return; }
     if (cfg.ids) { openIds(cfg.ids); return; }
-    const steps = cfg.today ? todayPlan({ levels: cfg.levels, size: cfg.size }, weakestField()).steps : cfg.review ? pickReview(state, cfg) : pickPractice(state, cfg);
+    const steps = cfg.today ? todayPlan({ levels: cfg.levels, size: cfg.size }, weakestField()).steps : cfg.review ? pickReview(cur(), cfg) : pickPractice(cur(), cfg);
     if (!steps.length) { toast('今は出題できる問題がありません'); return; }
     startSession(steps, cfg);
   });
@@ -1963,17 +1989,17 @@ async function renderLaw(id) {
 function fieldStats(keys) {
   const set = new Set(keys);
   const list = ENTRIES.filter(e => set.has(e.f));
-  const logs = state.log.filter(l => { const e = entryById.get(l.p); return e && set.has(e.f); });
+  const logs = cur().log.filter(l => { const e = entryById.get(l.p); return e && set.has(e.f); });
   // 各問題の最新の結果
   const last = new Map();
   for (const l of logs) last.set(l.p, l);
   const latest = [...last.values()];
   return {
     total: list.length,
-    solved: list.filter(e => state.problems[e.id]).length,
+    solved: list.filter(e => cur().problems[e.id]).length,
     full: latest.filter(l => l.g >= 3).length,
     tried: latest.length,
-    due: dueEntries(state, { fields: keys }).length,
+    due: dueEntries(cur(), { fields: keys }).length,
   };
 }
 
@@ -1982,7 +2008,7 @@ function fieldStats(keys) {
 function strength(keys) {
   const set = new Set(keys);
   const last = new Map();
-  for (const l of state.log) { const e = entryById.get(l.p); if (e && set.has(e.f)) last.set(l.p, { l, e }); }
+  for (const l of cur().log) { const e = entryById.get(l.p); if (e && set.has(e.f)) last.set(l.p, { l, e }); }
   let sw = 0, ss = 0;
   for (const { l, e } of last.values()) {
     const w = 1 + 0.25 * e.lv;
@@ -2054,7 +2080,7 @@ function strengthHTML() {
 function trendHTML(now = Date.now()) {
   const cut = now - 14 * 86400000;
   const rate = (ls) => ls.filter(l => l.g >= 3).length / ls.length;
-  const recent = state.log.filter(l => l.t >= cut), before = state.log.filter(l => l.t < cut);
+  const recent = cur().log.filter(l => l.t >= cut), before = cur().log.filter(l => l.t < cut);
   if (recent.length < 10 || before.length < 10) return `<p class="muted trend">最近の伸びは、直近2週間とそれ以前にそれぞれ10回以上の解答がたまると表示します。</p>`;
   const a = rate(recent), b = rate(before), d = Math.round((a - b) * 100);
   return `<p class="trend">完答率：直近2週間 <b>${Math.round(a * 100)}%</b>（${recent.length}回）／それ以前 ${Math.round(b * 100)}%（${before.length}回）${Math.abs(d) < 5 ? '　ほぼ同じ' : d > 0 ? `　<span class="up">+${d}</span>` : `　<span class="down">${d}</span>`}<br><span class="muted small">解く問題の難易度が変わると完答率も変わります。目安として見てください。</span></p>`;
@@ -2068,8 +2094,8 @@ function renderMap() {
   const low = withConf.filter(l => l.c === 'low');
   const over = high.filter(l => !l.ok).length;
   const under = low.filter(l => l.ok).length;
-  const total = state.log.length;
-  const solo = state.log.filter(l => l.g >= 3).length;
+  const total = cur().log.length;
+  const solo = cur().log.filter(l => l.g >= 3).length;
   const pct = (a, b) => b ? Math.round(a / b * 100) + '%' : '—';
   view.innerHTML = `
     <div class="fade-in">
@@ -2101,10 +2127,10 @@ function renderMap() {
     </div>`;
   $$('.card-row, .tile').forEach(b => b.addEventListener('click', () => {
     const f = b.dataset.f;
-    const rev = pickReview(state, { fields: [f], size: state.practice.size });
+    const rev = pickReview(cur(), { fields: [f], size: state.practice.size });
     if (rev.length) { startSession(rev, { review: true, fields: [f], size: state.practice.size }); return; }
     const cfg = { fields: [f], levels: state.practice.levels.slice(), size: state.practice.size };
-    const st = pickPractice(state, cfg);
+    const st = pickPractice(cur(), cfg);
     if (st.length) startSession(st, cfg); else toast('この条件の問題はありません');
   }));
 }
@@ -2147,7 +2173,7 @@ function renderPractice() {
     $('#none').addEventListener('click', () => { fields = new Set(); persist(); });
     $('#go').addEventListener('click', () => {
       const cfg = { fields: [...fields], levels: pr.levels.slice(), size: pr.size };
-      const st = pickPractice(state, cfg);
+      const st = pickPractice(cur(), cfg);
       if (st.length) startSession(st, cfg);
     });
   };
@@ -2157,7 +2183,7 @@ function renderPractice() {
 // ---------- 設定 ----------
 // 問題管理表の「弟テスト記録」シートと同じ列で書き出す
 function testLogCSV(since = 0) {
-  const head = ['日付', '問題ID', '科目', '分野', '難易度', '正誤', '所要時間(分)', '手応え(1-5)', 'どこで詰まったか', '感想・改善点'];
+  const head = ['日付', '問題ID', '科目', '分野', '難易度', '正誤', '所要時間(分)', '手応え(1-5)', 'どこで詰まったか', '感想・改善点', '問題の版'];
   const q = (v) => { const t = v == null ? '' : String(v); return /[",\n]/.test(t) ? `"${t.replace(/"/g, '""')}"` : t; };
   const mark = (l) => l.sg ? { full: '○', part: '△', none: '×' }[l.sg] : (l.g >= 3 ? '○' : l.g === 2 ? '△' : '×');
   const rows = state.log.filter(l => l.t > since).map(l => {
@@ -2166,7 +2192,8 @@ function testLogCSV(since = 0) {
     const date = `${d.getFullYear()}/${d.getMonth() + 1}/${d.getDate()}`;
     const disp = l.disp && l.disp.length ? `判定に異議：${l.disp.join(' / ')}` : '';
     const comment = [l.sg === 'full' ? (l.note || '') : '', disp].filter(Boolean).join('　');
-    return [date, l.p, f ? f.subject : '', f ? f.name : '', e ? e.lv : '', mark(l), l.min || '', l.feel || '', l.sg === 'full' ? '' : (l.note || ''), comment].map(q).join(',');
+    const ver = e && !M_REV.isCurrentLog(l, e) ? '旧版（改題前）' : '';
+    return [date, l.p, f ? f.subject : '', f ? f.name : '', e ? e.lv : '', mark(l), l.min || '', l.feel || '', l.sg === 'full' ? '' : (l.note || ''), comment, ver].map(q).join(',');
   });
   return '﻿' + [head.join(','), ...rows].join('\r\n');
 }

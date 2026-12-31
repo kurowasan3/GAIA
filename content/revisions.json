@@ -1,0 +1,4286 @@
+{
+ "schema": "gaia.revisions/1",
+ "note": "問題の内容の版の台帳。tools/check_revisions.py が書く。hashes は問題ごとの内容の値（問題文・答え・出題形式・問題文の図）。problems は内容を変えた問題の履歴：minor（学習上の意味が変わらない修正。記録はそのまま使う）・major（本質的な改題。epoch を上げ、since より前の記録は旧版として習熟・復習・統計に使わない）。台帳は v0.5.0（類題点検の作り直しの直前）の内容から始めた。",
+ "hashes": {
+  "AST-GAL-001": "bb509cbb69bec161",
+  "AST-GAL-002": "9786f16f31f5a65a",
+  "AST-GAL-003": "cbf6bab0b03bd207",
+  "AST-GAL-004": "2e045c1b64957ad1",
+  "AST-GAL-005": "08b08b03fcb60732",
+  "AST-GAL-006": "82659b2b74ee2542",
+  "AST-GAL-007": "d08a21350bb4d860",
+  "AST-GAL-008": "6f5ac0fa8f84b161",
+  "AST-GAL-009": "6fd2a7c5914bd5f0",
+  "AST-GAL-010": "4c7fb6873b81fb9b",
+  "AST-GAL-011": "1dd0add2ce2eabcf",
+  "AST-GAL-012": "00623ba511f967e0",
+  "AST-GAL-013": "b2163b4b85f97750",
+  "AST-GAL-014": "3f3149ed68098e37",
+  "AST-GAL-015": "cc1e042a5f5bf362",
+  "AST-GAL-016": "1f1802531cdca156",
+  "AST-GAL-017": "7114da5de9a884ec",
+  "AST-GAL-018": "daf0e97e8870e5b8",
+  "AST-GAL-019": "f497e7dfbac8e01f",
+  "AST-GAL-020": "493a74992fbb8d16",
+  "AST-GAL-021": "006e925425fc5a2c",
+  "AST-GAL-022": "6eb6a335f0028ad0",
+  "AST-GAL-023": "8d60abf4a26db4d2",
+  "AST-GAL-024": "c0658985dffe38b0",
+  "AST-GAL-025": "3b421f4b3444bae6",
+  "AST-GAL-026": "07329cfd3ef5165d",
+  "AST-GAL-027": "2adc7a6063b7e38f",
+  "AST-GAL-028": "da0c594d003c1c4b",
+  "AST-GAL-029": "b136fa60ae896a13",
+  "AST-GAL-030": "1a57f334044d9d79",
+  "AST-GAL-031": "f46fc29e6da4d549",
+  "AST-GAL-032": "afb8adb96ea3bd10",
+  "AST-GAL-033": "6b9c24f107e1eda7",
+  "AST-GAL-034": "fc9ad0801f961063",
+  "AST-GAL-035": "c22cd02cdcfd3653",
+  "AST-GAL-036": "fe4c659894a3cd40",
+  "AST-GAL-037": "5277563998208657",
+  "AST-GAL-038": "07271748f728a3d8",
+  "AST-GAL-039": "745b98576d8c9a8a",
+  "AST-GAL-040": "2e78f8f2a444a9ca",
+  "AST-GAL-041": "b494ab2268f35192",
+  "AST-GAL-042": "ffbb9af8603408b9",
+  "AST-GAL-043": "81526e718b6cd017",
+  "AST-GAL-044": "d428e0b7d46abacd",
+  "AST-GAL-045": "33c34aec6fed5f25",
+  "AST-GAL-046": "a92e0886acd2b598",
+  "AST-GAL-047": "53a7e4c1cc906ba3",
+  "AST-GAL-048": "c2b0b85cf01175d3",
+  "AST-GAL-049": "264380d5c41ac336",
+  "AST-GAL-050": "90b25c4ab9f8ea3d",
+  "AST-GAL-051": "b8a24a73adc7e6e8",
+  "AST-GAL-052": "9fe0259b446da95a",
+  "AST-GAL-053": "0b8a964ec5f3268b",
+  "AST-GAL-054": "af9cbfc1bd22a065",
+  "AST-GAL-055": "06a1c8d60ddb78c0",
+  "AST-GAL-056": "05d04f2737154d08",
+  "AST-GAL-057": "29c150061d450ba7",
+  "AST-GAL-058": "862bfe198d12255f",
+  "AST-GAL-059": "be69731f8d923f8b",
+  "AST-GAL-060": "73ca9c6c1a7dbacd",
+  "AST-GAL-061": "b79c2f7847734d4c",
+  "AST-GAL-062": "48ef281d95fe3729",
+  "AST-GAL-063": "c03e5444a4e5149e",
+  "AST-GAL-064": "ab347be60fbeea82",
+  "AST-GAL-065": "5aedd691999d4ec1",
+  "AST-GAL-066": "b158134bc7210dfb",
+  "AST-GAL-067": "d23a15d4cf66eb98",
+  "AST-GAL-068": "5406355e57e6e26e",
+  "AST-GAL-069": "c4a218e5321693cf",
+  "AST-PLN-001": "b2a73a75dcf6db63",
+  "AST-PLN-002": "d8d35e18d3670b15",
+  "AST-PLN-003": "d9a8a55afb9eb4df",
+  "AST-PLN-004": "a83f72460edf61db",
+  "AST-PLN-005": "a25541b0d90dd1ac",
+  "AST-PLN-006": "38eb567be3a59ab3",
+  "AST-PLN-007": "a4b91c598616933c",
+  "AST-PLN-008": "48065229876eb9dd",
+  "AST-PLN-009": "9562eb093db700bb",
+  "AST-PLN-010": "b6279f96425e5c4b",
+  "AST-PLN-011": "b4a2c1aaafba2f54",
+  "AST-PLN-012": "b8bcf7a4a0022303",
+  "AST-PLN-013": "2baff007576c436d",
+  "AST-PLN-014": "00a02856c00ce2e0",
+  "AST-PLN-015": "6bf86af25fd9d3e6",
+  "AST-PLN-016": "b5fe20204b16df72",
+  "AST-PLN-017": "b47cce3ecc31cace",
+  "AST-PLN-018": "1d5b7b41be92b404",
+  "AST-PLN-019": "29a53923e559db48",
+  "AST-PLN-020": "c1cb1f5e8c53aeb4",
+  "AST-PLN-021": "92800b67af13796a",
+  "AST-PLN-022": "f70f89745880ea63",
+  "AST-PLN-023": "2eeaacb400857764",
+  "AST-PLN-024": "fff0629702220397",
+  "AST-PLN-025": "7de60fa9bb1ba94a",
+  "AST-PLN-026": "ffc0a62ee81b9ecd",
+  "AST-PLN-027": "120fd467a1b41e3d",
+  "AST-PLN-028": "83f4ca3419258b00",
+  "AST-PLN-029": "cc84a6c0963e1b3c",
+  "AST-PLN-030": "b40aa9d602710847",
+  "AST-PLN-031": "dd89cde11e257de5",
+  "AST-PLN-032": "d77c9dbb072afd88",
+  "AST-PLN-033": "added8e2abb6901f",
+  "AST-PLN-034": "5291ede503cea98e",
+  "AST-PLN-035": "d423bf6834c55ee6",
+  "AST-PLN-036": "58dff68fd39aeb40",
+  "AST-PLN-037": "e501a6256842a14c",
+  "AST-PLN-038": "0bed0d60b8f18292",
+  "AST-PLN-039": "a5ddc022a108f610",
+  "AST-PLN-040": "953c577e9220d317",
+  "AST-PLN-041": "76555ae338328fc6",
+  "AST-PLN-042": "312eb3e49cf131c9",
+  "AST-PLN-043": "5bf699f5d8191d1d",
+  "AST-PLN-044": "1aede5a610271218",
+  "AST-PLN-045": "6aa42d1d8206f491",
+  "AST-PLN-046": "58285ea0109fd47f",
+  "AST-PLN-047": "948c1f4494ce796d",
+  "AST-SKY-001": "8d495c1663a33ac9",
+  "AST-SKY-002": "fde7e8af35097c93",
+  "AST-SKY-003": "de8859b0838270b3",
+  "AST-SKY-004": "809b9a49c6a6511b",
+  "AST-SKY-005": "3275f31bc7b5d53f",
+  "AST-SKY-006": "24acc3a326a35a85",
+  "AST-SKY-007": "f6afb43480165f71",
+  "AST-SKY-008": "afd1af2d3adfb5b4",
+  "AST-SKY-009": "919303361f7370be",
+  "AST-SKY-010": "8e0bf653493aa36a",
+  "AST-SKY-011": "2e4c4a367908ddcb",
+  "AST-SKY-012": "f121a65c777803ab",
+  "AST-SKY-013": "819c9dbe67dad4e5",
+  "AST-SKY-014": "a66a33852657058a",
+  "AST-SKY-015": "256b1a1e57debb22",
+  "AST-SKY-016": "fe64395c0be90f60",
+  "AST-SKY-017": "d20afdf290d64cb5",
+  "AST-SKY-018": "e62d4e1781435b3e",
+  "AST-SKY-019": "48ffcdb65d58ef72",
+  "AST-SKY-020": "d80b24e63375edd2",
+  "AST-SKY-021": "45ff94bad4e450e5",
+  "AST-SKY-022": "2ce06310afde7dc8",
+  "AST-SKY-023": "f53b23adcc39a141",
+  "AST-SKY-024": "fa11f0f9cd3319ba",
+  "AST-SKY-025": "581fd4b86338b80f",
+  "AST-SKY-026": "09107664417dd1ba",
+  "AST-SKY-027": "320155547040efe7",
+  "AST-SKY-028": "e031476a9eca7b16",
+  "AST-SKY-029": "8c27d714d1b6a759",
+  "AST-SKY-030": "4eb786cd64d533e8",
+  "AST-SKY-031": "d300a0673547d3e7",
+  "AST-SKY-032": "41f79247212cdd81",
+  "AST-SKY-033": "69e2a63fe496bb00",
+  "AST-SKY-034": "dcbcb5fcbc674584",
+  "AST-SKY-035": "535237b42516e458",
+  "AST-SKY-036": "3854cb2dfdcadeec",
+  "AST-SKY-037": "e3824e204df276a8",
+  "AST-SSY-001": "decdaa0fe3f7ea9c",
+  "AST-SSY-002": "964bfb0ace29d0f6",
+  "AST-SSY-003": "7b5fc8e866933d75",
+  "AST-SSY-004": "33cee11d9e7cab1c",
+  "AST-SSY-005": "5b40606522398308",
+  "AST-SSY-006": "3858221edb8578d6",
+  "AST-SSY-007": "07934c8204bcc11c",
+  "AST-SSY-008": "d0067bf1d5f6b7c4",
+  "AST-SSY-009": "0a02663ea5b0ff7a",
+  "AST-SSY-010": "7db5ab66cf8161f2",
+  "AST-SSY-011": "ca0aada378f22f71",
+  "AST-SSY-012": "398ec972199b9268",
+  "AST-SSY-013": "bbfc2f010e270e37",
+  "AST-SSY-014": "7ebb4d1c8086b63c",
+  "AST-SSY-015": "2e231ff4e882cff4",
+  "AST-SSY-016": "11d6579ca81a768f",
+  "AST-SSY-017": "931b891fbaec1532",
+  "AST-SSY-018": "c68bf5d81360cec7",
+  "AST-SSY-019": "5fb69984bfefd830",
+  "AST-SSY-020": "e0dd8039b89bc1a4",
+  "AST-SSY-021": "a6e960e15b7ef22e",
+  "AST-SSY-022": "a0e1b2fc623dcad1",
+  "AST-SSY-023": "71ad91c549eb64ea",
+  "AST-SSY-024": "1ad4bed777a4d5ea",
+  "AST-SSY-025": "a8ad2b694b32765b",
+  "AST-SSY-026": "809f0ccac497c503",
+  "AST-SSY-027": "7168aae8679993c9",
+  "AST-SSY-028": "eba990f9b4efc782",
+  "AST-SSY-029": "69aea51dcd93bd2d",
+  "AST-SSY-030": "d610c007615a3abf",
+  "AST-SSY-031": "33df9a12134a1d19",
+  "AST-SSY-032": "aea69dee0c2e139a",
+  "AST-SSY-033": "d7711f0af8662966",
+  "AST-SSY-034": "933343be260049cb",
+  "AST-SSY-035": "e956c99770f6fa69",
+  "AST-SSY-036": "6755cf35ebb409ab",
+  "AST-SSY-037": "e0802e2d7cb387bb",
+  "AST-SSY-038": "9d2957b886fb52b8",
+  "AST-SSY-039": "cbd3264817d29d06",
+  "AST-SSY-040": "2d2bab3a284c7b5c",
+  "AST-SSY-041": "bb6d31921bac2cdf",
+  "AST-SSY-042": "f4bb76289a5f22fc",
+  "AST-SSY-043": "51374e7a6ad9d2a8",
+  "AST-SSY-044": "25df44eba633bbef",
+  "AST-SSY-045": "cc601136b5be5c06",
+  "AST-SSY-046": "c9fc7caa06a2c887",
+  "AST-SSY-047": "e6364696e9c65dca",
+  "AST-SSY-048": "ae83cf9eab85ec00",
+  "AST-SSY-049": "bf668bfc8f6046a5",
+  "AST-SSY-050": "6650e74a6c745db7",
+  "AST-STR-001": "1ad41c135b5602d9",
+  "AST-STR-002": "b4a8dc6b1e51e429",
+  "AST-STR-003": "94b3429f802b17fd",
+  "AST-STR-004": "32c96b18184cf3c7",
+  "AST-STR-005": "0572785947255ff9",
+  "AST-STR-006": "bb6ae7053f6a3102",
+  "AST-STR-007": "6f958ed85b76522f",
+  "AST-STR-008": "6af2a9743b69b9d4",
+  "AST-STR-009": "84698f263f53d0c7",
+  "AST-STR-010": "4d16c31b25dcd9c1",
+  "AST-STR-011": "c88bff85e9ef96d9",
+  "AST-STR-012": "75130811bffcb92f",
+  "AST-STR-013": "2cb6fe3795992b43",
+  "AST-STR-014": "f6040a17437510cb",
+  "AST-STR-015": "810564425f8aa902",
+  "AST-STR-016": "6a2d0b59190ff5a1",
+  "AST-STR-017": "27c64f385bd2ab9b",
+  "AST-STR-018": "133bc99d9a3b42c1",
+  "AST-STR-019": "7b273952ed262c8a",
+  "AST-STR-020": "5f03b3da7c92198a",
+  "AST-STR-021": "58f2bae38af5a0c0",
+  "AST-STR-022": "6004d7cd8a91595d",
+  "AST-STR-023": "e34519f355026e6b",
+  "AST-STR-024": "3ff40e7b65ed8208",
+  "AST-STR-025": "1415a90048b5da13",
+  "AST-STR-026": "3921315eb3feb29a",
+  "AST-STR-027": "9694c0486aeb7642",
+  "AST-STR-028": "028eda998ad9f3fe",
+  "AST-STR-029": "65f846648d8531a3",
+  "AST-STR-030": "353862acb8281a17",
+  "AST-STR-031": "8076b34f1a07a1ac",
+  "AST-STR-032": "3ab444552c8128ed",
+  "AST-STR-033": "bcd0354c4818f6ad",
+  "AST-STR-034": "209494be582c8bcc",
+  "AST-STR-035": "2d443cae96d3ca0a",
+  "AST-STR-036": "a99777f49e5259e8",
+  "AST-STR-037": "af74b9e32272b855",
+  "AST-STR-038": "8301fee41c0db6e6",
+  "AST-STR-039": "0152bfddca4e5344",
+  "AST-STR-040": "673c4cbfb15f1c12",
+  "AST-STR-041": "a023e1587740769d",
+  "AST-STR-042": "306d5c4ea36eda97",
+  "AST-STR-043": "1af9bfd969f3b3a1",
+  "AST-STR-044": "e5458863662b88b2",
+  "AST-STR-045": "1fe82cfd0cd3ec35",
+  "AST-STR-046": "968e7076aa15aa0d",
+  "AST-STR-047": "bf613d80c375d693",
+  "AST-STR-048": "1eb243a2fe81a44a",
+  "AST-STR-049": "badd1f7346f61812",
+  "AST-STR-050": "638cc3b8dbc4009b",
+  "AST-STR-051": "e73bcda2eeed0fb6",
+  "AST-STR-052": "22e27228441a812c",
+  "AST-STR-053": "8bfa9c702cf977d6",
+  "AST-STR-054": "627d411c58e8621c",
+  "AST-STR-055": "d9d7c3fa9ea0e5d1",
+  "AST-STR-056": "4ac06cfd203e48d0",
+  "AST-STR-057": "d0777809356e5e68",
+  "AST-STR-058": "5a5656bc1489e9bf",
+  "AST-STR-059": "c664569ef39b72ba",
+  "AST-STR-060": "441d5ff5ec5e64fc",
+  "AST-STR-061": "2a25dc7d68678c98",
+  "AST-STR-062": "17ba47832d0f8721",
+  "AST-STR-063": "805b7bd36d2e8b4a",
+  "AST-STR-064": "d8ab3d0bfb4dcf45",
+  "AST-STR-065": "4d2980518c82d02b",
+  "AST-STR-066": "995474d57384abad",
+  "AST-STR-067": "5f67b91edd141c91",
+  "AST-STR-068": "4f400bef763ac1d8",
+  "AST-STR-069": "34e5da3d89b79e60",
+  "AST-STR-070": "d0475fac016de10e",
+  "AST-STR-071": "fba3dce38eaf3e5c",
+  "AST-STR-072": "646f4622e603add9",
+  "AST-STR-073": "2f98129083f35b2d",
+  "AST-STR-074": "4ff169925809bf7e",
+  "AST-STR-075": "120e8c37726f3f5f",
+  "AST-STR-076": "84692b2d3f1efa31",
+  "AST-STR-077": "5672281e7c47f025",
+  "AST-STR-078": "1d985a0a8708e1b1",
+  "AST-STR-079": "d92057d552d773c8",
+  "AST-STR-080": "f5338d5ae05ec3f8",
+  "AST-STR-081": "67e135c5114d36bb",
+  "AST-STR-082": "b4577f17843ef5f0",
+  "AST-STR-083": "cfec647906f0887e",
+  "AST-STR-084": "b85ed48ab61c8459",
+  "AST-STR-085": "c7a0c126bbbac971",
+  "AST-STR-086": "b39a1def788cd11a",
+  "AST-STR-087": "3495d379bfd3650c",
+  "AST-STR-088": "c024ebbca3aee8bd",
+  "AST-STR-089": "11a7798050ff0872",
+  "AST-STR-090": "f7276c097184527b",
+  "AST-STR-091": "225b698c750483ab",
+  "AST-STR-092": "ab7da9068998ea27",
+  "AST-STR-093": "b89f9ad4e758fbcc",
+  "AST-STR-094": "3245fdf6bdc71cec",
+  "AST-STR-095": "985d511917405ee3",
+  "AST-STR-096": "44ddcc542fca9dd5",
+  "AST-STR-097": "2e8b335f09b9df30",
+  "AST-STR-098": "d3d59c1f7b93dcc4",
+  "AST-STR-099": "8aec63448715bda9",
+  "AST-STR-100": "8495fbe60a8e3abb",
+  "AST-SUN-001": "cc9d8c2563d41898",
+  "AST-SUN-002": "f3efbf63c91c9115",
+  "AST-SUN-003": "70a9209c6888a763",
+  "AST-SUN-004": "b619b1ae915f2b9f",
+  "AST-SUN-005": "32c620894396182b",
+  "AST-SUN-006": "53c48e72e99ad87b",
+  "AST-SUN-007": "18ea516188c03b55",
+  "AST-SUN-008": "03d12239c11ba8ea",
+  "AST-SUN-009": "74dc8f7c83f259c1",
+  "AST-SUN-010": "388224322c164614",
+  "AST-SUN-011": "a58660fa26d590bc",
+  "AST-SUN-012": "3032ea9fcee1e087",
+  "AST-SUN-013": "32f807f011171f9b",
+  "AST-SUN-014": "23ba04beb06911cb",
+  "AST-SUN-015": "e71dc282d13d7692",
+  "AST-SUN-016": "e08f8a31c06ce448",
+  "AST-SUN-017": "b890c82f787cea23",
+  "AST-SUN-018": "99de0f9fa33ad6cd",
+  "AST-SUN-019": "f0b937c023c683ac",
+  "AST-SUN-020": "e44f85770e022a65",
+  "AST-SUN-021": "1394b52b4d53525e",
+  "AST-SUN-022": "2c8309da721fca23",
+  "AST-SUN-023": "56d5e583cce70b38",
+  "AST-SUN-024": "edbac260fbb49006",
+  "AST-SUN-025": "789037ca43cf9421",
+  "AST-SUN-026": "215991a24d261302",
+  "ATM-CIR-001": "d25bc4b690317e9b",
+  "ATM-CIR-002": "720f3817b2aa0e1c",
+  "ATM-CIR-003": "a50ba592c7b03368",
+  "ATM-CIR-004": "31cf14330670164e",
+  "ATM-CIR-005": "b07c2e80b8a1b010",
+  "ATM-CIR-006": "41723251f35a1c69",
+  "ATM-CIR-007": "2f3583783ef589bd",
+  "ATM-CIR-008": "e02c612aa9c980e5",
+  "ATM-CIR-009": "25c358b5f6268be6",
+  "ATM-CIR-010": "33c3a746549152bc",
+  "ATM-CIR-011": "ae8953ef3e340863",
+  "ATM-CIR-012": "b7f38bb346170ef8",
+  "ATM-CIR-013": "190b4faa29d80be6",
+  "ATM-CIR-014": "4d6a1ad349d1caff",
+  "ATM-CIR-015": "b2f47dc6151ee52d",
+  "ATM-CIR-016": "316b50f443591071",
+  "ATM-CIR-017": "392f1d1973f8a17a",
+  "ATM-CIR-018": "461e3e5f42a35ab7",
+  "ATM-CIR-019": "61bce9357128f7ea",
+  "ATM-CIR-020": "4d99cdb85838b645",
+  "ATM-CIR-021": "8888c781d8e275a5",
+  "ATM-CIR-022": "24a10ced1669db40",
+  "ATM-CIR-023": "633440b3fb6a7e03",
+  "ATM-CIR-024": "c335688e5ee0c2fa",
+  "ATM-CIR-025": "41f0addc9cabda03",
+  "ATM-CIR-026": "2c52c717eb9068cf",
+  "ATM-CIR-027": "4fb63ee6cb8cd6b3",
+  "ATM-CIR-028": "c12957913438f0b0",
+  "ATM-CIR-029": "051868fea0d903d4",
+  "ATM-CIR-030": "7a71b21f9751a1ae",
+  "ATM-CIR-031": "6902d34f24661692",
+  "ATM-CIR-032": "2f30612134077043",
+  "ATM-CIR-033": "e047ae5d8a527df5",
+  "ATM-CIR-034": "b995449089efd170",
+  "ATM-CIR-035": "d77715bea78ad35e",
+  "ATM-CIR-036": "e2ba16d8e645f354",
+  "ATM-CIR-037": "0613d9ab959e1523",
+  "ATM-CIR-038": "e27fc8388bbce43c",
+  "ATM-CIR-039": "66294fd029e2daca",
+  "ATM-CIR-040": "cce160d9245aa834",
+  "ATM-CIR-041": "959f0728536d244e",
+  "ATM-CIR-042": "ec599fabb6ccefec",
+  "ATM-CIR-043": "d61ffd6b2c2b778f",
+  "ATM-CIR-044": "6f42fd77337fca89",
+  "ATM-CIR-045": "d43d2207a74a8df0",
+  "ATM-CIR-046": "9446f9e2a52b993f",
+  "ATM-CIR-047": "9a80ebe9c938b6ce",
+  "ATM-CIR-048": "e3cc90b1a66692e1",
+  "ATM-CIR-049": "8af71f31b3013276",
+  "ATM-CIR-050": "63d6a73c98966188",
+  "ATM-CIR-051": "9018f7fab50cefd0",
+  "ATM-CIR-052": "35824cd456eaa63e",
+  "ATM-CLD-001": "b360abdd614a9b4f",
+  "ATM-CLD-002": "dca41b13c5402b29",
+  "ATM-CLD-003": "ca4267fbf75dd9cf",
+  "ATM-CLD-004": "e67914e54ff99baa",
+  "ATM-CLD-005": "fc7db89be8ac7c3f",
+  "ATM-CLD-006": "16dc3cdad3a4e4a9",
+  "ATM-CLD-007": "63ffe556734426ae",
+  "ATM-CLD-008": "d0e092ecb9b4342d",
+  "ATM-CLD-009": "5fa59a34ca18d17d",
+  "ATM-CLD-010": "aa0f4c0841c48596",
+  "ATM-CLD-011": "b040ec6c93108a5a",
+  "ATM-CLD-012": "7c0d0841f56bc5f8",
+  "ATM-CLD-013": "8fe281a72b4aedd3",
+  "ATM-CLD-014": "6b5c089cf98ed63f",
+  "ATM-CLD-015": "a56190fdc39416ce",
+  "ATM-CLD-016": "a69f77f6dfce15f4",
+  "ATM-CLD-017": "3cb00b51eb75af0a",
+  "ATM-CLD-018": "9879c21694930cd2",
+  "ATM-CLD-019": "8af45113ed6de470",
+  "ATM-CLD-020": "af8b63aa176079d8",
+  "ATM-CLD-021": "29d6796b5d53dff6",
+  "ATM-CLD-022": "5343a255ca560441",
+  "ATM-CLD-023": "45e6dbce62cc1108",
+  "ATM-CLD-024": "b9bbe4b7f151dcf4",
+  "ATM-CLD-025": "f9416db36f4537f6",
+  "ATM-CLD-026": "8a42b5e4cdfed571",
+  "ATM-CLD-027": "c2c3f8954179b8bb",
+  "ATM-CLD-028": "b3e4294426e27cd5",
+  "ATM-CLD-029": "6e4c181f37f7a3e7",
+  "ATM-CLD-030": "2ab5e54bdfd063bc",
+  "ATM-CLD-031": "54cf32773e9bf0ad",
+  "ATM-CLD-032": "cef1b3757bc1b590",
+  "ATM-CLD-033": "69dadc0e1d54cb93",
+  "ATM-CLD-034": "acfcd5ee603af907",
+  "ATM-CLD-035": "153ff95ee1ce0a68",
+  "ATM-CLD-036": "9e9b103f7d97b365",
+  "ATM-CLD-037": "5ee31e061aea895a",
+  "ATM-CLD-038": "735c6f179370834f",
+  "ATM-CLD-039": "c6f46af9d2e05829",
+  "ATM-CLD-040": "8786de3155a8d660",
+  "ATM-CLD-041": "3f4a9ff379d69074",
+  "ATM-CLD-042": "295105c8fbd6facb",
+  "ATM-CLD-043": "56f9717948c0eb64",
+  "ATM-CLD-044": "411f745c5d368440",
+  "ATM-CLD-045": "e6a4e28b18c1cb03",
+  "ATM-ENV-001": "f6e7d56831c6302b",
+  "ATM-ENV-002": "886eefc3b93bb6f4",
+  "ATM-ENV-003": "3fc20913b85cbd00",
+  "ATM-ENV-004": "f7fb4c815acbfaec",
+  "ATM-ENV-005": "1de27a5a59e33769",
+  "ATM-ENV-006": "5b2b792e4bf8485a",
+  "ATM-ENV-007": "367c5fee9af79575",
+  "ATM-ENV-008": "45c396d88d030a50",
+  "ATM-ENV-009": "f9980a0432ca0027",
+  "ATM-ENV-010": "eb72c4a745ba21a0",
+  "ATM-ENV-011": "5b560c3b14eb5059",
+  "ATM-ENV-012": "9cadbc44072ac581",
+  "ATM-ENV-013": "7bdb56548ff1b055",
+  "ATM-ENV-014": "b4f47550f069dc24",
+  "ATM-ENV-015": "83a90d4f5ca43c65",
+  "ATM-ENV-016": "3930e28e4de8da35",
+  "ATM-ENV-017": "c48430a4fc9f26c7",
+  "ATM-ENV-018": "2d1839f29cf006a4",
+  "ATM-ENV-019": "ab86568af8b58cf1",
+  "ATM-ENV-020": "d99aa08c7e663d81",
+  "ATM-ENV-021": "5cbb6391b612b233",
+  "ATM-ENV-022": "5167d4e7dfa9756c",
+  "ATM-ENV-023": "fe29529f885dc931",
+  "ATM-ENV-024": "7b866521d9514b4e",
+  "ATM-ENV-025": "5daee619de146537",
+  "ATM-ENV-026": "9479f052bab028c0",
+  "ATM-ENV-027": "cfea49f35910d6d3",
+  "ATM-ENV-028": "6e1d24b449059735",
+  "ATM-ENV-029": "412f5c04bac7e704",
+  "ATM-ENV-030": "4df473842d30546d",
+  "ATM-ENV-031": "d60772c549a16214",
+  "ATM-ENV-032": "2fe12b26b880c2aa",
+  "ATM-ENV-033": "60ad71feef282b2a",
+  "ATM-ENV-034": "937f4a8e68421e90",
+  "ATM-ENV-035": "3e39f4ef3cc75aa6",
+  "ATM-ENV-036": "055919b9e1bc0370",
+  "ATM-ENV-037": "f66c8f66dd37da4d",
+  "ATM-ENV-038": "c7a286924b5a7328",
+  "ATM-JWX-001": "44c08af5be3ae314",
+  "ATM-JWX-002": "3de8c65082dc1605",
+  "ATM-JWX-003": "141bc4c1835988d1",
+  "ATM-JWX-004": "a35de08f0072a710",
+  "ATM-JWX-005": "03643fd65dab8dfe",
+  "ATM-JWX-006": "5f876bc81870db95",
+  "ATM-JWX-007": "9c3a8d2ef197afe3",
+  "ATM-JWX-008": "07401adad70f28f4",
+  "ATM-JWX-009": "7fc7108cb4503e70",
+  "ATM-JWX-010": "33b5bac2b78d3175",
+  "ATM-JWX-011": "6401be4f30f55345",
+  "ATM-JWX-012": "0f3d60bab71d46b4",
+  "ATM-JWX-013": "69d29b96bcd4a73b",
+  "ATM-JWX-014": "b7cecc2655dac8b6",
+  "ATM-JWX-015": "7a747b723a1ee22a",
+  "ATM-JWX-016": "d12d3a6e85b3ac69",
+  "ATM-JWX-017": "5edec8698c1149e3",
+  "ATM-JWX-018": "ab4bdce28ba246fc",
+  "ATM-JWX-019": "de895aa316c9366c",
+  "ATM-JWX-020": "adc71faf89858a8a",
+  "ATM-JWX-021": "0f1019c7c2346244",
+  "ATM-JWX-022": "fc34458742e18c05",
+  "ATM-JWX-023": "3868de85e1ab3144",
+  "ATM-JWX-024": "321e69171f25399a",
+  "ATM-JWX-025": "fb6fe3d8b0f8d249",
+  "ATM-JWX-026": "d60bdb6b76e80031",
+  "ATM-JWX-027": "1a930d428cdc911b",
+  "ATM-JWX-028": "b909127bac8b2bfb",
+  "ATM-JWX-029": "c1b00a6fccce84a8",
+  "ATM-JWX-030": "d2a946c0841e8925",
+  "ATM-JWX-031": "6b883506a4b540bd",
+  "ATM-JWX-032": "4fffa0575ea6dc67",
+  "ATM-OCN-001": "c59749fcee7324bb",
+  "ATM-OCN-002": "1e8cae173ccc8f64",
+  "ATM-OCN-003": "e4e855f966ccb230",
+  "ATM-OCN-004": "c9403d2876029ecb",
+  "ATM-OCN-005": "5cc0582d5803f5cd",
+  "ATM-OCN-006": "dd3432317c97b6f6",
+  "ATM-OCN-007": "6e2f73f16a797ec3",
+  "ATM-OCN-008": "2811ad85098e4d36",
+  "ATM-OCN-009": "70136ed0a84f4bb9",
+  "ATM-OCN-010": "0595b9612e1cf46d",
+  "ATM-OCN-011": "0edadf833ed06fb6",
+  "ATM-OCN-012": "c1084a0b6e2e2064",
+  "ATM-OCN-013": "f2ad2d3188cd5bfb",
+  "ATM-OCN-014": "c7392dde53f604ce",
+  "ATM-OCN-015": "fc7e561066549b02",
+  "ATM-OCN-016": "f749b14b7032dcf9",
+  "ATM-OCN-017": "07f8f1dc7d62b168",
+  "ATM-OCN-018": "118230f72a4e2b82",
+  "ATM-OCN-019": "e890bf143875fbf7",
+  "ATM-OCN-020": "7757c74b3e4c9ef6",
+  "ATM-OCN-021": "4c3cf5f722ddb453",
+  "ATM-OCN-022": "dbdd7ead01f964ec",
+  "ATM-OCN-023": "35bc38663dd3dfda",
+  "ATM-OCN-024": "7240efbc7089e0e1",
+  "ATM-OCN-025": "2c1e8e7fef5eeb23",
+  "ATM-OCN-026": "582195a78e0b1b69",
+  "ATM-OCN-027": "11fca15419121e29",
+  "ATM-OCN-028": "4740a3ffe49e000b",
+  "ATM-OCN-029": "e4dc299a5718a87d",
+  "ATM-OCN-030": "f875c4b9f39cdb97",
+  "ATM-OCN-031": "e5ff1a45d794cce4",
+  "ATM-OCN-032": "9e999eb3c2c060b9",
+  "ATM-OCN-033": "7c6be20ad77ecd3e",
+  "ATM-OCN-034": "9087f0914da221d8",
+  "ATM-OCN-035": "9bde48b4b2531be7",
+  "ATM-OCN-036": "13584f948b625843",
+  "ATM-OCN-037": "4beee2c028dd0acd",
+  "ATM-OCN-038": "4a676e827a5552bf",
+  "ATM-OCN-039": "d95f0a83a40e34d6",
+  "ATM-OCN-040": "854154b2b56a350a",
+  "ATM-OCN-041": "e67e2b0e942675d8",
+  "ATM-OCN-042": "c99b977ee31f7eba",
+  "ATM-OCN-043": "2737981a33628bfa",
+  "ATM-OCN-044": "a62119d26e0064e0",
+  "ATM-OCN-045": "4a0c5be1daed9a51",
+  "ATM-OCN-046": "b6e451e50f926248",
+  "ATM-OCN-047": "3160eaeb56087713",
+  "ATM-OCN-048": "72d803aa81945af1",
+  "ATM-OCN-049": "4a3f6f3cdafd5e45",
+  "ATM-OCN-050": "4ecc82a714949d0f",
+  "ATM-OCN-051": "044c247488e7969f",
+  "ATM-OCN-052": "c08e63d942fb3a65",
+  "ATM-OCN-053": "6850e1788e2fa282",
+  "ATM-OCN-054": "b1c8f5b2e51e7488",
+  "ATM-OCN-055": "d3f0b857e03b4010",
+  "ATM-OCN-056": "87b65b06c5539339",
+  "ATM-OCN-057": "86f937f1529d7b94",
+  "ATM-OCN-058": "7e124580ad7f78e1",
+  "ATM-OCN-059": "156ce637f26c432d",
+  "ATM-OCN-060": "c6693eb4eab0f9ec",
+  "ATM-OCN-061": "18eed499e06310db",
+  "ATM-OCN-062": "353724bba691b52e",
+  "ATM-OCN-063": "33899a041e19d4bb",
+  "ATM-OCN-064": "4de42296fa65f9b7",
+  "ATM-OCN-065": "ee9a8ae1834fdf13",
+  "ATM-OCN-066": "c56c81bcc2165495",
+  "ATM-OCN-067": "dfe863649c9ec902",
+  "ATM-OCN-068": "5c6335e228949441",
+  "ATM-OCN-069": "1305740db5598887",
+  "ATM-OCN-070": "7e607c80120688ff",
+  "ATM-RAD-001": "238bfb2ad3d8319e",
+  "ATM-RAD-002": "26ebd1feaa42edb5",
+  "ATM-RAD-003": "1514d8caf108a764",
+  "ATM-RAD-004": "44db372cccd8705e",
+  "ATM-RAD-005": "2bf9beea9eab5c0e",
+  "ATM-RAD-006": "c57c4288e69b255e",
+  "ATM-RAD-007": "b731ce9e966c8bcd",
+  "ATM-RAD-008": "998ae5a38169dd4a",
+  "ATM-RAD-009": "8dea0840e610a72c",
+  "ATM-RAD-010": "0474bb5adecc604d",
+  "ATM-RAD-011": "98eaf20047805fd3",
+  "ATM-RAD-012": "f89205ea1b9aee35",
+  "ATM-RAD-013": "5864bb894d869e69",
+  "ATM-RAD-014": "4150631bc3a1af75",
+  "ATM-RAD-015": "3839888cf6b2defa",
+  "ATM-RAD-016": "97637b1c4a25607a",
+  "ATM-RAD-017": "19c8522d211d44fe",
+  "ATM-RAD-018": "52c20da1e25aa886",
+  "ATM-RAD-019": "d05537442a6001d0",
+  "ATM-RAD-020": "3093071e16d8278e",
+  "ATM-RAD-021": "4d1d87b8424a8b5d",
+  "ATM-RAD-022": "86175bb625223bf0",
+  "ATM-RAD-023": "0e4b5827080f57b5",
+  "ATM-RAD-024": "94f2505fa3236e28",
+  "ATM-RAD-025": "406903c166feca63",
+  "ATM-RAD-026": "640122e7407dab8b",
+  "ATM-RAD-027": "ecea54215abd371e",
+  "ATM-RAD-028": "34345f0398e81af0",
+  "ATM-RAD-029": "ddfd7182289421c2",
+  "ATM-RAD-030": "86b717db1ec16f5f",
+  "ATM-RAD-031": "8c6cd28c8b15dffe",
+  "ATM-RAD-032": "c6502e9001c7d69b",
+  "ATM-RAD-033": "dc2c8c20ee027dd5",
+  "ATM-RAD-034": "f2c13c099bc4f415",
+  "ATM-RAD-035": "ebc927c96e498ac3",
+  "ATM-RAD-036": "a66ff1ffa8ada58e",
+  "ATM-RAD-037": "14dbf671b5676e15",
+  "ATM-STR-001": "73dcf5524df1475d",
+  "ATM-STR-002": "8ccafbcd4a423151",
+  "ATM-STR-003": "6fa84888ac33c674",
+  "ATM-STR-004": "3350eaea15a474f3",
+  "ATM-STR-005": "f530b6cef6401ab6",
+  "ATM-STR-006": "abe572d579776c33",
+  "ATM-STR-007": "4f3d07c984f925fe",
+  "ATM-STR-008": "94a6a08530d4b94b",
+  "ATM-STR-009": "ff15490205164ad7",
+  "ATM-STR-010": "2afcad43f7f17a58",
+  "ATM-STR-011": "25a1e0fa3457c44a",
+  "ATM-STR-012": "6f817a4ef1e2a8bd",
+  "ATM-STR-013": "9b732338654db828",
+  "ATM-STR-014": "e03b21866bad8894",
+  "ATM-STR-015": "e77137418cabcf6a",
+  "ATM-STR-016": "6b4f898bf4924e84",
+  "ATM-STR-017": "fc241655016fd011",
+  "ATM-STR-018": "40d83e76fa0e19a4",
+  "ATM-STR-019": "735a32d44ba474b3",
+  "ATM-STR-020": "eba693abf0a2aa0c",
+  "ATM-STR-021": "808121f90147f61c",
+  "ATM-STR-022": "64e76306a46f6f1e",
+  "ATM-STR-023": "c3b1379b4410d673",
+  "ATM-STR-024": "f1d21893306d4867",
+  "ATM-STR-025": "662006e6df4423e6",
+  "ATM-STR-026": "1c246e3709261ec3",
+  "ATM-STR-027": "4c50e711f06fab7f",
+  "ATM-STR-028": "ed1ed60dce822e64",
+  "ATM-STR-029": "98185e1391f7e0e2",
+  "ATM-STR-030": "599ba74d3eb0fcf1",
+  "ATM-STR-031": "44ad15b417aa6a4b",
+  "ATM-STR-032": "69abc99e71589ee1",
+  "ATM-STR-033": "1f18b253d2c051f3",
+  "GEO-FOS-001": "0799f2deffe6f0d9",
+  "GEO-FOS-002": "2242c9f27efcabe5",
+  "GEO-FOS-003": "45f24e7e2bcccc0e",
+  "GEO-FOS-004": "c398085573aaed52",
+  "GEO-FOS-005": "d3e9d9142fa10953",
+  "GEO-FOS-006": "c431d58146dbd467",
+  "GEO-FOS-007": "96985c5893930906",
+  "GEO-FOS-008": "c67cf554cc5fe415",
+  "GEO-FOS-009": "2afba0633724be89",
+  "GEO-FOS-010": "8427c5c211cd3300",
+  "GEO-FOS-011": "cb106d2781816eed",
+  "GEO-FOS-012": "561b208a8e1a8c47",
+  "GEO-FOS-013": "6a3f3318203a20e8",
+  "GEO-FOS-014": "cbda17eefc75020d",
+  "GEO-FOS-015": "1891727c3d26b24a",
+  "GEO-FOS-016": "76c8c49b3ef9b4ff",
+  "GEO-FOS-017": "c898e5fadf83faa2",
+  "GEO-FOS-018": "d2ea52c0c8384b00",
+  "GEO-FOS-019": "3756d807d4680f34",
+  "GEO-FOS-020": "bf0e4b080e424b3b",
+  "GEO-FOS-021": "6a507d6f5557526d",
+  "GEO-FOS-022": "343b8c609facb681",
+  "GEO-FOS-023": "069f1d0bd0fee60b",
+  "GEO-FOS-024": "d9532aadb137bbc5",
+  "GEO-FOS-025": "a6e186908a499b12",
+  "GEO-FOS-026": "6f41acf610631366",
+  "GEO-FOS-027": "6e05ac99ffd1114a",
+  "GEO-FOS-028": "2a383152574a48ec",
+  "GEO-FOS-029": "c7cfc78d9008ed07",
+  "GEO-FOS-030": "1cfdc9163c767d08",
+  "GEO-FOS-031": "5abfbaacffdd5f70",
+  "GEO-FOS-032": "35504f328c9bd0d7",
+  "GEO-FOS-033": "8164af1ec1664349",
+  "GEO-FOS-034": "db214a30c357fb79",
+  "GEO-HIS-001": "82a4b15c56b859b5",
+  "GEO-HIS-002": "4ae6b71d1ad908e6",
+  "GEO-HIS-003": "b624e34547a104cd",
+  "GEO-HIS-004": "3db03a822b6fc76f",
+  "GEO-HIS-005": "e136d74c747c6910",
+  "GEO-HIS-006": "60ba30aeb9ee299c",
+  "GEO-HIS-007": "535d9d31c2fe933e",
+  "GEO-HIS-008": "7b053124357a06a4",
+  "GEO-HIS-009": "857d17fc1399cd9e",
+  "GEO-HIS-010": "ad286d3eedefedec",
+  "GEO-HIS-011": "02bba54b6273f244",
+  "GEO-HIS-012": "44e256d1785a0bc3",
+  "GEO-HIS-013": "204b45cc67148629",
+  "GEO-HIS-014": "aeebe79f5d2bed14",
+  "GEO-HIS-015": "49c6685b096b01ef",
+  "GEO-HIS-016": "19f9d631a03b403b",
+  "GEO-HIS-017": "0b0e80bdb9ee077b",
+  "GEO-HIS-018": "e05d6be229ad12e7",
+  "GEO-HIS-019": "99d9185db8993302",
+  "GEO-HIS-020": "a501663f2fd1dcfb",
+  "GEO-HIS-021": "c85cdb7409d70f88",
+  "GEO-HIS-022": "3e617c308b2d650f",
+  "GEO-HIS-023": "607b755635368933",
+  "GEO-HIS-024": "54c43d337217017f",
+  "GEO-HIS-025": "db525c2c30bf67b7",
+  "GEO-HIS-026": "792b3b31749a983e",
+  "GEO-HIS-027": "58fcea55aab6359e",
+  "GEO-HIS-028": "0d23a3694b1fef8c",
+  "GEO-HIS-029": "2936ba7beee21389",
+  "GEO-HIS-030": "2e2b08f091fd058f",
+  "GEO-HIS-031": "b971f362d58f7974",
+  "GEO-HIS-032": "522abc2a57563024",
+  "GEO-HIS-033": "dd4253a21308f895",
+  "GEO-HIS-034": "4570bf28d1d72534",
+  "GEO-HIS-035": "a924ebbcc1238033",
+  "GEO-HIS-036": "88b61959cf72ad0f",
+  "GEO-HIS-037": "32102350017e37c3",
+  "GEO-HIS-038": "410ed453d51f3df5",
+  "GEO-HIS-039": "d2a4d4805a144590",
+  "GEO-HIS-040": "1866a0cfbe8e92fa",
+  "GEO-HIS-041": "4f670dbdebe3655a",
+  "GEO-HIS-042": "bff0cde55db4c45b",
+  "GEO-HIS-043": "d1bb42bab1cbe60d",
+  "GEO-HIS-044": "57f42b200a6363c5",
+  "GEO-HIS-045": "26273a4f1ba0cecf",
+  "GEO-HIS-046": "93b01bbfd0e38da1",
+  "GEO-HIS-047": "ac45629603b7d497",
+  "GEO-JPN-001": "571360cd8da7c6e2",
+  "GEO-JPN-002": "14813ab69db5708a",
+  "GEO-JPN-003": "7e1a61e88796663a",
+  "GEO-JPN-004": "8bfef0865c055a2e",
+  "GEO-JPN-005": "bb4db92ae71b2625",
+  "GEO-JPN-006": "854a4d80d44430f9",
+  "GEO-JPN-007": "4e501b407e8db917",
+  "GEO-JPN-008": "01f918858e91fea9",
+  "GEO-JPN-009": "a03a8d1215576715",
+  "GEO-JPN-010": "e180a265c9a8c2ff",
+  "GEO-JPN-011": "fad166b897ca4ac1",
+  "GEO-JPN-012": "9b20135f757fa996",
+  "GEO-JPN-013": "bfeba1f911ba3b26",
+  "GEO-JPN-014": "72d8d3bf98721404",
+  "GEO-JPN-015": "317b11dc6ff902c7",
+  "GEO-JPN-016": "4269bfc9d695110f",
+  "GEO-JPN-017": "fe9dc6f2751d4026",
+  "GEO-JPN-018": "d16911bc949413ba",
+  "GEO-JPN-019": "892cf718f409cdad",
+  "GEO-MET-001": "f41c003709287a41",
+  "GEO-MET-002": "6589deb5d42828b4",
+  "GEO-MET-003": "fe8aa4805deb50a5",
+  "GEO-MET-004": "45848f6a6f26ca5f",
+  "GEO-MET-005": "345e8ace649cbf17",
+  "GEO-MET-006": "0bbb6146a2c9ad17",
+  "GEO-MET-007": "deb9370e1e1ed5bc",
+  "GEO-MET-008": "7f316ba2cf81c796",
+  "GEO-MET-009": "15d6b14ef6b2c94d",
+  "GEO-MET-010": "f0fbaf3d1619c3f9",
+  "GEO-MET-011": "dabf4301911bbb16",
+  "GEO-MET-012": "bfe80fe6448d562b",
+  "GEO-MET-013": "68481d8d9ffe0f57",
+  "GEO-MET-014": "862f084db8f12a32",
+  "GEO-MET-015": "232da3f9c109e2d0",
+  "GEO-MET-016": "f8e22b5fc5815dd1",
+  "GEO-MET-017": "0a75f3b9c15f19b2",
+  "GEO-MET-018": "e34f0dd657c47975",
+  "GEO-MET-019": "db5f27795403fb2a",
+  "GEO-MET-020": "ffef85b02f5ffef0",
+  "GEO-MET-021": "40b19c11bc4a68b0",
+  "GEO-MET-022": "c78e433c4972277d",
+  "GEO-MET-023": "063ff5ea9d7972da",
+  "GEO-MET-024": "e1070636879aec17",
+  "GEO-MET-025": "927b8b6a891f411d",
+  "GEO-MET-026": "f683b0c9f5f1e7ab",
+  "GEO-MET-027": "d9918d82f0c78f4f",
+  "GEO-MET-028": "24c43b0809c9d89f",
+  "GEO-MET-029": "9dfac083dc91aaef",
+  "GEO-SED-001": "06f45d0cff9dc699",
+  "GEO-SED-002": "c8d815cda2b740ed",
+  "GEO-SED-003": "de0887f7dea8e453",
+  "GEO-SED-004": "dde76e6b1fb15802",
+  "GEO-SED-005": "24b6950d1c810a89",
+  "GEO-SED-006": "bae6661226539651",
+  "GEO-SED-007": "2ff47a68f01a35ca",
+  "GEO-SED-008": "ba8fe3bc9b5901b5",
+  "GEO-SED-009": "c2e12b383516988b",
+  "GEO-SED-010": "60afafb81df5cf31",
+  "GEO-SED-011": "d1e4c849f7ac71e8",
+  "GEO-SED-012": "41cd2a4a6b238f55",
+  "GEO-SED-013": "a2978743e66a55f6",
+  "GEO-SED-014": "6b7ad99984ccf408",
+  "GEO-SED-015": "44445931da31e938",
+  "GEO-SED-016": "b9d98163b44d350d",
+  "GEO-SED-017": "cd7e4e9e8c8107bc",
+  "GEO-SED-018": "7a7112960e6b222a",
+  "GEO-SED-019": "2cdd944c20caa94c",
+  "GEO-SED-020": "e42677c9784fed11",
+  "GEO-SED-021": "5b278241c6268115",
+  "GEO-SED-022": "5b96dcdfb78db194",
+  "GEO-SED-023": "77c65cabc5d5c02a",
+  "GEO-SED-024": "38bebaf657383f12",
+  "GEO-SED-025": "cd5caf7fa7495e73",
+  "GEO-SED-026": "bbb7ae12a1ca0609",
+  "GEO-SED-027": "9862bfe1e8f23a48",
+  "GEO-SED-028": "0d796101234d2860",
+  "GEO-SED-029": "3a127bfbeb1e18a3",
+  "GEO-SED-030": "504c65216a40dc0d",
+  "GEO-SED-031": "99cbb6348aa5910b",
+  "GEO-SED-032": "c544dfa1e4dcd4e0",
+  "GEO-SED-033": "87031683ee9dcbb0",
+  "GEO-SED-034": "4bba9ee5a68afdae",
+  "GEO-SED-035": "a526aa55826adb23",
+  "GEO-SED-036": "7d641d3ef76b649c",
+  "GEO-SED-037": "77b8cd0b8853ac84",
+  "GEO-SED-038": "0cbb9622830c00ea",
+  "GEO-SED-039": "32b1c694bbe24e10",
+  "GEO-SED-040": "34519a95fd91b895",
+  "GEO-SED-041": "1b0808202bf92350",
+  "GEO-SED-042": "4c14e3bb95eddf5a",
+  "GEO-SED-043": "6d8dcc4e3696a2cc",
+  "GEO-SED-044": "0f7f9002aa0a19bf",
+  "GEO-SED-045": "8166e785fd0471de",
+  "GEO-SED-046": "e5385f6fa5a46dca",
+  "GEO-SED-047": "da55570a66d631e2",
+  "GEO-STR-001": "af284ee0c38c5b50",
+  "GEO-STR-002": "2d7f4b6cbfc73420",
+  "GEO-STR-003": "f656ac45bc3d5941",
+  "GEO-STR-004": "bdd8b3d1b7a4a6ba",
+  "GEO-STR-005": "7c1604cce55da680",
+  "GEO-STR-006": "72d3dd7b2d257d6a",
+  "GEO-STR-007": "29b95e21df591dbc",
+  "GEO-STR-008": "5bd2d9e5197692c7",
+  "GEO-STR-009": "91101179d1e48b86",
+  "GEO-STR-010": "c7d35bf921772b53",
+  "GEO-STR-011": "c636b9f874b6e2ae",
+  "GEO-STR-012": "83bb8569809879da",
+  "GEO-STR-013": "9b34ab0ae22ecac0",
+  "GEO-STR-014": "a2e8e96b2e2113c2",
+  "GEO-STR-015": "85b5f4310488481e",
+  "GEO-STR-016": "738843992cf63347",
+  "GEO-STR-017": "eaec1a82b0e80382",
+  "GEO-STR-018": "26c9b6421d9ed622",
+  "GEO-STR-019": "1d08167293f53e08",
+  "GEO-STR-020": "983cea070d177076",
+  "GEO-STR-021": "495be9ad2fa25d5b",
+  "GEO-STR-022": "5d7c027299c1740b",
+  "GEO-STR-023": "d6ffa3086680c51e",
+  "GEO-STR-024": "4408fcc11d11cbbd",
+  "GEO-STR-025": "491559740db33d0d",
+  "GEO-STR-026": "39c6c65e8a3dc8ec",
+  "GEO-STR-027": "ea3c2711ff0f4040",
+  "GEO-STR-028": "4fd6ebb8f6510d4a",
+  "GEO-STR-029": "b8a0b1b95bba9104",
+  "GEO-STR-030": "b43698e0b45fa510",
+  "GEO-STR-031": "a57f80e1d69e7808",
+  "GEO-STR-032": "aae12530c1a74e08",
+  "GEO-STR-033": "ef9d315dfec6870f",
+  "GEO-STR-034": "5209028ae0548b9a",
+  "GEO-STR-035": "aed8be71cce28475",
+  "GEO-STR-036": "079bc6e5fc78a4ba",
+  "GEO-STR-037": "681b7b06f558fec0",
+  "GEO-STR-038": "33eed56a192a4f68",
+  "GEO-STR-039": "bdd9771fda270b0b",
+  "GEO-STR-040": "26fbf1979ea9f596",
+  "GEO-STR-041": "91c42b55045fd425",
+  "GEO-STR-042": "2baea041e21da50f",
+  "GEO-STR-043": "97fd614c3c411f92",
+  "GEO-STR-044": "123fd5ccffd7b858",
+  "GEO-STR-045": "3c74addc44db113b",
+  "GEO-STR-046": "533fa96cdbd796b3",
+  "GEO-STR-047": "840eddb3fcb0e7fd",
+  "GEO-STR-048": "37cda6425486163a",
+  "GEO-STR-049": "d2607dd394535cb7",
+  "GEO-STR-050": "a53dc13d00eba4f5",
+  "GEO-STR-051": "9f0c589462c1b29b",
+  "GEO-STR-052": "5f55b863087069a1",
+  "GEO-STR-053": "996daf547a4590c2",
+  "GEO-STR-054": "13d9d6495183445d",
+  "GEO-STR-055": "2875942c715271d8",
+  "GEO-STR-056": "0a27f0541d6298b2",
+  "GEO-STR-057": "83b291d6aecfb589",
+  "GEO-STR-058": "062a69b6fd13aa9f",
+  "GEO-STR-059": "d6d212c03e68503d",
+  "GEO-STR-060": "b10b85bd7dcca7a1",
+  "GEO-STR-061": "b2cbb7655c84acfe",
+  "GEO-STR-062": "55af3ebea9cc53d5",
+  "GEO-STR-063": "cd23c0916ec41667",
+  "GEO-STR-064": "369d2ed379b48bc4",
+  "GEO-STR-065": "f1b0626850a0be76",
+  "GEO-STR-066": "9d025fc17c4ccf67",
+  "GEO-STR-067": "ec4c07c812c47e4d",
+  "GEO-STR-068": "9c4ec2e89371f2f4",
+  "GEO-STR-069": "e192429f606cb0c9",
+  "GEO-STR-070": "6c6c8b8b658bf9f0",
+  "GEO-STR-071": "1a7943c1d26f9292",
+  "GEO-STR-072": "cb330a29b0c23b74",
+  "GEO-STR-073": "b0b6ea7e24949669",
+  "GEO-STR-074": "937de8cdcef1ff56",
+  "GEO-STR-075": "91189cf193f772da",
+  "GEO-STR-076": "1e6b2bb7d332d11b",
+  "SOL-EQK-001": "55f0ce6f5b24551f",
+  "SOL-EQK-002": "2ce39144fafef206",
+  "SOL-EQK-003": "78964d0aebd73790",
+  "SOL-EQK-004": "24d9bc613b4e4dc4",
+  "SOL-EQK-005": "0a0db62218ef125f",
+  "SOL-EQK-006": "c7eda343988ba8ff",
+  "SOL-EQK-007": "8310a8ca85b5f4ce",
+  "SOL-EQK-008": "b1e0b63d51a07a65",
+  "SOL-EQK-009": "dea3b2dec3166632",
+  "SOL-EQK-010": "2547ebc58af9fee1",
+  "SOL-EQK-011": "e565d3d8032b9fcb",
+  "SOL-EQK-012": "2b391cb28744249d",
+  "SOL-EQK-013": "3cc76dc18a4c0637",
+  "SOL-EQK-014": "b71d521ebb293487",
+  "SOL-EQK-015": "aafeec1c0390d3ab",
+  "SOL-EQK-016": "7821e29f2c99147d",
+  "SOL-EQK-017": "2511cbace0e60220",
+  "SOL-EQK-018": "b70d0d81a1965108",
+  "SOL-EQK-019": "959d5e53eff81035",
+  "SOL-EQK-020": "9c5f80966c97b1e8",
+  "SOL-EQK-021": "aeae92cff4b379dd",
+  "SOL-EQK-022": "fc3d0d2407c67ecc",
+  "SOL-EQK-023": "e4abc4fbca41f994",
+  "SOL-EQK-024": "2f9efc5be519bb0a",
+  "SOL-EQK-025": "e56234b70e6b7fa5",
+  "SOL-EQK-026": "63b51ed3d0a80ad7",
+  "SOL-EQK-027": "042c3cb67a2bccc9",
+  "SOL-EQK-028": "c4bcf45e68279efa",
+  "SOL-EQK-029": "76a1f7d879d5d10c",
+  "SOL-EQK-030": "69bf654f6130d004",
+  "SOL-EQK-031": "9b979d0187bd0dc0",
+  "SOL-EQK-032": "d89c7d38538e6c35",
+  "SOL-EQK-033": "05dac941c20fc0fa",
+  "SOL-EQK-034": "aaa1b811f0dc03b6",
+  "SOL-EQK-035": "3b43d5eacc54adc7",
+  "SOL-EQK-036": "0bf09685bf1c7c32",
+  "SOL-EQK-037": "734ffe33b801dbb1",
+  "SOL-EQK-038": "8f0f9433d83e6ce7",
+  "SOL-EQK-039": "8078285c07c98b81",
+  "SOL-EQK-040": "3f5d37aa2eff6913",
+  "SOL-EQK-041": "27deeae9bd6802ad",
+  "SOL-EQK-042": "22d45a0743bbadc5",
+  "SOL-EQK-043": "b64ecc347bfadf65",
+  "SOL-EQK-044": "ec2bdb329ccd3767",
+  "SOL-EQK-045": "aa9c3a8837553e43",
+  "SOL-EQK-046": "cfb3b5d0c7d1f4f5",
+  "SOL-EQK-047": "7f275237dcceb315",
+  "SOL-EQK-048": "f758766bb46b53b0",
+  "SOL-EQK-049": "f377e9129f280804",
+  "SOL-EQK-050": "96054fa6c869a648",
+  "SOL-EQK-051": "735e97c7ddc10b5c",
+  "SOL-EQK-052": "f067aa8b4b7df8be",
+  "SOL-EQK-053": "7b9faf7ea54069be",
+  "SOL-EQK-054": "5af7ef0545177b65",
+  "SOL-EQK-055": "548afae80739bbe6",
+  "SOL-IGN-001": "24f4176a2d91908f",
+  "SOL-IGN-002": "b7cef457058be260",
+  "SOL-IGN-003": "8e49d7d0f3bba5fd",
+  "SOL-IGN-004": "541430dbe0cd9b90",
+  "SOL-IGN-005": "5dc2dcc172684d5d",
+  "SOL-IGN-006": "53f9bcaf10e891e2",
+  "SOL-IGN-007": "3b4215224a76786c",
+  "SOL-IGN-008": "51ab836fb411fdf1",
+  "SOL-IGN-009": "a545c7b33ee4ee47",
+  "SOL-IGN-010": "a0b0478f8161b15a",
+  "SOL-IGN-011": "8b50d1a97045ff4a",
+  "SOL-IGN-012": "6da9d8e15c363b43",
+  "SOL-IGN-013": "e18a70c477e51739",
+  "SOL-IGN-014": "369ef2ef8a3fd5c3",
+  "SOL-IGN-015": "013a62db1ec772ba",
+  "SOL-IGN-016": "51954eaa71b1f4e9",
+  "SOL-IGN-017": "1dacda7354f07b19",
+  "SOL-IGN-018": "62257c952c246039",
+  "SOL-IGN-019": "93df7307ee6a8704",
+  "SOL-IGN-020": "f1b6d01b76137d81",
+  "SOL-IGN-021": "781358f21959eb49",
+  "SOL-IGN-022": "544e26bd88709529",
+  "SOL-IGN-023": "a87a8049bc79ff65",
+  "SOL-IGN-024": "93042ba4c7b1f77d",
+  "SOL-IGN-025": "3b0da15a96c461c2",
+  "SOL-IGN-026": "665f8d8c6653a6f7",
+  "SOL-IGN-027": "901a57fba19ebda8",
+  "SOL-IGN-028": "a75fb5d7c3fe9b3e",
+  "SOL-IGN-029": "e338f9028bc8abaf",
+  "SOL-IGN-030": "5cdb24234b4af1b5",
+  "SOL-IGN-031": "4116fa16d7373717",
+  "SOL-IGN-032": "a5d3d291d8dc92c0",
+  "SOL-IGN-033": "3573249a762913b1",
+  "SOL-IGN-034": "07243644635771f5",
+  "SOL-IGN-035": "422c472b7d0d09ee",
+  "SOL-IGN-036": "d22ebf9612f4ce3e",
+  "SOL-IGN-037": "6a54a9688e9b33ef",
+  "SOL-IGN-038": "6cb2c86dd7db86de",
+  "SOL-IGN-039": "905388f24530a840",
+  "SOL-IGN-040": "3dce2c6705bdc138",
+  "SOL-IGN-041": "858ea55626673bee",
+  "SOL-IGN-042": "56249088b7d93b86",
+  "SOL-IGN-043": "664bf71318db99e3",
+  "SOL-IGN-044": "7edfa6686a961007",
+  "SOL-IGN-045": "bb3cdbe7c156a449",
+  "SOL-IGN-046": "d7bb0744bd550062",
+  "SOL-IGN-047": "e50b7441e66e5c8b",
+  "SOL-IGN-048": "4adfb8755b4b5c31",
+  "SOL-IGN-049": "24d0029e33741628",
+  "SOL-IGN-050": "73c6891e51e59bf4",
+  "SOL-IGN-051": "be85bf2b9cfe8910",
+  "SOL-IGN-052": "a7dc3af78ae69087",
+  "SOL-INT-001": "06e0c1e08bf480de",
+  "SOL-INT-002": "ed6a5fc8f60ac618",
+  "SOL-INT-003": "dea923be55ad152d",
+  "SOL-INT-004": "40a3f95f3d58f80f",
+  "SOL-INT-005": "a8d41fc2c19a7e4a",
+  "SOL-INT-006": "4563f0630acedfb8",
+  "SOL-INT-007": "347aafe251025266",
+  "SOL-INT-008": "e74ee7b68d9063a0",
+  "SOL-INT-009": "2487c61e40e17bbc",
+  "SOL-INT-010": "1d8cf58cdf942bed",
+  "SOL-INT-011": "bdd91501c359abe9",
+  "SOL-INT-012": "26396fe8817cb545",
+  "SOL-INT-013": "894583579771883b",
+  "SOL-INT-014": "6fa79274900a3061",
+  "SOL-INT-015": "405842b29b95043b",
+  "SOL-INT-016": "953dab7ac6ceadce",
+  "SOL-INT-017": "b0adcefba43d6fbc",
+  "SOL-INT-018": "4098e04ef0187349",
+  "SOL-INT-019": "de6312b390872920",
+  "SOL-INT-020": "08c784f812e359de",
+  "SOL-INT-021": "dacab4c5f6d4288e",
+  "SOL-INT-022": "8d12e8dbd5699ace",
+  "SOL-INT-023": "017a9f8e0449a6a9",
+  "SOL-INT-024": "88255351d20cd892",
+  "SOL-INT-025": "96445bb85d74b988",
+  "SOL-INT-026": "61ecfd5c64c1a295",
+  "SOL-INT-027": "22fda30d85174712",
+  "SOL-INT-028": "153c5fb2731cdb9d",
+  "SOL-INT-029": "60cad213a7a4e548",
+  "SOL-INT-030": "b6200c7ec9943319",
+  "SOL-INT-031": "533c74f6474d7861",
+  "SOL-INT-032": "31f02bfba4de9631",
+  "SOL-INT-033": "6d135cddd350c27a",
+  "SOL-INT-034": "3c5ed086c0da74cb",
+  "SOL-INT-035": "49494121aca37fe6",
+  "SOL-INT-036": "e95d5645e3038b60",
+  "SOL-INT-037": "63ea024b04bf7a3f",
+  "SOL-INT-038": "8cf5eb69c33da896",
+  "SOL-INT-039": "b8f60dc7a736770d",
+  "SOL-INT-040": "82b0888341598f8e",
+  "SOL-INT-041": "b00c83f066e8b713",
+  "SOL-INT-042": "7230649b101e3a9e",
+  "SOL-INT-043": "7eff65735d1d4332",
+  "SOL-INT-044": "5dddcdf21cf1ef34",
+  "SOL-INT-045": "745ca6251de6810e",
+  "SOL-INT-046": "178023e6043887df",
+  "SOL-INT-047": "6b138b4f04f4df69",
+  "SOL-INT-048": "b13fea38b2bf8238",
+  "SOL-INT-049": "4dca189a229e93f0",
+  "SOL-INT-050": "69bd250fc44d98b4",
+  "SOL-INT-051": "ff3dff5987763023",
+  "SOL-INT-052": "1840319d906b0a20",
+  "SOL-INT-053": "5a329949a3bdf1fc",
+  "SOL-INT-054": "969937dd89097f5d",
+  "SOL-INT-055": "c4b210b15b3d2352",
+  "SOL-INT-056": "a635c20fec684eee",
+  "SOL-INT-057": "589c76f2b66181da",
+  "SOL-INT-058": "33dc80295836c80f",
+  "SOL-INT-059": "8e1a5311f93deb15",
+  "SOL-INT-060": "bdbd8d90313fb75e",
+  "SOL-MAG-001": "6349dc84b0831b6b",
+  "SOL-MAG-002": "2457fa6697eb7ef5",
+  "SOL-MAG-003": "4efc181434bf9de6",
+  "SOL-MAG-004": "883fb14cc363f3aa",
+  "SOL-MAG-005": "d67b33b3776340f9",
+  "SOL-MAG-006": "4663dfcddb5c128c",
+  "SOL-MAG-007": "579a12d1fcdb7423",
+  "SOL-MAG-008": "6615674827627e2b",
+  "SOL-MAG-009": "3447eb4acffb51b7",
+  "SOL-MAG-010": "dc7897bb82ac2b6d",
+  "SOL-MAG-011": "4fa31bd2fb175c49",
+  "SOL-MAG-012": "a92d60c4cc85b442",
+  "SOL-MAG-013": "a7b4c416e9d3d3a9",
+  "SOL-MAG-014": "e141a2bb53bd03c6",
+  "SOL-MAG-015": "aa211ffbdfccabdd",
+  "SOL-MAG-016": "a5df055a20b85f19",
+  "SOL-MAG-017": "efc4071e74dec99b",
+  "SOL-MAG-018": "cd7ddef261d8e698",
+  "SOL-MAG-019": "3d4c83e0fa97e555",
+  "SOL-MAG-020": "030212661d15b803",
+  "SOL-MAG-021": "4b4027dc4d00f0a7",
+  "SOL-MAG-022": "af0d9e81fe515b59",
+  "SOL-MAG-023": "ca01763b4c365712",
+  "SOL-MAG-024": "ef6ef92a14f149ca",
+  "SOL-MAG-025": "1c64cc6d67e09b83",
+  "SOL-MAG-026": "941efc7aea079cdb",
+  "SOL-PLT-001": "a7318aa6faa6bc27",
+  "SOL-PLT-002": "07d08441ad4bdfbd",
+  "SOL-PLT-003": "a09cc919eba23768",
+  "SOL-PLT-004": "e6ec67cd9a7376fb",
+  "SOL-PLT-005": "6354972f2d2a57ad",
+  "SOL-PLT-006": "17573fb914ecd29d",
+  "SOL-PLT-007": "e26bf3191a373bb6",
+  "SOL-PLT-008": "4fae0996476664ad",
+  "SOL-PLT-009": "7302f8dd3131ed17",
+  "SOL-PLT-010": "1a5384e5fde3cf9f",
+  "SOL-PLT-011": "4b1e8f5645a67168",
+  "SOL-PLT-012": "83c0bf0f76a9ec42",
+  "SOL-PLT-013": "2b68998ed33c9a89",
+  "SOL-PLT-014": "de9504a8d743b628",
+  "SOL-PLT-015": "b22c0dac160faa36",
+  "SOL-PLT-016": "cb1f509432eba566",
+  "SOL-PLT-017": "36adc08c3babb0b2",
+  "SOL-PLT-018": "54f9160ba780bd27",
+  "SOL-PLT-019": "b9dbab3924d9d08f",
+  "SOL-PLT-020": "d0df538f8559bf86",
+  "SOL-PLT-021": "4a125933efbbe8a7",
+  "SOL-PLT-022": "a9d4863c6e232fb2",
+  "SOL-PLT-023": "18e88bafdffa4700",
+  "SOL-PLT-024": "e08cb0be86ce1532",
+  "SOL-PLT-025": "ae119d8c1674656b",
+  "SOL-PLT-026": "148975bea5dfd1d9",
+  "SOL-PLT-027": "86bf5d672a9ea32b",
+  "SOL-PLT-028": "2fd185af8ab6b225",
+  "SOL-PLT-029": "612c6146fd439a53",
+  "SOL-PLT-030": "3aa79759db2ccf2e",
+  "SOL-PLT-031": "2eef807e2b95186a",
+  "SOL-PLT-032": "21d6cad90784e83d",
+  "SOL-PLT-033": "25ca10df6b3b1547",
+  "SOL-PLT-034": "c5a6f7aa3344dbce",
+  "SOL-PLT-035": "56853b7d5de61bcd",
+  "SOL-PLT-036": "2c7aacd9004a0fba",
+  "SOL-PLT-037": "b99f7fc406a2444a",
+  "SOL-PLT-038": "22a5392f6d1e8890",
+  "SOL-PLT-039": "7d35f2bc51411b94",
+  "SOL-PLT-040": "d6c7b8d3a8c545ee",
+  "SOL-PLT-041": "7de9b9bf99a04627",
+  "SOL-PLT-042": "387eee4bd1ee1455",
+  "SOL-PLT-043": "2303b54676fa8391",
+  "SOL-PLT-044": "3dc2642270acd460",
+  "SOL-PLT-045": "66d9f97d7fc6b4d5",
+  "SOL-PLT-046": "b9804123201ef035",
+  "SOL-PLT-047": "7c44c29724bf8eb9",
+  "SOL-PLT-048": "eb46395e11967b85",
+  "SOL-PLT-049": "0944d1cfcb81c3fb",
+  "SOL-SHP-001": "51154f088147ea2f",
+  "SOL-SHP-002": "a35f513f47ad040b",
+  "SOL-SHP-003": "04d4c3a244114c1d",
+  "SOL-SHP-004": "d1841a3ebf8f47cd",
+  "SOL-SHP-005": "77bbeec697c3fc17",
+  "SOL-SHP-006": "6b465c321ced7550",
+  "SOL-SHP-007": "ef1f209af718ca45",
+  "SOL-SHP-008": "3ab61f45a6b81b82",
+  "SOL-SHP-009": "7d733b5e35081fed",
+  "SOL-SHP-010": "23d24c98cb53506d",
+  "SOL-SHP-011": "f42ecb85d395a946",
+  "SOL-SHP-012": "6ac074728081f5e3",
+  "SOL-SHP-013": "665d067c81a3627f",
+  "SOL-SHP-014": "62c2c5d558630761",
+  "SOL-SHP-015": "5a0319eb9346c010",
+  "SOL-SHP-016": "9b6a4207bd48edd6",
+  "SOL-SHP-017": "289c5833e6bbd150",
+  "SOL-SHP-018": "2dba3b270ad2da77",
+  "SOL-SHP-019": "c069932b66412d35",
+  "SOL-SHP-020": "926b9de64724eb01",
+  "SOL-SHP-021": "ce0678d809a71b08",
+  "SOL-SHP-022": "fb648d28c565c65b",
+  "SOL-SHP-023": "23e026bfd9ee428f",
+  "SOL-SHP-024": "1ea0a3c7baba7a5b",
+  "SOL-SHP-025": "f3cebb40642365a2",
+  "SOL-SHP-026": "90842ace614dcd16",
+  "SOL-SHP-027": "07f3fcfd1cc12f05",
+  "SOL-SHP-028": "189b60b001f9f146",
+  "SOL-SHP-029": "1b5570c2ffc97cf7",
+  "SOL-SHP-030": "3f7b4bcf18713f03",
+  "SOL-SHP-031": "1ebe4943c64fa983",
+  "SOL-SHP-032": "bd4d68f666ebd0fa",
+  "SOL-SHP-033": "261245fc54e923c0",
+  "SOL-SHP-034": "643679bd9176f494",
+  "SOL-SHP-035": "e75901f94e87fe84",
+  "SOL-SHP-036": "a4b7035c44761a83",
+  "SOL-SHP-037": "d681525d407d6039",
+  "SOL-SHP-038": "6679c187a74fc9a8",
+  "SOL-SHP-039": "ec2639b9a79de60c",
+  "SOL-SHP-040": "d6e435cf6b1bf188",
+  "SOL-SHP-041": "9285c5701c74b7db",
+  "SOL-SHP-042": "662d6e3e6fea3605",
+  "SOL-SHP-043": "12617085daab2567",
+  "SOL-SHP-044": "d603bbdd94d7523e",
+  "SOL-SHP-045": "5f5356b03f76983c",
+  "SOL-SHP-046": "7ee7b4b147a00c8f",
+  "SOL-SHP-047": "3d4ea8aa387824f4",
+  "SOL-SHP-048": "fc6b6e961dcf586f",
+  "SOL-SHP-049": "fb4ec166fc95fda5",
+  "SOL-SHP-050": "8b2b7ea2f49562d3",
+  "SOL-SHP-051": "c34ef7053756288c",
+  "SOL-VOL-001": "b4d62a023e51dfed",
+  "SOL-VOL-002": "80d1f5ff72575d8f",
+  "SOL-VOL-003": "1fb233a46c2fe750",
+  "SOL-VOL-004": "059e1da160d22db3",
+  "SOL-VOL-005": "6fc5f79f738071e5",
+  "SOL-VOL-006": "601ae5d7339dd625",
+  "SOL-VOL-007": "bda48f12c9f31f93",
+  "SOL-VOL-008": "9ea41d8f925e8b59",
+  "SOL-VOL-009": "c736822ab6106643",
+  "SOL-VOL-010": "5dcd97f1153269ad",
+  "SOL-VOL-011": "18ab14f1208f47fd",
+  "SOL-VOL-012": "281075ef26ca2397",
+  "SOL-VOL-013": "ee0eefa914c29131",
+  "SOL-VOL-014": "35d0239034b33f28",
+  "SOL-VOL-015": "74ac28f27de2310d",
+  "SOL-VOL-016": "dc1ecc0867bdbd97",
+  "SOL-VOL-017": "84c8f509de097c96",
+  "SOL-VOL-018": "50d5476aa0919162",
+  "SOL-VOL-019": "66949a3f657c124d",
+  "SOL-VOL-020": "cd8a56d8bf6f0d2c",
+  "SOL-VOL-021": "de9962e0585bf15d",
+  "SOL-VOL-022": "5c5cec72eea80114",
+  "SOL-VOL-023": "ebdefaeed2bb02b5",
+  "SOL-VOL-024": "86a201238dbdcac9",
+  "SOL-VOL-025": "3560bf21fd0ce187",
+  "SOL-VOL-026": "28eb7fc9a8d97dd3",
+  "SOL-VOL-027": "f908a871b8b1f344",
+  "SOL-VOL-028": "18a3a5052ba09e0c",
+  "SOL-VOL-029": "3e31c8093952d4cb",
+  "SOL-VOL-030": "da8bc6065ba5c4fb",
+  "SOL-VOL-031": "5323889d5f20f58a",
+  "SOL-VOL-032": "304268b922104ddc",
+  "SOL-VOL-033": "8d3bf115adeaf869",
+  "SOL-VOL-034": "0f056a7eb98d3283",
+  "SOL-VOL-035": "6b60092539fe5ab7",
+  "SOL-VOL-036": "6387593752dc73be",
+  "SOL-VOL-037": "78ee5e4a45c1fdda",
+  "SOL-VOL-038": "b77216070d35e26a",
+  "SOL-VOL-039": "fad0a7ac67d83503",
+  "SOL-VOL-040": "48cfb4a2a37b4e7b",
+  "SOL-VOL-041": "6c6ce347f66a3ae9",
+  "SOL-VOL-042": "7a82d7c29e377f6b"
+ },
+ "problems": {
+  "AST-GAL-019": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "cf3dffe0744d7285",
+     "to": "f497e7dfbac8e01f",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-GAL-020": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "d006d361cc9d8578",
+     "to": "493a74992fbb8d16",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-GAL-021": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "dc6234ca5b28d99a",
+     "to": "006e925425fc5a2c",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-GAL-025": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "6473226ec0095b84",
+     "to": "3b421f4b3444bae6",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-GAL-027": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "dba1f0a444369d04",
+     "to": "2adc7a6063b7e38f",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-GAL-043": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "93f7f9cc1aa48d52",
+     "to": "81526e718b6cd017",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-GAL-044": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "2be06a38709616ed",
+     "to": "d428e0b7d46abacd",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-GAL-046": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "53721a4170946f12",
+     "to": "a92e0886acd2b598",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-GAL-047": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "0822f599e7548032",
+     "to": "53a7e4c1cc906ba3",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-GAL-050": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "8ba10905fc7d7310",
+     "to": "90b25c4ab9f8ea3d",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-GAL-051": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "3f1d7d221bceafb0",
+     "to": "b8a24a73adc7e6e8",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-GAL-053": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "a728b049b9ac95f1",
+     "to": "0b8a964ec5f3268b",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-GAL-054": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "b645d3a6acbf3342",
+     "to": "af9cbfc1bd22a065",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-GAL-056": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "0f44c1246bcca6af",
+     "to": "05d04f2737154d08",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-GAL-057": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "82760904c2e2de8d",
+     "to": "29c150061d450ba7",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-GAL-059": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "5f4ef57627e3ae4c",
+     "to": "be69731f8d923f8b",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-GAL-060": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "8628dd4c2290cb1a",
+     "to": "73ca9c6c1a7dbacd",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-GAL-061": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "2a0b87567b5a8776",
+     "to": "b79c2f7847734d4c",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-PLN-021": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "949fd9d78c5b998a",
+     "to": "92800b67af13796a",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-PLN-030": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "ee9fdcc945393ac4",
+     "to": "b40aa9d602710847",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-PLN-034": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "90ea92dda9b42ef4",
+     "to": "5291ede503cea98e",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-PLN-035": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "0f82d7bd02202149",
+     "to": "d423bf6834c55ee6",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-PLN-037": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "64aec859f8c4a5e6",
+     "to": "e501a6256842a14c",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-PLN-039": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "bd94095847448495",
+     "to": "a5ddc022a108f610",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-PLN-041": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "04782e5cd7617f46",
+     "to": "76555ae338328fc6",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-PLN-042": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "ce941ca46c8d8d4b",
+     "to": "312eb3e49cf131c9",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-PLN-043": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "0d91c86e955eff92",
+     "to": "5bf699f5d8191d1d",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-SKY-021": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "459bf463785caf53",
+     "to": "45ff94bad4e450e5",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-SKY-030": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "dd7c2a5cc5fc95bb",
+     "to": "4eb786cd64d533e8",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-SKY-031": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "79be84b66425b355",
+     "to": "d300a0673547d3e7",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-SKY-034": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "bc176ad2343c62e1",
+     "to": "dcbcb5fcbc674584",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-SKY-036": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "edf39a68b63d172a",
+     "to": "3854cb2dfdcadeec",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-SSY-027": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "07c6caa0d509576e",
+     "to": "7168aae8679993c9",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-SSY-028": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "943975f1ea5fb3c5",
+     "to": "eba990f9b4efc782",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-SSY-040": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "d2ffa90fa5e97ae6",
+     "to": "2d2bab3a284c7b5c",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-SSY-042": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "d30d8872f3ad178e",
+     "to": "f4bb76289a5f22fc",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-SSY-045": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "793afa9e1f97e5d3",
+     "to": "cc601136b5be5c06",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-SSY-047": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "d224702d2f0e5aeb",
+     "to": "e6364696e9c65dca",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-028": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "82960c9ec278e513",
+     "to": "028eda998ad9f3fe",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-034": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "d7b2e31a3f001754",
+     "to": "209494be582c8bcc",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-035": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "0d9c3cb38f8eb8f5",
+     "to": "2d443cae96d3ca0a",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-036": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "f0dbc2701dd27224",
+     "to": "a99777f49e5259e8",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-037": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "0b19f1f298d00ab1",
+     "to": "af74b9e32272b855",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-039": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "b0e36b95011662cd",
+     "to": "0152bfddca4e5344",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-041": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "1af3af9a1e844c05",
+     "to": "a023e1587740769d",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-044": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "8ed354f2efd8a2b5",
+     "to": "e5458863662b88b2",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-047": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "9ff2437d4edb2ba4",
+     "to": "bf613d80c375d693",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-049": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "0065490e05418a40",
+     "to": "badd1f7346f61812",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-050": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "ef76e8533953f6a8",
+     "to": "638cc3b8dbc4009b",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-053": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "4c200072c8cc467c",
+     "to": "8bfa9c702cf977d6",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-055": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "e142c03e36721102",
+     "to": "d9d7c3fa9ea0e5d1",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-060": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "e443a89f70674d04",
+     "to": "441d5ff5ec5e64fc",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-061": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "56e1fbf2a34b5dce",
+     "to": "2a25dc7d68678c98",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-062": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "c81e2f5cdfc02a8d",
+     "to": "17ba47832d0f8721",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-064": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "e4ff6c2d874f4653",
+     "to": "d8ab3d0bfb4dcf45",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-065": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "529142539583da3f",
+     "to": "4d2980518c82d02b",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-066": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "26bc3514d496eaba",
+     "to": "995474d57384abad",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-068": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "ada13e534d4f4929",
+     "to": "4f400bef763ac1d8",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-070": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "2b85277c3dada005",
+     "to": "d0475fac016de10e",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-071": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "5e7c83961e396a87",
+     "to": "fba3dce38eaf3e5c",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-072": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "5f2b031983c88ce6",
+     "to": "646f4622e603add9",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-074": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "df5cf0b30a9b2628",
+     "to": "4ff169925809bf7e",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-075": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "f585032cdd126ed7",
+     "to": "120e8c37726f3f5f",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-076": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "f7377b41962489da",
+     "to": "84692b2d3f1efa31",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-079": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "913198ce7b88397e",
+     "to": "d92057d552d773c8",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-080": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "f6ac2f9473a5d095",
+     "to": "f5338d5ae05ec3f8",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-082": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "d76cdb7c471dd149",
+     "to": "b4577f17843ef5f0",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-083": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "314f9b42748c764e",
+     "to": "cfec647906f0887e",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-084": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "214c46c40aea20c7",
+     "to": "b85ed48ab61c8459",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-087": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "26cba06f24807a63",
+     "to": "3495d379bfd3650c",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-088": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "b73f1185d7808d23",
+     "to": "c024ebbca3aee8bd",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-089": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "0608e5619f1e63c3",
+     "to": "11a7798050ff0872",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-STR-090": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "b40f29c54f078b67",
+     "to": "f7276c097184527b",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-SUN-014": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "6cd3f53cfc6ea2e1",
+     "to": "23ba04beb06911cb",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-SUN-015": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "30c2c0d89e86aafc",
+     "to": "e71dc282d13d7692",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "AST-SUN-024": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "dac008089d1064e9",
+     "to": "edbac260fbb49006",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-CIR-021": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "a964e8ff7d80ec3e",
+     "to": "8888c781d8e275a5",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-CIR-023": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "f4ab174023da063e",
+     "to": "633440b3fb6a7e03",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-CIR-027": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "0ad03e82ff7828bb",
+     "to": "4fb63ee6cb8cd6b3",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-CIR-028": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "667ea8ec1aa0eaf4",
+     "to": "c12957913438f0b0",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-CIR-035": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "d593b268fadacfc0",
+     "to": "d77715bea78ad35e",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-CIR-037": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "bdaeb0f05847fa4e",
+     "to": "0613d9ab959e1523",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-CIR-041": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "8393e9446c2d6d68",
+     "to": "959f0728536d244e",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-CIR-042": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "77c0c176bdfee41f",
+     "to": "ec599fabb6ccefec",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-CLD-020": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "bedb663929952946",
+     "to": "af8b63aa176079d8",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-CLD-022": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "4d5d50b215fa6772",
+     "to": "5343a255ca560441",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-CLD-025": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "59c273d6844f47f9",
+     "to": "f9416db36f4537f6",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-CLD-028": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "71f7414300474059",
+     "to": "b3e4294426e27cd5",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-CLD-032": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "06d5256367e7784d",
+     "to": "cef1b3757bc1b590",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-CLD-033": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "10f00cee40ed31b6",
+     "to": "69dadc0e1d54cb93",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-CLD-035": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "05d1f947960b8eb5",
+     "to": "153ff95ee1ce0a68",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-CLD-036": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "4aba85db327f086f",
+     "to": "9e9b103f7d97b365",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-CLD-041": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "d3364621c989118e",
+     "to": "3f4a9ff379d69074",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-CLD-043": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "91e9444cca790780",
+     "to": "56f9717948c0eb64",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-ENV-015": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "d3a81dbc4a6d36a2",
+     "to": "83a90d4f5ca43c65",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-ENV-018": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "29e9dc38e7839f46",
+     "to": "2d1839f29cf006a4",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-ENV-023": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "66437ed3ed86475f",
+     "to": "fe29529f885dc931",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-ENV-029": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "ce76d10f5473a1c8",
+     "to": "412f5c04bac7e704",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-ENV-030": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "3fea492c98bac772",
+     "to": "4df473842d30546d",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-ENV-031": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "578e340e42368894",
+     "to": "d60772c549a16214",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-ENV-034": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "2691787f10c3ade8",
+     "to": "937f4a8e68421e90",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-ENV-036": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "b1e4563a30035054",
+     "to": "055919b9e1bc0370",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-ENV-037": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "4b9f80c2d882a1d7",
+     "to": "f66c8f66dd37da4d",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-JWX-022": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "7ff8390b1b0f581a",
+     "to": "fc34458742e18c05",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-JWX-023": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "d17c440e262caa26",
+     "to": "3868de85e1ab3144",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-JWX-028": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "59e3a247574cfe10",
+     "to": "b909127bac8b2bfb",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-OCN-023": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "188c57787f6baa3f",
+     "to": "35bc38663dd3dfda",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-OCN-025": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "44bcdff65ce93406",
+     "to": "2c1e8e7fef5eeb23",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-OCN-026": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "04ac8973043d4721",
+     "to": "582195a78e0b1b69",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-OCN-028": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "faf9a77cd259ccf6",
+     "to": "4740a3ffe49e000b",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-OCN-029": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "933ef6f8608b85c7",
+     "to": "e4dc299a5718a87d",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-OCN-041": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "c013d52213666dc2",
+     "to": "e67e2b0e942675d8",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-OCN-056": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "96389d919e5bc8a5",
+     "to": "87b65b06c5539339",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-OCN-059": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "080d41679282b0ae",
+     "to": "156ce637f26c432d",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-OCN-060": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "8a0be3e47fd12a5e",
+     "to": "c6693eb4eab0f9ec",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-OCN-062": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "02dcd85ea87f9bdc",
+     "to": "353724bba691b52e",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-OCN-064": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "e70d604f0be0e409",
+     "to": "4de42296fa65f9b7",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-OCN-065": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "099dd6e6d2694ede",
+     "to": "ee9a8ae1834fdf13",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-OCN-067": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "1c0455f6f717d42c",
+     "to": "dfe863649c9ec902",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-RAD-013": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "ec653ade0de54f67",
+     "to": "5864bb894d869e69",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-RAD-020": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "a37bd3594b6b84e9",
+     "to": "3093071e16d8278e",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-RAD-025": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "fdb9b79243c14eb6",
+     "to": "406903c166feca63",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-RAD-026": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "cbeb6d1058d7de4c",
+     "to": "640122e7407dab8b",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-RAD-028": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "c8f02c697add4f39",
+     "to": "34345f0398e81af0",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-RAD-029": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "b3c1980a74c11e91",
+     "to": "ddfd7182289421c2",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-RAD-030": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "7384a6840d349916",
+     "to": "86b717db1ec16f5f",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-RAD-035": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "ea71b1bbda1de3d1",
+     "to": "ebc927c96e498ac3",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-STR-021": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "fe8f908b0182f44d",
+     "to": "808121f90147f61c",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-STR-028": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "7eb90f033700268e",
+     "to": "ed1ed60dce822e64",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "ATM-STR-032": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "ac28930374df7fbf",
+     "to": "69abc99e71589ee1",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-FOS-015": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "d872c782fd461e4c",
+     "to": "1891727c3d26b24a",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-FOS-016": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "f1412bac062078c6",
+     "to": "76c8c49b3ef9b4ff",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-FOS-019": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "5868acaac26931f7",
+     "to": "3756d807d4680f34",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-FOS-025": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "ed6d8dfe940ba1f4",
+     "to": "a6e186908a499b12",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-FOS-026": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "fa4ab80cf1738c40",
+     "to": "6f41acf610631366",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-FOS-028": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "f045c305f0b2af9c",
+     "to": "2a383152574a48ec",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-FOS-029": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "a368df00d813f78c",
+     "to": "c7cfc78d9008ed07",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-HIS-031": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "3fdf36624dbbbb70",
+     "to": "b971f362d58f7974",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-HIS-033": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "02e662480f681bb9",
+     "to": "dd4253a21308f895",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-HIS-038": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "aee8e69a88cdaeb5",
+     "to": "410ed453d51f3df5",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-HIS-039": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "5170bcbeaa5d5025",
+     "to": "d2a4d4805a144590",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-HIS-040": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "a7b08d34bdd981c8",
+     "to": "1866a0cfbe8e92fa",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-JPN-015": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "cba63580c0661ae4",
+     "to": "317b11dc6ff902c7",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-MET-019": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "66e7a6665f0be718",
+     "to": "db5f27795403fb2a",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-MET-024": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "c0a26cc602155a3e",
+     "to": "e1070636879aec17",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-MET-025": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "83799b9066f109e1",
+     "to": "927b8b6a891f411d",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-MET-026": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "ed546352caebfa35",
+     "to": "f683b0c9f5f1e7ab",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-SED-020": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "5a751895175cc810",
+     "to": "e42677c9784fed11",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-SED-024": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "da24c4c0b99abe7a",
+     "to": "38bebaf657383f12",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-SED-031": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "fcd7882463f59972",
+     "to": "99cbb6348aa5910b",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-SED-032": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "904f0b4b9378818c",
+     "to": "c544dfa1e4dcd4e0",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-SED-033": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "0503d238eae501f0",
+     "to": "87031683ee9dcbb0",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-SED-035": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "570ff47409f0e0cc",
+     "to": "a526aa55826adb23",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-SED-038": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "b97e4358eabef24c",
+     "to": "0cbb9622830c00ea",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-STR-026": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "15368f8a92323464",
+     "to": "39c6c65e8a3dc8ec",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-STR-028": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "6c31ca0afa8490fd",
+     "to": "4fd6ebb8f6510d4a",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-STR-029": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "955cb3f696724924",
+     "to": "b8a0b1b95bba9104",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-STR-031": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "c201bdea8eb0b4bf",
+     "to": "a57f80e1d69e7808",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-STR-033": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "2357302b9a1325cd",
+     "to": "ef9d315dfec6870f",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-STR-037": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "70f48a0139e6d767",
+     "to": "681b7b06f558fec0",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-STR-039": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "51b734d2832acbfe",
+     "to": "bdd9771fda270b0b",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-STR-040": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "e66a01ebd1a49b92",
+     "to": "26fbf1979ea9f596",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-STR-046": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "2f1797fe79688d47",
+     "to": "533fa96cdbd796b3",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-STR-055": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "39f621ec7d310cab",
+     "to": "2875942c715271d8",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-STR-057": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "dbea8a6df9d2b9f4",
+     "to": "83b291d6aecfb589",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-STR-063": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "01f45fef8cb20678",
+     "to": "cd23c0916ec41667",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-STR-064": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "403cce846e35372c",
+     "to": "369d2ed379b48bc4",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-STR-066": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "cccf35fc81ce0c36",
+     "to": "9d025fc17c4ccf67",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-STR-069": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "6aae762df45450e7",
+     "to": "e192429f606cb0c9",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-STR-070": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "cc24b35554a18c9d",
+     "to": "6c6c8b8b658bf9f0",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-STR-073": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "35c611f482eb80ef",
+     "to": "b0b6ea7e24949669",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-STR-074": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "74ef0cf1a923942b",
+     "to": "937de8cdcef1ff56",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-STR-075": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "cf9035f861e323b3",
+     "to": "91189cf193f772da",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "GEO-STR-076": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "2149ac0a6f031af7",
+     "to": "1e6b2bb7d332d11b",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-EQK-029": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "e6e8631f28f03f0d",
+     "to": "76a1f7d879d5d10c",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-EQK-038": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "e4b96246d7160c10",
+     "to": "8f0f9433d83e6ce7",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-EQK-039": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "bf217060072c5b74",
+     "to": "8078285c07c98b81",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-EQK-040": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "93151e389630c0b2",
+     "to": "3f5d37aa2eff6913",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-EQK-041": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "6bfe88a98e3a3b01",
+     "to": "27deeae9bd6802ad",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-EQK-042": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "f503b562aa207f21",
+     "to": "22d45a0743bbadc5",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-EQK-046": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "88449992b486f592",
+     "to": "cfb3b5d0c7d1f4f5",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-EQK-048": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "73499a07df4fca05",
+     "to": "f758766bb46b53b0",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-EQK-049": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "1e66ed7386fa41d7",
+     "to": "f377e9129f280804",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-EQK-051": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "e3c8532b81366b5f",
+     "to": "735e97c7ddc10b5c",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-IGN-021": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "656975d040113e23",
+     "to": "781358f21959eb49",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-IGN-022": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "861304418503ffcc",
+     "to": "544e26bd88709529",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-IGN-023": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "cd14e845274d2915",
+     "to": "a87a8049bc79ff65",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-IGN-029": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "84a974fb3c5524ef",
+     "to": "e338f9028bc8abaf",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-IGN-032": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "45403b12ab7477bb",
+     "to": "a5d3d291d8dc92c0",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-IGN-035": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "f1315d5c456069ad",
+     "to": "422c472b7d0d09ee",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-IGN-038": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "6fedd23eae189f48",
+     "to": "6cb2c86dd7db86de",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-IGN-045": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "b837423e0c2d7e8e",
+     "to": "bb3cdbe7c156a449",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-IGN-046": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "ad2244d10f0e2b17",
+     "to": "d7bb0744bd550062",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-IGN-047": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "b3e7600ff0d98b4c",
+     "to": "e50b7441e66e5c8b",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-INT-021": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "a800ae2fed6c109a",
+     "to": "dacab4c5f6d4288e",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-INT-026": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "d742af4874b13220",
+     "to": "61ecfd5c64c1a295",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-INT-031": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "7bf1a13d4c05398d",
+     "to": "533c74f6474d7861",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-INT-032": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "852a31b30bd05b6e",
+     "to": "31f02bfba4de9631",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-INT-041": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "f82c7a803373c904",
+     "to": "b00c83f066e8b713",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-INT-042": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "699fbf2d3b03daf9",
+     "to": "7230649b101e3a9e",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-INT-043": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "f622b966e240b0ab",
+     "to": "7eff65735d1d4332",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-INT-044": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "8ea9714e8c1aca11",
+     "to": "5dddcdf21cf1ef34",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-INT-047": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "6578456ea83c1797",
+     "to": "6b138b4f04f4df69",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-INT-048": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "958196609c16d131",
+     "to": "b13fea38b2bf8238",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-INT-049": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "66f7436ad870a9bc",
+     "to": "4dca189a229e93f0",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-INT-050": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "5f435720d97f1e4a",
+     "to": "69bd250fc44d98b4",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-INT-057": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "037389641e523428",
+     "to": "589c76f2b66181da",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-MAG-015": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "08b7a1046d81d04f",
+     "to": "aa211ffbdfccabdd",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-MAG-016": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "7d0ab964ed2b8ce3",
+     "to": "a5df055a20b85f19",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-MAG-023": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "3ab9c81aca7d3a9a",
+     "to": "ca01763b4c365712",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-PLT-022": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "97676a7982784e6b",
+     "to": "a9d4863c6e232fb2",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-PLT-023": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "75178ea68a49c493",
+     "to": "18e88bafdffa4700",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-PLT-024": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "62b484d604a0e4fc",
+     "to": "e08cb0be86ce1532",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-PLT-033": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "fd1e9aa32861a5fd",
+     "to": "25ca10df6b3b1547",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-PLT-038": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "da683168cf3bef2c",
+     "to": "22a5392f6d1e8890",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-SHP-015": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "a1e0b35ac0d89e21",
+     "to": "5a0319eb9346c010",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-SHP-018": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "6f4631370ec14fee",
+     "to": "2dba3b270ad2da77",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-SHP-025": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "d6a4588c1a0008ff",
+     "to": "f3cebb40642365a2",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-SHP-029": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "1904f457f0284247",
+     "to": "1b5570c2ffc97cf7",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-SHP-031": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "e871ae73e342d020",
+     "to": "1ebe4943c64fa983",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-SHP-035": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "160194a72a9301df",
+     "to": "e75901f94e87fe84",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-SHP-036": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "3c4ad2c79a59e37d",
+     "to": "a4b7035c44761a83",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-SHP-043": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "a3af7c5175a5a365",
+     "to": "12617085daab2567",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-SHP-045": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "0a833d807ef4c6e3",
+     "to": "5f5356b03f76983c",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-VOL-018": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "734e51a3a0e0fef0",
+     "to": "50d5476aa0919162",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-VOL-019": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "8e38cb6b829bdbc5",
+     "to": "66949a3f657c124d",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-VOL-025": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "44a32cbc62ddf3c0",
+     "to": "3560bf21fd0ce187",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-VOL-026": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "1fdb596355fa59e3",
+     "to": "28eb7fc9a8d97dd3",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-VOL-027": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "acc5796b5810ae78",
+     "to": "f908a871b8b1f344",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-VOL-028": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "6f15ea08a02e07a9",
+     "to": "18a3a5052ba09e0c",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-VOL-029": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "54617cec06419c37",
+     "to": "3e31c8093952d4cb",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-VOL-034": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "87cadb971d65521d",
+     "to": "0f056a7eb98d3283",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-VOL-035": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "b9992dd6810810a6",
+     "to": "6b60092539fe5ab7",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-VOL-036": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "2ff0488d2402c371",
+     "to": "6387593752dc73be",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  },
+  "SOL-VOL-037": {
+   "epoch": 2,
+   "history": [
+    {
+     "level": "major",
+     "at": "2026-12-31T11:55:46Z",
+     "from": "f6a9676e876d780d",
+     "to": "78ee5e4a45c1fdda",
+     "reason": "類題点検で元の問題に似すぎ（C 判定）とされた類題を作り直し"
+    }
+   ],
+   "since": "2026-12-31T11:55:46Z"
+  }
+ }
+}

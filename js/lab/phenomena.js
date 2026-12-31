@@ -3,7 +3,7 @@ import { C, $, $$, e, f1, head, tabs, bindTabs, probButton, done, slider, bindSl
 import { travelTimeSVG, omoriK } from './model/charts.js';
 import { decayChart, profileChart } from './model/graphs.js';
 
-export const FILE_VERSION = '0.5.0';
+export const FILE_VERSION = '0.5.1';
 
 const SIMS = [['seismic', '地震波'], ['adiabatic', '断熱変化'], ['hotspot', 'ホットスポット'], ['isostasy', 'アイソスタシー'], ['radiometric', '放射年代']];
 

@@ -110,6 +110,10 @@ node tests/run.mjs                       # 検査（全部 ✓ になればOK）
 
 規則：問題ID は変えない・消さない（消すと台帳 `tests/golden/ids.txt` との照合で検査が失敗する）。出さない問題は `quality.status` を `hidden` に。
 
+問題文・答え・出題形式・問題文の図を変えたときは、内容の版の台帳（`content/revisions.json`）に変更の重さを記録する（記録しないと検査が失敗する）。
+誤字や言い回しなど学習上の意味が変わらない修正は `python3 tools/check_revisions.py --record minor ID --reason "…"`、作り直し・条件や答えの変更は `--record major`。
+major にした問題は、作り直す前の学習記録を消さずに「旧版の記録」として残し、習熟度・復習・正答率には使わない（[docs/content-revisions.md](docs/content-revisions.md)）。新しい問題は `--record new ID`。
+
 ## 問題と知識の対応を確かめる（管理者）
 
 1. アプリの「設定」→「問題と知識の対応を確かめる」で、単元・状態を選んで1問ずつ確かめる（確認・修正・弱い・主概念にする・足す）。結果はその端末にだけ保存され、学習記録には入らない
@@ -150,6 +154,9 @@ node tools/geofig.mjs && python3 tools/build_data.py && python3 tools/validate_c
 
 `python3 tools/build_dist.py` で配信用の `dist/` を作れる（`content/`・`tools/`・`tests/` を入れない。CSP などの `_headers` と `robots.txt` つき）。
 `.github/workflows/ci.yml` が push のたびに検査し、Variables `CF_PAGES_PROJECT` と Secrets `CLOUDFLARE_API_TOKEN`・`CLOUDFLARE_ACCOUNT_ID` を登録すると、main への push で Cloudflare Pages に配置する。
+
+GitHub Pages も、検査が通った `dist/` だけを置くようにできる（v0.5.1）。Settings → Pages の「Source」を「GitHub Actions」にし、Variables に `GH_PAGES_FROM_ACTIONS` = `1` を登録すると、`ci.yml` の `pages` ジョブが配置する。
+「Deploy from a branch」のままだと、検査の前にリポジトリ全体（`content/`・`tools/` などをふくむ）がそのまま配信される。GitHub Pages はヘッダーを付けられないので、CSP は `dist/` の HTML の meta にも書いてある。
 
 ### GitHub Pages で公開する（リポジトリを公開しているとき）
 
