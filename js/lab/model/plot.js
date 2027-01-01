@@ -21,7 +21,7 @@
 // 色は class（g-axis・g-grid・g-lbl・g-s1〜g-s6 など）で決め、明暗の設定は CSS（.gplot …）が上書きする。
 // SVG 単体で開いたときのために、同じ色を属性でも書いておく（属性より CSS が優先される）。
 // 系列は色だけでなく線の種類（dash）と点の形（marker）でも区別できるようにする。
-export const FILE_VERSION = '0.5.1';
+export const FILE_VERSION = '0.6.0';
 
 export const PALETTE = { 1: '#1f5fbf', 2: '#c0392b', 3: '#2e8b57', 4: '#b9770e', 5: '#7d3c98', 6: '#5d6d7e' };
 const DASH = { solid: '', dash: '7 4', dot: '2 3', dashdot: '8 3 2 3' };

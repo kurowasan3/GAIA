@@ -18,7 +18,7 @@
 //   ・軽微な修正（minor）は版を変えないので、記録はそのまま今の版として使う。
 //   ・ブックマーク・誤概念の検出（misc）は版で分けない。メモは版ごとに分ける（explainsOf）。
 //   ・問題データに無い ID の記録は、今までどおりそのまま通す。
-export const FILE_VERSION = '0.5.1';
+export const FILE_VERSION = '0.6.0';
 
 const fin = (v) => typeof v === 'number' && Number.isFinite(v);
 export const epochOf = (entry) => (entry && Number.isInteger(entry.ep) && entry.ep > 1 ? entry.ep : 1);

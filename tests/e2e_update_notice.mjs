@@ -100,7 +100,7 @@ try {
   rebuild();
   const v2 = readJSON('data/index.json').dataVersion;
   ok(v2 !== v1, `配信側を v2 にした（${v1} → ${v2}）`);
-  await page.locator('#conf button').nth(1).click(); await page.waitForTimeout(200);
+  await page.evaluate(() => document.activeElement?.blur?.()); await page.locator('#conf button').nth(1).click(); await page.waitForTimeout(200);
   await page.locator('#reveal, button:has-text("答え合わせ")').first().click();
   await page.waitForSelector('figure.pfig .fig-update', { timeout: 8000 }).catch(() => {});
   const f1 = await figs();
@@ -136,7 +136,7 @@ try {
   const f3 = await figs();
   ok(f3.length === 1 && f3[0].id === 'q-tt-v2' && f3[0].update && !f3[0].svg, `v2 の本文の問題の図が読めない（配信側は v3）→ 更新の案内 ${JSON.stringify(f3.map(f => [f.id, f.update]))}`);
   await page.locator('#inputs input').first().fill('18');
-  await page.locator('#conf button').nth(2).click(); await page.waitForTimeout(200);
+  await page.evaluate(() => document.activeElement?.blur?.()); await page.locator('#conf button').nth(2).click(); await page.waitForTimeout(200);
   await page.locator('.banner #update-reload').click();
   await page.waitForLoadState('load'); await page.waitForTimeout(2500);
   await page.waitForSelector('#inputs input', { timeout: 8000 }).catch(() => {});
@@ -174,7 +174,7 @@ try {
   ok(JSON.stringify(await dataCaches()) === JSON.stringify(['gaia-data-' + v1]), `ロールバック後：データ用キャッシュは v1 の 1 つ ${await dataCaches()}`);
   await page.evaluate((ids) => window.__gaia.open(ids), [FOS]);
   await page.waitForSelector('.question'); await page.waitForTimeout(1000);
-  await page.locator('#conf button').nth(1).click(); await page.waitForTimeout(200);
+  await page.evaluate(() => document.activeElement?.blur?.()); await page.locator('#conf button').nth(1).click(); await page.waitForTimeout(200);
   await page.locator('#reveal, button:has-text("答え合わせ")').first().click(); await page.waitForTimeout(1500);
   const f6 = await figs();
   ok(f6.some(f => f.id === 'a-graph' && f.svg && !f.mark) && !f6.some(f => f.update || f.missing), `ロールバック後：v1 の本文と元の解説の図で動く ${JSON.stringify(f6)}`);

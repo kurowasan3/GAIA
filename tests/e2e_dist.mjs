@@ -58,9 +58,9 @@ try {
   ok(await page.locator('#todaygo').count() === 1, 'ホームが出る');
   // 数値の採点（parser.js の compile）・図・KaTeX（mhchem を含む）
   await page.evaluate("__gaia.open(['SOL-EQK-003'])"); await page.waitForTimeout(1200);
-  await page.locator('#conf button').nth(1).click();
+  await page.evaluate(() => document.activeElement?.blur?.()); await page.locator('#conf button').nth(1).click();
   await page.locator('#inputs input').first().fill('80');
-  await page.click('#judge'); await page.waitForTimeout(600);
+  await page.evaluate(() => document.activeElement?.blur?.()).then(() => page.waitForTimeout(200)).then(() => page.click('#judge')); await page.waitForTimeout(600);
   ok(await page.locator('.katex').count() > 0, 'KaTeX で数式が出る');
   ok(await page.locator('#inputs .is-ok, #inputs .is-ng').count() > 0, '採点できる');
   await page.click('#quit').catch(() => {}); await page.waitForTimeout(300);
@@ -94,9 +94,9 @@ try {
     await p3.waitForTimeout(1500);
     ok(await p3.locator('#todaygo').count() === 1, 'ヘッダーなし：ホームが出る');
     await p3.evaluate("__gaia.open(['SOL-EQK-003'])"); await p3.waitForTimeout(1200);
-    await p3.locator('#conf button').nth(1).click();
+    await p3.evaluate(() => document.activeElement?.blur?.()); await p3.locator('#conf button').nth(1).click();
     await p3.locator('#inputs input').first().fill('80');
-    await p3.click('#judge'); await p3.waitForTimeout(600);
+    await p3.evaluate(() => document.activeElement?.blur?.()).then(() => p3.waitForTimeout(200)).then(() => p3.click('#judge')); await p3.waitForTimeout(600);
     ok(await p3.locator('#inputs .is-ok, #inputs .is-ng').count() > 0, 'ヘッダーなし：採点できる');
     for (const f of ['privacy.html', 'terms.html']) { await p3.goto(P + f); ok(await p3.locator('h1').count() >= 1, `ヘッダーなし：${f} が出る`); }
     const e3real = e3.filter(t => !t.includes('data:text/javascript,1'));

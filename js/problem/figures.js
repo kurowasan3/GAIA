@@ -4,7 +4,7 @@
 //   解答用（role: "answer"）の図は、allowAnswer を付けて呼ぶまで中身を入れない（ファイルも読まない）。
 //   SVG は文字として読み込んで埋め込む（色が明暗の設定に合わせて変わる・将来の操作できる図のため）。
 //   描いた図には「拡大」ボタンを付け、図をタップしても全画面の拡大表示（openFigureViewer）を開く。
-export const FILE_VERSION = '0.5.1';
+export const FILE_VERSION = '0.6.0';
 
 let esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 export function setFigureEsc(fn) { esc = fn; }

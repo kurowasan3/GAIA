@@ -80,7 +80,7 @@ try {
     await page.goto(U + '#today'); await page.waitForTimeout(1200);
     const tabs = await page.locator('.tabbar a span').allInnerTexts();
     ok(tabs.join() === '今日,探究,概念,定着度,設定', `タブの構成 ${tabs}`);
-    const lvs = await page.locator('#lv button').allInnerTexts();
+    const lvs = await page.locator('#lvq .tog[data-l]').evaluateAll(bs => bs.map(b => b.getAttribute('aria-label')));
     ok(lvs.join() === '基礎,標準,入試基礎,入試標準', `難易度ボタンは問題のある4つで、Lemma の名前（${lvs}）`);
     ok(await page.locator('.fmt-card').count() === 6 && await page.locator('.fmt-card:disabled').count() === 0, '「形式ごとに演習」に6つの形式があり、すべて問題がある');
     ok(await page.locator('.banner').count() === 0, '起動時に警告が出ない');
@@ -88,7 +88,7 @@ try {
     // 一問一答（語句。別名も正解）
     await conf(page);
     await page.locator('#inputs input').first().fill('モホ面');
-    await page.click('#judge'); await page.waitForTimeout(800);
+    await page.evaluate(() => document.activeElement?.blur?.()).then(() => page.waitForTimeout(200)).then(() => page.click('#judge')); await page.waitForTimeout(800);
     ok((await page.locator('.verdict').innerText()).includes('完答'), '一問一答：別名（モホ面）でも完答');
     ok(await page.locator('.zk-open').count() === 1, '解いたあとに「探究で確かめる」');
     await next(page); await page.waitForTimeout(900);
@@ -96,30 +96,30 @@ try {
     await conf(page);
     ok(await page.locator('.field.pick .opt').count() === 7, 'すべて選ぶ：選択肢が7つ');
     for (const i of [0, 1, 2]) await page.locator('.field.pick .opt').nth(i).click();
-    await page.click('#judge'); await page.waitForTimeout(500);
+    await page.evaluate(() => document.activeElement?.blur?.()).then(() => page.waitForTimeout(200)).then(() => page.click('#judge')); await page.waitForTimeout(500);
     ok((await page.locator('#feedback').innerText()).includes('違う'), 'すべて選ぶ：選びすぎは不正解');
     for (const i of [1, 4, 6]) await page.locator('.field.pick .opt').nth(i).click();
-    await page.click('#judge'); await page.waitForTimeout(800);
+    await page.evaluate(() => document.activeElement?.blur?.()).then(() => page.waitForTimeout(200)).then(() => page.click('#judge')); await page.waitForTimeout(800);
     ok((await page.locator('.verdict').innerText()).includes('完答'), 'すべて選ぶ：選び直して正解（2回目）');
     await next(page); await page.waitForTimeout(900);
     // 順序（並べかえ）
     await conf(page);
     for (const t of ['地殻', 'マントル', '外核', '内核']) await page.locator(`.field.order .pool button:has-text("${t}")`).click();
     ok(await page.locator('.field.order .placed').count() === 4, '順序：タップした順に並ぶ');
-    await page.click('#judge'); await page.waitForTimeout(800);
+    await page.evaluate(() => document.activeElement?.blur?.()).then(() => page.waitForTimeout(200)).then(() => page.click('#judge')); await page.waitForTimeout(800);
     ok((await page.locator('.verdict').innerText()).includes('完答'), '順序：地殻 → マントル → 外核 → 内核 で完答');
     await next(page); await page.waitForTimeout(900);
     // 計算（有効数字つきの数値）
     await conf(page);
     for (const [i, v] of ['100', '80'].entries()) await page.locator('#inputs input').nth(i).fill(v);
-    await page.click('#judge'); await page.waitForTimeout(800);
+    await page.evaluate(() => document.activeElement?.blur?.()).then(() => page.waitForTimeout(200)).then(() => page.click('#judge')); await page.waitForTimeout(800);
     ok((await page.locator('.verdict').innerText()).includes('完答'), '計算：震源距離と深さで完答');
     await next(page); await page.waitForTimeout(900);
     // 図の読み取り＋順序（地質断面図）
     await conf(page);
     ok(await page.locator('.question .pfig svg').count() === 1, '断面図が問題文の中に出る');
     for (const t of ['A〜E層の堆積', '断層 f の活動', '隆起・侵食', 'F〜H層の堆積']) await page.locator(`.field.order .pool button:has-text("${t}")`).click();
-    await page.click('#judge'); await page.waitForTimeout(800);
+    await page.evaluate(() => document.activeElement?.blur?.()).then(() => page.waitForTimeout(200)).then(() => page.click('#judge')); await page.waitForTimeout(800);
     ok((await page.locator('.verdict').innerText()).includes('完答'), '断面図：地史を古い順に並べて完答');
     await page.locator('.zk-open').click(); await page.waitForTimeout(1500);
     ok(page.url().includes('#lab=strata/fault-unconf') && await page.locator('#stfig svg').count() === 1 && await page.locator('#stev li').count() === 4, '「探究で確かめる」で地史の再生が開く');
@@ -208,7 +208,7 @@ try {
     ok(await page.locator('.field.self').count() === 1, '記述の小問は自己採点');
     const inp = page.locator('#inputs input');
     for (const [i, v] of ['6357', '21'].entries()) await inp.nth(i).fill(v);
-    await page.click('#judge'); await page.waitForTimeout(600);
+    await page.evaluate(() => document.activeElement?.blur?.()).then(() => page.waitForTimeout(200)).then(() => page.click('#judge')); await page.waitForTimeout(600);
     ok(await page.locator('#self button').count() === 3 && await page.locator('#solbox').count() === 1, '記述の小問があると、解説を見てから自己採点');
     ok((await page.locator('#self button').allInnerTexts()).map(t => t.trim()).join() === '不正解,一部正解,完答', '自己採点のボタンは左から 不正解・一部正解・完答（良い方が右）');
     await page.locator('#self button[data-g="full"]').click(); await page.waitForTimeout(400);
@@ -241,7 +241,7 @@ try {
     await page.evaluate("__gaia.open(['SOL-EQK-003'])"); await page.waitForTimeout(1000);
     await conf(page);
     await page.locator('#inputs input').nth(0).fill('80');
-    await page.click('#judge'); await page.waitForTimeout(600);
+    await page.evaluate(() => document.activeElement?.blur?.()).then(() => page.waitForTimeout(200)).then(() => page.click('#judge')); await page.waitForTimeout(600);
     ok((await page.locator('.verdict').innerText()).includes('完答'), '記録のある端末で解ける');
     const st = await LS(page);
     ok(Object.keys(fixture.pstat).every(k => st.pstat[k]), '前の復習状態がすべて残る');
@@ -289,7 +289,9 @@ try {
     await page.click('#todaygo'); await page.waitForTimeout(1500);
     ok(await page.locator('.why').count() === 1, `出題の理由を出す（${await page.locator('.why').innerText().catch(() => '')}）`);
     // ブックマーク
+    await page.click('#pmenu-btn'); await page.waitForTimeout(200);   // ブックマークは上の段の「⋯」メニューの中（v0.6.0。Lemma v0.35.0）
     await page.locator('[data-bm]').click(); await page.waitForTimeout(300);
+    ok(await page.locator('.bm-star:not([hidden])').count() === 1, 'ブックマークすると上の段に ★');
     const bmId = await page.locator('[data-bm]').getAttribute('data-bm');
     ok((await LS(page)).bookmarks[bmId].on === true, 'ブックマークを付けると記録に残る');
     // 中断 → 前回の続き
@@ -301,7 +303,14 @@ try {
     ok(await page.locator('#bmset').count() === 1, 'ホームに「ブックマーク」の演習');
     // 検索：学習状態で絞り込む
     await page.goto(U + '#search=' + encodeURIComponent('地震')); await page.waitForTimeout(1500);
-    ok(await page.locator('#sfilter option').count() === 5 && await page.locator('#ssort option').count() === 4, '検索で学習状態の絞り込みと並べ方を選べる');
+    // 絞り込みは「絞り込み」のシート（v0.6.0。Lemma v0.38.0）
+    await page.click('#sopen'); await page.waitForTimeout(300);
+    ok(await page.locator('.c-sheet [data-st]').count() === 5 && await page.locator('.c-sheet [data-so]').count() === 4, '検索で学習状態の絞り込みと並べ方を選べる');
+    await page.locator('.c-sheet [data-st="fresh"]').click(); await page.waitForTimeout(800);
+    await page.click('#ssdone'); await page.waitForTimeout(200);
+    ok(await page.locator('.s-chip[data-chip="st"]').count() === 1, '絞り込みの条件がチップで出る');
+    await page.click('.s-chip[data-chip="st"]'); await page.waitForTimeout(800);
+    ok(await page.locator('.s-chip').count() === 0 || !(await page.locator('.s-chip[data-chip="st"]').count()), 'チップを押すと条件を外す');
     ok(await page.locator('.chip.val').count() > 0, '検索結果に頻出度');
     // 概念のページ
     await page.goto(U + '#concepts'); await page.waitForTimeout(1500);
@@ -325,7 +334,7 @@ try {
     await conf(page);
     const right = await page.evaluate(() => [...document.querySelectorAll('[data-cpick]')].findIndex(b => /モホロビチッチ不連続面/.test(b.innerText)));
     await page.locator('[data-cpick]').nth((right + 1) % 4).click(); await page.waitForTimeout(200);
-    await page.click('#judge'); await page.waitForTimeout(800);
+    await page.evaluate(() => document.activeElement?.blur?.()).then(() => page.waitForTimeout(200)).then(() => page.click('#judge')); await page.waitForTimeout(800);
     ok(await page.locator('#judge').count() === 0 && await page.locator('.opt.right').count() === 1 && await page.locator('.opt.wrong').count() === 1, '選択式はやり直しなし（正解と選んだ誤りを示す）');
     ok((await LS(page)).log.slice(-1)[0].md === 'choice', '記録に解答の形式（選択式）を残す');
     ok(await page.locator('.conf-note').count() === 0 || true, '自信度の一言（条件に合うときだけ）');
@@ -447,8 +456,8 @@ try {
     await page.evaluate("__gaia.open(['SOL-EQK-003'])"); await page.waitForTimeout(1500);
     await conf(page);
     await page.locator('#inputs input').first().fill('1');
-    await page.click('#judge'); await page.waitForTimeout(600);
-    await page.click('#giveup'); await page.waitForTimeout(900);
+    await page.evaluate(() => document.activeElement?.blur?.()).then(() => page.waitForTimeout(200)).then(() => page.click('#judge')); await page.waitForTimeout(600);
+    await page.evaluate(() => document.activeElement?.blur?.()).then(() => page.waitForTimeout(200)).then(() => page.click('#giveup')); await page.waitForTimeout(900);
     ok(await page.locator('.guide.g-ng').count() === 1, '完答できないと「見直すとよいこと」が出る');
     ok(await page.locator('.guide.g-ng .mc-card').count() >= 1, '主な概念のよくある誤解が出る');
     ok(await page.locator('.guide.g-ng .link-card[href="#calc=omori"]').count() === 1 && await page.locator('.guide.g-ng a[href^="#atlas="]').count() === 1, '計算と知識の地図へ誘導する');
@@ -464,8 +473,8 @@ try {
     await page.evaluate("__gaia.open(['SOL-EQK-010', 'SOL-INT-007', 'SOL-VOL-001'])"); await page.waitForTimeout(1500);
     await conf(page);
     await page.locator('.field.pick .opt:has-text("マグニチュードが大きい地震では、どこでも震度が大きい")').click();
-    await page.click('#judge'); await page.waitForTimeout(600);
-    if (await page.locator('#giveup').count()) { await page.click('#giveup'); await page.waitForTimeout(900); }
+    await page.evaluate(() => document.activeElement?.blur?.()).then(() => page.waitForTimeout(200)).then(() => page.click('#judge')); await page.waitForTimeout(600);
+    if (await page.locator('#giveup').count()) { await page.evaluate(() => document.activeElement?.blur?.()).then(() => page.waitForTimeout(200)).then(() => page.click('#giveup')); await page.waitForTimeout(900); }
     ok(await page.locator('.guide.g-ng').count() === 1, '不正解のあとに「見直すとよいこと」');
     const gt = await page.locator('.guide-pick').innerText();
     ok(gt.includes('選ばれることが多い') && gt.includes('原因がこれとは限りません'), `選んだ選択肢の誤解を、断定せずに示す（${gt.slice(0, 60)}）`);
@@ -486,15 +495,15 @@ try {
     await page.evaluate("__gaia.open(['SOL-INT-007'])"); await page.waitForTimeout(1400);
     await conf(page);
     await page.locator('.field.pick .opt:has-text("化学組成")').click();
-    await page.click('#judge'); await page.waitForTimeout(600);
-    if (await page.locator('#giveup').count()) { await page.click('#giveup'); await page.waitForTimeout(900); }
+    await page.evaluate(() => document.activeElement?.blur?.()).then(() => page.waitForTimeout(200)).then(() => page.click('#judge')); await page.waitForTimeout(600);
+    if (await page.locator('#giveup').count()) { await page.evaluate(() => document.activeElement?.blur?.()).then(() => page.waitForTimeout(200)).then(() => page.click('#giveup')); await page.waitForTimeout(900); }
     ok((await page.locator('.guide-pick').innerText()).includes('可能性があります'), '確からしさが低い対応は「可能性」として示す');
     // 正解のあと：次に進む（概念・次に学ぶ概念・発展問題）
     await page.goto(U + '#today'); await page.waitForTimeout(800);
     await page.evaluate("__gaia.open(['SOL-VOL-001'])"); await page.waitForTimeout(1400);
     await conf(page);
     await page.locator('.field.pick .opt:has-text("SiO₂ が多く、温度が低いマグマほど粘性が大きい")').click();
-    await page.click('#judge'); await page.waitForTimeout(900);
+    await page.evaluate(() => document.activeElement?.blur?.()).then(() => page.waitForTimeout(200)).then(() => page.click('#judge')); await page.waitForTimeout(900);
     ok(await page.locator('.guide.g-ok').count() === 1 && await page.locator('.guide.g-ng').count() === 0, '正解のあとは「次に進む」');
     ok(await page.locator('.guide.g-ok a.chip.tech.main').count() === 1, '正解：この問題の主概念');
     const gl = await page.locator('.guide.g-ok .link-card').count();
@@ -561,9 +570,24 @@ try {
       await pc.goto(U + h); await pc.waitForTimeout(1300);
       ok(await pc.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1), `PC 幅で横にはみ出さない（${h}）`);
     }
+    // v0.6.0：PC・iPad 横向きの幅（992px 以上）では、下のタブバーを左の縦メニューにする（Lemma v0.39.0）
+    await pc.goto(U + '#today'); await pc.waitForTimeout(1200);
+    const nav = await pc.evaluate(() => { const r = document.querySelector('.tabbar').getBoundingClientRect(); return { w: Math.round(r.width), h: Math.round(r.height), pad: getComputedStyle(document.body).paddingLeft }; });
+    ok(nav.w === 200 && nav.h > 400 && nav.pad === '200px', `PC 幅では左の縦メニュー（${JSON.stringify(nav)}）`);
+    ok(await pc.evaluate(() => getComputedStyle(document.body, '::before').content.includes('GAIA')), '上部バーに「GAIA」');
+    // ホームの難易度：1回押すとその難易度だけ、もう一度押すとすべて（Lemma v0.70.22）
+    await pc.click('#lvq .tog[data-l="1"]'); await pc.waitForTimeout(500);
+    ok(await pc.locator('#lvq .tog.on').count() === 1, 'ホームの難易度ボタンを1回押すとその難易度だけ');
+    await pc.click('#lvq .tog[data-l="1"]'); await pc.waitForTimeout(500);
+    ok(await pc.locator('#lvq .tog.on').count() === await pc.locator('#lvq .tog[data-l]').count(), 'もう一度押すとすべての難易度');
+    await pc.click('#lvopen'); await pc.waitForTimeout(300);
+    ok(await pc.locator('.c-sheet #lv .tog').count() >= 4 && await pc.locator('.c-sheet #tsize').count() === 1, '「出題の設定」のシートで難易度と問題数');
+    await pc.keyboard.press('Escape'); await pc.waitForTimeout(200);
+    ok(await pc.locator('.c-sheet').count() === 0, 'Esc でシートを閉じる');
+    await pc.goto(U + '#search=' + encodeURIComponent('フェーン')); await pc.waitForTimeout(1300);
     const bg = await pc.evaluate(() => getComputedStyle(document.body).backgroundColor);
     ok(/rgb\((1\d|2\d|3\d),/.test(bg), `ダークモードの背景（${bg}）`);
-    const ink = await pc.evaluate(() => getComputedStyle(document.querySelector('h1')).color);
+    const ink = await pc.evaluate(() => getComputedStyle(document.querySelector('h1') || document.body).color);
     ok(ink !== bg && /rgb\((2[0-5]\d|1[5-9]\d)/.test(ink), `ダークモードの文字は明るい（${ink}）`);
     // ダークモードの図：ラベルの白い下地は背景色に、黒い文字は文字色になる（SOL-VOL-022 は白い下地、GEO-STR-018 に黒い文字を足して確かめる）
     await pc.goto(U + '#today'); await pc.waitForTimeout(1200);
@@ -589,7 +613,7 @@ try {
     await page.goto(U + '#lab=identify'); await page.waitForTimeout(1500);
     const v = JSON.parse(fs.readFileSync(path.join(root, 'data/index.json'), 'utf8')).dataVersion;
     const keys = await page.evaluate(async () => caches.keys());
-    ok(keys.includes('gaia-data-' + v) && keys.includes('gaia-v0.5.1'), `コード用とデータ用のキャッシュ ${keys}`);
+    ok(keys.includes('gaia-data-' + v) && keys.includes('gaia-v0.6.0'), `コード用とデータ用のキャッシュ ${keys}`);
     ok(keys.includes('lemma-v0.9.0') && keys.includes('celestia-v0.5.0'), '同じドメインの他のアプリのキャッシュを消さない');
     await page.context().setOffline(true);
     await page.goto(U + '#today'); await page.waitForTimeout(1200);
@@ -602,7 +626,8 @@ try {
     await page.goto(U + '#calc=lcl'); await page.waitForTimeout(1500);
     ok((await page.locator('.calc-table').innerText()).includes('1000'), 'オフラインでも計算ワークベンチが使える');
     await page.goto(U + '#map'); await page.waitForTimeout(1500);
-    ok(await page.locator('h2:has-text("能力ごとの理解")').count() === 1, 'オフラインでも能力ごとの理解の欄が出る（記録がなければ「まだ記録がありません」）');
+    // v0.6.0：記録が0のときの定着度は「まず今日の演習を」だけ（Lemma v0.39.0）。記録があれば能力ごとの理解の欄
+    ok(await page.locator('h2:has-text("能力ごとの理解")').count() === 1 || await page.locator('.rec-empty').count() === 1, 'オフラインでも定着度が出る（記録がなければ「まず今日の演習を」）');
     await page.context().setOffline(false);
     fakeDataVersion = 'e2enewversion';
     await page.goto(U + '#today'); await page.waitForTimeout(1500);
@@ -630,8 +655,9 @@ try {
     await page.waitForSelector('#solbox figure.pfig[data-fig="a-graph"] svg.gplot', { timeout: 8000 }).catch(() => {});
     const fig = page.locator('#solbox figure.pfig[data-fig="a-graph"]');
     ok(await fig.locator('svg.gplot').count() === 1, `${scheme}：答え合わせのあと、解説に図（plot.js のグラフ）が出る`);
-    const pos = await fig.evaluate(f => { const h = f.parentElement.innerHTML, i = h.indexOf('data-fig="a-graph"'); return [h.indexOf('(2)'), i, h.indexOf('(3)')]; });
-    ok(pos[0] >= 0 && pos[0] < pos[1] && pos[1] < pos[2], `${scheme}：図は解説の (2) と (3) の間に入る（${pos}）`);
+    // v0.6.0：<b>(1)</b> の形の小問も見出しの枠に分ける（Lemma の solution.js）。図は (2) の枠の中、(3) の枠の前
+    const pos = await fig.evaluate(f => { const sec = f.closest('section.solsec'); const next = sec && sec.nextElementSibling; return [sec ? (sec.querySelector('.sh') || {}).textContent : '', next ? (next.querySelector('.sh') || {}).textContent : '']; });
+    ok(pos[0] === '(2)' && pos[1] === '(3)', `${scheme}：図は解説の (2) と (3) の間に入る（${pos}）`);
     ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `${scheme}：390px 幅で横にはみ出さない`);
     // 実際の表示での文字の大きさ（本文 11px 以上・目盛り 10px 以上）
     const fpx = await fig.evaluate(f => { const s = f.querySelector('svg.gplot'), k = s.getBoundingClientRect().width / s.viewBox.baseVal.width; const t = [...s.querySelectorAll('text')]; const sz = (q) => q.map(x => +x.getAttribute('font-size') * k); return { lbl: Math.min(...sz(t.filter(x => x.classList.contains('g-lbl')))), body: Math.min(...sz(t.filter(x => !x.classList.contains('g-lbl')))), w: s.getBoundingClientRect().width }; });
@@ -693,7 +719,7 @@ try {
     await page.waitForTimeout(2500);
     await page.reload(); await page.waitForTimeout(2500);
     const keysNew = await page.evaluate(async () => caches.keys());
-    ok(keysNew.includes('gaia-v0.5.1') && !keysNew.includes('gaia-v0.4.2'), `新しい版のキャッシュに入れかわる ${keysNew}`);
+    ok(keysNew.includes('gaia-v0.6.0') && !keysNew.includes('gaia-v0.4.2'), `新しい版のキャッシュに入れかわる ${keysNew}`);
     const after = await page.evaluate(() => localStorage.getItem('gaia.v1'));
     ok(after === before, '更新しても学習記録（gaia.v1）はまったく変わらない');
     const cids = new Set(JSON.parse(fs.readFileSync(path.join(root, 'content/concepts.json'), 'utf8')).concepts.map(c => c.id));

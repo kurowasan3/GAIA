@@ -5,7 +5,7 @@
 //   tsChart        水温・塩分図（T-S 図）：等密度線と水塊の点
 //   refractionChart 走時曲線：直接波と屈折波（水平2層）
 import { plotSVG, niceTicks } from './plot.js';
-export const FILE_VERSION = '0.5.1';
+export const FILE_VERSION = '0.6.0';
 
 const lin = (a, b, n) => Array.from({ length: n + 1 }, (_, i) => a + (b - a) * i / n);
 

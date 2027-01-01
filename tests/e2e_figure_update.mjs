@@ -95,7 +95,7 @@ try {
     await page.waitForTimeout(1200);
   };
   const answer = async () => {
-    await page.locator('#conf button').nth(1).click(); await page.waitForTimeout(200);
+    await page.evaluate(() => document.activeElement?.blur?.()); await page.locator('#conf button').nth(1).click(); await page.waitForTimeout(200);
     await page.locator('#judge, #reveal, button:has-text("答え合わせ")').first().click(); await page.waitForTimeout(700);
     const show = page.locator('button:has-text("答えを見る")');
     if (await show.count()) { await show.first().click(); await page.waitForTimeout(800); }
